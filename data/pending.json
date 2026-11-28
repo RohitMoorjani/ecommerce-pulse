@@ -1,74 +1,26 @@
 [
  {
-  "id": "Reuters::CBMi0wFBVV95cUxNNTJIWUpidWRfdHdlYTBGRHFseHBGSm9rQnVTNzBfSGhZQnBnUFJFRVE2TDlCM3JSNEpieHJISnBhNDVsODZxYTktRjRrLVc1OFB1VnhWd0h4UktMa0JwSzBQdGlsUFU1RnRJWFdXMVJUWnBxcVdkdjltS1kyajFpSHE3RkhCZFM4aVlIQkJBVGFWWU9jblFFUXB1bGg3UlZ6SU85VTh2R09KWGNKWnBfZ3BjdnZXZ0FXdWx5UUZsSVBwUzNvSVFGaTZvZURqTnVIWGow",
-  "source": "Reuters",
+  "id": "Retail Dive::https://www.retaildive.com/news/winners-and-losers-black-friday-2026/875821/",
+  "source": "Retail Dive",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-11-28T15:52:00.000Z",
-  "title": "US Black Friday online spend rises 11% to a new high of $13.1 billion",
-  "snippet": ""
+  "publishedAt": "2026-11-28T18:26:00.000Z",
+  "title": "Winners and losers of Black Friday 2026",
+  "snippet": "It took some steep discounts and special doorbusters to get people through the door this year, but shoppers made purchases — and had fun."
  },
  {
-  "id": "Inc42::https://inc42.com/?p=582573",
-  "source": "Inc42",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-11-28T14:40:58.000Z",
-  "title": "Warning Labels To Put D2C Food Brands’ ‘Healthier’ Pitch To The Test",
-  "snippet": "A packet of millet chips marketed as guilt-free could carry a warning for high salt. A snack claiming “no added…"
- },
- {
-  "id": "Inc42::https://inc42.com/?p=582558",
-  "source": "Inc42",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-11-28T12:52:24.000Z",
-  "title": "Last Rites, Booked in Advance: India’s New Funeral Business",
-  "snippet": "“No time for relationships, no company for parents. After hospitals, even ‘final farewells’ have now become a business,” an X…"
- },
- {
-  "id": "PYMNTS Data::CBMilgFBVV95cUxOUE1fZENfRGVVRU85a1hlUmlnaXF4cFYxS3JfcHdaZ1dqWDFqdVV3ZDFyTHBRaHlJdE8wRDRjMFc0aGNKaFo0YVhlQlhERE9GSnhoYmtYdW5YN2QxTFFtLUR4UEw5emVhaWJPd3BDaVFtOHhqeUVGU2VaS09ObmVDd0ZtTWp5UWlwa1Uyd0syQjhvNXl3LVE",
+  "id": "PYMNTS Data::CBMiwgFBVV95cUxNalJCOGx0bGdpc0tjN3JLQVN0dVhZVlBJcE1SbDVLQjNXU0xlOXdkZ29qb2tjLU1aMU54UkFHU0ViQ0hYSEFTSUprRjFxLWRfTTFVY2RuR1N1RVZKYTFGS0xPZ2NQclh2NW1lVDYzNjZnLWJjZkdkMVJqQXY1emFsWDNmQ3FldFRaZ2h3QXk0ajlYTnJGaXdIMk4yWVZ3ZGpFaTV1aHM4cDU3WF9abXZGMUZ6VjdESW1SM25aUFZrNDdudw",
   "source": "PYMNTS Data",
   "sourceType": "Consumer Research",
-  "publishedAt": "2026-11-28T09:01:21.000Z",
-  "title": "Small Businesses Put Big Personality Under the Tree",
+  "publishedAt": "2026-11-27T23:11:31.000Z",
+  "title": "TrueLayer and Papa Johns Pit Pay by Bank Against Cards in Agentic Commerce",
   "snippet": ""
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261127PD226/pcb-demand-supply-chain-capacity-medical.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-11-28T07:20:38.000Z",
-  "title": "PCB supply risks may rival chip shortages, threatening next wave of AI and electronics growth",
-  "snippet": "The Global Electronics Association says shortages across the printed circuit board supply chain are intensifying, with companies in the automotive, industrial, medical, and telecommunications sectors reporting that…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261127VL215/samsung-dram-sk-hynix-data-production.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-11-28T07:19:27.000Z",
-  "title": "Samsung, SK Hynix pursue different DRAM designs",
-  "snippet": "Samsung Electronics and SK Hynix are pursuing different approaches to increasing DRAM density as the capacitors used to store data become harder to shrink. Samsung is developing vertically stacked memory cells, while SK…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261127VL217/samsung-robot-chips-nvidia-demand.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-11-28T07:19:12.000Z",
-  "title": "Samsung hesitates to take on Nvidia in robot chips",
-  "snippet": "South Korea asked Samsung Electronics in October to develop a domestic alternative to Nvidia's Jetson Thor robotics computing platform, but the chipmaker expressed reservations over market demand, South Korean…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261127PD206/shipments-2027-2026-genai-sales.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-11-28T07:18:43.000Z",
-  "title": "GenAI fails to spur upgrades as smartphone shipments face 2027 decline",
-  "snippet": "Rising memory prices are expected to drive a more than 15% decline in global smartphone shipments in 2026. With memory costs continuing to rise, brands reducing their midrange and entry-level models, and consumers…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261127PD202/liquid-cooling-revenue-communications-shipments-2026.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-11-28T07:17:28.000Z",
-  "title": "Wellysun accelerates transformation, targets AI liquid cooling, NPO, autonomous systems",
-  "snippet": "Automotive electronic control module maker Wellysun held an investor conference on November 26, 2026. Chairman and General Manager Yi-Lang Liu said the company is transforming from an automotive electronics supplier…"
+  "id": "PYMNTS Data::CBMitAFBVV95cUxQTWdfT2RKbnlkdnFwZkQ3NDQ2Y1lrRVdIZEdQWTVuZm1Ud3hXWXFYbldpNU9WOEJLcDVmRzJVVDc1UHdkRWJMUXJ2ZUFMRXJNNll6eC1KbXNHb1lhVW1qcjRPTnlKUkpvUnB3aUc3LUdLRldPd3F3c3VDajc4eTROaFhmOW9GZzl3NzhYTTZ0VHRlZEdNZkR4U3dUM0JSckJtdWhNX0k5dDhfaVltbE5YTmlkVTc",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-11-25T03:36:56.000Z",
+  "title": "Kohl’s Deploys AI Assistant, On-Demand Delivery, Flexible Payments for Holidays",
+  "snippet": ""
  }
 ]
