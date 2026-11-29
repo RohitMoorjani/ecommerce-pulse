@@ -7615,5 +7615,31 @@
   "content_type": "news",
   "competitors": [],
   "publishedAt": "2026-11-25T03:36:56.000Z"
+ },
+ "Inc42::https://inc42.com/?p=582583": {
+  "keep": true,
+  "segment": "marketplaces",
+  "headline": "Flipkart reported to be losing its edge as Walmart’s patience is tested",
+  "short_headline": "Flipkart under pressure from Walmart",
+  "takeaway": "Strain at Flipkart could change a key Indian channel for electronics; we should watch for shifts in its seller terms and promotions.",
+  "importance": 2,
+  "content_type": "analysis",
+  "competitors": [],
+  "publishedAt": "2026-11-29T05:30:38.000Z"
+ },
+ "Reuters::CBMitAFBVV95cUxPLUJwYm81by1zNHIzak9HcVdjQ2cxLUloZXRPd1NmZFZvTXcySHhhbmpzaUYtdFlmelo2Q2JMWDNUajNudTNmcC0tZnM3d1FzemJacU9EdjRhTzRVVnEzVUlXeXZTZDhfdTZkUkx0Yk14a1ROcXpneFpfY3VOZW13em9YU3JKejYxallOTDVqeFhfVFIxWWNDM08tYUVnbzdyMUZHaTJ0UVhlNGFGLXowcnZZTVY": {
+  "keep": false,
+  "publishedAt": "2026-11-29T03:31:00.000Z"
+ },
+ "PYMNTS Data::CBMisgFBVV95cUxPMDdwQ1NGZjhQZDdJeUlXXzRSdTJJQWI0UklPOHZzR1FiUFVKek5hZnAwUnV4WG4tdC1pODFlTGMxQ1EtNHZ5WHlFMEFqZmlhRzVhM3IzMVpHa05oVGY2c0dlbnptR1NQR1V4Z3RnOHNwU1NvWVJGM3VNaDQ2d09qdmtzTE1HanAyRDR3VkdzYUdEUXFBai1ZZURXVnhRcXE0VHVDRV9nRkpBTHVwTXBEYmhn": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Shopify gives merchants evidence to contest chargebacks on agentic orders",
+  "short_headline": "Shopify backs merchants on agentic chargebacks",
+  "takeaway": "Agent-placed orders bring new dispute risk; we should check how our store documents and defends agent-initiated purchases.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-11-27T19:32:11.000Z"
  }
 }
