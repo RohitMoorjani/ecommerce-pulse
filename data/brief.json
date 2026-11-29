@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-11-28T18:50:58.079Z",
+ "updatedAt": "2026-11-29T00:50:42.197Z",
  "title": "Shopping starts with AI while memory costs squeeze PCs; we must adapt",
  "summary": "Half of holiday shoppers plan to use AI (NRF); Walmart opened Black Friday deals to Meta’s AI agent; Adobe: online holiday spend up 9.1% to $82.5B; HP and Dell expect memory prices to keep rising in 2027.",
  "points": [
   {
-   "headline": "AI agents are becoming a deal-discovery channel, with gaps",
-   "detail": "Walmart opened Black Friday deals to Meta’s AI agent, and half of holiday shoppers plan to use AI (NRF). Agents still recommend out-of-stock items, so we need accurate stock and feeds.",
+   "headline": "AI agents are becoming a deal-discovery and payment channel, with gaps",
+   "detail": "Walmart opened Black Friday deals to Meta’s AI agent; half of holiday shoppers plan to use AI (NRF); pay by bank is being tested against cards for agents. Agents still recommend out-of-stock items, so we need accurate feeds.",
    "segment": "agentic",
    "storyIds": [
     "TechCrunch::https://techcrunch.com/?p=3192047",

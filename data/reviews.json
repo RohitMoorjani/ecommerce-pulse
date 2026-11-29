@@ -7609,5 +7609,38 @@
  "DigiTimes::https://www.digitimes.com/news/a20261127PD202/liquid-cooling-revenue-communications-shipments-2026.html": {
   "keep": false,
   "publishedAt": "2026-11-28T07:17:28.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/winners-and-losers-black-friday-2026/875821/": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Black Friday 2026 needed steep discounts and doorbusters to draw shoppers",
+  "short_headline": "Black Friday needed steep discounts to draw shoppers",
+  "takeaway": "Deal-driven demand held up, so we should expect Cyber Week shoppers to wait for deep, visible discounts on PCs and accessories.",
+  "importance": 2,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-11-28T18:26:00.000Z"
+ },
+ "PYMNTS Data::CBMiwgFBVV95cUxNalJCOGx0bGdpc0tjN3JLQVN0dVhZVlBJcE1SbDVLQjNXU0xlOXdkZ29qb2tjLU1aMU54UkFHU0ViQ0hYSEFTSUprRjFxLWRfTTFVY2RuR1N1RVZKYTFGS0xPZ2NQclh2NW1lVDYzNjZnLWJjZkdkMVJqQXY1emFsWDNmQ3FldFRaZ2h3QXk0ajlYTnJGaXdIMk4yWVZ3ZGpFaTV1aHM4cDU3WF9abXZGMUZ6VjdESW1SM25aUFZrNDdudw": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "TrueLayer and Papa Johns test pay by bank against cards in agentic commerce",
+  "short_headline": "Pay by bank vs cards tested in agentic commerce",
+  "takeaway": "Payment rails for AI agents are being tested; we should watch whether pay by bank can cut card fees at agent-led checkout.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-11-27T23:11:31.000Z"
+ },
+ "PYMNTS Data::CBMitAFBVV95cUxQTWdfT2RKbnlkdnFwZkQ3NDQ2Y1lrRVdIZEdQWTVuZm1Ud3hXWXFYbldpNU9WOEJLcDVmRzJVVDc1UHdkRWJMUXJ2ZUFMRXJNNll6eC1KbXNHb1lhVW1qcjRPTnlKUkpvUnB3aUc3LUdLRldPd3F3c3VDajc4eTROaFhmOW9GZzl3NzhYTTZ0VHRlZEdNZkR4U3dUM0JSckJtdWhNX0k5dDhfaVltbE5YTmlkVTc": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Kohl’s adds AI assistant, on-demand delivery and flexible payments for holidays",
+  "short_headline": "Kohl’s adds AI assistant and on-demand delivery",
+  "takeaway": "Bundling AI help, fast delivery and flexible payments is a holiday playbook we could test for high-ticket PC purchases.",
+  "importance": 2,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-11-25T03:36:56.000Z"
  }
 }
