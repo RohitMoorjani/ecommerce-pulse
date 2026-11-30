@@ -1,18 +1,26 @@
 [
  {
-  "id": "Reuters::CBMiwgFBVV95cUxNNEU2RDNjV3B0QmlySF9BaGFYTWZhSV9KWW1LVlVZZUdVdjNVd05rQTNJaXdJT3F3LXFZR0JEQks4RGFkNVNKLUZVS2JqMHJSX3UwSWw5U3QzMFo0d0RmaVJVazVCdDdxZHM2Q1hvVzhXcGU4MlQ3VDVqanZNSU1INkdmalhtdDhMUHMtRmRPSDFCVzBFU1phalk0UFpDcXk0c1o2cENrYmJFNWgtdE5Ec3ZpRjhMOW5Ldk1Jelc5V1U5UQ",
-  "source": "Reuters",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-11-28T15:12:34.000Z",
-  "title": "PODCAST: AI-savvy shoppers, migrant deaths cloud Spain's vote and Alaska beer row hits Supreme Court",
+  "id": "PYMNTS Data::CBMilgFBVV95cUxNT0VRcTl0UkxqUWtsRE1KTUJyRG45dlZlc1RyQjI0V05pNVZuZDRlcVc2MURxbWtwUEhBdExMaHlYUW5Ga25FYTgwUHY5Q3cycVBZUUVwZnJtOHQ4c2hOMkMwVWdfZzN0eTR5X2hWUVFFY1VhNG1HemhTUkpFamtpcDhhTGJTR0EtLVZ6U2VqWDJxYWR1Rnc",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-11-29T23:51:34.000Z",
+  "title": "Black Friday Shoppers Spend Heavily on AI and Tech",
   "snippet": ""
  },
  {
-  "id": "Gartner::CBMiV0FVX3lxTE5Dc1RRWFNuRTlfZlIxYXQ3ek1tMnFPcl9vMnRhOC1neUpLY0NuREtJUU85SXZvOWtDNlVCSTBNMGpEM0hKWWw4emNhcmswYlp2ZUQtcUJ5TQ",
-  "source": "Gartner",
-  "sourceType": "Analyst",
-  "publishedAt": "2026-11-26T08:00:00.000Z",
-  "title": "Opportunity Forecast: Data Center Storage Capacity by Delivery Type, Worldwide, 2025-2030",
-  "snippet": ""
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261127VL202/india-roundup-data-expansion-infrastructure-manufacturing-packaging.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-11-29T23:51:14.000Z",
+  "title": "India roundup: Tata advances chip packaging expansion as US policy threats cloud India's tech ambitions",
+  "snippet": "Tata Electronics is accelerating its semiconductor expansion in Assam, while proposed US tariffs and threatened taxes on overseas data centers raise uncertainty over India's manufacturing competitiveness and AI…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261127PD218/2026-market-digitimes-robotaxi-expansion.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-11-29T23:50:32.000Z",
+  "title": "DIGITIMES Insight: Robotaxi market to reach US$860M in 2026 as fleet deployment shifts from scaling up to global expansion",
+  "snippet": "DIGITIMES estimates that 2026 will mark the first year of explosive growth for the global robotaxi market. The overall market is expected to reach US$860 million, representing annual growth of 102.1%, while the global…"
  }
 ]
