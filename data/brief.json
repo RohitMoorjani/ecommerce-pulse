@@ -1,30 +1,32 @@
 {
- "updatedAt": "2026-11-30T00:51:24.472Z",
- "title": "AI agents now shape holiday buying, and our store must be agent-ready",
- "summary": "NRF: half of holiday shoppers plan to use AI. Walmart opened Black Friday deals to Meta’s AI agent; agents have recommended out-of-stock items. Adobe: online holiday spend up 9.1%. Europe notebook revenue +16%.",
+ "updatedAt": "2026-11-30T15:51:21.270Z",
+ "title": "Peak-season demand is online and AI-led, so our store must win there",
+ "summary": "US Black Friday online spend rose 11% to a record $13.1B (Adobe/Reuters); UK footfall fell 11.4%. NRF: half of holiday shoppers plan to use AI. Walmart opened deals to Meta’s AI agent. HP and Dell expect memory prices to keep rising in 2027.",
  "points": [
   {
-   "headline": "AI agents are becoming a deal-discovery and buying channel",
-   "detail": "Walmart opened Black Friday deals to Meta’s Muse agent, while agents have sent shoppers to out-of-stock items. We should make listings, stock and promos agent-readable and accurate.",
+   "headline": "Black Friday shifted decisively online while stores lost traffic",
+   "detail": "US online spend hit a record $13.1B (+11%), while UK footfall fell 11.4%. We should put peak promotions, stock and delivery promises first in our store.",
+   "segment": "trends",
+   "storyIds": [
+    "Reuters::CBMi0wFBVV95cUxNNTJIWUpidWRfdHdlYTBGRHFseHBGSm9rQnVTNzBfSGhZQnBnUFJFRVE2TDlCM3JSNEpieHJISnBhNDVsODZxYTktRjRrLVc1OFB1VnhWd0h4UktMa0JwSzBQdGlsUFU1RnRJWFdXMVJUWnBxcVdkdjltS1kyajFpSHE3RkhCZFM4aVlIQkJBVGFWWU9jblFFUXB1bGg3UlZ6SU85VTh2R09KWGNKWnBfZ3BjdnZXZ0FXdWx5UUZsSVBwUzNvSVFGaTZvZURqTnVIWGow",
+    "Global Marketplaces::CBMiuAFBVV95cUxPU2loNkhNMG01Y25zc2J6ZzlvOHNwS1VpVko3MDBMeF9CMFpTVGhFR2VDSmlaY1UyS25Tam81eGdHSlFid1lVajIxTFVPWWt6ZzQ4dW9UaEw3TFRZR3NzMi16SEJSdDdqLW9IMVdsYkgtQTZYTl9mQnlYLUh6T0dSV1Z4ektOMjlKUC1MUU0xbGlmVU15VUNndVgwNGlWc2YtNWs3NzhhTTJnUmhOS050ZnBla2RiT2Nn",
+    "InternetRetailing::https://internetretailing.net/?p=76657"
+   ]
+  },
+  {
+   "headline": "AI agents are becoming a deal-discovery channel, with accuracy gaps",
+   "detail": "Walmart opened Black Friday deals to Meta’s Muse agent; agents have recommended out-of-stock items. We should keep listings, stock and promos agent-readable and accurate.",
    "segment": "agentic",
    "storyIds": [
     "TechCrunch::https://techcrunch.com/?p=3192047",
-    "InternetRetailing::https://internetretailing.net/?p=76652"
-   ]
-  },
-  {
-   "headline": "Holiday demand is strong and AI-assisted, with affordability in focus",
-   "detail": "Half of holiday shoppers plan to use AI (NRF); online spend is up 9.1% (Adobe); Circana flags delayed buyers. Lead with value, financing and AI-friendly product pages.",
-   "segment": "trends",
-   "storyIds": [
+    "InternetRetailing::https://internetretailing.net/?p=76652",
     "NRF::CBMifEFVX3lxTFBES1ViSjJobENsejBBZlRsQnpzY0s4TXhNbGhhUWFCSXhBazZIaWFtWHFieWhVbUYxS2diVlJodmFsenBHTUQ4cTNTUDVjVDBXVXRNWGYyUTVWdGZuS1hVZUU5V3ZqV0E3UU9KMEdtN2pxZHlNQURlb091Zlc",
-    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364341",
-    "TWICE::https://www.twice.com/?p=167266"
+    "PYMNTS Data::CBMilgFBVV95cUxNT0VRcTl0UkxqUWtsRE1KTUJyRG45dlZlc1RyQjI0V05pNVZuZDRlcVc2MURxbWtwUEhBdExMaHlYUW5Ga25FYTgwUHY5Q3cycVBZUUVwZnJtOHQ4c2hOMkMwVWdfZzN0eTR5X2hWUVFFY1VhNG1HemhTUkpFamtpcDhhTGJTR0EtLVZ6U2VqWDJxYWR1Rnc"
    ]
   },
   {
-   "headline": "Memory costs push PC prices up into 2027",
-   "detail": "HP and Dell expect memory prices to keep rising in 2027; European notebook revenue rose 16% on pricier models. We should plan pricing, mix and promotions around cost pressure.",
+   "headline": "Memory costs keep PC prices up into 2027 with soft unit demand",
+   "detail": "HP and Dell expect memory prices to keep rising in 2027; Europe notebook revenue rose 16% on pricier models. We should plan pricing, mix and financing accordingly.",
    "segment": "pc",
    "storyIds": [
     "DigiTimes::https://www.digitimes.com/news/a20261126PD212/dell-hp-pc-market-memory-2027.html",
@@ -33,8 +35,8 @@
    ]
   },
   {
-   "headline": "Small businesses are spending more this holiday",
-   "detail": "Amex projects a 14-year high in small-business holiday spending, a window for business bundles, financing and bulk offers in our store.",
+   "headline": "Small-business holiday spend is at a 14-year high",
+   "detail": "Amex projects a 14-year high in small-business holiday spending. We should push business bundles, financing and bulk offers.",
    "segment": "trends",
    "storyIds": [
     "PYMNTS Data::CBMimAFBVV95cUxQMk5IN0ZvWjcxX2hDMFJQTHhpVzZPQlZ4T1NIdzZVWlFSMzQwNzB1TC13R3VFUUZONDR1ay1zNERJTG1rYUlYZERMZEYwTmt4TC1fNU1lNEZ3dEtJbDhSMkdvTDJjLVctN0JodWpRZDRjclVQTUdqM3J3S01YWDlGUGliZ091R3lWX193YzlyeFhhWHl1TlRfWg"
