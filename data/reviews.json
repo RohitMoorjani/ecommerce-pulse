@@ -7637,5 +7637,24 @@
  "Gartner::CBMiV0FVX3lxTE5Dc1RRWFNuRTlfZlIxYXQ3ek1tMnFPcl9vMnRhOC1neUpLY0NuREtJUU85SXZvOWtDNlVCSTBNMGpEM0hKWWw4emNhcmswYlp2ZUQtcUJ5TQ": {
   "keep": false,
   "publishedAt": "2026-11-26T08:00:00.000Z"
+ },
+ "PYMNTS Data::CBMilgFBVV95cUxNT0VRcTl0UkxqUWtsRE1KTUJyRG45dlZlc1RyQjI0V05pNVZuZDRlcVc2MURxbWtwUEhBdExMaHlYUW5Ga25FYTgwUHY5Q3cycVBZUUVwZnJtOHQ4c2hOMkMwVWdfZzN0eTR5X2hWUVFFY1VhNG1HemhTUkpFamtpcDhhTGJTR0EtLVZ6U2VqWDJxYWR1Rnc": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Black Friday shoppers spend heavily on AI and tech, PYMNTS data shows",
+  "short_headline": "Black Friday shoppers lean into AI and tech spend",
+  "takeaway": "Tech was a priority Black Friday spend for shoppers; we should check our store held share of that demand.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-11-29T23:51:34.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261127VL202/india-roundup-data-expansion-infrastructure-manufacturing-packaging.html": {
+  "keep": false,
+  "publishedAt": "2026-11-29T23:51:14.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261127PD218/2026-market-digitimes-robotaxi-expansion.html": {
+  "keep": false,
+  "publishedAt": "2026-11-29T23:50:32.000Z"
  }
 }
