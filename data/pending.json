@@ -1,26 +1,162 @@
 [
  {
-  "id": "PYMNTS Data::CBMilgFBVV95cUxNT0VRcTl0UkxqUWtsRE1KTUJyRG45dlZlc1RyQjI0V05pNVZuZDRlcVc2MURxbWtwUEhBdExMaHlYUW5Ga25FYTgwUHY5Q3cycVBZUUVwZnJtOHQ4c2hOMkMwVWdfZzN0eTR5X2hWUVFFY1VhNG1HemhTUkpFamtpcDhhTGJTR0EtLVZ6U2VqWDJxYWR1Rnc",
-  "source": "PYMNTS Data",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-11-29T23:51:34.000Z",
-  "title": "Black Friday Shoppers Spend Heavily on AI and Tech",
+  "id": "InternetRetailing::https://internetretailing.net/?p=76657",
+  "source": "InternetRetailing",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-11-30T12:35:20.000Z",
+  "title": "Online surges, stores struggle: Black Friday delivers a split verdict for retail",
+  "snippet": "The data is in on Black Friday and it’s a mixed picture for retail. MRI Software's latest footfall data reveals that total UK footfall fell 11.4% YoY. The post Online surges, stores struggle: Black Friday delivers a…"
+ },
+ {
+  "id": "Retail TouchPoints::CBMiygFBVV95cUxOV0s2eE1kbTZpYVozRjBDV0tURmk2ZUt1TjZIdmhWNlFiRzVsOFZtSUhSQmFfMHBsYTVhV2FJTWhlZ2FmeTU4VWZ2ZlRvaFUzYjlTb0dCbVRqMFFZNXo4MEFWWmhZMkZkLWFURnpzSTg5MWFUcWVUT1ByaENnd3ZlcW1reVVEMDZYUDEyNlE5b2VGcVBTQ1YyUDNIVnQtVTI5UlpoR3lSN0ducGhyYkZXRy1zZTlaTzExa2ZCVlRkd2pLazZlWENyNGpn",
+  "source": "Retail TouchPoints",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-11-30T12:02:04.000Z",
+  "title": "Before the Money Moves: Five Checks for an Ecommerce Buying Decision",
   "snippet": ""
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261127VL202/india-roundup-data-expansion-infrastructure-manufacturing-packaging.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-11-29T23:51:14.000Z",
-  "title": "India roundup: Tata advances chip packaging expansion as US policy threats cloud India's tech ambitions",
-  "snippet": "Tata Electronics is accelerating its semiconductor expansion in Assam, while proposed US tariffs and threatened taxes on overseas data centers raise uncertainty over India's manufacturing competitiveness and AI…"
+  "id": "Reuters::CBMiwgFBVV95cUxQWEt5LXZ6ZGdJZVdnbjZkanRLOVd6cGdjQlZuN3dLSEkyOFFCanNLZGhTX1Bwb3hKR1pYTklCdUxlNzM1ODFzbml1YkJ2dzN3aEpxT2hrMEVUVE93SkRlbEg2SERINjdNek8tcWdxQnBDR1oxdC1iZmNZZ0dScHNOT3liMlNwdm9PLV9pZmhPLXdFT2RIXzhIMmtWSm1nREJsRE5XN2FlQXRkX3hCOHlqektVbkVodjI3ckt0SGhpVk9NZw",
+  "source": "Reuters",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-11-30T11:34:06.000Z",
+  "title": "Toyflation? US holiday shoppers face rare price rises for playthings",
+  "snippet": ""
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261127PD218/2026-market-digitimes-robotaxi-expansion.html",
+  "id": "Inc42::https://inc42.com/?p=582699",
+  "source": "Inc42",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-11-30T10:35:40.000Z",
+  "title": "Cars24 Eyes Enterprise AI Revenue With Launch Of Six Specialised Models",
+  "snippet": "Used-car marketplace Cars24 has expanded its enterprise AI push with the launch of six specialised models for credit risk assessment,…"
+ },
+ {
+  "id": "Retail Dive::https://www.retaildive.com/spons/cross-border-done-right-the-payment-infrastructure-behind-global-retail-gr/875756/",
+  "source": "Retail Dive",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-11-30T10:00:00.000Z",
+  "title": "Cross border done right: The payment infrastructure behind global retail growth",
+  "snippet": "Does your business have plans to enter new markets? Your domestic payment setup may not be ready."
+ },
+ {
+  "id": "Retail Dive::https://www.retaildive.com/spons/the-scarcity-of-quality-why-retailers-are-competing-for-the-best-mall-loca/875702/",
+  "source": "Retail Dive",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-11-30T10:00:00.000Z",
+  "title": "The scarcity of quality: Why retailers are competing for the best mall locations",
+  "snippet": "The best mall locations are in high demand, and new space is hard to come by. Here's why the wait list is real."
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261130PD231/samsung-galaxy-smartphone-mobile-ai-applications.html",
   "source": "DigiTimes",
   "sourceType": "Tech Press",
-  "publishedAt": "2026-11-29T23:50:32.000Z",
-  "title": "DIGITIMES Insight: Robotaxi market to reach US$860M in 2026 as fleet deployment shifts from scaling up to global expansion",
-  "snippet": "DIGITIMES estimates that 2026 will mark the first year of explosive growth for the global robotaxi market. The overall market is expected to reach US$860 million, representing annual growth of 102.1%, while the global…"
+  "publishedAt": "2026-11-30T09:28:15.000Z",
+  "title": "Samsung reportedly plans Galaxy AI subscription as paid mobile AI nears",
+  "snippet": "Samsung Electronics is reportedly considering launching a paid \"Galaxy AI Premium\" subscription for mobile devices such as smartphones, with the service priced initially at US$5 per month and US$48 for a full-year…"
+ },
+ {
+  "id": "PYMNTS Data::CBMiowFBVV95cUxORWwwdWpJQ3FNOWJXdkpWRFRCMmNpT0Mydms2bURiS1NHRFlRaVktaTdQd0JhbWtFbkI0YldqM1FmQzVCMk5DaU9BRnR5MUNSQXlwWk1pbU9DRW9tZDFpcGlYWGpJeGZnU2VzSGJQTXd0TFRHbldxUF9MLVhuZTZ4dnNqUTRyU09zQWlrUHJxd1lqazNiaVpsTll0TWRlZzNCWDdN",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-11-30T09:16:54.000Z",
+  "title": "Nearly 4 in 10 Gen X Consumers Have $1,000 or Less Saved",
+  "snippet": ""
+ },
+ {
+  "id": "TrendForce::CBMi6AFBVV95cUxPRWwwSkxITDE5YUpfUWtJNXg3RnJuTnNvaC1RNzVsZ2ZLcDRSM19lQ0ltVTJvSldrSEhQTjEzdzRHbkt4RlpHZG1RcHVkMzcwYXBkXzdzSjdHX0tadDNoc2VIamhqSC12M3EzZkFZbVpGT3Z6a2pBZEtVM3BDczRmaFRTRWNBOElJYmlIWDdNQWRMcUJtcUk0QWtJbHFHNkp5SjhkM3dVQ3E1YnNhTzVlTlFtZTFpOTNRZUhZNzVuWlgtRTE5eTZEQWw4cE5QbnR4Z1FLQ1B0U1Y5TzFQY1VoR05aeUZNUk5r",
+  "source": "TrendForce",
+  "sourceType": "Analyst",
+  "publishedAt": "2026-11-30T09:07:31.000Z",
+  "title": "[News] Samsung May Be Second Foundry for Amazon, Google Next-Gen Server CPUs from 2028 Amid TSMC Capacity Crunch",
+  "snippet": ""
+ },
+ {
+  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/industry/fireside-ventures-principal-prayag-mohanty-announces-exit-after-nearly-seven-years/136288566",
+  "source": "ETRetail",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-11-30T08:50:04.000Z",
+  "title": "Fireside Ventures principal Prayag Mohanty announces exit after nearly seven years",
+  "snippet": "Mohanty also thanked the firm's limited partners, co-investors and ecosystem partners, including marketplaces and quick-commerce platforms, for supporting the brands in Fireside's portfolio. He described his time at the…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261130VL213/samsung-texas-fab-investment-production.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-11-30T08:37:22.000Z",
+  "title": "Samsung reportedly starts building second Texas chip fab",
+  "snippet": "Samsung Electronics has reportedly begun building its second semiconductor fabrication plant in Taylor, Texas, targeting volume production in 2030 as demand for advanced-node chips outpaces capacity expansion."
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261130PD207/samsung-lg-tv-demand.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-11-30T07:18:23.000Z",
+  "title": "Samsung and LG raise TV factory utilization as premium demand offsets weak market",
+  "snippet": "Samsung Electronics and LG Electronics increased utilization at their TV and monitor factories during the first three quarters of 2026, despite sluggish global demand, as both companies expanded premium Mini LED, Micro…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261130VL211/samsung-humanoid-robot-production-2027.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-11-30T05:44:59.000Z",
+  "title": "Samsung eyes 2027 factory trials for its first humanoid robot",
+  "snippet": "Samsung Electronics is reportedly planning to unveil its first internally developed humanoid robot at CES 2027 in January and begin factory trials in the second half of 2027."
+ },
+ {
+  "id": "Modern Retail::https://www.modernretail.co/?p=175914",
+  "source": "Modern Retail",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-11-30T05:00:00.000Z",
+  "title": "Instagram Reels and product demos are coming out ahead in creator content",
+  "snippet": "As brands take different approaches to creator content, Glossy took a look at what formats and platforms are paying off the most."
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261130VL205/samsung-ssd-pcie-demand-data.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-11-30T04:33:43.000Z",
+  "title": "Samsung says AI SSD demand exceeds expectations",
+  "snippet": "Samsung Electronics said demand for enterprise solid-state drives (SSDs) used in artificial intelligence (AI) data centers has far exceeded its expectations, accelerating the adoption of faster storage and driving…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261130VL204/samsung-google-amazon-cpu-demand.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-11-30T03:54:51.000Z",
+  "title": "Samsung foundry could land Amazon, Google server CPU orders",
+  "snippet": "Samsung Electronics has emerged as a potential second foundry supplier for Amazon's and Google's next-generation server processors as growing demand for artificial intelligence (AI) chips strains TSMC's advanced-node…"
+ },
+ {
+  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/industry/winning-playbook-for-marketing-in-the-ai-era/136279658",
+  "source": "ETRetail",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-11-30T02:39:22.000Z",
+  "title": "Winning playbook for marketing in the AI era",
+  "snippet": "As mass media shared its budget with digital channels , the passive consumer journey is re-engineered into a measurable digital funnel: Awareness, Consideration, Intent, Purchase, and Retention. Through SEO, targeted…"
+ },
+ {
+  "id": "Inc42::https://inc42.com/?p=582633",
+  "source": "Inc42",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-11-30T02:30:11.000Z",
+  "title": "The Agentic Commerce Catch-22, Weekly Funding Rundown & More",
+  "snippet": "Two Sides Of The Agentic Commerce Coin The agentic commerce era is here. From ordering groceries to booking tickets, AI…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-11-30T02:20:40.000Z",
+  "title": "Weekly news roundup: Memory giants strike multi-year deals; Intel 18A hits 70% yield",
+  "snippet": "This week's coverage (November 23 to November 29) highlights how AI-driven demand is encouraging memory makers and customers to sign multi-year agreements, deposits, and capacity commitments; Intel reported improved 18A…"
+ },
+ {
+  "id": "PYMNTS Data::CBMikgFBVV95cUxPamlENllxNDYya0t1OThDazMyc0t5U3ctNmMtTVluRUI0QkF3OUtSOXBpY1FJZ1R2MUt5TXFHN3NJa2h6anhGWE8tRF9iMXVlczg4bDlmalpybVlWT3I0aVk4d3ZLd0UxM19PMWhYNURGZG1OVWEwZnFzLU1NREFwUW0tTXBTczRYbGRSS0lfYWdsUQ",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-11-27T08:00:00.000Z",
+  "title": "Black Friday 2026: How AI Changed Where Shoppers Buy",
+  "snippet": ""
  }
 ]

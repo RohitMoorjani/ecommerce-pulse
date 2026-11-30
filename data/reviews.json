@@ -1,135 +1,4 @@
 {
- "Modern Retail::https://www.modernretail.co/?p=173857": {
-  "keep": false,
-  "publishedAt": "2026-10-26T04:00:00.000Z"
- },
- "Modern Retail::https://www.modernretail.co/?p=173858": {
-  "keep": true,
-  "segment": "plays",
-  "headline": "QVC links TikTok shows, TV \"mega lives\" and exclusive products into one holiday flywheel",
-  "short_headline": "QVC ties TikTok and TV into a holiday flywheel",
-  "takeaway": "We could test live shows and exclusive bundles across social and owned channels to drive holiday traffic to our store.",
-  "importance": 3,
-  "content_type": "analysis",
-  "competitors": [],
-  "publishedAt": "2026-10-26T04:00:00.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/apparel-fashion/luxury/hermes-try-a-scarf-around-just-china/135201784": {
-  "keep": false,
-  "publishedAt": "2026-10-26T03:23:25.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/flipkart-minutes-teams-up-with-ramsay-brothers-for-a-10-minute-halloween-miniseries/135201643": {
-  "keep": false,
-  "publishedAt": "2026-10-26T03:05:19.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261023PD234/taiwan-packaging-pcb-manufacturing.html": {
-  "keep": false,
-  "publishedAt": "2026-10-26T02:59:13.000Z"
- },
- "Apple Newsroom::https://www.apple.com/newsroom/2026/10/apple-gives-ipad-mini-its-biggest-update-ever/": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Apple unveils iPad mini with OLED display, A20 Pro chip and water resistance",
-  "short_headline": "New Apple iPad mini gets OLED and A20 Pro",
-  "takeaway": "A thinner, OLED, water-resistant iPad mini raises the bar in small tablets; we should check our tablet pricing and positioning.",
-  "importance": 3,
-  "content_type": "announcement",
-  "competitors": [
-   "Apple"
-  ],
-  "publishedAt": "2026-10-26T13:00:22.904Z"
- },
- "Gartner::CBMi-AFBVV95cUxNYzdGS0lzUTZESndyOEMxd3NXOVM5V09xMjZPYWZiM2xpQTlSYmpIV2xJLVZXMlhmTkd6RVk2X0JkaDV5cVlSSUNacjFhd2dKT015aE1mV1c5MGpKYjhQZVNaeTg3YzZvWTJCaDZ2bThNSVhodEQ1ekphNDdSdll2S010RmVoQWxBVTNFYkxKTllCazhrRVo4VUl6amxQd2xPRENDa1BqUlJJcG1PYjVyMkJhdWxWSHlaMUJiUEZMbVVZZkxsaGx6ZTZ6WXRRUWl0Yjg4VWFLZnhHcWpSZjVaNU5LZ3BqRGwxYUlzcXhFc0JQbndNVDBTYw": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "Gartner: nearly 60% of US consumers have less to spend this holiday season",
-  "short_headline": "Gartner: 60% of US shoppers have less to spend",
-  "takeaway": "Tighter holiday budgets point to more price sensitivity; we should lean on promotions, financing and value messaging in our store.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-10-26T12:04:17.000Z"
- },
- "Inc42::https://inc42.com/?p=577916": {
-  "keep": false,
-  "publishedAt": "2026-10-26T11:53:18.000Z"
- },
- "Inc42::https://inc42.com/?p=577602": {
-  "keep": false,
-  "publishedAt": "2026-10-26T11:30:14.000Z"
- },
- "Retail TouchPoints::CBMirAFBVV95cUxPQ0U3alFSVVZUaXVIQzY4ZTFEVUZuODhDVEFuRDBvUXVwMVNER016ekVDeHdHYjlXZmJjSy0xQ1JLUUtrcms5dGtpX2tGdkZWbEJubkZiTUtnOFJJam9uTlRUdVlyNGloTnpsSTlXUFJ2TVZCNlVUeHJpSFA0Z0toMDdpdDZNSHZOTm43ek5YdVZzODlnLVBvYTJDdU04NFJnOGtCb3o5SzZqaTdl": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Target centers its holiday strategy on a new AI shopping assistant",
-  "short_headline": "Target builds holiday plan around AI assistant",
-  "takeaway": "A major retailer is putting an AI assistant at the heart of holiday selling; we should watch how it affects discovery of electronics.",
-  "importance": 4,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-10-26T11:07:00.000Z"
- },
- "Reuters::CBMiuwFBVV95cUxOQmhHLVQtWW5oc0hEcHFSTVdkbC1KWXB1amJYeVYyVTZtcXpZdnBNaTFRb1kzcHk4cFdnLVVDYmZrVU5rZ0V4N2NLR2JwdWh1WHFIZ3UzZkZDN29aR2E5aHBBQ2hacnROLTh4MzU3TW5uZDNycXd3Ukk4QmFZUVF3VTJwcldIQkphekZDczJwdGluSVpUYjk5RGJ2TkJfdWh0MWRJZ3JTc1VnVG5PTkZFckp0SjhUblRwNVRV": {
-  "keep": false,
-  "publishedAt": "2026-10-26T11:01:43.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76374": {
-  "keep": false,
-  "publishedAt": "2026-10-26T10:01:05.000Z"
- },
- "Retail Dive::https://www.retaildive.com/spons/agentic-commerce-the-infrastructure-is-ready-for-ai-agents-is-your-store/833313/": {
-  "keep": false,
-  "publishedAt": "2026-10-26T09:00:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/spons/keeping-pace-with-walmart-marketplace-the-work-behind-basecoms-innovatio/833294/": {
-  "keep": false,
-  "publishedAt": "2026-10-26T09:00:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/spons/the-most-expensive-problems-are-the-ones-youve-learned-to-live-with/833681/": {
-  "keep": false,
-  "publishedAt": "2026-10-26T09:00:00.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/rapido-bike-taxis-may-be-banned-in-pune-as-police-ask-google-apple-to-remove-app/135207187": {
-  "keep": false,
-  "publishedAt": "2026-10-26T08:41:55.000Z"
- },
- "Inc42::https://inc42.com/?p=577866": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "L Catterton invests in InMobi-backed AI shopping platform Glance to fund expansion",
-  "short_headline": "L Catterton backs AI shopping platform Glance",
-  "takeaway": "Fresh investor money for AI shopping platforms signals more AI-led discovery channels we may need to be visible on.",
-  "importance": 2,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-10-26T08:38:54.000Z"
- },
- "PYMNTS Data::CBMinAFBVV95cUxNVWliTWhSZENQQnVPbkVDbExsN2xfTkJ2a3hVTTBDRGluR2RHUDVybHpjMmRONXl6Zkd2d2I5RVVPYnVON1NPVjd5em5HU183V2VQRDRyN1hLbEFLSjZiTnR6MW4tbFgwVzVvcVFfVm1tVS1QWE55RDE5S1UtWGVYRFl6NWNuM3N4ZUdyRjVoaWgtRXVsU1NpbXNPSEs": {
-  "keep": false,
-  "publishedAt": "2026-10-26T08:05:42.000Z"
- },
- "PYMNTS Data::CBMinwFBVV95cUxQRmxlOWp0aHVUUVFBZUNpTVFtSjZiamdZcHRUZ0ZUa25XNWh1dGdLVU9Jd0VnRnY4dGg3bGt5X29PWndSTUIzcVFGamY2enZFaXh5ZlFicll0WXVhV3ZpelpOa3hXQUJleVhOS3ZFR04tLUk4VHMtNmtPdUN5NVdfa0ZjWDhYT1B1dUltZnptX21McUkySnR1dDFtSGNfZUE": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "Parents split on what makes buy now, pay later options attractive",
-  "short_headline": "Parents divided on what makes BNPL attractive",
-  "takeaway": "Parents value BNPL features differently, so we should test varied financing messaging for family and back-to-school buyers.",
-  "importance": 2,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-10-26T08:05:31.000Z"
- },
- "PYMNTS Data::CBMioAFBVV95cUxNc3hJc3VOVTNmVVJ6UFdrcEhFY0JqR0FUNDhJdS1MOVlBWWNJSmZKZHFHei0xOGVMakt3NktsVXdrb1lfY3lQQWUyODhvbWNRSm5wdGRGcW9LN0JpeUJCSW9iR3dkRVdpeTlRWXhCQXpHdjZXMk44UHVpcFVwenFjSkptZVhzdkZLRy1iQUFrRjNaZWU0MG56MThTejVFTkxI": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "AI shoppers emerge as a distinct customer segment in the UAE",
-  "short_headline": "AI shoppers emerge as a distinct UAE segment",
-  "takeaway": "A separate AI-assisted shopper group in the UAE suggests we should plan regional discovery and content for AI-led buyers.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-10-26T08:05:10.000Z"
- },
  "Retail Dive::https://www.retaildive.com/news/banana-republic-debuts-tiktok-content-series-in-bid-for-younger-shoppers/833851/": {
   "keep": false,
   "publishedAt": "2026-10-26T19:58:00.000Z"
@@ -210,18 +79,6 @@
  "CRN::https://www.crn.com/news/ai/2026/oracle-commits-1-billion-to-partner-ecosystem": {
   "keep": false,
   "publishedAt": "2026-10-26T13:55:00.000Z"
- },
- "TWICE::https://www.twice.com/?p=166729": {
-  "keep": false,
-  "publishedAt": "2026-10-26T13:01:52.000Z"
- },
- "TWICE::https://www.twice.com/?p=166744": {
-  "keep": false,
-  "publishedAt": "2026-10-26T13:01:50.000Z"
- },
- "TWICE::https://www.twice.com/?p=166719": {
-  "keep": false,
-  "publishedAt": "2026-10-26T13:00:58.000Z"
  },
  "DigiTimes::https://www.digitimes.com/news/a20261023PD238/samsung-humanoid-robot-development-ces.html": {
   "keep": false,
@@ -1718,17 +1575,6 @@
  "Retail TouchPoints::CBMibkFVX3lxTE1CdXV1OTlIbzNZaXhHTmVmTjliOFUtdUdWT0VLSlJHZEJBRktsMUQ3VjNqOGJoZTRWZm9JbzFDVzF2R3g1OXY5bDY2TTA2Q2lPbUVCN25wQ0ZzcElaRVRsOVlaSEp3aGI5eVhrQmJR": {
   "keep": false,
   "publishedAt": "2026-10-28T19:53:12.000Z"
- },
- "PYMNTS::https://www.pymnts.com/?p=4329753": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "AI shoppers emerge as a distinct customer segment in the UAE, behaving differently",
-  "short_headline": "UAE AI shoppers form a distinct segment",
-  "takeaway": "AI-assisted shoppers behave differently from other channel users, so we should plan for them as a separate audience, not just another channel.",
-  "importance": 3,
-  "content_type": "analysis",
-  "competitors": [],
-  "publishedAt": "2026-10-26T08:01:18.000Z"
  },
  "Inc42::https://inc42.com/?p=578709": {
   "keep": false,
@@ -6643,10 +6489,6 @@
  "Reuters::CBMitAFBVV95cUxOUVlDMFN1aGI1Y2JyeWxMX1Y4V1BOQlBHU3d6Y3YxYWNCbkFXRzhPMDc5TndhWWkyZzRmamRJX21zMnVjVmR1Ynd5TTEwWUpmNzNLbVdHbVBHQkpsVWJwN1d0d1R3bW5fSE8zUVdEWW9KWFBWZWNsckdFWHZRTnpOVTdQMjhtY3FIdGpqRTJuYW15SW1ET3QzVzJVYmctTjFLMzJPdy00MmZpMDRNc0xYNkxkbU8": {
   "keep": false,
   "publishedAt": "2026-11-19T18:41:00.000Z"
- },
- "PYMNTS Data::CBMioAFBVV95cUxOOVlpYkoyY0dPSXFzcWxCOTUtU180NGhKbHNjUlcyTk1HX3BDVFNOV2h1Mi1XTkdWRFNYZWJ0V3Z3UVE5eHl1aEoyQnJLMnE2RTZaNHRZZzhrT1JTQ0pSRWhjN3VPTmRNM1FfLXh1Y2ptX1BGOEZPdEI2WDNsd2Q4Qi1kdmY5aEFBR1d2dXI3aEgwNWE4NzhjSGZfbE5GTUI0": {
-  "keep": false,
-  "publishedAt": "2026-10-26T02:36:22.000Z"
  },
  "Retail TouchPoints::CBMi0wFBVV95cUxQcUtWVU5leGdySm4yVS1KN19LNGZhNDRDbjJVLVlGX1hPVEhhQ3RHdldKZjlOcDg3anVHdlpTR3lWU0RZd3lncFQzcWtLT0VqVjdrZkpMbmhSNnV0RXFYUmFOOWR4NGdlVXdGZWdzTXVwMW9ZcHhyWkd2ell5ellvd0I3VVhNSWo1Mk5aQS15LS1MOS1pc0x1UEhab003d0RzMVFMdy1NVkJmWTJVbXZ6YWVsR1Nic2NXU2hEVWV4WnhqdTQtMXZZY1dYMmREVHBNV1hV": {
   "keep": false,
