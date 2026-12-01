@@ -7431,5 +7431,249 @@
   "content_type": "data",
   "competitors": [],
   "publishedAt": "2026-11-27T08:00:00.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176075": {
+  "keep": true,
+  "segment": "marketplaces",
+  "headline": "TikTok Shop brands gain on Black Friday via live selling and creators",
+  "short_headline": "TikTok Shop Black Friday gains via live selling",
+  "takeaway": "Live selling and creator discounts moved product on TikTok Shop; we should test them for our devices.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-01T05:00:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261201VL212/samsung-hbm-hbm4-price-2027.html": {
+  "keep": false,
+  "publishedAt": "2026-12-01T04:37:32.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261201VL211/dram-samsung-2027-2026-capex.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Samsung DRAM capex nearly triples while added output grows only 48%",
+  "short_headline": "Samsung DRAM spend triples, output lags",
+  "takeaway": "Memory supply may stay tight; we should plan for continued component cost pressure on PC pricing.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-01T04:12:44.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261201VL209/ai-server-capacity-gpu-demand-nvidia.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "GPU server sellers cut prices and speed delivery as supply outpaces demand",
+  "short_headline": "GPU server sellers cut prices as supply grows",
+  "takeaway": "Easing GPU server supply could shift pricing and lead times in our server and workstation lines.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-01T04:10:32.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261130PD235/acer-medical-medical-healthcare-performance-data.html": {
+  "keep": false,
+  "publishedAt": "2026-12-01T03:37:58.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/health-and-beauty/pharmacy/zydus-life-to-buy-swiss-drugmaker-sintetica-in-a-deal-worth-227-million/136311579": {
+  "keep": false,
+  "publishedAt": "2026-12-01T02:34:19.000Z"
+ },
+ "PYMNTS Data::CBMirAFBVV95cUxNQktGbFd5UmNLa0prQXNIQVBEMlROVm8xaHRsWkY1NjI3djRPWWdNYVROM2hteEFIZ292eWlwSk1lUXVoLTU4Sjk5XzNOV09wYzZYRXNXLUtXNDlXRGVYQldpUDhXcG9hNl9wcUM1SUtmdm9kd052R1B1VmlSUW41Q2lyT1R6SjF2OUI3LWhqWEJFdENSZDQ1N2JzakNSbkN4NG9BYkYxNGRJb1oz": {
+  "keep": false,
+  "publishedAt": "2026-12-01T01:17:45.000Z"
+ },
+ "PYMNTS Data::CBMisgFBVV95cUxOb1BIeUVVRTdBalNrSEtXVEV2WVFIdVp2bUduWFFtbC1sWFlXVmxudURpVk1MbXVuRFBabGIxVjVrRlhuem41M1RIT1J2YW9ZVlVpNTJUbk5rNW5KcmxSd1duVmhnU3Q1WlppYVo5VXI2Q2VIenJTTEU1MElNRG5QbXNiemk2TG1rYXdYYk1WdkFCODNpUUFLQ3FtYmpJRTRabjYtb2J1eGV6WXlGZXA1ODhR": {
+  "keep": false,
+  "publishedAt": "2026-12-01T00:47:30.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261201PD201/samsung-profit-2026-market-share-sales.html": {
+  "keep": false,
+  "publishedAt": "2026-12-01T00:40:01.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261201PD200/chairman-nexchip-2026-ntu-winbond.html": {
+  "keep": false,
+  "publishedAt": "2026-12-01T00:31:37.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261130VL201/tsmc-taiwan-texas-industrial-policy.html": {
+  "keep": false,
+  "publishedAt": "2026-11-30T23:41:47.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261130VL219/taiwan-exports-2026-technology-nvidia.html": {
+  "keep": false,
+  "publishedAt": "2026-11-30T23:40:33.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261130PD234/semco-apple-mlcc-component-price.html": {
+  "keep": false,
+  "publishedAt": "2026-11-30T23:39:54.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261130PD230/supply-chain-manufacturing-production-2026-competition.html": {
+  "keep": false,
+  "publishedAt": "2026-11-30T23:39:38.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261130PD228/apple-siri-tv-demand-switch.html": {
+  "keep": false,
+  "publishedAt": "2026-11-30T23:38:50.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261130PD227/industrial-automotive-demand-2027-data.html": {
+  "keep": false,
+  "publishedAt": "2026-11-30T23:38:14.000Z"
+ },
+ "PYMNTS Data::CBMirAFBVV95cUxNWFNoMHRwZEVKZTkxN05saDdTbi1OaWo4a24zcUpZYnp4S1hCZExXSWFXemtpY2hTYWIxSFNLUXFlMUFGSGZhZG41SWZmS2NNQnFueUs3MEdBYjJUeGFHZmY3RjliTTFWWjhUVlJuOW83NlgxNHl2NFl2WHAwdjV6SzFZM0h6V0RuNnAyQ1c3X1dLUVNtRWtuZjRHUEZxR05kSlIyZHJuUnFtZFZh": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Black Friday’s biggest spenders let AI lead the way",
+  "short_headline": "Top Black Friday spenders let AI lead",
+  "takeaway": "Heavy spenders are leaning on AI to shop; we should make our store discoverable by AI assistants.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-11-30T21:37:38.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176070": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Retailers lean on BOPIS to protect holiday margins as pickup catches on",
+  "short_headline": "Retailers lean on BOPIS to protect margins",
+  "takeaway": "Pickup is gaining with shoppers; we should check pickup options through our retail partners.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-11-30T20:15:19.000Z"
+ },
+ "Retail TouchPoints::CBMizwFBVV95cUxNbWlueExpcURKNXF3VUJjQzI5a0E5S0NaXzhRdzc1UWN0ZzlrdGdMNE12bjgxWHYxQWRidmhVZmdnSG5zUll1aHV1c0dIYlpKNDZiNE83MFJzSTVVRWQteEJ2TFIxbjRsSXJMVEViZlFEVTR2MVpBb0ZQLTF5cTEwWGZ1cFpIRk10RjFEX1pXcUR3cEFVcGZqenZJSUxBeHpUekNZekJfWHUwVWtXSU90MmJkZnpDMTV5X1NyTzVwSG82RWxiaG1aTmRmb0F1bFE": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Black Friday 2026 store traffic falls as shoppers chase deeper discounts and AI",
+  "short_headline": "Black Friday traffic falls as AI shopping grows",
+  "takeaway": "Shoppers are chasing deeper discounts and using AI more; we should sharpen online offers.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-11-30T20:04:28.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/as-petsense-shutters-some-stores-pet-supplies-plus-takes-over/875879/": {
+  "keep": false,
+  "publishedAt": "2026-11-30T18:02:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/bjs-wholesale-club-launches-sku-reset/875886/": {
+  "keep": false,
+  "publishedAt": "2026-11-30T17:18:00.000Z"
+ },
+ "PYMNTS Data::CBMinAFBVV95cUxQeUUxZnJuSy1FOXNsOS1OZkE5enNhcWZ3MDdJS2IxUnhSanlBLTNVQXRXRjlEMWxpMDAyUXlNUkVrdUJaeHdKUHNfV0NkVG5rall4d25zb1o4TFNpVzJ6ZkdoWmh3TXJpSEZaTnRtRlZSVlMwTzA0bDJSTkMweEhPVlNjenhBR2hqR2pzTmQzUkdjbmY5b3VoNEYtS2s": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Nearly 8 in 10 Black Friday BNPL shoppers tried a new provider",
+  "short_headline": "8 in 10 BNPL shoppers tried a new provider",
+  "takeaway": "BNPL loyalty looks weak, so we should review which financing options our store offers.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-11-30T17:17:13.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/anthroplogie-scrambles-fashion-urban-outfitters-q3-earnings/875757/": {
+  "keep": false,
+  "publishedAt": "2026-11-30T16:30:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/beauty-retail-growth-shoppers-discretionary-spending/875501/": {
+  "keep": false,
+  "publishedAt": "2026-11-30T16:29:00.000Z"
+ },
+ "IDC::CBMijwFBVV95cUxQVnhhMC1aS1RobDdsRTl0dUpad1RrQWdxR0ljUldwSXE4QUlWLWxKU2REbFhDcFBYczY0bWwyUHVlMHFrQTZwRGctMXZzc0JjcFgxcWdhZmF5ek9XSXg5aFpKNkNVZC13bW9hODcyY2ZJQUN5THFxbmJFb2dHT3dKMHpnemNCNV9FU2JiMmNXSQ": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "IDC: use AI shopping agents for research, not checkout",
+  "short_headline": "IDC: AI shopping agents for research, not checkout",
+  "takeaway": "Analysts see agents as research aids first, so product content quality matters most for us now.",
+  "importance": 3,
+  "content_type": "analysis",
+  "competitors": [],
+  "publishedAt": "2026-11-30T16:24:31.000Z"
+ },
+ "Inc42::https://inc42.com/?p=582776": {
+  "keep": false,
+  "publishedAt": "2026-11-30T16:05:13.000Z"
+ },
+ "PYMNTS Data::CBMiyAFBVV95cUxQTW5TWXQ4WFh1a0JLMU9aVkFCaVdsRThXZ2xQbFZ5dzFpc3ZJRGdCcEFKTzF6YXl0enVRQnpidnBKUUJSdEJYTjZwbmpXdTRqbmR5eHVrUmdyeXRRMnN4OXFpVW4tdFdLdGdaRnZyUHBwSFNGVUZmREduRXJLODNfd0VLVWZUS1Q2QjFmQlJvMmxocHd1N0lBT3FnNzdVMFlnb0RCZWYxTnVjbWNFdXIyTkRCdnh2UVJISEZEUDEwTWNGaHZhbHRPOQ": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Adobe Analytics expects up to 10% jump in Cyber Monday online spending",
+  "short_headline": "Adobe sees Cyber Monday spend up to 10%",
+  "takeaway": "Strong Cyber Monday demand forecast; we should check promo and inventory readiness.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-11-30T15:56:56.000Z"
+ },
+ "CRN::https://www.crn.com/news/cloud/2026/aws-marketplace-lets-ai-agents-buy-software-adds-credit-card-checkout-without-aws-account": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "AWS Marketplace lets AI agents buy software, adds checkout without AWS account",
+  "short_headline": "AWS Marketplace lets AI agents buy software",
+  "takeaway": "Agent purchasing is reaching B2B marketplaces; we should prepare for agent-driven business buyers.",
+  "importance": 3,
+  "content_type": "announcement",
+  "competitors": [],
+  "publishedAt": "2026-11-30T15:52:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/best-buy-gaming-computer-hardware-sales-q3/875843/": {
+  "keep": true,
+  "segment": "marketplaces",
+  "headline": "Best Buy beats Q3 as gaming lifts computer hardware sales to a five-year high",
+  "short_headline": "Best Buy Q3 beat driven by gaming hardware",
+  "takeaway": "Gaming demand is lifting PC hardware at a key channel; we should align gaming promotions with it.",
+  "importance": 4,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-11-30T15:48:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/chewy-jumps-on-stop-motion-animation-trend-lighting-up-holiday-ads/875767/": {
+  "keep": false,
+  "publishedAt": "2026-11-30T15:45:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/consumer-sentiment-surges-midterm-elections-conference-board-inflation-trump-economy-fed/875725/": {
+  "keep": false,
+  "publishedAt": "2026-11-30T15:06:00.000Z"
+ },
+ "Retail TouchPoints::CBMi0wFBVV95cUxPajZBWXBETzZxRjZEYlNkTzl3QTVZaG5VWnVmU2JJVld1c2g0UmlTdXpGeF9WRW9vWG5uaHhSMXRNV1pmN2VlZzFUQmI3X1dTSFgxVDJUNW0yUjdHTEpySC1QRFJYM0I1ck8tVWFfWUloeEh6OHAwbGFCTnVzcjUyR3ZINlJOb2NQczBHU0hibTR4bWo4S2JDOTY1cENXTnNZVU5UMDlfVkx3LUYtVGVGUWNmeEVaY29mUXRxUVFOWnI4NHFxb2xPZDJNMkxiNV92SnJN": {
+  "keep": false,
+  "publishedAt": "2026-11-30T14:18:36.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167203": {
+  "keep": false,
+  "publishedAt": "2026-11-30T14:01:52.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167268": {
+  "keep": false,
+  "publishedAt": "2026-11-30T14:01:42.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167329": {
+  "keep": false,
+  "publishedAt": "2026-11-30T14:00:33.000Z"
+ },
+ "Global Marketplaces::CBMinwFBVV95cUxQaEJ6LXBIYjdOSzB5RnVqcDJGYkJnRTI3M2dNdXRnUnQ5OFJYQlpaZDZ6cEluTllkWEJkNXVoU3drWHpMb3ZkTmxYd21TLXVyeEZjaWtJS2dUaEhiQXUwQkU2RjlVYjFDQlZKeGR6YkRGdmJNWmVqaFUtRC1YazlqN2VMV1ZWTFFsTmRkVDlpT1prYjJuZlZSVllZM1pRdFE": {
+  "keep": false,
+  "publishedAt": "2026-11-30T13:56:16.000Z"
+ },
+ "InternetRetailing::https://internetretailing.net/?p=76660": {
+  "keep": false,
+  "publishedAt": "2026-11-30T13:54:31.000Z"
+ },
+ "Reuters::CBMi0gFBVV95cUxOeWhxMmNsbWJWSEh3UWZEWHFFckt6Vk55b3NmbzRsT21oZmFTMHdJeXFOSXlYVmJzaWYwcEdxUzNxMFg1T0U0ZGxTSDExQWhPTHR4Rm9ZRWVlZEpoSk9hTlU3QklNSVc1ckdwZmpjWjlNYTRVakcxSVUwaWlxVkM4dm9JLVloLXE2azlkNkFsN1FRdjRYSzliNkJWN0hIeWZLZnd1ZlNmTkdzcFJBbDdSajVYX2tPckR0TWtaTEx2aTZrZFFBWURVTENNNF8tT3M4UEE": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Cyber Monday sales reach up to $15.6 billion in US, buoyed by new gadgets",
+  "short_headline": "Cyber Monday hits up to $15.6B on gadgets",
+  "takeaway": "New gadgets drove Cyber Monday sales despite inflation, so tech demand remains resilient for us.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-11-30T13:17:00.000Z"
+ },
+ "Retail TouchPoints::CBMingFBVV95cUxNcmtLOUJlWVdJYW96MUtscHMySDhoV19tdWh1RUFSamIwZkFOTXBtalpwckNMeUNkREJUcUR1WXhzak0yQnJzRGhqYlpYcW5JckU3WjNsZDNLU0V3eW5LVk9RY3FXa0tXcy1GaUdKRlFUbEtDM2J3V1pPU0FJY0JUbExlZlJaR05XVjVzbEtqMkotdk1VRXpReTZkZ3ByZw": {
+  "keep": false,
+  "publishedAt": "2026-11-30T11:33:31.000Z"
+ },
+ "Reuters::CBMilgFBVV95cUxQNmxWXzBXcVJiZU9LTGxoU2tzSEdSMjdSdDkyTTdadWpWRXJLQ0JiOFBfRTB0VWY2ckJtREl3TGdGZ3BvV00wMkZtNE04YWpybExYR0ZNX2dSVkJDZ25BNUlsNGVlUUFZMWpDOVJnbThTeDJnSVJOZ1pwcTR3SlZVeWo5ZkFnQzE5REJyOHcwQ1hxRzltMnc": {
+  "keep": false,
+  "publishedAt": "2026-11-28T04:06:17.000Z"
  }
 }

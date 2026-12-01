@@ -1,45 +1,36 @@
 {
- "updatedAt": "2026-11-30T15:51:21.270Z",
- "title": "Peak-season demand is online and AI-led, so our store must win there",
- "summary": "US Black Friday online spend rose 11% to a record $13.1B (Adobe/Reuters); UK footfall fell 11.4%. NRF: half of holiday shoppers plan to use AI. Walmart opened deals to Meta’s AI agent. HP and Dell expect memory prices to keep rising in 2027.",
+ "updatedAt": "2026-12-01T06:51:06.495Z",
+ "title": "AI-led shopping and memory costs reshape how our store sells PCs",
+ "summary": "NRF: half of holiday shoppers plan to use AI. Walmart opened Black Friday deals to Meta’s Muse agent; AWS lets agents buy software. HP and Dell expect memory prices to rise in 2027; Best Buy’s Q3 beat was led by gaming hardware.",
  "points": [
   {
-   "headline": "Black Friday shifted decisively online while stores lost traffic",
-   "detail": "US online spend hit a record $13.1B (+11%), while UK footfall fell 11.4%. We should put peak promotions, stock and delivery promises first in our store.",
-   "segment": "trends",
-   "storyIds": [
-    "Reuters::CBMi0wFBVV95cUxNNTJIWUpidWRfdHdlYTBGRHFseHBGSm9rQnVTNzBfSGhZQnBnUFJFRVE2TDlCM3JSNEpieHJISnBhNDVsODZxYTktRjRrLVc1OFB1VnhWd0h4UktMa0JwSzBQdGlsUFU1RnRJWFdXMVJUWnBxcVdkdjltS1kyajFpSHE3RkhCZFM4aVlIQkJBVGFWWU9jblFFUXB1bGg3UlZ6SU85VTh2R09KWGNKWnBfZ3BjdnZXZ0FXdWx5UUZsSVBwUzNvSVFGaTZvZURqTnVIWGow",
-    "Global Marketplaces::CBMiuAFBVV95cUxPU2loNkhNMG01Y25zc2J6ZzlvOHNwS1VpVko3MDBMeF9CMFpTVGhFR2VDSmlaY1UyS25Tam81eGdHSlFid1lVajIxTFVPWWt6ZzQ4dW9UaEw3TFRZR3NzMi16SEJSdDdqLW9IMVdsYkgtQTZYTl9mQnlYLUh6T0dSV1Z4ektOMjlKUC1MUU0xbGlmVU15VUNndVgwNGlWc2YtNWs3NzhhTTJnUmhOS050ZnBla2RiT2Nn",
-    "InternetRetailing::https://internetretailing.net/?p=76657"
-   ]
-  },
-  {
-   "headline": "AI agents are becoming a deal-discovery channel, with accuracy gaps",
-   "detail": "Walmart opened Black Friday deals to Meta’s Muse agent; agents have recommended out-of-stock items. We should keep listings, stock and promos agent-readable and accurate.",
+   "headline": "AI agents are becoming a buying channel for shoppers and businesses",
+   "detail": "Half of holiday shoppers plan to use AI (NRF), Walmart opened deals to Meta’s Muse and AWS lets agents buy software. We should make our listings and feeds agent-readable.",
    "segment": "agentic",
    "storyIds": [
-    "TechCrunch::https://techcrunch.com/?p=3192047",
-    "InternetRetailing::https://internetretailing.net/?p=76652",
     "NRF::CBMifEFVX3lxTFBES1ViSjJobENsejBBZlRsQnpzY0s4TXhNbGhhUWFCSXhBazZIaWFtWHFieWhVbUYxS2diVlJodmFsenBHTUQ4cTNTUDVjVDBXVXRNWGYyUTVWdGZuS1hVZUU5V3ZqV0E3UU9KMEdtN2pxZHlNQURlb091Zlc",
-    "PYMNTS Data::CBMilgFBVV95cUxNT0VRcTl0UkxqUWtsRE1KTUJyRG45dlZlc1RyQjI0V05pNVZuZDRlcVc2MURxbWtwUEhBdExMaHlYUW5Ga25FYTgwUHY5Q3cycVBZUUVwZnJtOHQ4c2hOMkMwVWdfZzN0eTR5X2hWUVFFY1VhNG1HemhTUkpFamtpcDhhTGJTR0EtLVZ6U2VqWDJxYWR1Rnc"
+    "TechCrunch::https://techcrunch.com/?p=3192047",
+    "CRN::https://www.crn.com/news/cloud/2026/aws-marketplace-lets-ai-agents-buy-software-adds-credit-card-checkout-without-aws-account"
    ]
   },
   {
-   "headline": "Memory costs keep PC prices up into 2027 with soft unit demand",
-   "detail": "HP and Dell expect memory prices to keep rising in 2027; Europe notebook revenue rose 16% on pricier models. We should plan pricing, mix and financing accordingly.",
+   "headline": "Memory costs keep rising into 2027, yet gaming and AI PC demand holds",
+   "detail": "HP and Dell expect rising memory prices in 2027, while Best Buy’s Q3 beat was led by gaming hardware. We should plan pricing and mix around gaming and AI PCs.",
    "segment": "pc",
    "storyIds": [
     "DigiTimes::https://www.digitimes.com/news/a20261126PD212/dell-hp-pc-market-memory-2027.html",
-    "DigiTimes::https://www.digitimes.com/news/a20261123VL215/notebooks-europe-shipments-sales-revenue-growth.html",
-    "Modern Retail::https://www.modernretail.co/?p=175895"
+    "Retail Dive::https://www.retaildive.com/news/best-buy-gaming-computer-hardware-sales-q3/875843/",
+    "DigiTimes::https://www.digitimes.com/news/a20261201VL211/dram-samsung-2027-2026-capex.html"
    ]
   },
   {
-   "headline": "Small-business holiday spend is at a 14-year high",
-   "detail": "Amex projects a 14-year high in small-business holiday spending. We should push business bundles, financing and bulk offers.",
+   "headline": "Online holiday demand is strong while store traffic falls",
+   "detail": "Adobe sees Cyber Monday spend up to 10% higher and Reuters reports up to $15.6B in sales, as store traffic falls. We should prioritise online promotions, stock and delivery.",
    "segment": "trends",
    "storyIds": [
-    "PYMNTS Data::CBMimAFBVV95cUxQMk5IN0ZvWjcxX2hDMFJQTHhpVzZPQlZ4T1NIdzZVWlFSMzQwNzB1TC13R3VFUUZONDR1ay1zNERJTG1rYUlYZERMZEYwTmt4TC1fNU1lNEZ3dEtJbDhSMkdvTDJjLVctN0JodWpRZDRjclVQTUdqM3J3S01YWDlGUGliZ091R3lWX193YzlyeFhhWHl1TlRfWg"
+    "PYMNTS Data::CBMiyAFBVV95cUxQTW5TWXQ4WFh1a0JLMU9aVkFCaVdsRThXZ2xQbFZ5dzFpc3ZJRGdCcEFKTzF6YXl0enVRQnpidnBKUUJSdEJYTjZwbmpXdTRqbmR5eHVrUmdyeXRRMnN4OXFpVW4tdFdLdGdaRnZyUHBwSFNGVUZmREduRXJLODNfd0VLVWZUS1Q2QjFmQlJvMmxocHd1N0lBT3FnNzdVMFlnb0RCZWYxTnVjbWNFdXIyTkRCdnh2UVJISEZEUDEwTWNGaHZhbHRPOQ",
+    "Reuters::CBMi0gFBVV95cUxOeWhxMmNsbWJWSEh3UWZEWHFFckt6Vk55b3NmbzRsT21oZmFTMHdJeXFOSXlYVmJzaWYwcEdxUzNxMFg1T0U0ZGxTSDExQWhPTHR4Rm9ZRWVlZEpoSk9hTlU3QklNSVc1ckdwZmpjWjlNYTRVakcxSVUwaWlxVkM4dm9JLVloLXE2azlkNkFsN1FRdjRYSzliNkJWN0hIeWZLZnd1ZlNmTkdzcFJBbDdSajVYX2tPckR0TWtaTEx2aTZrZFFBWURVTENNNF8tT3M4UEE",
+    "Retail TouchPoints::CBMizwFBVV95cUxNbWlueExpcURKNXF3VUJjQzI5a0E5S0NaXzhRdzc1UWN0ZzlrdGdMNE12bjgxWHYxQWRidmhVZmdnSG5zUll1aHV1c0dIYlpKNDZiNE83MFJzSTVVRWQteEJ2TFIxbjRsSXJMVEViZlFEVTR2MVpBb0ZQLTF5cTEwWGZ1cFpIRk10RjFEX1pXcUR3cEFVcGZqenZJSUxBeHpUekNZekJfWHUwVWtXSU90MmJkZnpDMTV5X1NyTzVwSG82RWxiaG1aTmRmb0F1bFE"
    ]
   }
  ]
