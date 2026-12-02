@@ -1,36 +1,41 @@
 {
- "updatedAt": "2026-12-01T06:51:06.495Z",
- "title": "AI-led shopping and memory costs reshape how our store sells PCs",
- "summary": "NRF: half of holiday shoppers plan to use AI. Walmart opened Black Friday deals to Meta’s Muse agent; AWS lets agents buy software. HP and Dell expect memory prices to rise in 2027; Best Buy’s Q3 beat was led by gaming hardware.",
+ "updatedAt": "2026-12-02T03:51:37.050Z",
+ "title": "Our store must be built for AI-led shopping and agent checkout",
+ "summary": "NRF: half of holiday shoppers plan to use AI. Adobe: Cyber Monday hit $15.6B with AI traffic to retail sites up 91%. AWS launched agent payments; agentic recommendations of out-of-stock items show gaps. Best Buy hardware sales hit a five-year high.",
  "points": [
   {
-   "headline": "AI agents are becoming a buying channel for shoppers and businesses",
-   "detail": "Half of holiday shoppers plan to use AI (NRF), Walmart opened deals to Meta’s Muse and AWS lets agents buy software. We should make our listings and feeds agent-readable.",
-   "segment": "agentic",
-   "storyIds": [
-    "NRF::CBMifEFVX3lxTFBES1ViSjJobENsejBBZlRsQnpzY0s4TXhNbGhhUWFCSXhBazZIaWFtWHFieWhVbUYxS2diVlJodmFsenBHTUQ4cTNTUDVjVDBXVXRNWGYyUTVWdGZuS1hVZUU5V3ZqV0E3UU9KMEdtN2pxZHlNQURlb091Zlc",
-    "TechCrunch::https://techcrunch.com/?p=3192047",
-    "CRN::https://www.crn.com/news/cloud/2026/aws-marketplace-lets-ai-agents-buy-software-adds-credit-card-checkout-without-aws-account"
-   ]
-  },
-  {
-   "headline": "Memory costs keep rising into 2027, yet gaming and AI PC demand holds",
-   "detail": "HP and Dell expect rising memory prices in 2027, while Best Buy’s Q3 beat was led by gaming hardware. We should plan pricing and mix around gaming and AI PCs.",
-   "segment": "pc",
-   "storyIds": [
-    "DigiTimes::https://www.digitimes.com/news/a20261126PD212/dell-hp-pc-market-memory-2027.html",
-    "Retail Dive::https://www.retaildive.com/news/best-buy-gaming-computer-hardware-sales-q3/875843/",
-    "DigiTimes::https://www.digitimes.com/news/a20261201VL211/dram-samsung-2027-2026-capex.html"
-   ]
-  },
-  {
-   "headline": "Online holiday demand is strong while store traffic falls",
-   "detail": "Adobe sees Cyber Monday spend up to 10% higher and Reuters reports up to $15.6B in sales, as store traffic falls. We should prioritise online promotions, stock and delivery.",
+   "headline": "AI is now a mainstream route to purchase at peak events",
+   "detail": "Half of holiday shoppers plan to use AI (NRF) and AI traffic to retail sites rose 91% on Cyber Monday (Adobe). We should track AI referrals and make product pages and feeds readable by assistants.",
    "segment": "trends",
    "storyIds": [
-    "PYMNTS Data::CBMiyAFBVV95cUxQTW5TWXQ4WFh1a0JLMU9aVkFCaVdsRThXZ2xQbFZ5dzFpc3ZJRGdCcEFKTzF6YXl0enVRQnpidnBKUUJSdEJYTjZwbmpXdTRqbmR5eHVrUmdyeXRRMnN4OXFpVW4tdFdLdGdaRnZyUHBwSFNGVUZmREduRXJLODNfd0VLVWZUS1Q2QjFmQlJvMmxocHd1N0lBT3FnNzdVMFlnb0RCZWYxTnVjbWNFdXIyTkRCdnh2UVJISEZEUDEwTWNGaHZhbHRPOQ",
-    "Reuters::CBMi0gFBVV95cUxOeWhxMmNsbWJWSEh3UWZEWHFFckt6Vk55b3NmbzRsT21oZmFTMHdJeXFOSXlYVmJzaWYwcEdxUzNxMFg1T0U0ZGxTSDExQWhPTHR4Rm9ZRWVlZEpoSk9hTlU3QklNSVc1ckdwZmpjWjlNYTRVakcxSVUwaWlxVkM4dm9JLVloLXE2azlkNkFsN1FRdjRYSzliNkJWN0hIeWZLZnd1ZlNmTkdzcFJBbDdSajVYX2tPckR0TWtaTEx2aTZrZFFBWURVTENNNF8tT3M4UEE",
-    "Retail TouchPoints::CBMizwFBVV95cUxNbWlueExpcURKNXF3VUJjQzI5a0E5S0NaXzhRdzc1UWN0ZzlrdGdMNE12bjgxWHYxQWRidmhVZmdnSG5zUll1aHV1c0dIYlpKNDZiNE83MFJzSTVVRWQteEJ2TFIxbjRsSXJMVEViZlFEVTR2MVpBb0ZQLTF5cTEwWGZ1cFpIRk10RjFEX1pXcUR3cEFVcGZqenZJSUxBeHpUekNZekJfWHUwVWtXSU90MmJkZnpDMTV5X1NyTzVwSG82RWxiaG1aTmRmb0F1bFE"
+    "NRF::CBMifEFVX3lxTFBES1ViSjJobENsejBBZlRsQnpzY0s4TXhNbGhhUWFCSXhBazZIaWFtWHFieWhVbUYxS2diVlJodmFsenBHTUQ4cTNTUDVjVDBXVXRNWGYyUTVWdGZuS1hVZUU5V3ZqV0E3UU9KMEdtN2pxZHlNQURlb091Zlc",
+    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08"
+   ]
+  },
+  {
+   "headline": "Agent checkout is becoming real infrastructure, with gaps",
+   "detail": "AWS added agent payments so AI agents can check out on merchant sites, while assistants still recommend out-of-stock items. We should check readiness for agent payments and keep stock data accurate.",
+   "segment": "agentic",
+   "storyIds": [
+    "PYMNTS::https://www.pymnts.com/?p=4438653",
+    "InternetRetailing::https://internetretailing.net/?p=76652"
+   ]
+  },
+  {
+   "headline": "Record holiday demand favours electronics and gaming",
+   "detail": "Cyber Monday rose 9.5% to $15.6B with electronics in demand, and Best Buy's computer hardware sales hit a five-year high on gaming. We should align gaming and electronics promotions with this demand.",
+   "segment": "marketplaces",
+   "storyIds": [
+    "Retail Dive::https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
+    "Retail Dive::https://www.retaildive.com/news/best-buy-gaming-computer-hardware-sales-q3/875843/"
+   ]
+  },
+  {
+   "headline": "Memory costs point to price pressure and soft PC demand in 2027",
+   "detail": "HP and Dell expect memory prices to keep rising in 2027 alongside a weak PC market. We should plan pricing and promotions for margin pressure and softer unit demand.",
+   "segment": "pc",
+   "storyIds": [
+    "DigiTimes::https://www.digitimes.com/news/a20261126PD212/dell-hp-pc-market-memory-2027.html"
    ]
   }
  ]
