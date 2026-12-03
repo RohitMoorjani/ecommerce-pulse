@@ -7198,5 +7198,188 @@
   "content_type": "analysis",
   "competitors": [],
   "publishedAt": "2026-11-30T00:00:00.000Z"
+ },
+ "HP Newsroom::CBMirgFBVV95cUxQcXhCdms0VFhOb1g4NmhWYm9TSGhiSW5jckFSRjY5T2l6XzJEZ1BNWkJTdDRBekUtLWZHYTF0QWl0OWw2QjNIWVd3T1lEemJjZHE0Mm9MYkZhYmw0eFZJb3NUcGJSS2F0UTZaRG15eldsWHhZMjlneWUwNEtGQjVhdW90R1JWRFVMTGx0Y2tJYlI4WERXd1VRZE5BYzlxbzBxV29ZOXYtNXRhZThxb1E": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "HP issues official statement and precautionary actions on Fortis G1m Chromebooks",
+  "short_headline": "HP takes precautionary action on Fortis Chromebooks",
+  "takeaway": "A competitor Chromebook issue may shift education and business buyers; we should watch for gaps in availability and demand.",
+  "importance": 3,
+  "content_type": "announcement",
+  "competitors": [
+   "HP"
+  ],
+  "publishedAt": "2026-12-03T00:58:32.000Z"
+ },
+ "IDC::CBMipgFBVV95cUxQbTZzcVM4Tnc0M2xna21laHlVRGVkajlBZWtXcDE3ZUt6OUJYdmY2NnpSM1M5em5DbmtmdVc4SjFMVkZ6cE1EenBMOUh5MjFfTXRmQ3JYMDBvNmpSYWVqVE5aSkFmNWJlVmZpMXlyQWkxY1lfQnhoQkp0MnBYWGNLUDZJWDFhTWw2MFpBVUY5c1ZPSEtMMm9NSGwwM2pabWhwaEFsLWJ3": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "IDC: smartphones and PCs to fall by double digits in 2027 as memory crisis deepens",
+  "short_headline": "IDC sees double-digit PC drop in 2027 on memory costs",
+  "takeaway": "Memory-driven price pressure could shrink demand; we should plan pricing, mix and promotions for a weaker 2027 PC market.",
+  "importance": 4,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-02T19:08:51.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/nrf-holiday-retail-sales-forecast-record-black-friday-shopping/876006/": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Nearly 220 million shopped Thanksgiving to Cyber Monday, NRF says, beating forecasts",
+  "short_headline": "NRF: 220M shoppers over Black Friday weekend, up from 203M",
+  "takeaway": "Record holiday traffic shows demand is resilient; we should check whether our store captured its share of the late-season peak.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-02T16:24:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/signet-value-focus-holiday-season/876140/": {
+  "keep": true,
+  "segment": "plays",
+  "headline": "Signet finds value focus and website refreshes working as shoppers buy later",
+  "short_headline": "Signet: value focus and site refreshes lift holiday sales",
+  "takeaway": "Shoppers are prioritizing value and buying later; we should keep promotions and site updates strong deeper into December.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-02T17:11:00.000Z"
+ },
+ "InternetRetailing::https://internetretailing.net/?p=76689": {
+  "keep": true,
+  "segment": "marketplaces",
+  "headline": "Dunelm tests social commerce with its first TikTok Shop launch",
+  "short_headline": "Dunelm launches on TikTok Shop for the first time",
+  "takeaway": "More retailers are testing TikTok Shop; we should consider whether it is a channel worth trialling for accessories.",
+  "importance": 2,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-02T16:37:43.000Z"
+ },
+ "PYMNTS Data::CBMisAFBVV95cUxOd1RXNE5jOHV5OHFQdzZRLTJvbWhOYU1oVjAzVDRBeFIzaDZ0LWNSVDFHb05mVkpxcmxiZGthQnIxT0FtdzFITTc4VllIdW1KTVVmamxKcHZ3Sm1naHV2d1ZmUF9lT1ZXUVM1MEhGZnFBTjRPM1ZjaXpLUno4T2FhcGJmSUhrOGlzU2o0YUcwbmRhSVRrMEtWclNNSW9IQ3ZrY1RneVNhUGdwRHN4dkVyNg": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "84% of SMBs with $1 million or more in revenue use business credit cards",
+  "short_headline": "84% of $1M+ SMBs use business credit cards",
+  "takeaway": "Small-business buyers lean on cards for purchases; we should make card and business financing options prominent in checkout.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-02T09:07:26.000Z"
+ },
+ "PYMNTS Data::CBMinAFBVV95cUxNN0xrVUc4Ty1wY3ZvdFRObHhqbEt5ZGpvTGF3TkFIbFNmMkg2RVlETF9BTWJMeU5NWExjR0dJNGI4VldqWEpFYlg5NjZGYThXaGo5WlpoSkY4TkgxYThSLWFta0xLOWFvTlVqSjJKMVRmclNVYTcxaTV0ZHpFWHdzNGNZUlB4Q2Ftamx0UzVkbXpwRVFtV1ZQQ0hzMVc": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Baby boomers and seniors have the biggest financial cushion but the gloomiest outlook",
+  "short_headline": "Boomers have biggest cushion but gloomiest outlook",
+  "takeaway": "Older shoppers have means but low confidence; we should emphasize reassurance, value and support in offers aimed at them.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-02T09:07:26.000Z"
+ },
+ "PYMNTS Data::CBMiuAFBVV95cUxPUGNFb1lBek9vVTROUEpyWFdJS1N5RzVuWEZKR3p6eUtydWZDV0FBMTFoaUl6NklyQ3ZhSGIwamxwLUlCdmY3a0pxazFhZ2QwbDBOQmk4NHJJR2hoSkVlaTNzdlhpQnhYeUJ1R1lPQmtkb1ptcEJybERJdU5BRk9rbTBUQlJveU5HN3ozTzUtbG83MzczUVhsRzgzNTd4Wlk3VDRiTV9fdktRbE1VQnZxQnlUb1kxdU5m": {
+  "keep": false,
+  "publishedAt": "2026-12-03T01:42:32.000Z"
+ },
+ "PYMNTS Data::CBMivAFBVV95cUxOY3NKcTQyQ3BhTllmT3VwYnM4UVZ1VVIxUDNqYW0wVkNCVWVuTFBvRGphNFZEU1lyVERjTkU2ZUFZbVZmX2o3SXUwb29LWTZmMlNFTkhUbmlsNmdidGF1OUlBUEJPZ3FCc015WHFkSDUyZnNvM3NNZDJQakdYQ0pDOEVqSk42NXZET2hweUk4UGJoWFdiWlVQdlk1S3RIRmpmVHlrVHFENllONFdtTndQNXpBM29vRWt2M0VyeQ": {
+  "keep": false,
+  "publishedAt": "2026-12-03T01:02:26.000Z"
+ },
+ "InternetRetailing::https://internetretailing.net/?p=76681": {
+  "keep": false,
+  "publishedAt": "2026-12-03T00:22:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261202VL222/samsung-nand-market-manufacturing-nand-flash.html": {
+  "keep": false,
+  "publishedAt": "2026-12-02T23:50:55.000Z"
+ },
+ "Reuters::CBMi0AFBVV95cUxOdE1KR3E0dWZCbXVHdTh0Q1RyMTRySnF5Wll4d1cydkRhTzMtYml0YktlYURiMjVYbWVvdE5yRG9qc2xSZ1hOYWVnYXRPWTBJNVpVZFNueEJtd0QzTlRnbER0T2lGYWNjcHdWOW00YnA5WUl0S0dTbUVIaFFDNGI2aXMxZ2hlVjhmMnBISW9fdFJRT1l4bUFULUxseE1qUm5uelp2SFVrelFZODJXNXlVWkRnbkxPazl4UFp0aUhwT2ZmS1U1ZU9RY3NqaG0tXzAy": {
+  "keep": false,
+  "publishedAt": "2026-12-02T21:05:43.000Z"
+ },
+ "Retail TouchPoints::CBMimgFBVV95cUxNeW1aZkNZU3hwaXROWHBZU2JhelVhWVZIdFRCY3haSUppT3F3a2xLc1dQVDFGdTMycFJ2NHBNcmg4NTdCTWZESi1jZl9IcmYwbkFfWXJFT0dEckdSb19oX3NUSVFyRUc3N1hBeUJ3Ry1oOXlvX3ZsSzZscmJGT0tGWTI3bUdEODBfelBiQkZ6RU9WZFJDc3RZUlF3": {
+  "keep": false,
+  "publishedAt": "2026-12-02T20:08:11.000Z"
+ },
+ "Circana::CBMioAFBVV95cUxPcjhpcFEtczU0M3pTX2NKdHI0aHpkWXpOeUYzaEdpbF9ZZ21xeVFSa19mN3RtdDllTVVUb0xuZFVJbnFFYVJrWVpmR2lSTEJ6bnRJMlBzNVpjTFEtdDhnNDJkeERsRTJMWE5jWDBJdUI5ajBTMW03RmhoTldkaE1DTkppNXphTGR5VUxaaC1NVmh5ZlRYVUhBTUFhMVNfajNh": {
+  "keep": false,
+  "publishedAt": "2026-12-02T18:43:57.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/retail-ecommerce-ventures-pay-sec-over-6-million-tai-lopez/876148/": {
+  "keep": false,
+  "publishedAt": "2026-12-02T17:35:00.000Z"
+ },
+ "Retail TouchPoints::CBMiwwFBVV95cUxQNjJtQzh4dW9xVHkyMHVfMUZxOG4wQ1k3OTNBSFBQalRoQXB4d25hYmk4VTZVdTF6UUltQkNHbkJtQUlScEkzZDZqN25mbUpvRzVoWXQtZW5IRzVFRjJZMzBSUW1UdERJV2tySTF5bngwRHhUU3ZLMHMtaDBmQ2pidUVkS1VpZVU2NFVhREFMZ1pRcS0zSU9qNXliT0NVQk9kTW4zUEl2d1ExdkdxZkxUeFJ2UE1SdHJFcnMzOUYxc3hLRGs": {
+  "keep": false,
+  "publishedAt": "2026-12-02T17:18:11.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/macys-hits-its-stride-q3/876122/": {
+  "keep": false,
+  "publishedAt": "2026-12-02T17:17:00.000Z"
+ },
+ "Inc42::https://inc42.com/?p=583168": {
+  "keep": false,
+  "publishedAt": "2026-12-02T16:40:57.000Z"
+ },
+ "Inc42::https://inc42.com/?p=583157": {
+  "keep": false,
+  "publishedAt": "2026-12-02T16:08:43.000Z"
+ },
+ "Reuters::CBMitAFBVV95cUxPQmJoZlFmOC1nNmI2NTJJSFQ1S1JQcFZHS0hMRWpmbWJWdXJSQVVHLWxCX0hmRzZQZ3NFaXRBMjdoSEExSUl0VDRnbW1VQWlDWWhOU0VRSWRpVUhPX0NjNUJ6WThMNkloblAyUlpwMmZZNWFycGFRcXRJMUJlYVRJX0VxZEROZDUwaXhkMDZhdzJQUV9NNHNnVnMwNTE4S0k1aXRmN00yRDY2SHdZQjA2alR5eGs": {
+  "keep": false,
+  "publishedAt": "2026-12-02T14:09:06.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167339": {
+  "keep": false,
+  "publishedAt": "2026-12-02T14:01:58.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167337": {
+  "keep": false,
+  "publishedAt": "2026-12-02T14:01:14.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167307": {
+  "keep": false,
+  "publishedAt": "2026-12-02T14:00:02.000Z"
+ },
+ "Retail TouchPoints::CBMipwFBVV95cUxPWjY1bjN0Q2VDTHZhV0xZTmtGaFNaTUZsZmp0bDNqZ2RhSHRSS2xCclFZZnZ6b0ZpM09LZ3VyZnd3S1RuaEg5ZzdZMlVHdy04NzFrbVBadEI2WXBwd3NHUGxtRzcwYTJfM0hITDJPNDU1YVpLUWtwa1VKWVZFUmdLT2psNjFOZ3lUZlR5aU9fa3lWTUQyQXNpb3p6bHBxWnk5ZjhqSW95Yw": {
+  "keep": false,
+  "publishedAt": "2026-12-02T12:03:06.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261202VL228/sk-hynix-pcie-2027-ssd-production.html": {
+  "keep": false,
+  "publishedAt": "2026-12-02T09:45:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261202PD241/taiwan-kinpo-electronics-supply-chain-education.html": {
+  "keep": false,
+  "publishedAt": "2026-12-02T09:38:26.000Z"
+ },
+ "Inc42::https://inc42.com/?p=583070": {
+  "keep": false,
+  "publishedAt": "2026-12-02T09:30:47.000Z"
+ },
+ "Inc42::https://inc42.com/?p=583064": {
+  "keep": false,
+  "publishedAt": "2026-12-02T09:05:29.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176101": {
+  "keep": false,
+  "publishedAt": "2026-12-02T05:00:00.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176106": {
+  "keep": false,
+  "publishedAt": "2026-12-02T05:00:00.000Z"
+ },
+ "InternetRetailing::https://internetretailing.net/?p=76674": {
+  "keep": false,
+  "publishedAt": "2026-12-02T03:37:00.000Z"
+ },
+ "InternetRetailing::https://internetretailing.net/?p=76671": {
+  "keep": false,
+  "publishedAt": "2026-12-02T02:32:00.000Z"
+ },
+ "Reuters::CBMisgFBVV95cUxNRVV0eGlhRVBfeFh2aTNKUzlQT0VyZzEyR1pjZ2RuWGRRbE55Ri1ZcHYwYm51YlJydm9FYWM0NGdCWThRSnplVVBWUUdrclBBbUFGZlJGU3hKSHN6eDN3N0kzdU9RaHMydkRELVBuVTFIcjg3TklHYXlsci1wdDVtZjM1MFNKQzRzUjlyNXVGTVZHOVVlUW1kMXF6eHdSQmxpNXQ5TmRsS05MSkdvSktvVkFn": {
+  "keep": false,
+  "publishedAt": "2026-12-01T21:47:09.000Z"
  }
 }
