@@ -1,279 +1,4 @@
 {
- "Modern Retail::https://www.modernretail.co/?p=173979": {
-  "keep": false,
-  "publishedAt": "2026-10-28T04:00:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261028PD203/asus-demand-rtx-intel-commercial.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Asus and Intel launch ExpertBook A7 as cloud AI costs lift on-premises PC demand",
-  "short_headline": "Asus ExpertBook A7 launches amid on-device AI demand",
-  "takeaway": "Cloud AI costs are pushing buyers to local AI hardware; we should test on-device AI positioning for business PCs in our store.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-10-28T03:59:53.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261028PD202/kentec-aidc-infrastructure-csp-subsidiary.html": {
-  "keep": false,
-  "publishedAt": "2026-10-28T03:48:50.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261028VL218/pc-component-production-asia-manufacturing.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "PC makers reportedly move some production back to China as memory costs squeeze margins",
-  "short_headline": "PC makers shift production back to China on costs",
-  "takeaway": "Rising memory and storage costs are reshaping supply chains; we should expect continued pricing pressure and watch for supply shifts.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-10-28T03:17:54.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/tata-electronics-apple-exports-near-rs-1-lakh-crore-in-fy26-as-net-loss-widens/135250111": {
-  "keep": false,
-  "publishedAt": "2026-10-28T02:57:07.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261028VL211/sk-hynix-solidigm-ipo-funding-manufacturing.html": {
-  "keep": false,
-  "publishedAt": "2026-10-28T02:45:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261028PD222/unimicron-equipment-capacity-demand-production.html": {
-  "keep": false,
-  "publishedAt": "2026-10-28T02:37:04.000Z"
- },
- "Global Marketplaces::CBMiuAFBVV95cUxOMExLVTU4MmRnZmVqdFQ4YW5GMVBLOFRtZmUwTnF3WGU3Z05WRndOcFB2STR2RG5YYVllWnh4MzlVY3RBTGlZRjFFMVFuSDJiV19ZNHRPQjRVTGFmOFhvTXp1UHJhc05mRnI4X3lCdllITlc4NnkzNE1iNkRicWIxc2JHTzAtTDNRQU11MjNyUkt0UUx0WWQydXlSS1dOQ0Q2ZmM0VWYwUnV0UEJGMUlTZFY4eWgtUGMy": {
-  "keep": false,
-  "publishedAt": "2026-10-28T12:48:24.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/food-services/shelf-visibility-alone-wont-win-consumers-as-trust-premiumisation-reshape-food-retail-industry-leaders/135264867": {
-  "keep": false,
-  "publishedAt": "2026-10-28T12:09:28.000Z"
- },
- "Inc42::https://inc42.com/?p=578315": {
-  "keep": false,
-  "publishedAt": "2026-10-28T11:59:14.000Z"
- },
- "Reuters::CBMiwwFBVV95cUxOUG5iWVZIc0l0UF9OcVhkbnIyenJRX1J1OV8yMWQ4c0VsYlpZOXRCQUVkYzRxU25ZcVBrdTdZd0V1SGEteUpwU2Q0a3VOX2hkaDV1aUhnT1owMWV4VktZY1FHQkxNWHRWZnZlR0pkak9mQTZsdHgwLWlrMm1TdkNDNW00VS1GRFliWTZXcm1sQ1BYSGVONGVXMGNQdEVvNFFvTkN4QUQtQi15SW5VSnJEb1JwYjVJRmVZd0NFbG1tcFdDbXc": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Apple expected to show first touchscreen laptops amid a product blitz",
-  "short_headline": "Apple expected to show first touchscreen laptops",
-  "takeaway": "A touchscreen Mac would reshape laptop comparisons; we should check how our touch-capable lines are positioned online.",
-  "importance": 4,
-  "content_type": "news",
-  "competitors": [
-   "Apple"
-  ],
-  "publishedAt": "2026-10-28T11:07:43.000Z"
- },
- "Retail TouchPoints::CBMiogFBVV95cUxPdjE0cmF1X0xDY3JoWFp1R09tQUcyTGZDVzZCNXVmVVdianEtc1otbnllWDRKeGxTU3NFWWZmT05UTi13QnZOZjdSY0xwYno0eG9ON0l1clZxTTc0Yms4U3Q3RlpXb2JFc0N1dDNBTm14MlJ2U2NtdTVQYjhuQkxKYWtFeUMzSjlaZnNkUXByODFhNlJwbjR4X29MSlp0emMxQWc": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "Simon-Kucher: households plan to cut holiday budgets by 5.5%",
-  "short_headline": "Households to cut holiday budgets by 5.5%",
-  "takeaway": "Tighter holiday wallets mean we should sharpen promotions, financing and value messaging in our store for the peak season.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-10-28T11:03:17.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76388": {
-  "keep": false,
-  "publishedAt": "2026-10-28T10:58:56.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/apparel-fashion/jewellery/gold-silver-price-correction-lifts-festive-hopes-jewellers-see-buying-interest-pick-up/135258917": {
-  "keep": false,
-  "publishedAt": "2026-10-28T09:08:05.000Z"
- },
- "TrendForce::CBMi3gFBVV95cUxNLU5UbjM5SUhoVDJ2YTdBZFBYUFFwUnpTTktDZHd4OWJ6dnZQNmVFZ2VwVWJEeUpHd3RxcnBJYzRQbU1CR0YwWFZJRXQzU0lvM1FMMHg1bHAwV2poNEtnbWNMMEMxNDhBbjUzV1lRQ1pMUVdORWV3QTJ2UldzU1p2WVF6OTlHOHdxd211a2hGWHNHcnJzdTdHanVDTWREdG9LRl9jTHdhNWttNVJOWjF2ME1zdjR2eGo5RVhULXdTWFk2dFJQUmktMk9hcFJmTFhiYlRZV2VzaDN6Vml1ZVE": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "AI-driven component costs push HP, ASUS and Acer to move some PC production back to China",
-  "short_headline": "PC makers shift some production back to China",
-  "takeaway": "Component cost pressure could affect PC pricing and supply; we should watch for price moves across our channels.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-10-28T08:04:39.000Z"
- },
- "PYMNTS Data::CBMiuwFBVV95cUxQem56Vk9DY0NRMUotVS0wWXlFUFU2dGVRSFdWS1ptSW5DNEtReGVfemtSN2NScVRjRHhtM19mVmRUUndCd0IwMXBoWkoyekhQNHFwRGp6SHVoMDNfTG1mTU8ydzFwLWVnd0hLWEZ6Zjd5dkFra0NQTThPcG5icFRSQWE3bGNHN1p5OTA3X09kSWJDYXhldUl2eVdvUHM3OWppVU5Ra3dBVVVJdUNvM0lUcXc3ZVdMekZBSUw4": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Amazon expands Shop Direct catalog to keep shoppers off outside AI shopping agents",
-  "short_headline": "Amazon widens Shop Direct to counter AI agents",
-  "takeaway": "Marketplaces are fighting to keep discovery in-house; we should check how our listings appear to AI agents versus on Amazon.",
-  "importance": 4,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-10-28T20:10:09.000Z"
- },
- "Reuters::CBMiqwFBVV95cUxPdWxPZy11QV9mWTN3NnBKTlNXVWhVQ3ZsSzA5bGRwZnRrNXZsQW83NWVreGhVbmhkNE1VeDc4V0VVamtQb0lCaFU3SEYzcG1paGJ3WWt1cHB2YnlUQ0VvTWNHcEdyalZMenkxSVo5Vm5MTlowcGR4UDZGcnZOcmhqM285amVvTmhLX2xIWTVUM0hXbUJsWlhfT2RWMUV6U2ZIeldYUkRXUzlNTVk": {
-  "keep": false,
-  "publishedAt": "2026-10-28T20:00:22.000Z"
- },
- "Reuters::CBMiuAFBVV95cUxNMGg0QUZLRkZQUmg1ei1BVWZCUEZkcFdueUIyZDJFX3ljN09yRjUzSEE5V0JWVVpRaGRHdHNDaHAtNkRlNXZfWElQM3QxM0lpZTM1UHJYQWhKRmQ2X3JJNzAxRy1lcGIyalhUTEFhRGxyOTUxeU04S2U1X1RSWWUwcldiQndWUTZtYlB0SGZVTFM4eV9HZVV4VGdsRDAzc3h6TWhiZmVDNVF0dkRGMXI1eFhMekQ0TTU2": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Apple shows pricey touchscreen laptops, a first for the iPhone maker",
-  "short_headline": "Apple unveils first touchscreen laptops",
-  "takeaway": "A touchscreen Mac resets premium laptop expectations; we should watch pricing and how it reshapes laptop shopping online.",
-  "importance": 4,
-  "content_type": "news",
-  "competitors": [
-   "Apple"
-  ],
-  "publishedAt": "2026-10-28T19:13:44.000Z"
- },
- "NRF::CBMigwFBVV95cUxOQU1iTEprcFVfYm1tX25Ob291VndfdjIyVEtvYS12d2VfdzZPNkhCZXRkU1FWbVJQMkRKUVJtVFRFRjJYdmh1T0xRdnF2SlFqb0hRQlBnaHgtMXRYa2hOSkU0bTQwN3EycGJIZEYydnB3OFQ0ZWt4WXNQNlB3cEpRUnFUUQ": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "NRF publishes 2026 holiday shopping trends on what consumers are planning",
-  "short_headline": "NRF: what consumers plan for holiday 2026",
-  "takeaway": "Holiday plans from NRF should inform our promotion timing and inventory for the peak season.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-10-28T19:05:31.000Z"
- },
- "Retail TouchPoints::CBMiogFBVV95cUxOUVN3WXFucllXNXVyRGFiNnFQUDFNYVc3c1hmeXRLekRZbzN2VzNJRXgxYXh2NXRIekpLQ3dEN2JMSXlsWmdxXzZlS2c5c2JFbW1vZTJfWmN5M0ZRY3hfT0lickdrY2ctSU92TjhGYVdNaDEya01jS1hNbUVFUEpDcW16a1FsS2pYWGpSdjZxVzRFWF9BdzV4RDVDZmJKSmFlZUE": {
-  "keep": false,
-  "publishedAt": "2026-10-28T19:04:53.000Z"
- },
- "Apple Newsroom::https://www.apple.com/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display/": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Apple unveils MacBook Pro with PROLED XDR display using tandem OLED technology",
-  "short_headline": "Apple launches MacBook Pro with tandem OLED",
-  "takeaway": "Apple is pushing display quality at the premium end; we should review how our high-end laptops are positioned against it.",
-  "importance": 3,
-  "content_type": "announcement",
-  "competitors": [
-   "Apple"
-  ],
-  "publishedAt": "2026-10-28T17:09:28.430Z"
- },
- "Retail Dive::https://www.retaildive.com/news/sephora-casts-seth-rogen-holiday-ads/873013/": {
-  "keep": false,
-  "publishedAt": "2026-10-28T16:58:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/hasbro-wizards-of-the-coast-president-dan-ayoub/872998/": {
-  "keep": false,
-  "publishedAt": "2026-10-28T16:13:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/running-brand-rescue-vans-vf-corp-altra/873014/": {
-  "keep": false,
-  "publishedAt": "2026-10-28T16:13:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/jos-a-bank-new-store-concept/872882/": {
-  "keep": false,
-  "publishedAt": "2026-10-28T15:56:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/etsy-ceo-ai-human-creativity-earnings/873009/": {
-  "keep": false,
-  "publishedAt": "2026-10-28T15:41:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/aritzia-store-openings-product-expansions-double-revenue-growth-plan/873034/": {
-  "keep": false,
-  "publishedAt": "2026-10-28T15:29:00.000Z"
- },
- "NIQ::CBMi2AFBVV95cUxQTElhSkY3ZnJjYmR2MWxwRklrNW91V3pTNE15M3ZvSHpDam5RRVEyb2tybzhhcWVMbEcxaEtISG1vTW4zeFNjd1JMOExKT2FoTk9CR1h0c3c1QmFHblBGSkxKU0hEbnVMb0prYlVOTThoaEJKRkdObklrUHZuVi1qdFFBeWh3S1ExWFBSam5XVHJGM0dqM3p1YnhNMUVZRzR1b21RXzZ3OEN0ak9EVWozM3ZpZTVQc3FnWVJIZGhyNTgzMUxGVnlLbUpXck1YTjdUcTFvRDlQWm0": {
-  "keep": false,
-  "publishedAt": "2026-10-28T15:03:16.000Z"
- },
- "Dell Blog::https://www.dell.com/blog/the-hidden-roi-in-your-pc-lifecycle": {
-  "keep": false,
-  "publishedAt": "2026-10-28T15:00:00.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76393": {
-  "keep": false,
-  "publishedAt": "2026-10-28T14:39:09.000Z"
- },
- "Inc42::https://inc42.com/?p=578347": {
-  "keep": false,
-  "publishedAt": "2026-10-28T14:36:05.000Z"
- },
- "Retail TouchPoints::CBMiaEFVX3lxTE5vM0twS1NqanFjYWV5aTNqcm9reUg4anotVS1xTWJrT3o3Rl9ZWnJVRXBqQU1FVVQtSzd2cFBwVnA2MmVNRU9abVYtOUJHRTdqMlBnWk1WN1RXbWxMeVhUcEdMQ3B1NG9R": {
-  "keep": false,
-  "publishedAt": "2026-10-28T13:56:08.000Z"
- },
- "TWICE::https://www.twice.com/?p=166829": {
-  "keep": false,
-  "publishedAt": "2026-10-28T13:01:23.000Z"
- },
- "TWICE::https://www.twice.com/?p=166826": {
-  "keep": false,
-  "publishedAt": "2026-10-28T13:01:13.000Z"
- },
- "TWICE::https://www.twice.com/?p=166821": {
-  "keep": false,
-  "publishedAt": "2026-10-28T13:00:21.000Z"
- },
- "Dell Blog::https://www.dell.com/blog/what-does-your-pc-need-to-run-agentic-ai-": {
-  "keep": false,
-  "publishedAt": "2026-10-28T13:00:00.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/meesho-q2-results-loss-narrows-to-rs-132-crore-yoy-revenue-rises-34/135265674": {
-  "keep": false,
-  "publishedAt": "2026-10-28T12:33:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261029VL203/lg-demand-business-earnings-lg-electronics.html": {
-  "keep": false,
-  "publishedAt": "2026-10-29T00:00:49.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261029VL202/microsoft-growth-infrastructure-demand-capacity.html": {
-  "keep": false,
-  "publishedAt": "2026-10-28T23:56:13.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261028PD251/lenovo-ces-2027-technology-data.html": {
-  "keep": false,
-  "publishedAt": "2026-10-28T23:54:23.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261028PD246/advantech-pc-technology-california-north-america.html": {
-  "keep": false,
-  "publishedAt": "2026-10-28T23:52:20.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261028PD228/iphone-duo-sales-apple-demand-foldable-smartphone.html": {
-  "keep": false,
-  "publishedAt": "2026-10-28T23:51:06.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261028PD206/taiwan-electronics-growth-2026-demand.html": {
-  "keep": false,
-  "publishedAt": "2026-10-28T23:43:49.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261028PD204/asus-commercial-pc-2026-market.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Asus expects Taiwan commercial PC prices up nearly 10% in 2H26 after ~30% H1 surge",
-  "short_headline": "Asus sees commercial PC prices up ~10% in 2H26",
-  "takeaway": "Memory and CPU costs keep pushing PC prices up; we should plan business pricing, promotions and stock for sustained cost pressure.",
-  "importance": 4,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-10-28T23:43:15.000Z"
- },
- "NRF::CBMidEFVX3lxTE16UDRTRDNoeklyc1hYcTQ3eEVTS2s1Q3MzZm55NjFPUWd5S1AwSFFYODB1R1lpNXBYblFGMFA3M2hPSzllR3U0MVRqNG5maTJfSmxPNmdxRnVDOGlYWmktN0tuSVZWcDZyYVhwc01abERsaE9s": {
-  "keep": false,
-  "publishedAt": "2026-10-28T21:59:57.000Z"
- },
- "PYMNTS Data::CBMiugFBVV95cUxQLWVqdDhYN1UwcEt3UVR2THZYUnFIZVpFNy03b2FRdUxsbldkV2dIVXhITC1mUTFVcHJGR3l1Vk94aVZiU19FbW0wTzZOR0VsUTZzRUZtVlRRWEM2dG81LWlPZWk0OUdYbFljV3V1Q1RUU2VVdk9yUGV2NmJQdVk2aGFJUXZXS05JZVZVdnVXcGZ5NF9XR2xoa0p0ZkdiTFJsUC16MWlXdGUwMmw2RENySFY4OGxPMW9MWWc": {
-  "keep": false,
-  "publishedAt": "2026-10-28T21:39:29.000Z"
- },
- "Reuters::CBMirwFBVV95cUxPLTNUYVRBd0RuOWg5SUc2SzFCSTR1TGJsRndOTjNDWmtkeU1fRHZwWUxaakxsdE9sSV8tZzZDMXpXV2dDNDhhbTMyM291Z0Rua2lNSEwxaVZlTVVMbG5icUY1dllTNm9QVEk1R0NpdHdNRzVmSFA2MXZublNmaGN4NXJ5RGdMeWhiTHZmdENGX0t6UUdGaWNLS0JkbkVHWkRONXk5dkg0ZFA1T3Q0dGVR": {
-  "keep": false,
-  "publishedAt": "2026-10-28T20:07:00.000Z"
- },
- "Reuters::CBMitwFBVV95cUxQb2EwVk84THdfQWtSRkhNZXNHRUhwYkJzZWNtbEljdTljQU9tNXNlOEVWajRuMFc0dTRLNmxYR0JtbFNMYUlqSGhwN2s2R3VIWGxYM3ExRnlaS05tUm5OcWkyY2w1WENScllPMDJjQU45THMzcXY0dWR3RzF0aGJod2N5MUk0V3ZJaW5ORzVpbzRGNTRPZWRjZzJJMlFnVUFIRkljeTc4eFctOFRGX1lrQU9xV0c0RlE": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "UK plans to make online marketplaces collect tax from sellers",
-  "short_headline": "UK to make marketplaces collect seller tax",
-  "takeaway": "Marketplaces may take on tax duties in the UK; we should check how this affects seller pricing, fees and our marketplace listings there.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-10-28T13:56:20.000Z"
- },
  "DigiTimes::https://www.digitimes.com/news/a20261029PD240/umt-revenue-leo-demand-growth.html": {
   "keep": false,
   "publishedAt": "2026-10-29T09:29:00.000Z"
@@ -385,81 +110,6 @@
  "DigiTimes::https://www.digitimes.com/news/a20261028PD249/sic-gan-design-silicon-demand.html": {
   "keep": false,
   "publishedAt": "2026-10-29T02:25:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261028PD234/intel-tsmc-technology-equipment-capacity.html": {
-  "keep": false,
-  "publishedAt": "2026-10-29T02:15:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261028PD245/phison-micron-supplier-performance-2026.html": {
-  "keep": false,
-  "publishedAt": "2026-10-29T02:14:58.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261029PD210/parade-notebooks-demand-inventory-revenue-2026.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Parade Technologies expects Q4 revenue drop as notebook inventory digestion continues",
-  "short_headline": "Notebook inventory digestion weighs on Parade outlook",
-  "takeaway": "Weak notebook component demand hints at cautious channel inventory, so we should watch promo pressure into year-end.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-10-29T02:11:41.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261028PD235/profit-price-dram-revenue-chips.html": {
-  "keep": false,
-  "publishedAt": "2026-10-29T02:11:31.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261028PD237/asus-commercial-gaming-notebook-shipments-shipments.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Asus holds notebook shipments steady as commercial PCs offset gaming decline",
-  "short_headline": "Asus shipments hold as commercial offsets gaming",
-  "takeaway": "A competitor leaning on commercial and high-value PCs amid cost increases suggests where we should focus our mix.",
-  "importance": 4,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-10-29T02:07:16.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261029VL211/samsung-profit-sales-loss-earnings.html": {
-  "keep": false,
-  "publishedAt": "2026-10-29T01:41:31.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261029PD216/spacex-equipment-taiwan-demand-infrastructure.html": {
-  "keep": false,
-  "publishedAt": "2026-10-29T01:39:26.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261029VL200/apple-touchscreen-sdc-macbook-pro-supplier.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Apple ends touchscreen holdout with OLED MacBook Pro, Samsung Display sole panel source",
-  "short_headline": "Apple launches first touchscreen OLED MacBook Pro",
-  "takeaway": "A premium touch Mac tests whether touch and OLED lift demand in a shrinking PC market; we should watch pricing and our own touch mix.",
-  "importance": 4,
-  "content_type": "news",
-  "competitors": [
-   "Apple"
-  ],
-  "publishedAt": "2026-10-29T01:34:58.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261029VL201/google-business-alphabet-demand-expansion.html": {
-  "keep": false,
-  "publishedAt": "2026-10-29T01:27:26.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261028VL230/harman-samsung-adas-automotive-plant.html": {
-  "keep": false,
-  "publishedAt": "2026-10-29T01:21:18.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261028VL225/qualcomm-security-hardware-anduril-manufacturing.html": {
-  "keep": false,
-  "publishedAt": "2026-10-29T01:21:10.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261028PD244/sdc-materials-apple-macbook-pro-2026.html": {
-  "keep": false,
-  "publishedAt": "2026-10-28T15:35:00.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/food-services/food-safety-must-be-built-into-business-operations-not-treated-as-a-compliance-checklist-fssais-satyen-kumar-panda/135263482": {
-  "keep": false,
-  "publishedAt": "2026-10-28T11:27:07.000Z"
  },
  "Reuters::CBMiyAFBVV95cUxORW5SOWQwSzcyUFRocHlTSmRhdWJtN2QzXzRCM3FPSjdXeDlBREVZSERWdGRiZUQ3OU1kMldlT3J1TnpwUFl3dEk1S1hkM0lpYmlDTlNfcllDdWc4VkYzZ2hzT0FmNm4zY2JNOEtJYUx4OVN4X045a2pXLWs5Wk9sMHdrMWFFMFI5R0VXV09uLTV4TFpnNTBPV3BNUHMxM2o2dEloNlJpWks2NjJUci13Vzd3QXlPeXdVQVpsUlhaQ1JyZk81aU5sdw": {
   "keep": false,
@@ -785,17 +435,6 @@
   "keep": false,
   "publishedAt": "2026-10-29T08:24:10.000Z"
  },
- "PYMNTS Data::CBMiqwFBVV95cUxQYzhGS1BoX1lnWEZvTmx2ZXBnSXd6NVM2RE5hT1ZTVWNUT1NwWkpRYzFvampSbFp6LTZOaDZqV1pJbmYzcUpPZVo0ZTdpY2g0UGpZMUctWWpUZmVWa0pVUGxPV0pPOExPT1VnV1hfUTRkRjI0N2hwbGtGdkRjcXlkbHFMWG9KSnVQeEY5WWdRdWM3OWtzaWlNcHk0MFM2ZXViYXhZUWE2d1NVU0U": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Google pushes AI agents into commerce as spending pressures cash flow",
-  "short_headline": "Google pushes AI agents into commerce",
-  "takeaway": "Google is pushing agents into shopping; we should prepare our catalog and checkout for agent-led purchases.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-10-29T00:44:23.000Z"
- },
  "Reuters::CBMisAFBVV95cUxPblVtZktXRjdPbHJBWDM4WWJsV2RyMlhnOVFYRTZPc01udjZNZTVjeHdIN1dVY0w1M1NHbHpxNjV6Vm9jQ3FOUjBIaElyZEdSWWxycmNZdnJwNnBfdTJDc1FBMWVJZ19vR0s3Y1h2Uml2LThWc2NzQ2sxN3NnVzFEeGhvNnpPSElHSFRIQnJreHpCR2c3dnRQbEVYTDlJVjhzVVk3b1gxaFczMFhkb2NDSw": {
   "keep": false,
   "publishedAt": "2026-10-30T08:57:28.000Z"
@@ -1026,10 +665,6 @@
   "keep": false,
   "publishedAt": "2026-10-30T10:30:39.000Z"
  },
- "Retail TouchPoints::CBMicEFVX3lxTFBZbTNLa1pNdzRTLWQyWXh1THozcHpBc0ZialB2V3hWcmZSMlV0Skx3NlFnWDFWZ0NwMzQ1czN4X0FfUV94MXBRMjZsUm1nVDFJZlM4OGljdDZ1NnZKc3dMWnVYS0hzNDd2QVI1UU8xd20": {
-  "keep": false,
-  "publishedAt": "2026-10-28T22:01:21.000Z"
- },
  "Reuters::CBMizAFBVV95cUxPM1JYY3JjSEZ6Mng5SkxoRFBtVFBLZVVsNGsyMWxIQzNQX0Rid3oxclNLV2dvSURnaWRrUDdYTUZ4WkIwZFVfbGp6bHM1LTZaUC1Fb3BSWF9iVWsxMGctdktndy1GRS1aZTRkb1otcjJFYk84NndKWGx6NXBXQUEyMmJMVUxXRkpkcF83M09yWVZSMjNjblRyeGxvZ3dOYTFMY1A2U2pYYzViSlpEVWlZWVUzczZ0NHBHZXhSSFlyMURGcFJLMFVzbFlwMEY": {
   "keep": false,
   "publishedAt": "2026-10-30T19:07:06.000Z"
@@ -1095,10 +730,6 @@
   "competitors": [],
   "publishedAt": "2026-10-29T12:51:21.000Z"
  },
- "Retail TouchPoints::CBMibkFVX3lxTE1CdXV1OTlIbzNZaXhHTmVmTjliOFUtdUdWT0VLSlJHZEJBRktsMUQ3VjNqOGJoZTRWZm9JbzFDVzF2R3g1OXY5bDY2TTA2Q2lPbUVCN25wQ0ZzcElaRVRsOVlaSEp3aGI5eVhrQmJR": {
-  "keep": false,
-  "publishedAt": "2026-10-28T19:53:12.000Z"
- },
  "Inc42::https://inc42.com/?p=578709": {
   "keep": false,
   "publishedAt": "2026-10-31T08:52:47.000Z"
@@ -1110,14 +741,6 @@
  "IDC::CBMiYkFVX3lxTE1oNl8xQzNwUFVXOXpYbzVMMHhkbWJVUnFaa3k5UTljbFJwQ1pYdkY2bm9MdUdQdi0tTHd4ajd1cC1ma19yX204WThFcVFjSlBsOXE1ZlVseUFrbXJJMlhnSFpn": {
   "keep": false,
   "publishedAt": "2026-10-31T02:20:31.000Z"
- },
- "Reuters::CBMinwFBVV95cUxPaUFjR2o2ZHFLS3dLU0ZfVElpUjJ0ZUJoYWkyUkl0SzNMVU5yTkRLdVBvZnpnQVVzTVlncTNrMEwwd3F0N3Z3NE5Ec3dYRURVcmlZdnBXX2JfSTFfVzJZLWM0QXFlWU1LUGNGZUtoTGRoRkp1dGs5ZmFFdVVDMTRpM0VDeFdYQl84U3JhZHhNa2pqdHNpNmRWakNjTXRDcG8": {
-  "keep": false,
-  "publishedAt": "2026-10-28T12:17:31.000Z"
- },
- "Gartner::CBMiV0FVX3lxTE1McXhfYV9UNlNsTExpMXZmcW93Nm9wem9jMTlZZnctYU5PUFNPa0lWVzNCOW1RSGx2TEJZbmJBWGZydHB6TUN6NHJmdVRBc2dhNlMwTDhyYw": {
-  "keep": false,
-  "publishedAt": "2026-10-28T07:00:00.000Z"
  },
  "PYMNTS Data::CBMiogFBVV95cUxOdkJGYWJFcHJPOWppYWV4OUwxYVhVaF9vV3Q4eW1KNWpGRkhRZkNWcjg0bjhRV2ZvaFNPTkJBWTVEcjhNekptRW84OFpXYk92N1B1YVByMGxqWncwVFBHVVFuWjd6ZXBheGdUZXRYMTdpYlRhZlBZZGllemN1NVNOaThqVjh3Z0lkMFpuanN5UzVVSGlpckpjYkVzeVdLZEg0ZkE": {
   "keep": false,
@@ -1134,10 +757,6 @@
  "Inc42::https://inc42.com/?p=578815": {
   "keep": false,
   "publishedAt": "2026-11-01T11:30:02.000Z"
- },
- "PYMNTS Data::CBMipgFBVV95cUxOYlg4MmNzcWhidDhhNVkyQW1NSkJ0dkJTQmxDLWZqZG9kSTBKelhDNnpzZlVZRjctTWVmTGViTWxKRnJSeGpsZ1dxWWswSTlEUnlIMHFTZjdfRUc1dkF1R3I1RUxSeGU3aEg0Y1VxSFNzTl9YT3NJMjU5Z3pTU2pkTXEtMEc4V0FCc241bmhpaTlrTWtpbHJ4dmpoejNoX3ZldU9yMkdB": {
-  "keep": false,
-  "publishedAt": "2026-10-28T23:09:24.000Z"
  },
  "Global Marketplaces::CBMiXEFVX3lxTE96QWRwZklUZ1R1MzJmVlk3MFd1bzE1MzY5bUV6b1o2N0ZXUFNzeFk5ZzlzcHRmQlg3b0F0N0xXX2YwajhUdFJYVTc1TVRlNDNSTzNUbjNpVFR4X21j": {
   "keep": true,
@@ -1680,17 +1299,6 @@
   "keep": false,
   "publishedAt": "2026-10-30T15:40:01.000Z"
  },
- "PYMNTS::https://www.pymnts.com/?p=4350481": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Amazon expands Shop Direct catalog to keep shoppers from outside AI agents",
-  "short_headline": "Amazon widens Shop Direct to counter AI agents",
-  "takeaway": "Amazon is defending discovery against external agents; we should decide how our listings appear in agent-led shopping.",
-  "importance": 4,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-10-28T20:09:31.000Z"
- },
  "PYMNTS Data::CBMiogFBVV95cUxONFktRWsyNU9kbXliN2RxUzhfTmFpUVFtU0FKZktkUWVsS3MxdkhpcXloVzdxWjdjZklpZXdKbks2ZTFuei1EN0NMNTZZUHhYWjh0dEZkdHpKZVFTZVZDMjlYTmZ0eHVXMkx1VDY4UGhNb2xWUnRaQUZnQ09XZEZuLVhvd01rZmFMTW5LVUhNNjU4ZHJBMFdXSk9wNjFreGprX3c": {
   "keep": false,
   "publishedAt": "2026-11-03T20:21:46.000Z"
@@ -1886,10 +1494,6 @@
   "keep": false,
   "publishedAt": "2026-11-03T23:17:47.000Z"
  },
- "Circana::CBMixgFBVV95cUxQVUU2RU9tQjJKTUo2YnlCWWV6MGlCTjJnUGtxUURBUG5xenRhMEhUTmczTnJUSm1WWXRCb0NpR3AyTXpydTJlS2NIZmFsQklROGxGWGlncGszWFIza0pOZ0M3UVVDWlRpRlhnU0FfUGdVaXVOOGZSaXJsRVRtZ2pGdVdTMnE0Sk5XSnRYTHV1OHBMZWpJOVV3UFRSMlZJZDE3Ry1JaUx1V3RvYmtrZ2lLV3RPbmVqelNWQnRCc3l5ZVhzY1Z3SEE": {
-  "keep": false,
-  "publishedAt": "2026-10-28T13:01:05.000Z"
- },
  "Retail Dive::https://www.retaildive.com/news/outdoor-voices-expands-uk-eu/873730/": {
   "keep": false,
   "publishedAt": "2026-11-04T16:57:00.000Z"
@@ -2069,10 +1673,6 @@
  "Retail Dive::https://www.retaildive.com/news/hydro-flask-osprey-owner-receives-acquisition-proposal-valued-at-16b/873719/": {
   "keep": false,
   "publishedAt": "2026-11-04T16:31:00.000Z"
- },
- "PYMNTS Data::CBMikAFBVV95cUxPd3NvaDdrTUpBSWhmVU1heXozbGVacEZIN3VuczN6TVZIX1F4WTZfeElubDhfbWFrWDBfZkZjSmRaYUM1S0E1cHFlbVM4dDBHbS1GOXY5TWdtNkhOVkMtOUlYU2J0SXVBa0hiLWFlQURhbDh1OE13Uk5SbFNjUl9SREhrandNeFNraTM3ZkhuVWg": {
-  "keep": false,
-  "publishedAt": "2026-10-28T14:37:28.000Z"
  },
  "Modern Retail::https://www.modernretail.co/?p=173575": {
   "keep": true,
@@ -3403,10 +3003,6 @@
    "Apple"
   ],
   "publishedAt": "2026-11-04T08:12:59.000Z"
- },
- "PYMNTS Data::CBMimwFBVV95cUxQY2RsS05tUl9oQ3NfSzgxdVAxQ2RFNzRHd1haU01hcllkSXctWFlpeGRBcENfdEdxbFVTeEc5YW9hS04ya2M3V3A2TC1OYVNlZjhnT1haV3JTTFZuYzhfSS0tTlBBb3IwclFMV01sV2l6WHVPVGt1VWFLcC15SHJ1OXJ3X090QlBSekdpMDl1Z180eXpjbjJ5OWp4WQ": {
-  "keep": false,
-  "publishedAt": "2026-10-29T00:08:52.000Z"
  },
  "Retail TouchPoints::CBMixgFBVV95cUxPOU04REdzQ2g3UlZZZkpFTVF5bXZmNFhZMU5xNUt5bjBqX1V0Z1BwcUVSenhvWEJhTl9WSUdzazNoZ0g2ZlhLUEJ2RnFyUVVNYTVRNnNSUnQyRllZSHBuVjg0MTBDdHAyQkNyZERqNy1QQ0RHcndlVFRMaHdyUmt6RnNiN1p5djZUNVBQX0hwRFA1VGNRMDFTSlJ5UlVUREEwWFRtb3l5NEQ0eXFadDYtWjZTckxxQmx5RlpubTR3Yk81YzZPY2c": {
   "keep": false,
