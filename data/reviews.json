@@ -1,20 +1,4 @@
 {
- "Reuters::CBMisAFBVV95cUxPblVtZktXRjdPbHJBWDM4WWJsV2RyMlhnOVFYRTZPc01udjZNZTVjeHdIN1dVY0w1M1NHbHpxNjV6Vm9jQ3FOUjBIaElyZEdSWWxycmNZdnJwNnBfdTJDc1FBMWVJZ19vR0s3Y1h2Uml2LThWc2NzQ2sxN3NnVzFEeGhvNnpPSElHSFRIQnJreHpCR2c3dnRQbEVYTDlJVjhzVVk3b1gxaFczMFhkb2NDSw": {
-  "keep": false,
-  "publishedAt": "2026-10-30T08:57:28.000Z"
- },
- "PYMNTS Data::CBMiogFBVV95cUxQdklBN09qNDE2SzZtZExoOTg3bl9ORFozdjllUU13MlRFa1Y5SEFJM2R2VlFPZE1OMk9IU3p2SHFQYXhJby1STlRxWkdUV0hnMFdGU25jdlkzTzBPbV81QTZZaXZGY3lPX0FMdzJpY0phZ1ZoR2wyaDRSZ1ZVdUM2dkdEVmY0SEpLcnlaTFFsM0gxMnJWeDlJcUdudjVrTWQ3V0E": {
-  "keep": false,
-  "publishedAt": "2026-10-30T08:05:17.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76412": {
-  "keep": false,
-  "publishedAt": "2026-10-30T05:33:00.000Z"
- },
- "IDC::CBMiYkFVX3lxTE92VWFqWmJ2SjB0emJUTWJLeVltLXZXVGhjcjNWR1hkYkZhV0o2SE04RUFmTk5qVHlrenJLMHpzVnZFeXlnZ0pOY2l6RHVwSjREYUpENjljUWRQdkJwbjhhTnhn": {
-  "keep": false,
-  "publishedAt": "2026-10-30T05:07:29.000Z"
- },
  "Retail Dive::https://www.retaildive.com/news/louis-vuitton-merchant-bergdorf-goodman-saks-neiman-marcus/873298/": {
   "keep": false,
   "publishedAt": "2026-10-30T16:22:00.000Z"
@@ -43,88 +27,6 @@
   "keep": false,
   "publishedAt": "2026-10-30T15:10:34.000Z"
  },
- "Retail TouchPoints::CBMitAFBVV95cUxQRDFwdlVxYnFwanR6VC1sSy1MZ2hRQ2dMclFwTWNGdGtmTjVyOW1nUHk2UkQ5VFlNZTZFUlQtSkJjSWFodnlLSG14UnBEUWdCTEZUU3Jkcnl4LVFLRk5JdWlpWDBNOVQ2OVh0RUIyeW00azlTMjhvZm9ENmExSGNJLXVZaW9NQ0xtaE1ZUFBwRzEzU09EdmR0THVOWXE2WnJUa0lqWEt1d0F6ejdSbW5pWFBJZ1Q": {
-  "keep": false,
-  "publishedAt": "2026-10-30T14:39:36.000Z"
- },
- "Dell Blog::https://www.dell.com/blog/the-complete-tech-gift-guide-best-dell-and-alienware-picks-for-every-setup": {
-  "keep": false,
-  "publishedAt": "2026-10-30T14:00:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261030VL207/ai-startup-video-aws-cost.html": {
-  "keep": false,
-  "publishedAt": "2026-10-30T14:00:00.000Z"
- },
- "PYMNTS Data::CBMivgFBVV95cUxPQUhWZjl5T2t1amFBc0pQSVlCWUY1eXNYalZTT1Q2QlUtN1VfQnEydlZHMkZHMHF1aXhsaHlzaUVhNmFGS0pLS0VZRFRNbktGdjYxTmszNkVLODcxZ1M4cDBxblc5YzY1SWI5TlpjME9ZTXJudEE0MEhPeGpva1lMMXhYS1JVdVFHRlVSbTFqVUxPbFZBSEMtMjhleGlxZUNBOWoyNGZWZmxQYzJabjZ0VXQwcW5tcDYyczY5TWx3": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Amazon wins 59% of AI-assisted purchases as checkout becomes the prize",
-  "short_headline": "Amazon wins 59% of AI-assisted purchases",
-  "takeaway": "If AI-assisted buying funnels to Amazon, our store must win checkout inside AI assistants or risk losing PC shoppers to marketplace listings.",
-  "importance": 4,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-10-30T13:16:52.000Z"
- },
- "TWICE::https://www.twice.com/?p=166865": {
-  "keep": false,
-  "publishedAt": "2026-10-30T13:01:26.000Z"
- },
- "TWICE::https://www.twice.com/?p=166868": {
-  "keep": false,
-  "publishedAt": "2026-10-30T13:01:12.000Z"
- },
- "TWICE::https://www.twice.com/?p=166809": {
-  "keep": false,
-  "publishedAt": "2026-10-30T13:00:09.000Z"
- },
- "NIQ::CBMirAFBVV95cUxPaW9ZMmxiWmVoOTdMMGF6ak9BQVVBYnJWOTRYbnJIVUlmMGJaUHZ4QlBmdm9zT00tNXBFeU0tYnhIM2NHcmpHU0JYd0F3ZTRaLW1JTkZpT3IzYmNuQTFmSVhkWm50RHBTWWkwQVJmZTFvaFpQY3BrWkNxb3NXNjBIX3dnSXN1UE5aR2plSzlKQ3pZellPc3VJc05lQ0t3WWQ4T3BwOWkyNVpGRE82": {
-  "keep": false,
-  "publishedAt": "2026-10-30T11:29:16.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/gen-z-brands-are-breaching-the-last-citadel-of-legacy-consumer-firms/135358492": {
-  "keep": false,
-  "publishedAt": "2026-10-30T11:17:16.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76422": {
-  "keep": false,
-  "publishedAt": "2026-10-30T11:13:45.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76418": {
-  "keep": false,
-  "publishedAt": "2026-10-30T10:38:03.000Z"
- },
- "Counterpoint Research::CBMihAFBVV95cUxNSVB1MzBzc0xpQ2FxSlhURHhRMl85TlM2dV9IWnY4MXZUdXRMRDY4blhZOU5kTUhoUENZZUo4YloxQVByVDcybHhtYTJrTk5TQmVaU0c4SXZFbnpLNXlmQ2FHcGE1X0U0bkR6Mi02bTVwaGVNcUd6cXVnek9kaWkxSlFNY0M": {
-  "keep": false,
-  "publishedAt": "2026-10-30T10:30:40.000Z"
- },
- "Counterpoint Research::CBMieEFVX3lxTE9LbklNOXpJVmtzSS1JaFRSMmttajhzQ0ppZTNjaWw0ZUozRS1ZYTZhMk44M3ZpUjRicFRTREp3SVkzd05mVjczSl9wclJKb2MxbEdla1lpUENnNUNXekhhcDV2SzV0cFZYY21BdTdBNHE4bzlVcTc4bw": {
-  "keep": false,
-  "publishedAt": "2026-10-30T10:30:40.000Z"
- },
- "Counterpoint Research::CBMikgFBVV95cUxPUURQb0hQTW44VGNfWXVSMndGbExLLWptS0FvdzNLVHk4XzFuUFk0eEtOdHpVZjMycFVFb3FYSnd3b0wyNjB1SWtVVmNzdC12WG1DRU5NVTVOcHdQQ0Y5X2Y0SWY1bDgyU0o4Z1JmRXdrbm1QZ0ZzRHU3M250WHBWVEQ2MkZDUFlWZHpKM2trbG16UQ": {
-  "keep": false,
-  "publishedAt": "2026-10-30T10:30:39.000Z"
- },
- "Counterpoint Research::CBMikAFBVV95cUxPbE9iQW02azFvQjBxbEhpMEpScHJrN2lZcmxHUW05ZGk4bTl1a29VSXR4Yl9iWThWUFBGeGt2dFJwQUJQSFY2bjN0aHJTMmctWHdVTUVBQ3Y5eXdQbXdTRklRV1FlSlZsdF9qNElEN0N3VGhxTHVidW1UbGxhTllPMm9BNzlVZk91SUh4VUt3Vlk": {
-  "keep": false,
-  "publishedAt": "2026-10-30T10:30:39.000Z"
- },
- "Counterpoint Research::CBMiggFBVV95cUxPTW1xb3ZQZC01STQ2UGU2a180Nk1pQ29kOGNpYS0yS25zUVhla21jRks5SzNuV0J3bTl6N0x5M05vSDR0eU5FNW9oVGZQMHBNM3ZybkIzSEZqcTd5dzVxYzUwZnY5cDJxdkJDR0dZaUNBTER6V2syX1EwWWd0LUV2dWp3": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Counterpoint publishes Global PC market updates for Q2 2026",
-  "short_headline": "Counterpoint Q2 2026 global PC market update",
-  "takeaway": "Worth checking the Q2 shipment and share figures for demand and pricing signals relevant to our store.",
-  "importance": 2,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-10-30T10:30:39.000Z"
- },
- "Counterpoint Research::CBMie0FVX3lxTE1UdlBXcXZLcm1TMk9lZmxHSW9TdkVuMHNBOGJJVU1Na0lqSmNjbzU3ODc0YmwtbnN6aXBHZ3JodXlLeUVNcldnZGpMRU1nTEZaY2VpOEd6dG44c2lPVDBkc1VJdzRaaWE2Sm9mYmJsN2F4R3hOR3FHWW1Maw": {
-  "keep": false,
-  "publishedAt": "2026-10-30T10:30:39.000Z"
- },
  "Reuters::CBMizAFBVV95cUxPM1JYY3JjSEZ6Mng5SkxoRFBtVFBLZVVsNGsyMWxIQzNQX0Rid3oxclNLV2dvSURnaWRrUDdYTUZ4WkIwZFVfbGp6bHM1LTZaUC1Fb3BSWF9iVWsxMGctdktndy1GRS1aZTRkb1otcjJFYk84NndKWGx6NXBXQUEyMmJMVUxXRkpkcF83M09yWVZSMjNjblRyeGxvZ3dOYTFMY1A2U2pYYzViSlpEVWlZWVUzczZ0NHBHZXhSSFlyMURGcFJLMFVzbFlwMEY": {
   "keep": false,
   "publishedAt": "2026-10-30T19:07:06.000Z"
@@ -132,17 +34,6 @@
  "Reuters::CBMi0gFBVV95cUxPZ2Jmd0l5UTN5aDFsS3FXQmNJTS1DRUdjVUM4V1h5LVFodmY1ZDZWdXpFVWxOdVAxNll5eVRLb19CYzZyTDZZdGtHUGY0dktQcVZURy01QVU4NEpxeG9lem5HbjJFbFYzT2ZqbUJxYkd5RG1vSjlXckFLSktGZHVBeXl2LWQ0RnRhWXJWV1FvY1Z2ejV0d0hmZnJwcl9aVjNxWTBSMURRMlJvdFpYaFVEZEREMHFBR1FuNVJYWVdUZzRQYV83VnVsX2pPaERKb19RT1E": {
   "keep": false,
   "publishedAt": "2026-10-30T16:43:02.000Z"
- },
- "PYMNTS::https://www.pymnts.com/?p=4350312": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Amazon wins 59% of AI-assisted purchases as checkout becomes the AI shopping prize",
-  "short_headline": "Amazon wins 59% of AI-assisted purchases",
-  "takeaway": "AI sends shoppers beyond Amazon to browse, but Amazon still closes most sales; we must win the checkout step in AI journeys.",
-  "importance": 4,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-10-30T13:00:46.000Z"
  },
  "Modern Retail::https://www.modernretail.co/?p=174299": {
   "keep": false,
@@ -163,10 +54,6 @@
  "DigiTimes::https://www.digitimes.com/news/a20261028VL223/gan-300mm-infineon-infrastructure-europe.html": {
   "keep": false,
   "publishedAt": "2026-10-30T23:28:25.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/global-fmcg-giants-find-an-indian-answer-to-their-western-slowdown/135349786": {
-  "keep": false,
-  "publishedAt": "2026-10-30T07:30:43.000Z"
  },
  "Inc42::https://inc42.com/?p=578709": {
   "keep": false,
@@ -195,17 +82,6 @@
  "Inc42::https://inc42.com/?p=578815": {
   "keep": false,
   "publishedAt": "2026-11-01T11:30:02.000Z"
- },
- "Global Marketplaces::CBMiXEFVX3lxTE96QWRwZklUZ1R1MzJmVlk3MFd1bzE1MzY5bUV6b1o2N0ZXUFNzeFk5ZzlzcHRmQlg3b0F0N0xXX2YwajhUdFJYVTc1TVRlNDNSTzNUbjNpVFR4X21j": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "Google to invest half a billion in China's JD.com, a key electronics marketplace",
-  "short_headline": "Google to invest half a billion in JD.com",
-  "takeaway": "A Google stake in JD.com, a channel for us, could shape its shopping and discovery tools; we should watch for changes to seller programs.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-10-30T07:00:00.000Z"
  },
  "DigiTimes::https://www.digitimes.com/news/a20261030PD215/samsung-2026-technology-operating-profit-investment.html": {
   "keep": false,
