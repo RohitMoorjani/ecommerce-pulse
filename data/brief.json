@@ -1,42 +1,44 @@
 {
- "updatedAt": "2026-12-03T03:51:30.504Z",
- "title": "AI now steers shopping, so our store must serve agents and shoppers",
- "summary": "Cyber Monday hit $15.6B online with AI traffic to retail sites up 91% (Adobe); half of holiday shoppers plan to use AI (NRF). AWS added agent payments; IDC sees PCs falling by double digits in 2027.",
+ "updatedAt": "2026-12-04T06:51:09.975Z",
+ "title": "AI now steers shopping; our store must be agent-ready before 2027",
+ "summary": "Cyber Monday hit $15.6B (+9.5%) with AI traffic to retail sites up 91% (Adobe); NRF: half of holiday shoppers plan AI use. AWS added agent payments; NIQ/Similarweb measure AI-driven sales. IDC sees 2027 PC drops.",
  "points": [
   {
-   "headline": "AI-referred traffic is now material at peak shopping events",
-   "detail": "Adobe: Cyber Monday reached $15.6B with AI traffic to retail sites up 91%; NRF says half of holiday shoppers plan to use AI. We should track and optimise AI referrals.",
-   "segment": "trends",
-   "storyIds": [
-    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
-    "NRF::CBMifEFVX3lxTFBES1ViSjJobENsejBBZlRsQnpzY0s4TXhNbGhhUWFCSXhBazZIaWFtWHFieWhVbUYxS2diVlJodmFsenBHTUQ4cTNTUDVjVDBXVXRNWGYyUTVWdGZuS1hVZUU5V3ZqV0E3UU9KMEdtN2pxZHlNQURlb091Zlc",
-    "Retail Dive::https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/"
-   ]
-  },
-  {
-   "headline": "Agent checkout is becoming infrastructure, but agents still err on stock",
-   "detail": "AWS added agent payments so AI agents can check out on merchant sites, while assistants recommended out-of-stock products. We should keep feeds and stock accurate and test agent readiness.",
+   "headline": "AI-referred traffic is material in peak events and checkout is following",
+   "detail": "Adobe: AI traffic to retail sites up 91% on Cyber Monday; AWS added agent payments; NIQ and Similarweb now link AI recommendations to sales. We should make feeds and checkout agent-ready and measure AI referrals.",
    "segment": "agentic",
    "storyIds": [
+    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
     "PYMNTS::https://www.pymnts.com/?p=4438653",
-    "InternetRetailing::https://internetretailing.net/?p=76652"
+    "NIQ::CBMigwJBVV95cUxOS0xDN3RPRTNlZXd2SEZqWHZ2TTY5UEk1QUVCYmhRUE1zWDJBWHZybkhMUzBteGlYcGpncEl1V25GYmZvYjZrRmxPUmhXcy1uUnoyTlEzZllCS2lyQVU2MElCZWNnRW0yV2lSLTdvaHZDU3dyYnhvdUJqZUVSV2NaNnhiV0dXek9VVFpPdFFpSGkzamV4WWMzUW9KOHZZeksyWGxKUS1SME1CQ1J5aVFSeWE5aVNoSVAwaXRxNW1JbWlPRTRKVFQ5eGF2dF9sTlRLTGQtbTNlNVdnQXJ4Z19zNGRhSk9wWGVodmd0ZmZfRm4tb05xSUZsbFFhOFBfZ1BnNGNB"
    ]
   },
   {
-   "headline": "Memory crisis threatens PC demand in 2027 even as gaming lifts hardware now",
-   "detail": "IDC forecasts double-digit PC and smartphone declines in 2027; Best Buy hardware sales hit a five-year high on gaming. We should plan pricing and gaming promotions around that gap.",
+   "headline": "Agents still stumble, and legal limits on them are being set",
+   "detail": "AI assistants recommended out-of-stock products, and Perplexity beat only some of Amazon's claims over shopping agents. We should keep stock and data accurate and watch rules on agent access to marketplaces.",
+   "segment": "agentic",
+   "storyIds": [
+    "InternetRetailing::https://internetretailing.net/?p=76652",
+    "Reuters::CBMiwgFBVV95cUxNUGxMSnpvMVpXVVVwRE5hVHNta25XYVNWXzJON0stcGx5a19SREE3ZVVUTE9hbmJXaXhyano0bnZSWjliZFROUUFhVmlTRHhUU0I1eGJIR09HRWQ0Z1RkX1BLYzk5TlV4RWRwNlRmeHVlc2hRYnJEcFpLSXNUT3VCeTI3Y0NvZkg1eGN4a2dQemhSUzhjN2tXZWlidmExTnJNOTBleDFjcUhGaFp6UEszRVRlaDNZUDJLSHRxRHRpQjFKZw"
+   ]
+  },
+  {
+   "headline": "Peak demand is strong for electronics, with gaming and small business leading",
+   "detail": "Cyber Monday rose 9.5% with electronics in demand; Best Buy's computer hardware sales hit a five-year high on gaming; Amex sees record small-business holiday spend. We should lean on gaming and business offers.",
+   "segment": "trends",
+   "storyIds": [
+    "Retail Dive::https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
+    "Retail Dive::https://www.retaildive.com/news/best-buy-gaming-computer-hardware-sales-q3/875843/",
+    "PYMNTS Data::CBMimAFBVV95cUxQMk5IN0ZvWjcxX2hDMFJQTHhpVzZPQlZ4T1NIdzZVWlFSMzQwNzB1TC13R3VFUUZONDR1ay1zNERJTG1rYUlYZERMZEYwTmt4TC1fNU1lNEZ3dEtJbDhSMkdvTDJjLVctN0JodWpRZDRjclVQTUdqM3J3S01YWDlGUGliZ091R3lWX193YzlyeFhhWHl1TlRfWg"
+   ]
+  },
+  {
+   "headline": "Memory crisis threatens a sharp 2027 PC market decline",
+   "detail": "IDC expects smartphones and PCs to fall by double digits in 2027 as the memory crisis deepens, and AWS is seeking next-gen HBM supply. We should plan pricing, mix and promotions for tighter supply and weaker demand.",
    "segment": "pc",
    "storyIds": [
     "IDC::CBMipgFBVV95cUxQbTZzcVM4Tnc0M2xna21laHlVRGVkajlBZWtXcDE3ZUt6OUJYdmY2NnpSM1M5em5DbmtmdVc4SjFMVkZ6cE1EenBMOUh5MjFfTXRmQ3JYMDBvNmpSYWVqVE5aSkFmNWJlVmZpMXlyQWkxY1lfQnhoQkp0MnBYWGNLUDZJWDFhTWw2MFpBVUY5c1ZPSEtMMm9NSGwwM2pabWhwaEFsLWJ3",
-    "Retail Dive::https://www.retaildive.com/news/best-buy-gaming-computer-hardware-sales-q3/875843/"
-   ]
-  },
-  {
-   "headline": "Small-business buyers are spending, a window for bundles and financing",
-   "detail": "Amex projects a 14-year high in small business holiday spending. We should push business bundles, financing and bulk offers in our store.",
-   "segment": "trends",
-   "storyIds": [
-    "PYMNTS Data::CBMimAFBVV95cUxQMk5IN0ZvWjcxX2hDMFJQTHhpVzZPQlZ4T1NIdzZVWlFSMzQwNzB1TC13R3VFUUZONDR1ay1zNERJTG1rYUlYZERMZEYwTmt4TC1fNU1lNEZ3dEtJbDhSMkdvTDJjLVctN0JodWpRZDRjclVQTUdqM3J3S01YWDlGUGliZ091R3lWX193YzlyeFhhWHl1TlRfWg"
+    "DigiTimes::https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
    ]
   }
  ]

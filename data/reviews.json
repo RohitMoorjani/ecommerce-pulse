@@ -6819,5 +6819,289 @@
  "Reuters::CBMisgFBVV95cUxNRVV0eGlhRVBfeFh2aTNKUzlQT0VyZzEyR1pjZ2RuWGRRbE55Ri1ZcHYwYm51YlJydm9FYWM0NGdCWThRSnplVVBWUUdrclBBbUFGZlJGU3hKSHN6eDN3N0kzdU9RaHMydkRELVBuVTFIcjg3TklHYXlsci1wdDVtZjM1MFNKQzRzUjlyNXVGTVZHOVVlUW1kMXF6eHdSQmxpNXQ5TmRsS05MSkdvSktvVkFn": {
   "keep": false,
   "publishedAt": "2026-12-01T21:47:09.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "AWS in talks with Samsung, SK Hynix for HBM4 and HBM4E supply",
+  "short_headline": "AWS in HBM4 talks with Samsung, SK Hynix",
+  "takeaway": "Hyperscaler HBM demand keeps memory tight; we should expect continued component cost pressure on PC pricing.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-04T03:53:14.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261204VL216/renesas-plant-lcd-sharp-production.html": {
+  "keep": false,
+  "publishedAt": "2026-12-04T03:30:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261202PD245/iei-integration-ipc-cybersecurity-demand-2027.html": {
+  "keep": false,
+  "publishedAt": "2026-12-04T03:16:15.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261204VL215/cxmt-technology-dram-samsung-manufacturing.html": {
+  "keep": false,
+  "publishedAt": "2026-12-04T02:45:27.000Z"
+ },
+ "Inc42::https://inc42.com/?p=583353": {
+  "keep": false,
+  "publishedAt": "2026-12-04T02:30:52.000Z"
+ },
+ "Inc42::https://inc42.com/?p=583362": {
+  "keep": false,
+  "publishedAt": "2026-12-03T23:52:30.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261203VL231/ai-server-electronics-growth-manufacturing-market-2030.html": {
+  "keep": false,
+  "publishedAt": "2026-12-03T23:43:02.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261203PD233/equipment-supply-chain-materials-exports-component.html": {
+  "keep": false,
+  "publishedAt": "2026-12-03T23:37:22.000Z"
+ },
+ "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364455": {
+  "keep": false,
+  "publishedAt": "2026-12-03T23:35:24.000Z"
+ },
+ "Retail TouchPoints::CBMizwFBVV95cUxOQ2JtQm1LLXU2d2U0OHlMSTVoanFHMkZJMEFSN3MzT21GeDdCb1pHN1FiRGxDbm84Y290V1dSWVVYcjNpMjZwSzdkMGRKQ3JlXzFJeGpMTEpqZGVHcnYwSzByQWE4QmhBVlQ4TUF6RzNRVzF2VllTNzRfSXJJVHY0SmYxTWZYUEFxTkFKV3VCRlJOZFpqLU9MSUdIUEtxZXJYY2JFWUN5TUNrRjZ3UjFmTzVQUm5Tbl8wc2FEUE9OVkdkc1M4TjloMjFaUjhvSjA": {
+  "keep": false,
+  "publishedAt": "2026-12-03T20:04:07.000Z"
+ },
+ "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364465": {
+  "keep": false,
+  "publishedAt": "2026-12-03T18:44:49.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Destination XL joins Meta's Muse AI shopping as shoppers ask AI for fit",
+  "short_headline": "DXL joins Meta Muse AI shopping",
+  "takeaway": "Retailers are plugging into Meta's AI assistant; we should check whether our catalog is discoverable there.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-03T18:23:00.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176121": {
+  "keep": false,
+  "publishedAt": "2026-12-03T17:55:46.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261203VL211/huawei-harmonyos-staff-android-apps.html": {
+  "keep": false,
+  "publishedAt": "2026-12-03T17:52:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/destination-xl-fit-for-growth-strategy-fullbeauty/876263/": {
+  "keep": false,
+  "publishedAt": "2026-12-03T17:48:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/victorias-secret-international-growth-q3-earnings/876279/": {
+  "keep": false,
+  "publishedAt": "2026-12-03T17:40:00.000Z"
+ },
+ "PYMNTS Data::CBMiqwFBVV95cUxNMHM2ZjE2bk10TkFZU2tUbXhUR2FCSXdDc2ZMaVZfdU1Da1FYU3A2dDZ1aXlQQlB0OG1xZjJ4YUw3Nm9TTDBtamthdE02OERINWdXRkF4TXBlanpTMTRLd3FBSnkxSjBMZFBNQ0hhZHFhTkZ5M2d5Q3ZLd3U4OHZUcmdqRkVyMFRvOHRBNXE5RW1TNEljZWc1VDJtc2VES1d1bXVELUt0Tms3Qk0": {
+  "keep": false,
+  "publishedAt": "2026-12-03T17:14:21.000Z"
+ },
+ "Retail TouchPoints::CBMi_gFBVV95cUxOMkVINGpzbE9lLV96UXN2OE9TMUx1Y01oZFVwWEFZcGFFeWRCczNvVS16SFhmNU5GTHZvQWplejMzeUVJSy1PQ00zWEZiSUlVNlJ6QjZCckRLbXFHeHRma2k3Z2tLMEZId2wxUlpwY2sydE1zQUQwb1dzV2hRS25JQ2JNdkxyd1h2cGdLbXJXeHJUU0p3MUJmOE9IcmdFOXkzWjVtYnZPVXhCQzV3RHJIQnFfVnBpZlFnRUNfWEhqOVNCUlB3UTNqc1p3dmJMbnk3WlJfeklKM0dkUGQtOVJuVlVoVExVZHVsNG91NkdIVWFXMDQ5bVdKMDhveW1nUQ": {
+  "keep": false,
+  "publishedAt": "2026-12-03T17:07:21.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/dollar-general-store-associates-solve-ftc-pricing-lawsuit-q3-earnings/876285/": {
+  "keep": false,
+  "publishedAt": "2026-12-03T17:01:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261202VL227/pc-2027-ai-pc-growth-hardware.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Notebook makers face a turn as AI PCs become standard but buyers aren't paying more",
+  "short_headline": "AI PCs become standard, buyers unmoved",
+  "takeaway": "AI features alone may stop justifying a premium; our store needs other reasons to buy beyond the AI PC label.",
+  "importance": 3,
+  "content_type": "analysis",
+  "competitors": [],
+  "publishedAt": "2026-12-03T16:50:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/victorias-secret-shuts-down-adore-me/876246/": {
+  "keep": false,
+  "publishedAt": "2026-12-03T16:45:00.000Z"
+ },
+ "Reuters::CBMiwgFBVV95cUxPeFVabFcwVHcyRkdnMWRaVUo0SVJJUU1LX1VOT0JZSjBWZXpnVHZFSmJuS2I3WExOZzBaOElNNWZZSlphXzloUDBFamstUGJQZF96c1MwN1N0bno4b1l3REt1b1BoUTdxaUZnaXlzSkQzUzhjMUNOSWVrLXFlMllKTkpKTVdpcVR2aW83VHBGZ29DY1VCMlI5aGpUTFNDM3FYYzY0R2tsRTlaSkdZcl9wTVdqT2dqLVRJa19ibmdPa3VZZw": {
+  "keep": false,
+  "publishedAt": "2026-12-03T16:29:43.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/toms-footwear-brand-acquired-iconix-allbirds-owner-american-exchange-group/876268/": {
+  "keep": false,
+  "publishedAt": "2026-12-03T15:56:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/ai-power-shoppers-retail-strategy/876178/": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Few shoppers will hand agents full buying power in 2027, but retailers prepare anyway",
+  "short_headline": "Few shoppers will let agents buy by 2027",
+  "takeaway": "Agent-led purchasing stays niche near term, yet we should ready product data and checkout for agents now.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-03T15:18:00.000Z"
+ },
+ "Retail TouchPoints::CBMirwFBVV95cUxNaFIxV0c2eTdLcklRSTZYTE16T3lMM2pDYld5Q2daTWN1a1hDLTB0NVR0NnhyVEVLRWt4RjVfaDhlc25hSU04U2FmaF9aV1Fxblk2a3g0RnlPMDdwc2QyUmZBSHVDbFg4a29lbWNXSlZlck4yWDN4aFh2eEFXS3lNSW90NzlTUkFVMmh6eGl6dFRPNHRxVzhKanBSeklZdC16SWJPb016QlJpblJ3T3hB": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Cyber Monday 2026 sales hit a record $15.6 billion, Adobe Analytics reports",
+  "short_headline": "Cyber Monday sets record at $15.6B",
+  "takeaway": "Record Cyber Monday demand shows holiday online spend is resilient; we should read it for electronics promo timing.",
+  "importance": 4,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-03T15:04:14.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167353": {
+  "keep": false,
+  "publishedAt": "2026-12-03T14:01:38.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167361": {
+  "keep": false,
+  "publishedAt": "2026-12-03T14:01:31.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167342": {
+  "keep": false,
+  "publishedAt": "2026-12-03T14:00:55.000Z"
+ },
+ "Retail TouchPoints::CBMitgFBVV95cUxQYlFTaG1yaGlfRVM1OFMyRFdlbHE3RW5HcXNHeFpvcXltbDE1TWNIbkpWZThHTTlKNDNWSjVWZU9pS01YOEJqMGFXbDduNmUxVjRkRUIyWWd1bGdsMDZOb3Z0aWhRcDNkVHBnSms5cHRtVHJhWFE3a29mT1RWRjlMY1RiSS1lbmVQQUM0aDc2QlphUlE2cF9BY0xOc2NOVTRGcjJzTXFGemFxSWx4M3B6WVg0UDFBdw": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Holiday delivery doubts push shoppers to abandon online carts, Locus finds",
+  "short_headline": "Delivery doubts drive holiday cart abandonment",
+  "takeaway": "Clear delivery promises can protect conversion; we should surface delivery dates earlier in our store.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-03T13:43:24.000Z"
+ },
+ "Marketplace Pulse::https://www.marketplacepulse.com/articles/tiktok-shops-biggest-categories-arent-its-fastest": {
+  "keep": true,
+  "segment": "marketplaces",
+  "headline": "TikTok Shop's biggest categories aren't its fastest-growing, new data shows",
+  "short_headline": "TikTok Shop's top categories aren't fastest",
+  "takeaway": "Skincare-style worn or consumed goods lead TikTok Shop; we should test whether tech accessories can gain traction there.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-03T13:30:00.000Z"
+ },
+ "Salesforce Shopping Research::CBMiigFBVV95cUxPVDVOU0FhMlAxTE9DNWhYcVlGUFZmak91Y1lxaXJtQmtfcFNNd0hxUmRCV3hQLWpFWVdXWEZ6Mmx0T0s1akIxd0N3ZUY4bGU2SVkzelUyR1RtV2Nlb2hCN0toUFNlZ2RBa2xGYk81V3g2Um9UMWhWOE90VFBGM0U2MTljVENzNUxRTkE": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Salesforce: AI agents and brands teamed up to drive a record Cyber Week",
+  "short_headline": "AI agents helped drive record Cyber Week",
+  "takeaway": "Agents now influence peak-season sales; we should measure agent-driven traffic and prepare our store for it.",
+  "importance": 4,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-03T13:18:02.000Z"
+ },
+ "Inc42::https://inc42.com/?p=583284": {
+  "keep": false,
+  "publishedAt": "2026-12-03T10:43:47.000Z"
+ },
+ "PYMNTS Data::CBMiowFBVV95cUxQdnpqV0lfbEFJd1BjSWp0TkxtaUpPM3ZKWFFIc0NLMTVZa0d1R0UxUmR6enFLSUU1NUU5S1ctX1RaeERaQUEzajU1WVRIOE5rNUktMjlHaFkzUmFzalR2ZS1yME10dlBDTG10SU9yOG5FSVlHMnBjRlBhdERVdkprX0hVeVE4N202eWxRd3hqWTFuS2FaTDlxZTV2R253dlotLWZr": {
+  "keep": false,
+  "publishedAt": "2026-12-03T09:04:21.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/e-commerce/the-future-of-e-commerce-operations-balancing-speed-scale-and-reliability/136408805": {
+  "keep": false,
+  "publishedAt": "2026-12-03T08:14:22.000Z"
+ },
+ "IDC::CBMiYkFVX3lxTFBYRXdmLWg1TXU1ZmZTYTZJTVhfYmFBLW9QS29FWVdrbVg5RmZMWVNhWmNXa0ZVVTktdk5SbWNNZUVMV2R1R0xyX01pQ3Q2c1Q0YzlJcENGQjNPczQ4TnlSRlp3": {
+  "keep": false,
+  "publishedAt": "2026-12-03T08:11:41.000Z"
+ },
+ "Global Marketplaces::CBMiwAFBVV95cUxQWXh2SVdqT2JpX3daMHFqcmdMN0xDVG5OOXhIeHdETmw2R01zT2VSS25MVlRXcktDY3loaV8wNklOaDQ4WjZrLWgyWW1EOGdvZndqcXZhR1JRM0xuY2dNb0VEa2g3RUxNc1RjSHlzTDBDUk5PS3k5T2xnSExQY3g3cDBuUjdhSXpYMnk1R0h2NzRtUjllRzh4NDhyb2xEZUY5QmNKZTRhODJrWFJPNWc1dGpPR0tfUDhOaWNaQjJ6cms": {
+  "keep": false,
+  "publishedAt": "2026-12-03T07:40:28.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/walmart-taps-former-blackrock-executive-rohit-bhagat-to-lead-flipkart/136402300": {
+  "keep": true,
+  "segment": "marketplaces",
+  "headline": "Walmart taps Rohit Bhagat to lead Flipkart from late February 2027",
+  "short_headline": "Walmart picks Rohit Bhagat to lead Flipkart",
+  "takeaway": "Leadership change at a key India marketplace could shift Flipkart priorities; we should watch seller and electronics programs.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-03T05:10:25.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176130": {
+  "keep": false,
+  "publishedAt": "2026-12-03T05:00:00.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176156": {
+  "keep": false,
+  "publishedAt": "2026-12-03T05:00:00.000Z"
+ },
+ "Inc42::https://inc42.com/?p=583209": {
+  "keep": false,
+  "publishedAt": "2026-12-03T04:59:42.000Z"
+ },
+ "IDC::CBMiYkFVX3lxTE1KaG9majZzWDhWSVNQaU0wS0hmLWVqQ1FqVk1DVXhfMnhDUDhkTnNtM2dwUEFZaTczU3FTa0tQUmNpT3c4ajJic3BsYW1BY09QVnZyd2V1bmxMMEhHeTRXY3Fn": {
+  "keep": false,
+  "publishedAt": "2026-12-03T04:50:46.000Z"
+ },
+ "NIQ::CBMigwJBVV95cUxOS0xDN3RPRTNlZXd2SEZqWHZ2TTY5UEk1QUVCYmhRUE1zWDJBWHZybkhMUzBteGlYcGpncEl1V25GYmZvYjZrRmxPUmhXcy1uUnoyTlEzZllCS2lyQVU2MElCZWNnRW0yV2lSLTdvaHZDU3dyYnhvdUJqZUVSV2NaNnhiV0dXek9VVFpPdFFpSGkzamV4WWMzUW9KOHZZeksyWGxKUS1SME1CQ1J5aVFSeWE5aVNoSVAwaXRxNW1JbWlPRTRKVFQ5eGF2dF9sTlRLTGQtbTNlNVdnQXJ4Z19zNGRhSk9wWGVodmd0ZmZfRm4tb05xSUZsbFFhOFBfZ1BnNGNB": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "NIQ and Similarweb launch measurement linking AI product recommendations to online sales",
+  "short_headline": "NIQ, Similarweb link AI recommendations to sales",
+  "takeaway": "We could use this to track whether AI recommendations of our PCs turn into sales.",
+  "importance": 4,
+  "content_type": "announcement",
+  "competitors": [],
+  "publishedAt": "2026-12-03T03:45:25.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/apple-stores-face-shortage-of-replacement-screens-for-2000-foldable-iphone-duo-report/136397852": {
+  "keep": false,
+  "publishedAt": "2026-12-03T02:27:55.000Z"
+ },
+ "McKinsey::CBMigwFBVV95cUxNLWU5WjNzRWhiRTM5UjVLTTlMTDlBeXF1QkZLbG9YdWVDV3JvMXh1V0pDV1YzZ3BCd3B5Ukllc1Q2aHk0UEtDUXBrSm9oMEFjX2J4MHY1YUxuTVJMRnBYd3ZtRGtzUHNhcGZDV0dFQVhjd2UyYzBlcU1BSEZUaXI4WGdLTQ": {
+  "keep": false,
+  "publishedAt": "2026-12-03T00:00:00.000Z"
+ },
+ "Global Marketplaces::CBMiywFBVV95cUxQSllTVmRqRzJMS21NNFljVWpDU3Fia0VQT1ZzRFp4VE1CbE1kQmF5V0dhMmF3UTZVaXlrUV8ycHF4TnlJaXo4aWdDd09zbFVKTEpLTXZmT0Znc0I2WXdpcEpfR0JUdS0tcVdtdFFMYzg4TmVZSFYza3lKZTVWV254blNKb1dYZmtNUHUwY21sUmh6bEFqbHE2cHpPYjlIdS1hSmxKd09zU3hFV1ZzMGt0SHFqUnk0MDlFdEt0VnVyYkdET3RsRDJ4dmlPdw": {
+  "keep": false,
+  "publishedAt": "2026-12-02T23:37:43.000Z"
+ },
+ "Global Marketplaces::CBMiywFBVV95cUxOWmx5RGJydkNJVlNneGNEMjh0eUJia19qTzh3am8ydFJPRmRlb1hES1hpU0RaaTYtWVNKdDIyVldWSTNKdTBJWEsxMlZ6X2NxMmhsbTVGNUlETThiTGcyU1lHYy1qZ2ZPcy1JcHFPbl9XaTYtc1FxbURhc0U3Z0psRzVVbFNuT2thZGk2cmNBV1hJZTlEb19INUlnLThBTmlMRnAtY1ZKSlozOVY5c3BsYWJ3LVpWR2k4LVJtM0MzUnM4ZUJWN2NzSzlFUQ": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "AI chatbots, BNPL and gadgets drove Thanksgiving's 2026 shopping boom",
+  "short_headline": "AI chatbots, BNPL, gadgets drive Thanksgiving",
+  "takeaway": "Gadget demand plus BNPL and AI-assisted shopping point to levers we can use for PC offers.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-02T18:02:05.000Z"
+ },
+ "Retail TouchPoints::CBMiakFVX3lxTE5XWjhQRWFNRzlLWmJ4bk1kRTdncHhhNWZtYk9BcmE5MjlRaG5JcWNEcGtyLW9zUmVOQzZkOWxpZktBY2tGeWlqaWtnWkhGMFFRSFAxUTFLZlFYcVY3QU1BYmVIVDFTVWQtRXc": {
+  "keep": false,
+  "publishedAt": "2026-12-02T08:00:00.000Z"
+ },
+ "Reuters::CBMiwgFBVV95cUxNUGxMSnpvMVpXVVVwRE5hVHNta25XYVNWXzJON0stcGx5a19SREE3ZVVUTE9hbmJXaXhyano0bnZSWjliZFROUUFhVmlTRHhUU0I1eGJIR09HRWQ0Z1RkX1BLYzk5TlV4RWRwNlRmeHVlc2hRYnJEcFpLSXNUT3VCeTI3Y0NvZkg1eGN4a2dQemhSUzhjN2tXZWlidmExTnJNOTBleDFjcUhGaFp6UEszRVRlaDNZUDJLSHRxRHRpQjFKZw": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Perplexity fends off some claims in Amazon lawsuit over AI shopping agents",
+  "short_headline": "Perplexity beats some Amazon AI-agent claims",
+  "takeaway": "Rulings on agent access to Amazon shape whether third-party shopper agents can buy our products there.",
+  "importance": 4,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-01T17:00:08.000Z"
+ },
+ "Retail TouchPoints::CBMibEFVX3lxTE1BT3U0Vkp1NjVVWjRWdmhQN3RVZnRmSEkyRWNIMTgyMXh6Zjh0Q2pldlluWkJYQ29oS05yTU1aZGZ3dklYaVlvY05TbWRHZEloVW1zYm1yZE40OXFOTGVMWWdWZmh2Nm8wcmF2Vw": {
+  "keep": false,
+  "publishedAt": "2026-11-30T23:03:27.000Z"
+ },
+ "Global Marketplaces::CBMi0gFBVV95cUxOeWhxMmNsbWJWSEh3UWZEWHFFckt6Vk55b3NmbzRsT21oZmFTMHdJeXFOSXlYVmJzaWYwcEdxUzNxMFg1T0U0ZGxTSDExQWhPTHR4Rm9ZRWVlZEpoSk9hTlU3QklNSVc1ckdwZmpjWjlNYTRVakcxSVUwaWlxVkM4dm9JLVloLXE2azlkNkFsN1FRdjRYSzliNkJWN0hIeWZLZnd1ZlNmTkdzcFJBbDdSajVYX2tPckR0TWtaTEx2aTZrZFFBWURVTENNNF8tT3M4UEE": {
+  "keep": false,
+  "publishedAt": "2026-11-30T13:17:00.000Z"
  }
 }
