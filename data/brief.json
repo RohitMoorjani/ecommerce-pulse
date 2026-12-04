@@ -1,14 +1,15 @@
 {
- "updatedAt": "2026-12-04T06:51:09.975Z",
+ "updatedAt": "2026-12-04T15:50:33.604Z",
  "title": "AI now steers shopping; our store must be agent-ready before 2027",
  "summary": "Cyber Monday hit $15.6B (+9.5%) with AI traffic to retail sites up 91% (Adobe); NRF: half of holiday shoppers plan AI use. AWS added agent payments; NIQ/Similarweb measure AI-driven sales. IDC sees 2027 PC drops.",
  "points": [
   {
    "headline": "AI-referred traffic is material in peak events and checkout is following",
-   "detail": "Adobe: AI traffic to retail sites up 91% on Cyber Monday; AWS added agent payments; NIQ and Similarweb now link AI recommendations to sales. We should make feeds and checkout agent-ready and measure AI referrals.",
+   "detail": "Adobe: AI traffic to retail sites up 91% on Cyber Monday; Salesforce: agents drove a record Cyber Week; AWS added agent payments. We should make feeds and checkout agent-ready and measure AI referrals.",
    "segment": "agentic",
    "storyIds": [
     "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
+    "Salesforce Shopping Research::CBMiigFBVV95cUxPVDVOU0FhMlAxTE9DNWhYcVlGUFZmak91Y1lxaXJtQmtfcFNNd0hxUmRCV3hQLWpFWVdXWEZ6Mmx0T0s1akIxd0N3ZUY4bGU2SVkzelUyR1RtV2Nlb2hCN0toUFNlZ2RBa2xGYk81V3g2Um9UMWhWOE90VFBGM0U2MTljVENzNUxRTkE",
     "PYMNTS::https://www.pymnts.com/?p=4438653",
     "NIQ::CBMigwJBVV95cUxOS0xDN3RPRTNlZXd2SEZqWHZ2TTY5UEk1QUVCYmhRUE1zWDJBWHZybkhMUzBteGlYcGpncEl1V25GYmZvYjZrRmxPUmhXcy1uUnoyTlEzZllCS2lyQVU2MElCZWNnRW0yV2lSLTdvaHZDU3dyYnhvdUJqZUVSV2NaNnhiV0dXek9VVFpPdFFpSGkzamV4WWMzUW9KOHZZeksyWGxKUS1SME1CQ1J5aVFSeWE5aVNoSVAwaXRxNW1JbWlPRTRKVFQ5eGF2dF9sTlRLTGQtbTNlNVdnQXJ4Z19zNGRhSk9wWGVodmd0ZmZfRm4tb05xSUZsbFFhOFBfZ1BnNGNB"
    ]
