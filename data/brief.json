@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T09:50:34.346Z",
+ "updatedAt": "2026-12-05T18:50:48.137Z",
  "title": "AI-led shopping and a memory-hit PC market demand a value-first store",
  "summary": "Cyber Monday hit a record $15.6B with AI traffic to retail sites up 91% (Adobe); half of holiday shoppers plan to use AI (NRF); IDC sees PCs falling by double digits in 2027; Best Buy hardware hit a five-year high.",
  "points": [
@@ -25,10 +25,11 @@
   },
   {
    "headline": "Memory crisis threatens a double-digit PC decline in 2027",
-   "detail": "IDC expects PCs and smartphones to fall by double digits in 2027. Plan pricing, mix and promotions for weaker demand.",
+   "detail": "IDC sees PCs falling by double digits in 2027 and DigiTimes expects notebook shipments down over 15%, with recovery taking 5 years. We should plan pricing and mix for a thinner market.",
    "segment": "pc",
    "storyIds": [
-    "IDC::CBMipgFBVV95cUxQbTZzcVM4Tnc0M2xna21laHlVRGVkajlBZWtXcDE3ZUt6OUJYdmY2NnpSM1M5em5DbmtmdVc4SjFMVkZ6cE1EenBMOUh5MjFfTXRmQ3JYMDBvNmpSYWVqVE5aSkFmNWJlVmZpMXlyQWkxY1lfQnhoQkp0MnBYWGNLUDZJWDFhTWw2MFpBVUY5c1ZPSEtMMm9NSGwwM2pabWhwaEFsLWJ3"
+    "IDC::CBMipgFBVV95cUxQbTZzcVM4Tnc0M2xna21laHlVRGVkajlBZWtXcDE3ZUt6OUJYdmY2NnpSM1M5em5DbmtmdVc4SjFMVkZ6cE1EenBMOUh5MjFfTXRmQ3JYMDBvNmpSYWVqVE5aSkFmNWJlVmZpMXlyQWkxY1lfQnhoQkp0MnBYWGNLUDZJWDFhTWw2MFpBVUY5c1ZPSEtMMm9NSGwwM2pabWhwaEFsLWJ3",
+    "DigiTimes::https://www.digitimes.com/news/a20261202PD237/notebooks-shipments-manufacturing-memory-price-2027.html"
    ]
   },
   {
