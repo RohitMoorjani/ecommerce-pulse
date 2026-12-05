@@ -7108,5 +7108,56 @@
   "content_type": "data",
   "competitors": [],
   "publishedAt": "2026-11-30T15:46:54.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/e-commerce/walmart-backed-flipkart-seeks-rbi-nod-to-transfer-lending-unit-to-phonepe-sources-say/136469404": {
+  "keep": false,
+  "publishedAt": "2026-12-05T02:48:57.000Z"
+ },
+ "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Black Friday sees UK Tech & Durables volumes fall to their lowest, NIQ reports",
+  "short_headline": "UK Black Friday tech volumes hit a low",
+  "takeaway": "Weak UK tech unit demand over Black Friday suggests we should lean on value and financing offers rather than volume-led discounting.",
+  "importance": 4,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-04T19:59:20.000Z"
+ },
+ "Retail TouchPoints::CBMiakFVX3lxTE5URGZ6SzJqUmwteDFXUHVoSFlNbFpDdFRMeGVQZ0VUT3VrR0p1b3hKdFdHR0c0czdlcVZyeWlQa3E4SUFmMXVOMm81cjFQYWRGb3pyNzBISWU0TzVwMHRUTGZJUE9SZG9EbWc": {
+  "keep": false,
+  "publishedAt": "2026-12-04T12:14:46.000Z"
+ },
+ "Reuters::CBMiywFBVV95cUxQSllTVmRqRzJMS21NNFljVWpDU3Fia0VQT1ZzRFp4VE1CbE1kQmF5V0dhMmF3UTZVaXlrUV8ycHF4TnlJaXo4aWdDd09zbFVKTEpLTXZmT0Znc0I2WXdpcEpfR0JUdS0tcVdtdFFMYzg4TmVZSFYza3lKZTVWV254blNKb1dYZmtNUHUwY21sUmh6bEFqbHE2cHpPYjlIdS1hSmxKd09zU3hFV1ZzMGt0SHFqUnk0MDlFdEt0VnVyYkdET3RsRDJ4dmlPdw": {
+  "keep": false,
+  "publishedAt": "2026-12-02T23:37:43.000Z"
+ },
+ "Reuters::CBMi0AFBVV95cUxPNnF5X3hSU3JmZEUyZThOVndoak1ra1FNLXZsMXhiY3FkamZzTXIzUG02djBjbW9HSU1aeGltbVhWUWRrOE5iV0tmakppZjA4MjZkRVFMM1A3eVBVb2NlQWEyWHRlOEJqc1QzWFFJeXcxalVhQkN5QlB2QmFxNFlfX0Vya29Sa1pXaFhUZnhVOFJhZXlQLTFGeFJHMGpfUFNQcGlrUWxFUzYyYmxITnp0TjBwVUc1cHhRcUE1YlVHWFBKZ09KY2d1b2pBRTFRUTlS": {
+  "keep": false,
+  "publishedAt": "2026-12-02T17:51:48.000Z"
+ },
+ "Counterpoint Research::CBMirAFBVV95cUxQMGUwUWtwVnVKUVRjNVFUOU5qOUNkZEVVV1ItdWgxbEJHd0lnNG9qM1IwUVdZak1FclE4Uk14SGZqVXJXc3BrcC05eUFtUUJETVNiUTVkdFQxNmtrOW5ucnFlU2k1bE11cmY2UGkxemE5UmxCLWRJVWE0akV1RTl1NDRkeEpXS3dZVEJFZGo0c2Exb3pKT3dTTFFDX1RMM05sSWhQUEl5dUpCTy1v": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Counterpoint publishes Apple global market share by product segment, volume and revenue",
+  "short_headline": "Apple share by product segment, volume and revenue",
+  "takeaway": "Apple segment share data shows where it gains ground against PC makers, which helps us prioritise categories to defend online.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [
+   "Apple"
+  ],
+  "publishedAt": "2026-12-02T08:00:00.000Z"
+ },
+ "PYMNTS Data::CBMiqAFBVV95cUxOWjFmamRnMWJ2ejV3Vk1sQjQ2VTdRdXZXbkNQWGw0ellzaThBOGhDYXc0eFAxcEYwLVBHdkR4UkZwc3YyaU9JeEhOcFhIVXU5U291OUZVYXh5WlVYNy0xTnNfZmt6LUZGZkQyc0dNeG1FeHF0X0wtQ1pwQUlxOWhTMi1TMTQ4NjI0YXY0V2ZxSldDWlFLS3hYSHpTZ295cTRocnNHVlpXWS0": {
+  "keep": true,
+  "segment": "marketplaces",
+  "headline": "Amazon and Walmart each reach 80% of Black Friday shoppers with no exclusivity",
+  "short_headline": "Amazon and Walmart share Black Friday shoppers",
+  "takeaway": "Shoppers cross-shop both giants, so our listings on each marketplace need competitive pricing and visibility during peak events.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-01T00:47:30.000Z"
  }
 }

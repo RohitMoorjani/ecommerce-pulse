@@ -1,44 +1,42 @@
 {
- "updatedAt": "2026-12-05T00:50:29.403Z",
- "title": "Shopping now runs through AI agents, and our store must be agent-ready",
- "summary": "Cyber Monday hit $15.6B with AI traffic to retail sites up 91% (Adobe); NRF: half of holiday shoppers plan to use AI. AWS added agent payments and linked Stripe and PayPal; Best Buy PC hardware hit a five-year high; IDC sees 2027 PC drops.",
+ "updatedAt": "2026-12-05T09:50:34.346Z",
+ "title": "AI-led shopping and a memory-hit PC market demand a value-first store",
+ "summary": "Cyber Monday hit a record $15.6B with AI traffic to retail sites up 91% (Adobe); half of holiday shoppers plan to use AI (NRF); IDC sees PCs falling by double digits in 2027; Best Buy hardware hit a five-year high.",
  "points": [
   {
-   "headline": "AI-referred traffic is material and agent checkout rails are arriving",
-   "detail": "AI traffic to retail sites rose 91% on Cyber Monday; AWS added agent payments and connected Stripe and PayPal. We should make feeds and checkout agent-ready and measure AI referrals.",
+   "headline": "AI now shapes peak-season shopping and checkout",
+   "detail": "AI traffic to retail sites rose 91% on Cyber Monday and AWS added agent payments. Our store should be readable by AI assistants and ready for agent checkout.",
    "segment": "agentic",
    "storyIds": [
-    "PYMNTS Data::CBMitAFBVV95cUxNd09pRXpCa0hOOTRtZGg3LS10Q2VPMU4xN3plRF9fdVl4NlJwM2RZSXpockJNU0ZMajB0UFFiX1dYaG9YaGozX0sxOVRNdVZ6a3kteDVqVXVlamp3Z2VsakNsbHBEb2x1STBncVBJN1EyMGtfc0pfNmlORlItYnRFcGJ3Q09DTEJENk1DSlh4VVc3RW9xQmtVV1NIOXFzcURzNDhiLUdwdEMyMy1mU0ZIRkJfSnM",
-    "PYMNTS::https://www.pymnts.com/?p=4438653",
     "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
+    "PYMNTS::https://www.pymnts.com/?p=4438653",
     "Salesforce Shopping Research::CBMiigFBVV95cUxPVDVOU0FhMlAxTE9DNWhYcVlGUFZmak91Y1lxaXJtQmtfcFNNd0hxUmRCV3hQLWpFWVdXWEZ6Mmx0T0s1akIxd0N3ZUY4bGU2SVkzelUyR1RtV2Nlb2hCN0toUFNlZ2RBa2xGYk81V3g2Um9UMWhWOE90VFBGM0U2MTljVENzNUxRTkE"
    ]
   },
   {
-   "headline": "Peak demand is strong for electronics, with gaming and small business leading",
-   "detail": "Cyber Monday rose 9.5% to $15.6B with electronics in demand; Best Buy computer hardware sales hit a five-year high on gaming; Amex sees record small-business holiday spend. We should lean on gaming and business offers.",
+   "headline": "Holiday demand is strong online but fragile on value",
+   "detail": "Online holiday spend and Cyber Monday set records, yet UK tech volumes fell to a low. We should lead with value and financing, not volume discounting.",
    "segment": "trends",
    "storyIds": [
     "Retail Dive::https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
-    "Retail Dive::https://www.retaildive.com/news/best-buy-gaming-computer-hardware-sales-q3/875843/",
-    "PYMNTS Data::CBMimAFBVV95cUxQMk5IN0ZvWjcxX2hDMFJQTHhpVzZPQlZ4T1NIdzZVWlFSMzQwNzB1TC13R3VFUUZONDR1ay1zNERJTG1rYUlYZERMZEYwTmt4TC1fNU1lNEZ3dEtJbDhSMkdvTDJjLVctN0JodWpRZDRjclVQTUdqM3J3S01YWDlGUGliZ091R3lWX193YzlyeFhhWHl1TlRfWg"
+    "NRF::CBMifEFVX3lxTFBES1ViSjJobENsejBBZlRsQnpzY0s4TXhNbGhhUWFCSXhBazZIaWFtWHFieWhVbUYxS2diVlJodmFsenBHTUQ4cTNTUDVjVDBXVXRNWGYyUTVWdGZuS1hVZUU5V3ZqV0E3UU9KMEdtN2pxZHlNQURlb091Zlc",
+    "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s"
    ]
   },
   {
-   "headline": "Memory crisis threatens a sharp 2027 PC market decline",
-   "detail": "IDC expects smartphones and PCs to fall by double digits in 2027 as the memory crisis deepens. We should plan pricing, mix and promotions for tighter supply and weaker demand.",
+   "headline": "Memory crisis threatens a double-digit PC decline in 2027",
+   "detail": "IDC expects PCs and smartphones to fall by double digits in 2027. Plan pricing, mix and promotions for weaker demand.",
    "segment": "pc",
    "storyIds": [
     "IDC::CBMipgFBVV95cUxQbTZzcVM4Tnc0M2xna21laHlVRGVkajlBZWtXcDE3ZUt6OUJYdmY2NnpSM1M5em5DbmtmdVc4SjFMVkZ6cE1EenBMOUh5MjFfTXRmQ3JYMDBvNmpSYWVqVE5aSkFmNWJlVmZpMXlyQWkxY1lfQnhoQkp0MnBYWGNLUDZJWDFhTWw2MFpBVUY5c1ZPSEtMMm9NSGwwM2pabWhwaEFsLWJ3"
    ]
   },
   {
-   "headline": "Big retailers use AI assistants and site redesigns to grow online",
-   "detail": "Ulta is turning to ChatGPT and TikTok Shop, and Signet says its redesigned sites outperform its stores. We should test AI-assistant and social channels and review our store UX.",
-   "segment": "plays",
+   "headline": "Gaming lifts PC hardware at Best Buy to a five-year high",
+   "detail": "Best Buy beat Q3 as gaming drove computer hardware sales. We should align gaming promotions with this channel momentum.",
+   "segment": "marketplaces",
    "storyIds": [
-    "PYMNTS Data::CBMipgFBVV95cUxOQndTSzR1aG5sOS1YRHlKM2hRSWV6WjZGUERGN1NvNHc1LWxVS0xISXp0Sjhndktscy03djdQLUN0X1dOMnA1TEx2eDZCVFJVbFJDSURwVk9vbnFmVlNTSmpxQWV3UTZYX2tiWDR2Q24tb2d4MURMaG1XZGxEcDBadlR2Y0Z5TXBNSUhLUThjNHVmc01WNDBFdGRlNHZ3VkVyc3k3V3pR",
-    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364496"
+    "Retail Dive::https://www.retaildive.com/news/best-buy-gaming-computer-hardware-sales-q3/875843/"
    ]
   }
  ]
