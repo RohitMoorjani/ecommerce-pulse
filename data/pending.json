@@ -1,162 +1,58 @@
 [
  {
-  "id": "Retail TouchPoints::CBMiaEFVX3lxTE9ROGtYUmJWdzVEWlRKcHVBWFJ0WjNDaVVtV1N5YTY5Vkw1eGdFald4by1UMGo0M1VJR3RDRTl2aV9XMnJLV3ZSejdJdm9obGlJaFIwX0ttM1ItZldLZ2kwYTVsX2g2bi05",
-  "source": "Retail TouchPoints",
+  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/e-commerce/walmart-backed-flipkart-seeks-rbi-nod-to-transfer-lending-unit-to-phonepe-sources-say/136469404",
+  "source": "ETRetail",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-04T21:29:09.000Z",
-  "title": "Latest In: ecommerce security",
+  "publishedAt": "2026-12-05T02:48:57.000Z",
+  "title": "Walmart-backed Flipkart seeks RBI nod to transfer lending unit to PhonePe, sources say",
+  "snippet": "Walmart-backed Flipkart has sought approval from the Reserve Bank of India to transfer its non-bank lending unit to PhonePe, another Indian company"
+ },
+ {
+  "id": "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s",
+  "source": "NIQ",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-04T19:59:20.000Z",
+  "title": "Black Friday sees UK Tech & Durables volumes fall to lowest",
   "snippet": ""
  },
  {
-  "id": "Retail TouchPoints::CBMivgFBVV95cUxPVWs1TldXRFdlMUxMWDd1a1NsTy0zLUpfVy10OHFUendVcGZyY2p0RjQ5NlB2Ul9mNGJLSG9WRGRYNmFCS3JPTmdmN0NsN2FVZjhSY281c2UtY3R3R190Nm9WYlNCWXFmUUtfdzZoUWVGSnpFLTVmQmhFNzBpcERoT205VnlSak1DUEl1aWRaMlVzVFRTZGtrRjlUejBqWk5NZVZtaTB3R1M1S3gwOEUzUU5OM1BkYlRWbzN1Mnd3",
+  "id": "Retail TouchPoints::CBMiakFVX3lxTE5URGZ6SzJqUmwteDFXUHVoSFlNbFpDdFRMeGVQZ0VUT3VrR0p1b3hKdFdHR0c0czdlcVZyeWlQa3E4SUFmMXVOMm81cjFQYWRGb3pyNzBISWU0TzVwMHRUTGZJUE9SZG9EbWc",
   "source": "Retail TouchPoints",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-04T20:02:54.000Z",
-  "title": "Protecting Merchandise Value Starts Before Holiday Returns",
+  "publishedAt": "2026-12-04T12:14:46.000Z",
+  "title": "Latest In: commercial outcomes",
   "snippet": ""
  },
  {
-  "id": "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364496",
-  "source": "Digital Commerce 360",
+  "id": "Reuters::CBMiywFBVV95cUxQSllTVmRqRzJMS21NNFljVWpDU3Fia0VQT1ZzRFp4VE1CbE1kQmF5V0dhMmF3UTZVaXlrUV8ycHF4TnlJaXo4aWdDd09zbFVKTEpLTXZmT0Znc0I2WXdpcEpfR0JUdS0tcVdtdFFMYzg4TmVZSFYza3lKZTVWV254blNKb1dYZmtNUHUwY21sUmh6bEFqbHE2cHpPYjlIdS1hSmxKd09zU3hFV1ZzMGt0SHFqUnk0MDlFdEt0VnVyYkdET3RsRDJ4dmlPdw",
+  "source": "Reuters",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-02T23:37:43.000Z",
+  "title": "American Eagle's denim weakness clouds holiday forecast, shares slide 10%",
+  "snippet": ""
+ },
+ {
+  "id": "Reuters::CBMi0AFBVV95cUxPNnF5X3hSU3JmZEUyZThOVndoak1ra1FNLXZsMXhiY3FkamZzTXIzUG02djBjbW9HSU1aeGltbVhWUWRrOE5iV0tmakppZjA4MjZkRVFMM1A3eVBVb2NlQWEyWHRlOEJqc1QzWFFJeXcxalVhQkN5QlB2QmFxNFlfX0Vya29Sa1pXaFhUZnhVOFJhZXlQLTFGeFJHMGpfUFNQcGlrUWxFUzYyYmxITnp0TjBwVUc1cHhRcUE1YlVHWFBKZ09KY2d1b2pBRTFRUTlS",
+  "source": "Reuters",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-02T17:51:48.000Z",
+  "title": "Macy's shares fall despite forecast boost as cash-strapped holiday shoppers retreat",
+  "snippet": ""
+ },
+ {
+  "id": "Counterpoint Research::CBMirAFBVV95cUxQMGUwUWtwVnVKUVRjNVFUOU5qOUNkZEVVV1ItdWgxbEJHd0lnNG9qM1IwUVdZak1FclE4Uk14SGZqVXJXc3BrcC05eUFtUUJETVNiUTVkdFQxNmtrOW5ucnFlU2k1bE11cmY2UGkxemE5UmxCLWRJVWE0akV1RTl1NDRkeEpXS3dZVEJFZGo0c2Exb3pKT3dTTFFDX1RMM05sSWhQUEl5dUpCTy1v",
+  "source": "Counterpoint Research",
   "sourceType": "Analyst",
-  "publishedAt": "2026-12-04T19:16:20.000Z",
-  "title": "Signet’s redesigned websites outperform stores as bridal softens ahead of the holidays",
-  "snippet": "Signet Jewelers Ltd. said ecommerce outperformed its physical stores since it redesigned the websites of its largest brands in September. That was a bright spot in a third quarter where bridal sales softened and…"
+  "publishedAt": "2026-12-02T08:00:00.000Z",
+  "title": "Apple Global Market Share by Product Segments (Volume & Revenue)",
+  "snippet": ""
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-04T17:48:00.000Z",
-  "title": "JCET takes on TSMC's COUPE with XDIPE, shipping 3.2T CPO optical engines",
-  "snippet": "JCET Group, China's largest outsourced semiconductor assembly and test (OSAT) firm, unveiled XDIPE (X-Dimensional Integration of Photonics and Electronics), a photonics-electronics packaging platform for AI optical…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261202PD242/data-center-sic-gan-2027-efficiency.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-04T17:45:00.000Z",
-  "title": "Tech Forum 2027: 800V HVDC rises as SiC and GaN target 92% data center efficiency",
-  "snippet": "As AI data center power consumption continues to rise, the industry's focus on controlling energy use has expanded from chips and signals to power delivery. JJ Chen, an analyst at DIGITIMES, said at Tech Forum 2027 that…"
- },
- {
-  "id": "Retail Dive::https://www.retaildive.com/news/ulta-raises-guidance-adjusts-store-hours-holidays/876435/",
-  "source": "Retail Dive",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-04T17:22:00.000Z",
-  "title": "Ulta inks multiyear partnership with NFL",
-  "snippet": "The tie-up, which spans product, content and experiences, comes as the beauty retailer raised full-year guidance."
- },
- {
-  "id": "Retail Dive::https://www.retaildive.com/news/torrid-q3-earnings-sales-growth-2027/876413/",
-  "source": "Retail Dive",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-04T17:18:00.000Z",
-  "title": "Will 2027 be Torrid’s year?",
-  "snippet": "The plus retailer, pointing to improvements in an otherwise disappointing Q3 as proof its strategy is sound, says it will return to growth next year."
- },
- {
-  "id": "Retail Dive::https://www.retaildive.com/news/rhone-tom-ford-fashion-exec-first-president-apparel-retailers-tariff-woes/876375/",
-  "source": "Retail Dive",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-04T16:54:00.000Z",
-  "title": "Rhone names first president and apparel faces new tariff woes",
-  "snippet": "A Tom Ford Fashion alum will drive the DTC brand’s next era, while the Trump administration’s latest levies could mean more pain for retailers."
- },
- {
-  "id": "Retail Dive::https://www.retaildive.com/news/amazon-hundreds-job-cuts-retail-hr/876352/",
-  "source": "Retail Dive",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-04T16:24:00.000Z",
-  "title": "Amazon retail division sees job cuts, again",
-  "snippet": "The e-commerce giant is eliminating hundreds of roles across retail and HR."
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261204VL234/chips-sk-hynix-samsung-nvidia-data.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-04T16:05:00.000Z",
-  "title": "Samsung, SK Hynix face new risks from US curbs on Nvidia chips",
-  "snippet": "Tighter US export controls on advanced artificial intelligence (AI) chips are complicating financing for Asian data centers and disrupting Chinese infrastructure investment, exposing Samsung Electronics and SK Hynix to…"
- },
- {
-  "id": "Inc42::https://inc42.com/?p=583489",
-  "source": "Inc42",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-04T15:24:51.000Z",
-  "title": "Flipkart Seeks RBI Nod To Transfer Lending Business To PhonePe: Report",
-  "snippet": "Flipkart has reportedly approached the Reserve Bank of India (RBI) to transfer its NBFC licence to PhonePe, as per a…"
- },
- {
-  "id": "PYMNTS Data::CBMipgFBVV95cUxOQndTSzR1aG5sOS1YRHlKM2hRSWV6WjZGUERGN1NvNHc1LWxVS0xISXp0Sjhndktscy03djdQLUN0X1dOMnA1TEx2eDZCVFJVbFJDSURwVk9vbnFmVlNTSmpxQWV3UTZYX2tiWDR2Q24tb2d4MURMaG1XZGxEcDBadlR2Y0Z5TXBNSUhLUThjNHVmc01WNDBFdGRlNHZ3VkVyc3k3V3pR",
+  "id": "PYMNTS Data::CBMiqAFBVV95cUxOWjFmamRnMWJ2ejV3Vk1sQjQ2VTdRdXZXbkNQWGw0ellzaThBOGhDYXc0eFAxcEYwLVBHdkR4UkZwc3YyaU9JeEhOcFhIVXU5U291OUZVYXh5WlVYNy0xTnNfZmt6LUZGZkQyc0dNeG1FeHF0X0wtQ1pwQUlxOWhTMi1TMTQ4NjI0YXY0V2ZxSldDWlFLS3hYSHpTZ295cTRocnNHVlpXWS0",
   "source": "PYMNTS Data",
   "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-04T01:39:24.000Z",
-  "title": "Ulta Beauty Taps ChatGPT and TikTok Shop to Fuel eCommerce Growth",
+  "publishedAt": "2026-12-01T00:47:30.000Z",
+  "title": "Amazon and Walmart’s Black Friday Paradox: 80% Reach, No Exclusivity",
   "snippet": ""
- },
- {
-  "id": "Retail TouchPoints::CBMiZ0FVX3lxTFBPeERYZ0E2MC1qSktCc2l5Z1lrTFMxQ25DNjd6aEtVRXVxSzNiMHNlZ3Jlay0wSW53b1pwN2ltbTBkWUhwNGppUUdTcHdUT0x2Q3lSb2U2RzZiUzVMZzJPOWh1Vnc0dVk",
-  "source": "Retail TouchPoints",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-03T15:26:33.000Z",
-  "title": "Latest In: electronics sales",
-  "snippet": ""
- },
- {
-  "id": "IDC::CBMiZEFVX3lxTE5RWnFuZHBLUDUydDgxN3JJRVR5U3A0MVd5cHM3dEVyZWw3bXQ2aXdvSmRXZXBCTG4wR0JITHVHdkRCLXhlbkVHc094c3phU2RNWUM0cVVGaUxXZjlrRFhZT2RRU2s",
-  "source": "IDC",
-  "sourceType": "Analyst",
-  "publishedAt": "2026-12-03T07:52:02.000Z",
-  "title": "Microsoft Ignite 2026: Copilot Managed Runtime, Fabric Apps, and Agent 365 Extend Public Cloud PaaS for Governed Agentic Application Delivery",
-  "snippet": ""
- },
- {
-  "id": "IDC::CBMiYkFVX3lxTFB6VEJtaFhWZWNxTE1sSENlSFVFekhtNU5NNXFqNXR1U2hBTnQwWTlwS1o1NDJubmZ6cXpGYW1QRXZ5RUhab3g1MWJPbGs3MmtXVm44NzVJX0E1dDNZOTVMOFpB",
-  "source": "IDC",
-  "sourceType": "Analyst",
-  "publishedAt": "2026-12-02T04:33:41.000Z",
-  "title": "Beyond Dashboards: How aCommerce Uses Agentic Analytics on AWS to Power Ecommerce Growth",
-  "snippet": ""
- },
- {
-  "id": "IDC::CBMiYkFVX3lxTE5KcnctVzhFUm8tbURLUW9fb3EzOGJsWXpoc1dQSUJ2c3J5SE1UMkJ6d0VyYXVkcmkwSEktVUM1Q0xIbmcxaGx5eXRoaC16TXJDdmFjMDc1SjZXRzlyQ2thSzFR",
-  "source": "IDC",
-  "sourceType": "Analyst",
-  "publishedAt": "2026-12-02T04:12:07.000Z",
-  "title": "Marketplace First, Partner Always: How Cloud Marketplace Transactions Are Changing the Rules of the Game",
-  "snippet": ""
- },
- {
-  "id": "PYMNTS Data::CBMitAFBVV95cUxNd09pRXpCa0hOOTRtZGg3LS10Q2VPMU4xN3plRF9fdVl4NlJwM2RZSXpockJNU0ZMajB0UFFiX1dYaG9YaGozX0sxOVRNdVZ6a3kteDVqVXVlamp3Z2VsakNsbHBEb2x1STBncVBJN1EyMGtfc0pfNmlORlItYnRFcGJ3Q09DTEJENk1DSlh4VVc3RW9xQmtVV1NIOXFzcURzNDhiLUdwdEMyMy1mU0ZIRkJfSnM",
-  "source": "PYMNTS Data",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-01T18:46:59.000Z",
-  "title": "AWS Connects to Stripe and PayPal for Agentic Checkout",
-  "snippet": ""
- },
- {
-  "id": "Dell Blog::https://www.dell.com/en-us/blog/learn-how-single-server-du-design-can-help-cloud-ran-scale",
-  "source": "Dell Blog",
-  "sourceType": "Competitor Newsroom",
-  "publishedAt": "2026-12-01T14:00:00.000Z",
-  "title": "Learn How Single Server DU Design Can Help Cloud Ran Scale",
-  "snippet": "Learn why lab success isn’t production readiness and how single-server DU design can help Cloud RAN scale across production sites."
- },
- {
-  "id": "IDC::CBMigAFBVV95cUxNX3Nyb3JtMnR2UzFOdzJwVGdPY05Jb19OMlN6VEJJeXJELVVHVTBrUXhxbjR2OS1laDdFQUhyQ3RSUjlkV3RnaXNsY1c1TTJYelZpVFlHai1MbG9GWWFxdXFyOUJTWWZZUFEzOGVwYXVvRnFtZjU4VGF5ZVJLNDhuNA",
-  "source": "IDC",
-  "sourceType": "Analyst",
-  "publishedAt": "2026-12-01T09:15:22.000Z",
-  "title": "Market Analysis Perspective: Worldwide Adtech and SMB Martech, 2026",
-  "snippet": ""
- },
- {
-  "id": "PYMNTS::https://www.pymnts.com/?p=4433119",
-  "source": "PYMNTS",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-11-30T15:46:54.000Z",
-  "title": "Adobe Analytics Expects as Much as 10% Leap in Cyber Monday Online Spending",
-  "snippet": "Cyber Monday (Nov. 30) is expected to be the year’s biggest online shopping day, with online spending increasing between 7% and 10% year over year to reach $15.2 billion to $15.7 billion, according to Adobe Analytics…"
  }
 ]
