@@ -7028,5 +7028,113 @@
  "Capital One Shopping Research::CBMiggFBVV95cUxPdzJtc19BZldWSm5zUUxrZHpucG1JM2NGRUc3V3lLZ1R4dmlRZlg4Z2dTdnRhenduWm5aUmpBbEZadEpEMjVYSTYzMG16anZrbjlGa0llLXV3SjV5NmJ1X2F3MHBpQnRLLVFRQ0FxUzVkR0xxbUZ6d2dkRlZFbFR1cFBR": {
   "keep": false,
   "publishedAt": "2026-12-01T08:00:00.000Z"
+ },
+ "Retail TouchPoints::CBMiaEFVX3lxTE9ROGtYUmJWdzVEWlRKcHVBWFJ0WjNDaVVtV1N5YTY5Vkw1eGdFald4by1UMGo0M1VJR3RDRTl2aV9XMnJLV3ZSejdJdm9obGlJaFIwX0ttM1ItZldLZ2kwYTVsX2g2bi05": {
+  "keep": false,
+  "publishedAt": "2026-12-04T21:29:09.000Z"
+ },
+ "Retail TouchPoints::CBMivgFBVV95cUxPVWs1TldXRFdlMUxMWDd1a1NsTy0zLUpfVy10OHFUendVcGZyY2p0RjQ5NlB2Ul9mNGJLSG9WRGRYNmFCS3JPTmdmN0NsN2FVZjhSY281c2UtY3R3R190Nm9WYlNCWXFmUUtfdzZoUWVGSnpFLTVmQmhFNzBpcERoT205VnlSak1DUEl1aWRaMlVzVFRTZGtrRjlUejBqWk5NZVZtaTB3R1M1S3gwOEUzUU5OM1BkYlRWbzN1Mnd3": {
+  "keep": false,
+  "publishedAt": "2026-12-04T20:02:54.000Z"
+ },
+ "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364496": {
+  "keep": true,
+  "segment": "plays",
+  "headline": "Signet’s redesigned brand websites outperform its stores since September relaunch",
+  "short_headline": "Signet site redesign beats its stores",
+  "takeaway": "A site redesign lifted online ahead of stores in a soft quarter; we should test whether our store UX changes can do the same.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-04T19:16:20.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html": {
+  "keep": false,
+  "publishedAt": "2026-12-04T17:48:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261202PD242/data-center-sic-gan-2027-efficiency.html": {
+  "keep": false,
+  "publishedAt": "2026-12-04T17:45:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/ulta-raises-guidance-adjusts-store-hours-holidays/876435/": {
+  "keep": false,
+  "publishedAt": "2026-12-04T17:22:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/torrid-q3-earnings-sales-growth-2027/876413/": {
+  "keep": false,
+  "publishedAt": "2026-12-04T17:18:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/rhone-tom-ford-fashion-exec-first-president-apparel-retailers-tariff-woes/876375/": {
+  "keep": false,
+  "publishedAt": "2026-12-04T16:54:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/amazon-hundreds-job-cuts-retail-hr/876352/": {
+  "keep": false,
+  "publishedAt": "2026-12-04T16:24:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261204VL234/chips-sk-hynix-samsung-nvidia-data.html": {
+  "keep": false,
+  "publishedAt": "2026-12-04T16:05:00.000Z"
+ },
+ "Inc42::https://inc42.com/?p=583489": {
+  "keep": false,
+  "publishedAt": "2026-12-04T15:24:51.000Z"
+ },
+ "PYMNTS Data::CBMipgFBVV95cUxOQndTSzR1aG5sOS1YRHlKM2hRSWV6WjZGUERGN1NvNHc1LWxVS0xISXp0Sjhndktscy03djdQLUN0X1dOMnA1TEx2eDZCVFJVbFJDSURwVk9vbnFmVlNTSmpxQWV3UTZYX2tiWDR2Q24tb2d4MURMaG1XZGxEcDBadlR2Y0Z5TXBNSUhLUThjNHVmc01WNDBFdGRlNHZ3VkVyc3k3V3pR": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Ulta Beauty taps ChatGPT and TikTok Shop to fuel ecommerce growth",
+  "short_headline": "Ulta turns to ChatGPT and TikTok Shop",
+  "takeaway": "A big retailer is selling through AI assistants and social commerce; we should check our presence in both channels.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-04T01:39:24.000Z"
+ },
+ "Retail TouchPoints::CBMiZ0FVX3lxTFBPeERYZ0E2MC1qSktCc2l5Z1lrTFMxQ25DNjd6aEtVRXVxSzNiMHNlZ3Jlay0wSW53b1pwN2ltbTBkWUhwNGppUUdTcHdUT0x2Q3lSb2U2RzZiUzVMZzJPOWh1Vnc0dVk": {
+  "keep": false,
+  "publishedAt": "2026-12-03T15:26:33.000Z"
+ },
+ "IDC::CBMiZEFVX3lxTE5RWnFuZHBLUDUydDgxN3JJRVR5U3A0MVd5cHM3dEVyZWw3bXQ2aXdvSmRXZXBCTG4wR0JITHVHdkRCLXhlbkVHc094c3phU2RNWUM0cVVGaUxXZjlrRFhZT2RRU2s": {
+  "keep": false,
+  "publishedAt": "2026-12-03T07:52:02.000Z"
+ },
+ "IDC::CBMiYkFVX3lxTFB6VEJtaFhWZWNxTE1sSENlSFVFekhtNU5NNXFqNXR1U2hBTnQwWTlwS1o1NDJubmZ6cXpGYW1QRXZ5RUhab3g1MWJPbGs3MmtXVm44NzVJX0E1dDNZOTVMOFpB": {
+  "keep": false,
+  "publishedAt": "2026-12-02T04:33:41.000Z"
+ },
+ "IDC::CBMiYkFVX3lxTE5KcnctVzhFUm8tbURLUW9fb3EzOGJsWXpoc1dQSUJ2c3J5SE1UMkJ6d0VyYXVkcmkwSEktVUM1Q0xIbmcxaGx5eXRoaC16TXJDdmFjMDc1SjZXRzlyQ2thSzFR": {
+  "keep": false,
+  "publishedAt": "2026-12-02T04:12:07.000Z"
+ },
+ "PYMNTS Data::CBMitAFBVV95cUxNd09pRXpCa0hOOTRtZGg3LS10Q2VPMU4xN3plRF9fdVl4NlJwM2RZSXpockJNU0ZMajB0UFFiX1dYaG9YaGozX0sxOVRNdVZ6a3kteDVqVXVlamp3Z2VsakNsbHBEb2x1STBncVBJN1EyMGtfc0pfNmlORlItYnRFcGJ3Q09DTEJENk1DSlh4VVc3RW9xQmtVV1NIOXFzcURzNDhiLUdwdEMyMy1mU0ZIRkJfSnM": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "AWS connects to Stripe and PayPal to enable agentic checkout",
+  "short_headline": "AWS links Stripe and PayPal for agent checkout",
+  "takeaway": "Agent checkout rails are spreading across major payment providers; we should confirm our store can accept agent-initiated orders.",
+  "importance": 4,
+  "content_type": "announcement",
+  "competitors": [],
+  "publishedAt": "2026-12-01T18:46:59.000Z"
+ },
+ "Dell Blog::https://www.dell.com/en-us/blog/learn-how-single-server-du-design-can-help-cloud-ran-scale": {
+  "keep": false,
+  "publishedAt": "2026-12-01T14:00:00.000Z"
+ },
+ "IDC::CBMigAFBVV95cUxNX3Nyb3JtMnR2UzFOdzJwVGdPY05Jb19OMlN6VEJJeXJELVVHVTBrUXhxbjR2OS1laDdFQUhyQ3RSUjlkV3RnaXNsY1c1TTJYelZpVFlHai1MbG9GWWFxdXFyOUJTWWZZUFEzOGVwYXVvRnFtZjU4VGF5ZVJLNDhuNA": {
+  "keep": false,
+  "publishedAt": "2026-12-01T09:15:22.000Z"
+ },
+ "PYMNTS::https://www.pymnts.com/?p=4433119": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Adobe expects Cyber Monday online spending up 7-10% to $15.2B-$15.7B",
+  "short_headline": "Adobe sees Cyber Monday up to $15.7B",
+  "takeaway": "Cyber Monday is forecast as the year’s biggest online day; we should review how our promotions and capacity held up.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-11-30T15:46:54.000Z"
  }
 }

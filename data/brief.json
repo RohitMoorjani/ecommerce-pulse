@@ -1,31 +1,22 @@
 {
- "updatedAt": "2026-12-04T15:50:33.604Z",
- "title": "AI now steers shopping; our store must be agent-ready before 2027",
- "summary": "Cyber Monday hit $15.6B (+9.5%) with AI traffic to retail sites up 91% (Adobe); NRF: half of holiday shoppers plan AI use. AWS added agent payments; NIQ/Similarweb measure AI-driven sales. IDC sees 2027 PC drops.",
+ "updatedAt": "2026-12-05T00:50:29.403Z",
+ "title": "Shopping now runs through AI agents, and our store must be agent-ready",
+ "summary": "Cyber Monday hit $15.6B with AI traffic to retail sites up 91% (Adobe); NRF: half of holiday shoppers plan to use AI. AWS added agent payments and linked Stripe and PayPal; Best Buy PC hardware hit a five-year high; IDC sees 2027 PC drops.",
  "points": [
   {
-   "headline": "AI-referred traffic is material in peak events and checkout is following",
-   "detail": "Adobe: AI traffic to retail sites up 91% on Cyber Monday; Salesforce: agents drove a record Cyber Week; AWS added agent payments. We should make feeds and checkout agent-ready and measure AI referrals.",
+   "headline": "AI-referred traffic is material and agent checkout rails are arriving",
+   "detail": "AI traffic to retail sites rose 91% on Cyber Monday; AWS added agent payments and connected Stripe and PayPal. We should make feeds and checkout agent-ready and measure AI referrals.",
    "segment": "agentic",
    "storyIds": [
-    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
-    "Salesforce Shopping Research::CBMiigFBVV95cUxPVDVOU0FhMlAxTE9DNWhYcVlGUFZmak91Y1lxaXJtQmtfcFNNd0hxUmRCV3hQLWpFWVdXWEZ6Mmx0T0s1akIxd0N3ZUY4bGU2SVkzelUyR1RtV2Nlb2hCN0toUFNlZ2RBa2xGYk81V3g2Um9UMWhWOE90VFBGM0U2MTljVENzNUxRTkE",
+    "PYMNTS Data::CBMitAFBVV95cUxNd09pRXpCa0hOOTRtZGg3LS10Q2VPMU4xN3plRF9fdVl4NlJwM2RZSXpockJNU0ZMajB0UFFiX1dYaG9YaGozX0sxOVRNdVZ6a3kteDVqVXVlamp3Z2VsakNsbHBEb2x1STBncVBJN1EyMGtfc0pfNmlORlItYnRFcGJ3Q09DTEJENk1DSlh4VVc3RW9xQmtVV1NIOXFzcURzNDhiLUdwdEMyMy1mU0ZIRkJfSnM",
     "PYMNTS::https://www.pymnts.com/?p=4438653",
-    "NIQ::CBMigwJBVV95cUxOS0xDN3RPRTNlZXd2SEZqWHZ2TTY5UEk1QUVCYmhRUE1zWDJBWHZybkhMUzBteGlYcGpncEl1V25GYmZvYjZrRmxPUmhXcy1uUnoyTlEzZllCS2lyQVU2MElCZWNnRW0yV2lSLTdvaHZDU3dyYnhvdUJqZUVSV2NaNnhiV0dXek9VVFpPdFFpSGkzamV4WWMzUW9KOHZZeksyWGxKUS1SME1CQ1J5aVFSeWE5aVNoSVAwaXRxNW1JbWlPRTRKVFQ5eGF2dF9sTlRLTGQtbTNlNVdnQXJ4Z19zNGRhSk9wWGVodmd0ZmZfRm4tb05xSUZsbFFhOFBfZ1BnNGNB"
-   ]
-  },
-  {
-   "headline": "Agents still stumble, and legal limits on them are being set",
-   "detail": "AI assistants recommended out-of-stock products, and Perplexity beat only some of Amazon's claims over shopping agents. We should keep stock and data accurate and watch rules on agent access to marketplaces.",
-   "segment": "agentic",
-   "storyIds": [
-    "InternetRetailing::https://internetretailing.net/?p=76652",
-    "Reuters::CBMiwgFBVV95cUxNUGxMSnpvMVpXVVVwRE5hVHNta25XYVNWXzJON0stcGx5a19SREE3ZVVUTE9hbmJXaXhyano0bnZSWjliZFROUUFhVmlTRHhUU0I1eGJIR09HRWQ0Z1RkX1BLYzk5TlV4RWRwNlRmeHVlc2hRYnJEcFpLSXNUT3VCeTI3Y0NvZkg1eGN4a2dQemhSUzhjN2tXZWlidmExTnJNOTBleDFjcUhGaFp6UEszRVRlaDNZUDJLSHRxRHRpQjFKZw"
+    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
+    "Salesforce Shopping Research::CBMiigFBVV95cUxPVDVOU0FhMlAxTE9DNWhYcVlGUFZmak91Y1lxaXJtQmtfcFNNd0hxUmRCV3hQLWpFWVdXWEZ6Mmx0T0s1akIxd0N3ZUY4bGU2SVkzelUyR1RtV2Nlb2hCN0toUFNlZ2RBa2xGYk81V3g2Um9UMWhWOE90VFBGM0U2MTljVENzNUxRTkE"
    ]
   },
   {
    "headline": "Peak demand is strong for electronics, with gaming and small business leading",
-   "detail": "Cyber Monday rose 9.5% with electronics in demand; Best Buy's computer hardware sales hit a five-year high on gaming; Amex sees record small-business holiday spend. We should lean on gaming and business offers.",
+   "detail": "Cyber Monday rose 9.5% to $15.6B with electronics in demand; Best Buy computer hardware sales hit a five-year high on gaming; Amex sees record small-business holiday spend. We should lean on gaming and business offers.",
    "segment": "trends",
    "storyIds": [
     "Retail Dive::https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
@@ -35,11 +26,19 @@
   },
   {
    "headline": "Memory crisis threatens a sharp 2027 PC market decline",
-   "detail": "IDC expects smartphones and PCs to fall by double digits in 2027 as the memory crisis deepens, and AWS is seeking next-gen HBM supply. We should plan pricing, mix and promotions for tighter supply and weaker demand.",
+   "detail": "IDC expects smartphones and PCs to fall by double digits in 2027 as the memory crisis deepens. We should plan pricing, mix and promotions for tighter supply and weaker demand.",
    "segment": "pc",
    "storyIds": [
-    "IDC::CBMipgFBVV95cUxQbTZzcVM4Tnc0M2xna21laHlVRGVkajlBZWtXcDE3ZUt6OUJYdmY2NnpSM1M5em5DbmtmdVc4SjFMVkZ6cE1EenBMOUh5MjFfTXRmQ3JYMDBvNmpSYWVqVE5aSkFmNWJlVmZpMXlyQWkxY1lfQnhoQkp0MnBYWGNLUDZJWDFhTWw2MFpBVUY5c1ZPSEtMMm9NSGwwM2pabWhwaEFsLWJ3",
-    "DigiTimes::https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html"
+    "IDC::CBMipgFBVV95cUxQbTZzcVM4Tnc0M2xna21laHlVRGVkajlBZWtXcDE3ZUt6OUJYdmY2NnpSM1M5em5DbmtmdVc4SjFMVkZ6cE1EenBMOUh5MjFfTXRmQ3JYMDBvNmpSYWVqVE5aSkFmNWJlVmZpMXlyQWkxY1lfQnhoQkp0MnBYWGNLUDZJWDFhTWw2MFpBVUY5c1ZPSEtMMm9NSGwwM2pabWhwaEFsLWJ3"
+   ]
+  },
+  {
+   "headline": "Big retailers use AI assistants and site redesigns to grow online",
+   "detail": "Ulta is turning to ChatGPT and TikTok Shop, and Signet says its redesigned sites outperform its stores. We should test AI-assistant and social channels and review our store UX.",
+   "segment": "plays",
+   "storyIds": [
+    "PYMNTS Data::CBMipgFBVV95cUxOQndTSzR1aG5sOS1YRHlKM2hRSWV6WjZGUERGN1NvNHc1LWxVS0xISXp0Sjhndktscy03djdQLUN0X1dOMnA1TEx2eDZCVFJVbFJDSURwVk9vbnFmVlNTSmpxQWV3UTZYX2tiWDR2Q24tb2d4MURMaG1XZGxEcDBadlR2Y0Z5TXBNSUhLUThjNHVmc01WNDBFdGRlNHZ3VkVyc3k3V3pR",
+    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364496"
    ]
   }
  ]
