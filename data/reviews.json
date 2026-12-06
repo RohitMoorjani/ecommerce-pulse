@@ -7208,5 +7208,28 @@
  "Reuters::CBMinwFBVV95cUxQaEJ6LXBIYjdOSzB5RnVqcDJGYkJnRTI3M2dNdXRnUnQ5OFJYQlpaZDZ6cEluTllkWEJkNXVoU3drWHpMb3ZkTmxYd21TLXVyeEZjaWtJS2dUaEhiQXUwQkU2RjlVYjFDQlZKeGR6YkRGdmJNWmVqaFUtRC1YazlqN2VMV1ZWTFFsTmRkVDlpT1prYjJuZlZSVllZM1pRdFE": {
   "keep": false,
   "publishedAt": "2026-11-30T13:56:16.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261204VL238/exports-shipments-nand-chipmakers-market.html": {
+  "keep": false,
+  "publishedAt": "2026-12-05T22:53:12.000Z"
+ },
+ "PYMNTS Data::CBMinwFBVV95cUxNUExxdko3SkNnMDQ0ODlpZDJvam1tMk9IblBQS2xiaXhXX0wwcXFPQ1A2ZjMwS0gyRGVRSnBZUzBRQjJacnZzOVotMVhVSjEzaXBTMWJTWnJaVWRDRHRrQmw2cUw2amhRU2ZoeXV2bldGZ1dWZ1psSDFJM1FjeE9lTU01MXFxbVdFZkpEbThfX0dlWWw5N3UyQXdNTThlLU0": {
+  "keep": false,
+  "publishedAt": "2026-12-05T09:04:26.000Z"
+ },
+ "PYMNTS Data::CBMilwFBVV95cUxOSUZOYndYVmNqQ3hORno1c0praEN0WUNLdENuRTdVT09udTFhYnlxZGowelQ2Vm1LMVEtbWtmaGpFMDhUSzYyY2JJMmoyM1kyYjhEal9ZZlBIRWJtQ2tGSkVhNU1pMzgwS2wxM0s2bUgzOGpiMVVsSWsxa2VaRl96VnQ4OEpEa1MtNW1JbVNfQUVrSklob2JZ": {
+  "keep": false,
+  "publishedAt": "2026-12-03T17:34:21.000Z"
+ },
+ "NIQ::CBMilgJBVV95cUxQR0VTYUVVYXhUalhacmJZb2lNZWhMS0xEWm5ZNDI0WktSYmVKeXdYeEIzX1RqTVBRR3NGUjRNWDFPUDVhWG9ZUHAzMEZOS01rSHNMb1c1UjRkQ2lNdDV5dk1VT1REUU9CYXJvTHM3ZzRpX2t2YjBtV1RjYUFaN3RWT1ByMGdmQU9wbF9sWEU5SWhnX0kxdTdsVVJwOUtsYzhBR3dMalBsb1haR29OTE9TeU9OeTd2UEpJNXFBWTNvY2RKT2hKQm5XcC10UWVyYUFOS2xoeF9URV9UVkNrdDBFbTdjMXU5bEF3TXg1UXo3b3JRTENTRk9GeFVzelZzVlhfenNEWHpaZUR5TmFFRTRqUDRwQnZOZw": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "NIQ and Similarweb launch tool linking AI product recommendations to online sales",
+  "short_headline": "NIQ, Similarweb measure agentic commerce sales",
+  "takeaway": "We could use this to gauge how AI recommendations translate into sales and whether our store gets cited.",
+  "importance": 3,
+  "content_type": "announcement",
+  "competitors": [],
+  "publishedAt": "2026-12-03T11:47:55.000Z"
  }
 }
