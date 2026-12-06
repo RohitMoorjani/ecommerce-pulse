@@ -1,82 +1,34 @@
 [
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261202PD237/notebooks-shipments-manufacturing-memory-price-2027.html",
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261204VL238/exports-shipments-nand-chipmakers-market.html",
   "source": "DigiTimes",
   "sourceType": "Tech Press",
-  "publishedAt": "2026-12-05T16:46:00.000Z",
-  "title": "Tech Forum 2027: Memory price hikes disrupt notebook growth; recovery may take 5 years",
-  "snippet": "The notebook industry may need five years to recover from the impact of soaring memory prices, according to DIGITIMES analyst Henry Chang. Notebook shipments are expected to fall more than 15% year-over-year in the…"
+  "publishedAt": "2026-12-05T22:53:12.000Z",
+  "title": "South Korea's record chip exports mask growing risks in China",
+  "snippet": "South Korea's semiconductor exports and shipments to China both hit record highs in November, but growing competition from Chinese memory chipmakers and signs of weakening commodity memory prices could slow growth at…"
  },
  {
-  "id": "Retail TouchPoints::CBMiY0FVX3lxTFBlRjhBMEJLSzVQSjVSUFoyVllTeWFyX2ZVbjZHUkRCOFU0eHNyem8xTkMwQnI4cmtLWFJzcXhUYTVnbjVVYm53ZHBFZ1lDR2plN1ZraUkwU0RvQnFkRkNmY3JrNA",
-  "source": "Retail TouchPoints",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-04T12:14:43.000Z",
-  "title": "Latest In: in-store sales",
-  "snippet": ""
- },
- {
-  "id": "Reuters::CBMiwAFBVV95cUxQWXh2SVdqT2JpX3daMHFqcmdMN0xDVG5OOXhIeHdETmw2R01zT2VSS25MVlRXcktDY3loaV8wNklOaDQ4WjZrLWgyWW1EOGdvZndqcXZhR1JRM0xuY2dNb0VEa2g3RUxNc1RjSHlzTDBDUk5PS3k5T2xnSExQY3g3cDBuUjdhSXpYMnk1R0h2NzRtUjllRzh4NDhyb2xEZUY5QmNKZTRhODJrWFJPNWc1dGpPR0tfUDhOaWNaQjJ6cms",
-  "source": "Reuters",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-03T04:53:00.000Z",
-  "title": "Walmart's Flipkart names former BlackRock exec as new CEO",
-  "snippet": ""
- },
- {
-  "id": "Gartner::CBMipwFBVV95cUxQUmpFUGVrN2dfNEdhZV9rX1YxRFNYWEZOSEIycEw4QW5wLTlrUVFBVnlJV1BTLWgtMnlnT1NWeFplU2hidVhvejZ2MEdnQUFMbVU5b0R6UUVTSi1SZDN5Q09vM0ltOENwbXRsVk4wY3lNZldRTkxOUmx0WEtIQ3JoMHhld3dkV0V0ZE1fNVdPeDI5RC1BTU5aSk1YZmpXNGxkbWhobjF6TQ",
-  "source": "Gartner",
-  "sourceType": "Analyst",
-  "publishedAt": "2026-12-02T18:24:23.000Z",
-  "title": "Predicts 2027: How AI Is Reshaping Government and Public Service Delivery",
-  "snippet": ""
- },
- {
-  "id": "Reuters::CBMiywFBVV95cUxOWmx5RGJydkNJVlNneGNEMjh0eUJia19qTzh3am8ydFJPRmRlb1hES1hpU0RaaTYtWVNKdDIyVldWSTNKdTBJWEsxMlZ6X2NxMmhsbTVGNUlETThiTGcyU1lHYy1qZ2ZPcy1JcHFPbl9XaTYtc1FxbURhc0U3Z0psRzVVbFNuT2thZGk2cmNBV1hJZTlEb19INUlnLThBTmlMRnAtY1ZKSlozOVY5c3BsYWJ3LVpWR2k4LVJtM0MzUnM4ZUJWN2NzSzlFUQ",
-  "source": "Reuters",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-02T18:02:05.000Z",
-  "title": "AI chatbots, BNPL and a gadget frenzy: Inside Thanksgiving's 2026 shopping boom",
-  "snippet": ""
- },
- {
-  "id": "Capital One Shopping Research::CBMigAFBVV95cUxQR1Vtb21vZ083TTUzUnRrRmN6XzhGN09WVUlwVUxLZ3RicElHY3FEWmtJdnQ4Q0pOTVlLNzVBTDN4MGIxaTVWZW0xa0Q4RlZKNW1RU25nM2h2UzhKYmgtanJySUZMUFhlR1YtMlFDZFUxaUNVTTlGZzIyaDdlZFg3eA",
-  "source": "Capital One Shopping Research",
+  "id": "PYMNTS Data::CBMinwFBVV95cUxNUExxdko3SkNnMDQ0ODlpZDJvam1tMk9IblBQS2xiaXhXX0wwcXFPQ1A2ZjMwS0gyRGVRSnBZUzBRQjJacnZzOVotMVhVSjEzaXBTMWJTWnJaVWRDRHRrQmw2cUw2amhRU2ZoeXV2bldGZ1dWZ1psSDFJM1FjeE9lTU01MXFxbVdFZkpEbThfX0dlWWw5N3UyQXdNTThlLU0",
+  "source": "PYMNTS Data",
   "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-02T08:00:00.000Z",
-  "title": "Online Grocery Shopping Statistics (2026): Sales + Growth Rate",
+  "publishedAt": "2026-12-05T09:04:26.000Z",
+  "title": "Retailers Turn Christmas Countdowns Into Holiday Spending",
   "snippet": ""
  },
  {
-  "id": "IDC::CBMigAFBVV95cUxNZkk4SDlOSXRDREFaX1hhZFFrdnhPdGdZRExjOHF3RDNEM1BEWm12S0lDaHZzLXFvdXlsdU90dGNEbW0wVGZncUtDX0FQWGFsWGlYVGFDSHVVN1pzYk13Vnl6Rl9Kc2ZyVy1FWGlUa1otUVJwX0FXOXlrVHB6Rllrag",
-  "source": "IDC",
-  "sourceType": "Analyst",
-  "publishedAt": "2026-12-02T04:12:07.000Z",
-  "title": "Marketplace First, Partner Always: How Cloud Marketplace Transactions Are Changing the Rules of the Game",
+  "id": "PYMNTS Data::CBMilwFBVV95cUxOSUZOYndYVmNqQ3hORno1c0praEN0WUNLdENuRTdVT09udTFhYnlxZGowelQ2Vm1LMVEtbWtmaGpFMDhUSzYyY2JJMmoyM1kyYjhEal9ZZlBIRWJtQ2tGSkVhNU1pMzgwS2wxM0s2bUgzOGpiMVVsSWsxa2VaRl96VnQ4OEpEa1MtNW1JbVNfQUVrSklob2JZ",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-03T17:34:21.000Z",
+  "title": "Faster Delivery Drives Kroger eCommerce Sales 16%",
   "snippet": ""
  },
  {
-  "id": "Reuters::CBMiugFBVV95cUxQZWJvT2FtZVBzUm5IVjEwdEVkWGxCLTZMWDg3bTQ3ZExpN3lIczVWeXhUMVdrZTNKMXM1Zkp2RmxMX2hpUXc3OTRJZzQyWmV3aExUYlpweGtGRTBreUdNa1pRTVI4OVFLWjN4RUxlaGZTNG56dkZESjhPZjZaRDA0Z2VMdlpxVUdVSUMxbi1JcHFhdEtGU3dQU0piVkg1N2NCQ0tlaVp0QkZqczhick42RUIzdElsY1RqNGc",
-  "source": "Reuters",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-01T17:38:50.000Z",
-  "title": "US Cyber Week shoppers jump to about 220 million, NRF data shows",
-  "snippet": ""
- },
- {
-  "id": "Reuters::CBMitgFBVV95cUxQXzFvRm9KM19IakxoNWpQZm91ejctNzAwbkV5Q3lwUUg3Qm5ScDVyUGptTDF4dUFrREhHMEZ2aUh3MGh4OWFSOHpKZ0V3STVqaXpVY01LRTBacFZjQ2NJU21Uc29pc1RVVXRReFFCWmxBSlktVDMzZ3B3ZFRKNzRrb3Vmc2ZHWURJbVBTWS1hZndhVjVYNHlNN2JtTHVqN2JmTGJ2ZGpObXdGUVN5Z0FPQ0IxeEJVdw",
-  "source": "Reuters",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-01T13:34:36.000Z",
-  "title": "Amazon to shut India Kindle store, move e-book sales to US site",
-  "snippet": ""
- },
- {
-  "id": "Reuters::CBMinwFBVV95cUxQaEJ6LXBIYjdOSzB5RnVqcDJGYkJnRTI3M2dNdXRnUnQ5OFJYQlpaZDZ6cEluTllkWEJkNXVoU3drWHpMb3ZkTmxYd21TLXVyeEZjaWtJS2dUaEhiQXUwQkU2RjlVYjFDQlZKeGR6YkRGdmJNWmVqaFUtRC1YazlqN2VMV1ZWTFFsTmRkVDlpT1prYjJuZlZSVllZM1pRdFE",
-  "source": "Reuters",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-11-30T13:56:16.000Z",
-  "title": "Can an AI shopping assistant make Santa's job easier?",
-  "snippet": ""
+  "id": "NIQ::CBMilgJBVV95cUxQR0VTYUVVYXhUalhacmJZb2lNZWhMS0xEWm5ZNDI0WktSYmVKeXdYeEIzX1RqTVBRR3NGUjRNWDFPUDVhWG9ZUHAzMEZOS01rSHNMb1c1UjRkQ2lNdDV5dk1VT1REUU9CYXJvTHM3ZzRpX2t2YjBtV1RjYUFaN3RWT1ByMGdmQU9wbF9sWEU5SWhnX0kxdTdsVVJwOUtsYzhBR3dMalBsb1haR29OTE9TeU9OeTd2UEpJNXFBWTNvY2RKT2hKQm5XcC10UWVyYUFOS2xoeF9URV9UVkNrdDBFbTdjMXU5bEF3TXg1UXo3b3JRTENTRk9GeFVzelZzVlhfenNEWHpaZUR5TmFFRTRqUDRwQnZOZw",
+  "source": "NIQ",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-03T11:47:55.000Z",
+  "title": "NIQ and Similarweb Launch Agentic Commerce Measurement, Connecting AI Product Recommendations with Online Sales Insights - NIQ",
+  "snippet": "NIQ and Similarweb Launch Agentic Commerce Measurement, Connecting AI Product Recommendations with Online Sales Insights NIQ - Investor Relations"
  }
 ]
