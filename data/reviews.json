@@ -7108,5 +7108,83 @@
  "Capital One Shopping Research::CBMickFVX3lxTE1FbjdXV0RNeU5SeGdCVWx2RlM5OGMwUU8zQUltX1dfYkljRHRaZ2ZnX2pnZEM1RGtYdVhUNnZvSTRpTEtpcENvQlJMWGF4YnhGcTJaM1lVNGZFV2t4ZXgxU1l4Z0dRbGdlMk9zd1J5TDFzdw": {
   "keep": false,
   "publishedAt": "2026-12-02T08:00:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261207VL219/samsung-ddr5-price-substrate-demand.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Samsung to pay suppliers about 15% more for DDR5 package substrates",
+  "short_headline": "Samsung pays 15% more for DDR5 substrates",
+  "takeaway": "Rising memory substrate costs may keep pressure on PC pricing, so we should watch component-driven price moves in our store.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-07T06:35:29.000Z"
+ },
+ "Retail TouchPoints::CBMiugFBVV95cUxOd04xLWhzVlF3Ul9QeTg1NTA1RTBqVkF4NExTN09YX2d4T296b3ZmS1dxSUo2aURwLUhqd1ZEdUxQSV9VSVFGTGY3TGhaM0lOYUM1UE54M3RFT0pNQ2p1eFROeFZBT2huTDM3T19kU1JHRnk5cC1aY1o2YUNSRng5U29VYTZfZGgycXA3dW1raDZZMUw0WEVlUS1pVWpzM01NMlg0MGhvdHc4c1pXcEk4SHQxTGJ0N1U5TVE": {
+  "keep": false,
+  "publishedAt": "2026-12-07T06:03:42.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261207VL217/samsung-equipment-cooling-data-center-production.html": {
+  "keep": false,
+  "publishedAt": "2026-12-07T05:43:31.000Z"
+ },
+ "Retail TouchPoints::CBMiuAFBVV95cUxNNzNvOHBZNVZNaVBPSjViSkFick02LXNvN2FCQTJ5NTJrSFlVanBNQzR2RUVMSnNua3NhcGcwMlUxZklVUlNIM1dlNEJjUmhBZUJkckdnSEwwS2FoazJYUjRKb3RKRi1WV05mVWpRYXVCeXluNkFJMHZmbWxoNTl6Sk9xTFNDZDlUV3hoSkNyZ2o5UTZBNzRDbFFfTl81MUhsOGRHNWFNX0ltLUlBY1lKM3FtdmZNS01I": {
+  "keep": false,
+  "publishedAt": "2026-12-07T05:03:45.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176174": {
+  "keep": false,
+  "publishedAt": "2026-12-07T05:00:00.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176201": {
+  "keep": false,
+  "publishedAt": "2026-12-07T05:00:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261207PD217/intel-packaging-hbm-tsmc-technology.html": {
+  "keep": false,
+  "publishedAt": "2026-12-07T04:02:09.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261207VL218/lg-electronics-boe-tv-manufacturing-lcd.html": {
+  "keep": false,
+  "publishedAt": "2026-12-07T03:44:17.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261207VL213/moore-threads-revenue-market-gpu-data.html": {
+  "keep": false,
+  "publishedAt": "2026-12-07T03:33:25.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261207PD208/tesla-price-war-germany-sales-production.html": {
+  "keep": false,
+  "publishedAt": "2026-12-07T02:31:02.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261207PD207/ic-design-mediatek-google-tpu-taiwan-2027.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "2027 PC and smartphone outlook slumps while MediaTek rides Google TPU demand",
+  "short_headline": "2027 PC outlook slumps for Taiwan chip designers",
+  "takeaway": "A weak 2027 PC demand outlook suggests we should plan promotions and inventory conservatively for next year.",
+  "importance": 3,
+  "content_type": "analysis",
+  "competitors": [],
+  "publishedAt": "2026-12-07T02:03:58.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html": {
+  "keep": false,
+  "publishedAt": "2026-12-07T01:50:55.000Z"
+ },
+ "Inc42::https://inc42.com/?p=583635": {
+  "keep": false,
+  "publishedAt": "2026-12-07T01:00:26.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261204VL239/samsung-usa-fab-investment-capacity-demand.html": {
+  "keep": false,
+  "publishedAt": "2026-12-07T00:58:35.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261207VL202/nvidia-shipments-ai-server-compal-taiwan.html": {
+  "keep": false,
+  "publishedAt": "2026-12-07T00:47:20.000Z"
+ },
+ "NIQ::CBMitAFBVV95cUxNN0oySDNBbnZGaFNuWEg0cjQ4VXU2VVE2Rm5xclV4TmdaOTRSdGMyUl9hbUhYTVZMRTN0UlRQN0lualZyQ2d0cUxhZzc4TXhYTEJsTnNvTDQzWXMxVVEyYzNEZWZZU29UYXpWZk83TVhWMEdCREJsN09fRXh5SzJWdnVUT0U2YkM5UFg4MWhZXzVSbjFfV2p4dFFjS0Z4U054TUR3clVkdGMxM0dPZHFFZFpjU0Q": {
+  "keep": false,
+  "publishedAt": "2026-11-24T13:26:54.000Z"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T00:50:37.343Z",
+ "updatedAt": "2026-12-07T09:51:05.566Z",
  "title": "Shopping now starts with AI, and our store must be ready for it",
  "summary": "Cyber Monday hit a record $15.6B with AI traffic to retail sites up 91% (Adobe); half of holiday shoppers plan to use AI (NRF); AWS added Stripe and PayPal agent checkout; IDC sees PCs falling by double digits in 2027.",
  "points": [
@@ -25,10 +25,12 @@
   },
   {
    "headline": "Memory crisis threatens a double-digit PC decline in 2027",
-   "detail": "IDC sees PCs falling by double digits in 2027 and DigiTimes expects notebook shipments down over 15%, with recovery taking 5 years. We should plan pricing and mix for a thinner market.",
+   "detail": "IDC sees PCs falling by double digits in 2027; Samsung is paying suppliers about 15% more for DDR5 substrates. We should plan pricing and mix for a thinner market.",
    "segment": "pc",
    "storyIds": [
     "IDC::CBMipgFBVV95cUxQbTZzcVM4Tnc0M2xna21laHlVRGVkajlBZWtXcDE3ZUt6OUJYdmY2NnpSM1M5em5DbmtmdVc4SjFMVkZ6cE1EenBMOUh5MjFfTXRmQ3JYMDBvNmpSYWVqVE5aSkFmNWJlVmZpMXlyQWkxY1lfQnhoQkp0MnBYWGNLUDZJWDFhTWw2MFpBVUY5c1ZPSEtMMm9NSGwwM2pabWhwaEFsLWJ3",
+    "DigiTimes::https://www.digitimes.com/news/a20261207VL219/samsung-ddr5-price-substrate-demand.html",
+    "DigiTimes::https://www.digitimes.com/news/a20261207PD207/ic-design-mediatek-google-tpu-taiwan-2027.html",
     "DigiTimes::https://www.digitimes.com/news/a20261202PD237/notebooks-shipments-manufacturing-memory-price-2027.html"
    ]
   },
