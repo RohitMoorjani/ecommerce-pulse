@@ -1,111 +1,4 @@
 {
- "InternetRetailing::https://internetretailing.net/?p=76427": {
-  "keep": false,
-  "publishedAt": "2026-11-02T10:25:55.000Z"
- },
- "Retail Dive::https://www.retaildive.com/spons/the-power-of-the-mall-why-the-best-shopping-centers-are-thriving/873217/": {
-  "keep": false,
-  "publishedAt": "2026-11-02T10:00:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/spons/your-catalog-may-already-be-visible-to-ai-agents-making-it-trustworthy-is/872994/": {
-  "keep": false,
-  "publishedAt": "2026-11-02T10:00:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/spons/how-can-associates-power-personalization-in-retail/873087/": {
-  "keep": false,
-  "publishedAt": "2026-11-02T10:00:00.000Z"
- },
- "Circana::CBMiiwFBVV95cUxPN1JkNUFheDNtOW5PekUyYlE3NnBfQlFyOTByODBYdnBYTFI2Y2RkR0VXMWxISEluRDFab3h2NF9USjNoVGR6dll3b2JaN1dkSExJdXlvVWVhRVJvRy1ZbWdHTTQ5YzBfS0JheU1pMHRXZTZ1Y0FLREQ1eDJOU2d6S0RwX0tmZ2QwcWZn": {
-  "keep": false,
-  "publishedAt": "2026-11-02T21:04:33.000Z"
- },
- "Retail TouchPoints::CBMivwFBVV95cUxQTjBHX3VEWVBMa21uazdPRkVQVlQ4ZVdjRWRoRnFHY0lDZ2IyQnJFN0tfME4tNlNfUlN6bkdDamN2VzhyT0FzLXBXeUR6UnhBSXRCaW5RQXc1SEJTcEdUUHFfNi1kaThydGdZdnU3aVg2Nkd1SVYybTlJeW55VG1oQnE4S1JEazRJT25Lekd0LWZ1LVBLc1ZJOTgyZzZqZ1NuVzNudEVzNFhHS2FJV3RxbXlPTkctWHdhR2U0YUkwMA": {
-  "keep": false,
-  "publishedAt": "2026-11-02T20:03:45.000Z"
- },
- "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1363856": {
-  "keep": false,
-  "publishedAt": "2026-11-02T19:49:57.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76446": {
-  "keep": false,
-  "publishedAt": "2026-11-02T18:53:14.000Z"
- },
- "PYMNTS::https://www.pymnts.com/?p=4361165": {
-  "keep": false,
-  "publishedAt": "2026-11-02T18:20:48.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/boot-barn-ramps-up-store-openings-lower-outlook/873449/": {
-  "keep": false,
-  "publishedAt": "2026-11-02T17:24:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/shakeup-old-navy-amid-merchandising-struggles-walmart/873431/": {
-  "keep": false,
-  "publishedAt": "2026-11-02T17:23:00.000Z"
- },
- "Retail TouchPoints::CBMiygFBVV95cUxOb2d0MWpsMFpTQWJ6cVdTMjY3eUpMaVZPZ1dqWVRLNW5YNm1OeTFER3FUR0QzMTFPRnR4YXA1ay1UMldiX0ZGa2psU09oU1lFemJaNjRZa3diMEI2NmNybjZUYkZvRHdyMVZlMFhuYmx4TzFsbVlZVTMxbGRuNkYyZGMzdFBpSktQNFoxbUJFYnRLd3hZY3FxR3R0b1FZeUhFcWd3d3JxQkRnMk1YS0ZfUEZVUlBURDVqSnpqQS1WVXZvaWZuT3VNZUZ3": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "Americans still plan to buy tech gifts this holiday despite economic worries",
-  "short_headline": "Shoppers still plan tech gifts despite economy",
-  "takeaway": "Tech gifting looks resilient this season; we should keep holiday offers and financing prominent for electronics buyers.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-02T17:02:59.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/carters-chief-product-officer-h-and-m/873406/": {
-  "keep": false,
-  "publishedAt": "2026-11-02T16:38:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/consumers-want-holiday-spirit-store-experience-can-help/873162/": {
-  "keep": false,
-  "publishedAt": "2026-11-02T16:38:00.000Z"
- },
- "Reuters::CBMitAFBVV95cUxNTXJucEc2NkxlUVo3SWhBcHhqdU9WakFrODFKWEc3bjhBQXNmUnU0Y0xjVm9RdW8zbk05M29IZ2ZDSVFzVDI3MEVzT3ZDRmJjNnNJQVRQdHE1bWRRc2xxeFZqYVhPUGt2bnZvbEZNY1Ayd3ZKUF91UE16Nm1sN1ZGb2ZpdG1kUFRNaTBUT25KNWc5bHg3Y19lOEJzU1NiSjFQUy1fVVZJdnVTTHdNLXFEWFBiLVY": {
-  "keep": false,
-  "publishedAt": "2026-11-02T16:23:55.000Z"
- },
- "PYMNTS Data::CBMilgFBVV95cUxONVZTNUMwV2liVDdvR3NLTXVTV2dhc3k5WmZZYmNqWV9STDVscUVOamFMTUFkMFJJX3RCU3NoV1NzanE4REtqREkzTmdvYm1lcHhiRkp3ZzNpV3JpY2VWN1FtRFVyLWJuOFBTQnpOc3E2ZXA1NmY0MUNXcVc4am1EdXhidHEtcV93cHVTWU1WamhGSm9qZ2c": {
-  "keep": false,
-  "publishedAt": "2026-11-02T16:21:02.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/reebok-foot-locker-question-shoe-launch-allen-iverson/873438/": {
-  "keep": false,
-  "publishedAt": "2026-11-02T16:20:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/walmart-plans-400m-texas-distribution-center/873426/": {
-  "keep": false,
-  "publishedAt": "2026-11-02T15:38:00.000Z"
- },
- "Modern Retail::https://www.modernretail.co/?p=174328": {
-  "keep": false,
-  "publishedAt": "2026-11-02T15:00:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/walmart-holiday-meal-2026-cheaper-2025/873287/": {
-  "keep": false,
-  "publishedAt": "2026-11-02T14:59:00.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76432": {
-  "keep": false,
-  "publishedAt": "2026-11-02T14:52:36.000Z"
- },
- "TWICE::https://www.twice.com/?p=166876": {
-  "keep": false,
-  "publishedAt": "2026-11-02T14:01:41.000Z"
- },
- "TWICE::https://www.twice.com/?p=166871": {
-  "keep": false,
-  "publishedAt": "2026-11-02T14:01:19.000Z"
- },
- "TWICE::https://www.twice.com/?p=166849": {
-  "keep": false,
-  "publishedAt": "2026-11-02T14:00:16.000Z"
- },
- "Retail TouchPoints::CBMi4gFBVV95cUxQSnFFdGdQSUQ1bjN4Z252bVJQMWdQQWF0WUpJZzdjLVl4NTg1Sk44dnU3Q3hGTXFRYVp0ZTVMck14eE8tRFB0ckpUckc5N2s0SDdQNHN5dUtXdGNNVGlUU3YtOFRpSmFSS0tBaTBtaG5yVlhMSXU0V3QtWFIwa3RlLUVoWnhtNTM5Z09qSkRXTjZBWUtsb3lEdHF3TmR6dktzWjVVazVqcnJRaWNTWmtJaEJLZ0lmUnBhMkY0ZDZvc1JiQ0QwaFBtbXROTFhtUFBNb0ROcWd1MWhfSEZ3QXVKV2ZR": {
-  "keep": false,
-  "publishedAt": "2026-11-02T12:03:27.000Z"
- },
  "Inc42::https://inc42.com/?p=579003": {
   "keep": false,
   "publishedAt": "2026-11-03T05:50:52.000Z"
@@ -217,23 +110,6 @@
  "Reuters::CBMizAFBVV95cUxQOHlnVFNicmN3SnU1S0xfekpfQlFXTEFOSVBJOEQtNWRWUGd4MWMtOVp4UUZqbEVKNzI1cjZuSlZJMmhBY2s1OWhiRFl0MWZOZktST1lycE02LV8xQ1NyeEc1MTRuQkF2emtyRUNHeFotMGh1RzNLZVlUMkNXdFI5RXUxa29COHAwV0lwOURsUm5UckdwbDZ0US00c1owaUllbFZiOVZhRGVFbW9lTmM4VU5ydnZudkR2Z3dWNXdabXBoQm9mNU9IektkWi0": {
   "keep": false,
   "publishedAt": "2026-11-02T23:16:00.000Z"
- },
- "Reuters::CBMixgFBVV95cUxNTGFsc2NMYXRUbERoRkphY2hPVWNDM0ZRRmw3OHZzNnlfN0h1aEowUG9uaHZraTJPNlcyVFVYZGVjYmx2Ui01d09OTm9YejM3UGF1aUJKcHVUSUxxb0ZGNTktQmVuRVF0X0pKYTF2clJ6YnJpVmNmUEZESHc4ZWRqMkt1d0VyMEV2RVZlUkYtUE9EcW03ZXB5RzFmQk01endLRWtzNFpnVGd4el90TFUxLWhxaXRxYUsyT1lmbjIySjQ2NXcxdVE": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Apple forecasts holiday-quarter margin drop as memory costs rise",
-  "short_headline": "Apple warns memory costs will cut holiday margin",
-  "takeaway": "Memory inflation is squeezing even Apple; we should expect pricing and promo pressure on PCs and plan our holiday margins accordingly.",
-  "importance": 4,
-  "content_type": "news",
-  "competitors": [
-   "Apple"
-  ],
-  "publishedAt": "2026-11-02T21:31:00.000Z"
- },
- "Reuters::CBMikAFBVV95cUxQc01aRVpGZE5DcEJCR3Rlb2VxSG1SWWFPNHhHejFFV04xU0Z3X21nZ1lGaEtpYW84MzFBMEpmX1JRWHAwLUUwTENBYmpxUVVGMW1BM25oVWVybDVmQjF2djA0X2ZJcTMzbV9LR0NRdXFEM214Y2JJMlRzUTNkLVR6VWNzRVljb1F0ZG55c2UyQjE": {
-  "keep": false,
-  "publishedAt": "2026-11-02T15:36:10.000Z"
  },
  "Retail Dive::https://www.retaildive.com/news/at-home-former-cfo-new-chief-executive/873593/": {
   "keep": false,
@@ -385,10 +261,6 @@
  "PYMNTS Data::CBMimAFBVV95cUxPMkxQLWdZY0RMMDREMHNENzRkaE9SN2VaWHhVeEphcGRNQW55dTY4TWstU1UtUjlNUmFJU01YU09BcGhQMTN3RkNqRGtuaS1Vd0lUWXFrTVF4VnZSdHRTZGlvd2hzNDJkUFd2MEN1MFR4LVlaVkJFb0dNTVFvb3ZVT2Q4QjB4TDdjaHdHd21may1pdk9iTzBjRA": {
   "keep": false,
   "publishedAt": "2026-11-03T01:09:46.000Z"
- },
- "Dell Blog::https://www.dell.com/blog/what-are-the-best-business-laptops-for-running-agentic-ai-on-windows-11-": {
-  "keep": false,
-  "publishedAt": "2026-11-02T15:00:00.000Z"
  },
  "PYMNTS Data::CBMiogFBVV95cUxONFktRWsyNU9kbXliN2RxUzhfTmFpUVFtU0FKZktkUWVsS3MxdkhpcXloVzdxWjdjZklpZXdKbks2ZTFuei1EN0NMNTZZUHhYWjh0dEZkdHpKZVFTZVZDMjlYTmZ0eHVXMkx1VDY4UGhNb2xWUnRaQUZnQ09XZEZuLVhvd01rZmFMTW5LVUhNNjU4ZHJBMFdXSk9wNjFreGprX3c": {
   "keep": false,
@@ -1222,10 +1094,6 @@
   "keep": false,
   "publishedAt": "2026-11-03T08:00:00.000Z"
  },
- "Retail TouchPoints::CBMibkFVX3lxTFBPRlpIV280NVR2RU5MZm5DTEhpSkZuXzdZeVBuZDgtU0tKOGJWT2syTlpLdF9GaGRjcEZDQ3FnT0VfM2N3RnVTNE1kZUUyOHRNalN6SXg0WGUxSUhBdWZsb1YzNzJlXzI1eHAwb0JR": {
-  "keep": false,
-  "publishedAt": "2026-11-02T20:57:38.000Z"
- },
  "TWICE::https://www.twice.com/?p=166974": {
   "keep": false,
   "publishedAt": "2026-11-06T14:01:53.000Z"
@@ -1458,23 +1326,6 @@
  "Global Marketplaces::CBMizAFBVV95cUxQOHlnVFNicmN3SnU1S0xfekpfQlFXTEFOSVBJOEQtNWRWUGd4MWMtOVp4UUZqbEVKNzI1cjZuSlZJMmhBY2s1OWhiRFl0MWZOZktST1lycE02LV8xQ1NyeEc1MTRuQkF2emtyRUNHeFotMGh1RzNLZVlUMkNXdFI5RXUxa29COHAwV0lwOURsUm5UckdwbDZ0US00c1owaUllbFZiOVZhRGVFbW9lTmM4VU5ydnZudkR2Z3dWNXdabXBoQm9mNU9IektkWi0": {
   "keep": false,
   "publishedAt": "2026-11-02T23:16:00.000Z"
- },
- "Global Marketplaces::CBMixgFBVV95cUxNTGFsc2NMYXRUbERoRkphY2hPVWNDM0ZRRmw3OHZzNnlfN0h1aEowUG9uaHZraTJPNlcyVFVYZGVjYmx2Ui01d09OTm9YejM3UGF1aUJKcHVUSUxxb0ZGNTktQmVuRVF0X0pKYTF2clJ6YnJpVmNmUEZESHc4ZWRqMkt1d0VyMEV2RVZlUkYtUE9EcW03ZXB5RzFmQk01endLRWtzNFpnVGd4el90TFUxLWhxaXRxYUsyT1lmbjIySjQ2NXcxdVE": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Apple forecasts holiday-quarter margin drop as rising memory costs bite",
-  "short_headline": "Apple warns memory costs will cut margins",
-  "takeaway": "Memory costs are squeezing even Apple; we should expect pricing and promo pressure on our own PCs this holiday season.",
-  "importance": 4,
-  "content_type": "news",
-  "competitors": [
-   "Apple"
-  ],
-  "publishedAt": "2026-11-02T21:31:00.000Z"
- },
- "Global Marketplaces::CBMiqwFBVV95cUxPb1V5QVBweV9vQlV1X1kxZWJPRWp0VXc3M1FWNHljRWNjVlMzRmhLVnBUOFItNFZpdlJhOWNsbkV0VWNWR0R3ZjIzUk1sNzBsXzVoLTRQUV9ianhRQXVCN09icHRDNzJwbEItZ2xKQWM4WEV5TGt1T3N5VkFfSW9WeVU0SEFqWjBGMXM4NjFMbW0yUEQ2YVZOS2lmbFRTT3JBUnFVLVRScGMtdDQ": {
-  "keep": false,
-  "publishedAt": "2026-11-02T10:47:44.000Z"
  },
  "Modern Retail::https://www.modernretail.co/?p=174893": {
   "keep": true,
