@@ -1,116 +1,4 @@
 {
- "Inc42::https://inc42.com/?p=579003": {
-  "keep": false,
-  "publishedAt": "2026-11-03T05:50:52.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76439": {
-  "keep": false,
-  "publishedAt": "2026-11-03T05:20:00.000Z"
- },
- "Modern Retail::https://www.modernretail.co/?p=174344": {
-  "keep": false,
-  "publishedAt": "2026-11-03T05:00:00.000Z"
- },
- "Inc42::https://inc42.com/?p=578997": {
-  "keep": false,
-  "publishedAt": "2026-11-03T04:39:16.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261103VL209/apple-cost-iphone-growth-inventory.html": {
-  "keep": false,
-  "publishedAt": "2026-11-03T03:49:12.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261103VL207/profit-packaging-demand-price-investment.html": {
-  "keep": false,
-  "publishedAt": "2026-11-03T03:47:03.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261103VL210/samsung-2030-capacity-business-production.html": {
-  "keep": false,
-  "publishedAt": "2026-11-03T03:10:39.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261103VL205/pcb-2027-demand-electronics-capacity.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "AI servers absorb laminate supply, stretching India PCB shortage into 2027",
-  "short_headline": "India PCB shortage stretches into 2027",
-  "takeaway": "A prolonged component squeeze could raise device costs and limit supply in India, so we should plan inventory and pricing there.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-03T03:00:50.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/apparel-fashion/jewellery/dip-in-gold-price-puts-the-sparkle-back-into-festive-and-wedding-buying-jewellers-see-10-12-rise-in-dhanteras-sales/135478955": {
-  "keep": false,
-  "publishedAt": "2026-11-03T02:16:52.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261103PD214/3d-dram-cxmt-micron-samsung-sk-hynix.html": {
-  "keep": false,
-  "publishedAt": "2026-11-03T02:15:49.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261103PD203/nvidia-development-robotics-samsung-cloud.html": {
-  "keep": false,
-  "publishedAt": "2026-11-03T02:10:08.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261103VL206/apple-sales-outlook-memory-chips-price.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Apple expects record holiday sales but memory prices and AI costs test its pricing power",
-  "short_headline": "Apple holiday outlook tested by memory inflation",
-  "takeaway": "If Apple struggles to hold pricing against memory costs, we should watch for price moves that reset PC market expectations.",
-  "importance": 3,
-  "content_type": "analysis",
-  "competitors": [
-   "Apple"
-  ],
-  "publishedAt": "2026-11-03T02:07:51.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261103PD201/cash-flow-amazon-meta-microsoft-google.html": {
-  "keep": false,
-  "publishedAt": "2026-11-03T02:01:01.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261102PD237/samsung-demand-profit-market-competitiveness.html": {
-  "keep": false,
-  "publishedAt": "2026-11-03T01:36:58.000Z"
- },
- "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1363879": {
-  "keep": false,
-  "publishedAt": "2026-11-03T01:36:51.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261103VL202/revenue-apple-2026-growth-eps.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Apple posts record US$114.5B September quarter, with strong iPhone and Mac sales",
-  "short_headline": "Apple posts record quarter on iPhone and Mac sales",
-  "takeaway": "Strong Mac demand at Apple raises the bar for our notebook share and online offers this holiday season.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [
-   "Apple"
-  ],
-  "publishedAt": "2026-11-03T01:08:26.000Z"
- },
- "PYMNTS Data::CBMitwFBVV95cUxOR085TUQtTFhyempjMDdaQUlpdzdrOHJ2RGVMUXlMTi1hME1IZVZiRXZLckFkM0hIcjFtT0FrN0p6d28zMzJ6RWEzbHBzY2dnVHNlTGlWa2dEN1Z0TmNaMHFtdW9lR0w2eHhHOE5tMkxETl9oRTA2bVdKNHgtSWVBVTRZRm1qcDY3SG5MMWhFd1J2OGVtYTdHdk1ySFpRMG1LZDFlWUZFVHpTZXF1TU5WUTJDb0pFVEU": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Mastercard forms OpenAI and Tencent partnerships to drive agentic commerce",
-  "short_headline": "Mastercard partners OpenAI and Tencent on agent payments",
-  "takeaway": "Agent payment rails are forming with major AI platforms; we should check that our store can accept agent-initiated checkout.",
-  "importance": 4,
-  "content_type": "announcement",
-  "competitors": [],
-  "publishedAt": "2026-11-03T00:19:46.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261103VL200/apple-growth-iphone-revenue-demand.html": {
-  "keep": false,
-  "publishedAt": "2026-11-02T23:33:39.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261102VL216/samsung-robot-nidec-robotics-development.html": {
-  "keep": false,
-  "publishedAt": "2026-11-02T23:30:24.000Z"
- },
- "Reuters::CBMizAFBVV95cUxQOHlnVFNicmN3SnU1S0xfekpfQlFXTEFOSVBJOEQtNWRWUGd4MWMtOVp4UUZqbEVKNzI1cjZuSlZJMmhBY2s1OWhiRFl0MWZOZktST1lycE02LV8xQ1NyeEc1MTRuQkF2emtyRUNHeFotMGh1RzNLZVlUMkNXdFI5RXUxa29COHAwV0lwOURsUm5UckdwbDZ0US00c1owaUllbFZiOVZhRGVFbW9lTmM4VU5ydnZudkR2Z3dWNXdabXBoQm9mNU9IektkWi0": {
-  "keep": false,
-  "publishedAt": "2026-11-02T23:16:00.000Z"
- },
  "Retail Dive::https://www.retaildive.com/news/at-home-former-cfo-new-chief-executive/873593/": {
   "keep": false,
   "publishedAt": "2026-11-03T16:36:00.000Z"
@@ -192,76 +80,6 @@
   "keep": false,
   "publishedAt": "2026-11-03T11:00:00.000Z"
  },
- "Inc42::https://inc42.com/?p=579034": {
-  "keep": false,
-  "publishedAt": "2026-11-03T10:27:49.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261103PD227/samsung-galaxy-iphone-duo-sales-launch.html": {
-  "keep": false,
-  "publishedAt": "2026-11-03T09:10:08.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76453": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "73% of ‘Premium Gamers’ find new games overpriced at launch and wait for price drops",
-  "short_headline": "Most premium gamers wait for discounts",
-  "takeaway": "Gaming shoppers are discount-led; our store should time gaming hardware promotions to this wait-for-a-drop behavior.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-03T09:10:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261103VL220/samsung-tv-2027-lcd-qled.html": {
-  "keep": false,
-  "publishedAt": "2026-11-03T09:09:05.000Z"
- },
- "PYMNTS Data::CBMiuwFBVV95cUxOaVN1OVVUVkE4RU5CMVlqMm05eXNuQURUMkFjT3BwVGMwdXhoWEVtRDZoTDN4RWhJMUZsRzI5amlrd3UydkZhTnpGUkxGb1NXZ1RhOUpXZnZ4RVVTbGhLblZ2LXctcVhvUHQxUndLUDItZllzQXBSbmFXclFOYnBRSVRxV1hYTnlIclU2emhGNUx0VWVjbVdCb0xUaWwyZHhza0ExYXBxS3RrUC0xWEx3RnN2MHdZbHVVRFJr": {
-  "keep": false,
-  "publishedAt": "2026-11-03T09:04:49.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/apple-q4-results-beat-estimates-as-iphone-18-pro-demand-price-hikes-offset-rising-chip-costs/135489559": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Apple Q4 beats estimates on iPhone 18 Pro and Mac sales; price hikes offset chip costs",
-  "short_headline": "Apple beats Q4 on iPhone and Mac, raises prices",
-  "takeaway": "Apple is passing memory costs on through higher prices; we should expect similar pricing room and pressure across PC lines.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [
-   "Apple"
-  ],
-  "publishedAt": "2026-11-03T08:40:52.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261103PD229/soc-shipments-infrastructure-2026-mobile.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Memory price surge cuts 2026 mobile SoC shipments nearly 20% as notebooks and phones slow",
-  "short_headline": "Memory prices dampen phone and notebook sales",
-  "takeaway": "AI-driven memory costs are denting notebook demand; we should plan pricing and promotions around component inflation.",
-  "importance": 4,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-03T07:50:09.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261103VL218/electronics-ddr5-dram-demand-hbm.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Japanese distributor turns away new customers as DDR5 prices double on AI demand",
-  "short_headline": "DDR5 prices double, distributor stops new accounts",
-  "takeaway": "DRAM shortages could limit our PC supply and raise costs; we should secure inventory and watch pricing for holiday builds.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-03T07:17:17.000Z"
- },
- "Inc42::https://inc42.com/?p=579012": {
-  "keep": false,
-  "publishedAt": "2026-11-03T06:54:59.000Z"
- },
- "PYMNTS Data::CBMimAFBVV95cUxPMkxQLWdZY0RMMDREMHNENzRkaE9SN2VaWHhVeEphcGRNQW55dTY4TWstU1UtUjlNUmFJU01YU09BcGhQMTN3RkNqRGtuaS1Vd0lUWXFrTVF4VnZSdHRTZGlvd2hzNDJkUFd2MEN1MFR4LVlaVkJFb0dNTVFvb3ZVT2Q4QjB4TDdjaHdHd21may1pdk9iTzBjRA": {
-  "keep": false,
-  "publishedAt": "2026-11-03T01:09:46.000Z"
- },
  "PYMNTS Data::CBMiogFBVV95cUxONFktRWsyNU9kbXliN2RxUzhfTmFpUVFtU0FKZktkUWVsS3MxdkhpcXloVzdxWjdjZklpZXdKbks2ZTFuei1EN0NMNTZZUHhYWjh0dEZkdHpKZVFTZVZDMjlYTmZ0eHVXMkx1VDY4UGhNb2xWUnRaQUZnQ09XZEZuLVhvd01rZmFMTW5LVUhNNjU4ZHJBMFdXSk9wNjFreGprX3c": {
   "keep": false,
   "publishedAt": "2026-11-03T20:21:46.000Z"
@@ -292,17 +110,6 @@
  "Reuters::CBMizAFBVV95cUxOYk5TNXY0NVhvQVVhRjBIbFROd3dxM0d4OTlndEY5aDduZ3dVeG9LSW5NMlpOZDM1d0IwQW05ZThLNm9lYUo5UEtkeHhqcEo0NFAyc0lRT0dlZi1wdVRqc2VQMG52cVp6MWFmektaMnpZTTdUczJWdmF5ejNQZVVVczdfSUlZUElDeS1jUEo1dkJNZDc5QXhFQ2ZiVTdRZHNmM3NaYngxWWNWSWRLWnJtcXJ0YjZ0ZnFRR010bk5VR1JyUm42VWFFclF6SG0": {
   "keep": false,
   "publishedAt": "2026-11-03T17:53:16.000Z"
- },
- "Reuters::CBMiygFBVV95cUxQN1ZNRllIUzRYTi1mME16MDlOVE0yVThsamd2NjRNSnhyNk9kYzJNbmlKZHJ0NXlYSXhKVmtqZUFIbVZ5VG9LX2J5YzRNYUJweE82YUtBRXhQZ0NrYXFuOENMbHRhSy10MkRCVmpHRXk2eEw5eUlOcWhEUlVRV1pwakpyb1IxdmxyUVZ3RUdXMWtCaTEzNG1adzZoTE5FT2ZjYzltOERYSENFX04tcDluaVN1cWJtNGotVmNNeDdiclpacHh6cC0wYlB3": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Zalando launches AI shopping agent as retail margins get squeezed",
-  "short_headline": "Zalando launches AI shopping agent",
-  "takeaway": "Retailers are turning to AI shopping agents under margin pressure; we should test an assistant that guides PC buyers to purchase.",
-  "importance": 3,
-  "content_type": "announcement",
-  "competitors": [],
-  "publishedAt": "2026-11-03T06:28:00.000Z"
  },
  "DigiTimes::https://www.digitimes.com/news/a20261104VL219/supermicro-earnings-cash-flow-demand-2027.html": {
   "keep": false,
@@ -1090,10 +897,6 @@
   "keep": false,
   "publishedAt": "2026-11-05T20:53:19.000Z"
  },
- "Retail TouchPoints::CBMiZkFVX3lxTFA1ZG5DLWhFWURuZi1oQkJjSGNZbzhXQXN5RzNZemN6MHlTS3FBM21IeWhGRWpjRHlHZlg4NVpYaXM3NkFwZzVpS1FJbHdIdTNmNF9MRnNoT282ZkdacG5fc1R6REZPdw": {
-  "keep": false,
-  "publishedAt": "2026-11-03T08:00:00.000Z"
- },
  "TWICE::https://www.twice.com/?p=166974": {
   "keep": false,
   "publishedAt": "2026-11-06T14:01:53.000Z"
@@ -1323,10 +1126,6 @@
   "competitors": [],
   "publishedAt": "2026-11-06T14:03:55.000Z"
  },
- "Global Marketplaces::CBMizAFBVV95cUxQOHlnVFNicmN3SnU1S0xfekpfQlFXTEFOSVBJOEQtNWRWUGd4MWMtOVp4UUZqbEVKNzI1cjZuSlZJMmhBY2s1OWhiRFl0MWZOZktST1lycE02LV8xQ1NyeEc1MTRuQkF2emtyRUNHeFotMGh1RzNLZVlUMkNXdFI5RXUxa29COHAwV0lwOURsUm5UckdwbDZ0US00c1owaUllbFZiOVZhRGVFbW9lTmM4VU5ydnZudkR2Z3dWNXdabXBoQm9mNU9IektkWi0": {
-  "keep": false,
-  "publishedAt": "2026-11-02T23:16:00.000Z"
- },
  "Modern Retail::https://www.modernretail.co/?p=174893": {
   "keep": true,
   "segment": "marketplaces",
@@ -1499,17 +1298,6 @@
  "Global Marketplaces::CBMirwFBVV95cUxPSnlxQ1JoQmdtMWZ4UzhHRWJacmNRTGNCeDJmTWRRV2xpdU9xUzY2MzhVSklqMkNxeG93QVNnRUZCYUxvVUNBaHVta2lPS2VxMDlxQnZvandHTXZQVk1LNmVTakZxTzJjcHFGbjBwUHd0ajBwdl9HUERfaEsyWGNicU9yeklKMldtNldLMk5rNWpRNnMyWXY1QUNVa3lLU21tcXEwbXUzMFUzTTZtNnRN": {
   "keep": false,
   "publishedAt": "2026-11-05T21:35:00.000Z"
- },
- "Global Marketplaces::CBMiygFBVV95cUxQN1ZNRllIUzRYTi1mME16MDlOVE0yVThsamd2NjRNSnhyNk9kYzJNbmlKZHJ0NXlYSXhKVmtqZUFIbVZ5VG9LX2J5YzRNYUJweE82YUtBRXhQZ0NrYXFuOENMbHRhSy10MkRCVmpHRXk2eEw5eUlOcWhEUlVRV1pwakpyb1IxdmxyUVZ3RUdXMWtCaTEzNG1adzZoTE5FT2ZjYzltOERYSENFX04tcDluaVN1cWJtNGotVmNNeDdiclpacHh6cC0wYlB3": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Zalando launches AI shopping agent as margins come under pressure",
-  "short_headline": "Zalando launches an AI shopping agent",
-  "takeaway": "Another major retailer is betting on shopper agents; a useful reference for how we might guide PC buyers conversationally.",
-  "importance": 3,
-  "content_type": "announcement",
-  "competitors": [],
-  "publishedAt": "2026-11-03T06:34:28.000Z"
  },
  "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364032": {
   "keep": false,
