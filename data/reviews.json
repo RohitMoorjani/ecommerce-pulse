@@ -1,116 +1,4 @@
 {
- "Retail Dive::https://www.retaildive.com/news/at-home-former-cfo-new-chief-executive/873593/": {
-  "keep": false,
-  "publishedAt": "2026-11-03T16:36:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/lee-authentic-brands-group-activewear-workwear-expansion/873590/": {
-  "keep": false,
-  "publishedAt": "2026-11-03T16:28:00.000Z"
- },
- "Retail TouchPoints::CBMitAFBVV95cUxNbV9uRDBoN2JPOXBLMGhYa0hoUHN0QnA3a2dydFJqbjVreC11Uk9CRmJ5N0lVX0V6RzZZRmY5NkRJWXMzN0FORXpYaDFNejFDdnZuNWxWQ2I4TWpya0JtZVUyQkV0T1dmZjRDUmFUdW12bGM1MTE4Q2VSWGxxVnhXOFdiRGtyMGFOZGFRbU44N1FaNno5cDAtNTh6WUszX25XR1I5T3VnNldvdUoxU3pnblBxMmQ": {
-  "keep": false,
-  "publishedAt": "2026-11-03T16:01:57.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/ai-recommendations-returns/873075/": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Report ties AI product recommendations to returns, blaming weak product description data",
-  "short_headline": "AI recommendations are driving more returns",
-  "takeaway": "If AI shopping tools rely on our listings, thin product data could raise returns; we should audit specs and descriptions.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-03T15:59:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/bed-bath-beyonds-turnaround-strategy-needs-reset-neighborhood-intelligence/873479/": {
-  "keep": false,
-  "publishedAt": "2026-11-03T15:35:00.000Z"
- },
- "Inc42::https://inc42.com/?p=579100": {
-  "keep": false,
-  "publishedAt": "2026-11-03T15:27:22.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/why-jcpenney-is-taking-on-deal-fatigue-for-its-holiday-campaign/873484/": {
-  "keep": false,
-  "publishedAt": "2026-11-03T15:06:00.000Z"
- },
- "Modern Retail::https://www.modernretail.co/?p=174339": {
-  "keep": false,
-  "publishedAt": "2026-11-03T15:00:00.000Z"
- },
- "TWICE::https://www.twice.com/?p=166926": {
-  "keep": false,
-  "publishedAt": "2026-11-03T14:01:52.000Z"
- },
- "TWICE::https://www.twice.com/?p=166909": {
-  "keep": false,
-  "publishedAt": "2026-11-03T14:01:29.000Z"
- },
- "TWICE::https://www.twice.com/?p=166903": {
-  "keep": false,
-  "publishedAt": "2026-11-03T14:00:59.000Z"
- },
- "Retail TouchPoints::CBMi2gFBVV95cUxPSzZOT1plWWhQV3g0WHo4eVI5MlJROFJpVC1ocmgtM2lUaDlfMGdQaDdtaFJCNXl2a1BNak5JNFJ6b2NZV3FxcmdpWXYteUhndmVaMmNFaUk5OUI1U0N3NjJWLUdnTDNRV2lDSGhkQjFOdTBWbDJTYzFkaDkwMTNtMGlYeVRaSFlZZl9hOGV4Y1p1cGhFVlpJMDVubF8zQXZSSEZreWt0NDJQTUQ5bFVlb3ZUaU84MnpXbWN6ODNLQUxoV0RudUxZOXV3cGhwUmlLWHRBOWIzN1JGdw": {
-  "keep": false,
-  "publishedAt": "2026-11-03T12:01:26.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/holiday-shoppers-only-want-a-dash-of-ai-for-the-gift-hunt/873317/": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "Holiday shoppers use AI for price checks and gift ideas but want to keep control of buying",
-  "short_headline": "Holiday shoppers want only a dash of AI",
-  "takeaway": "Shoppers use AI to compare prices and narrow choices, so our store should support comparison while keeping checkout in shopper hands.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-03T12:00:00.000Z"
- },
- "Global Marketplaces::CBMinAFBVV95cUxNWGgxLUp6cElmMWJIUmRRUndreE00cUhJTWc1M1VULVZraElsc3ZWckhPWEs5ZDFGUnJJZkNDNHMyY19zZlhZMWVydjRRSV94ZTdBQ0VCSkVpRE83NWRBa1V1dkwzU2dtVEdpaFUwRWN5bFpRQ2VnYUYwQWVVaUp0dXJ3OHVmcDA2WEtYdVZyT2FUQzJzSEppNlZjNVE": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "JD.com wins EU approval for its acquisition of Germany’s Ceconomy",
-  "short_headline": "JD.com cleared to buy Ceconomy",
-  "takeaway": "A Chinese giant gaining MediaMarkt/Saturn’s reach reshapes European electronics retail; we should watch channel terms and pricing.",
-  "importance": 4,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-03T11:23:13.000Z"
- },
- "Modern Retail::https://www.modernretail.co/?p=174451": {
-  "keep": false,
-  "publishedAt": "2026-11-03T11:00:00.000Z"
- },
- "PYMNTS Data::CBMiogFBVV95cUxONFktRWsyNU9kbXliN2RxUzhfTmFpUVFtU0FKZktkUWVsS3MxdkhpcXloVzdxWjdjZklpZXdKbks2ZTFuei1EN0NMNTZZUHhYWjh0dEZkdHpKZVFTZVZDMjlYTmZ0eHVXMkx1VDY4UGhNb2xWUnRaQUZnQ09XZEZuLVhvd01rZmFMTW5LVUhNNjU4ZHJBMFdXSk9wNjFreGprX3c": {
-  "keep": false,
-  "publishedAt": "2026-11-03T20:21:46.000Z"
- },
- "Retail TouchPoints::CBMitAFBVV95cUxNR0Z3aHlBNi0tcm15Ui1NeFlFQnZ2Z0VBTjZkeF9vanZ6SG9Tb2Fsdl9fQXFvZkpaQWlxSXUwRmQ3SG1mdk9zT3dhVHJlYVZCb3RsUFpfUmpJcGI1X25kS3FsUmJwNXhSRXFQSzNpTTdxYXM5amY5ZE1tbU5RdW5ZaVlqRElTUmNwWjZXOE9BbEJnTTVHSXlJQmlNS0RuRVZMaWFqYU4tb0JZUk91bERzbUEzbHM": {
-  "keep": false,
-  "publishedAt": "2026-11-03T20:18:27.000Z"
- },
- "PYMNTS Data::CBMiowFBVV95cUxOSFkzT2ktc0U4UDJXQ1FadnZGdWhGc0FTeXV3eE5FZGh0NEZDN2JId1MxTmNERTVNWlF3QjlzTFMxMkZZRnJWNTdsSmdPTjRlOHQxV1lhY1ZFeGt4WWx2YU1CRHlHNUE0bWZHMVdqRWRYMGV3YnZNX2NjdUhBa1ZMUFNDaVFNSkRDd2wtdkIyMmZWc0w1VkxHX3k5cE93WEVUSVFJ": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Shopify revenue jumps 32% as agent-driven commerce surges",
-  "short_headline": "Shopify revenue up 32% on agent-driven commerce",
-  "takeaway": "Agent-led shopping is already lifting a major commerce platform; we should make our catalog and checkout ready for AI agents.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-03T19:09:50.000Z"
- },
- "Circana::CBMixwFBVV95cUxOQ01pQmxVS1M4bUFrNU9hckRnNm9ianNjQXQ2R1cxNzBqdjRkMk5vNERVX1VBZGpjOW54S19kUzFVMTRNMGJhMzBQNGFCb0JreEZ0U3J1R0J3R3Jtb0IxMFJ1RVpKZ0FVQ0dHTmdVSzVBY1hGMy1fQUVzWEhCZVRINzhvTE44ZHh6RUJjV1pqSFNJakZZbE9EQU1qbklHbjNmWFlBOXYzWGl3OGhWS0UtcEYxRzVmTmhHeW4yeWVPRF9LbE9MN1J3": {
-  "keep": false,
-  "publishedAt": "2026-11-03T18:26:48.000Z"
- },
- "Inc42::https://inc42.com/?p=579126": {
-  "keep": false,
-  "publishedAt": "2026-11-03T18:23:43.000Z"
- },
- "Reuters::CBMizAFBVV95cUxOYk5TNXY0NVhvQVVhRjBIbFROd3dxM0d4OTlndEY5aDduZ3dVeG9LSW5NMlpOZDM1d0IwQW05ZThLNm9lYUo5UEtkeHhqcEo0NFAyc0lRT0dlZi1wdVRqc2VQMG52cVp6MWFmektaMnpZTTdUczJWdmF5ejNQZVVVczdfSUlZUElDeS1jUEo1dkJNZDc5QXhFQ2ZiVTdRZHNmM3NaYngxWWNWSWRLWnJtcXJ0YjZ0ZnFRR010bk5VR1JyUm42VWFFclF6SG0": {
-  "keep": false,
-  "publishedAt": "2026-11-03T17:53:16.000Z"
- },
  "DigiTimes::https://www.digitimes.com/news/a20261104VL219/supermicro-earnings-cash-flow-demand-2027.html": {
   "keep": false,
   "publishedAt": "2026-11-04T05:42:22.000Z"
@@ -249,10 +137,6 @@
   "keep": false,
   "publishedAt": "2026-11-03T23:51:43.000Z"
  },
- "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1363894": {
-  "keep": false,
-  "publishedAt": "2026-11-03T23:17:47.000Z"
- },
  "Retail Dive::https://www.retaildive.com/news/outdoor-voices-expands-uk-eu/873730/": {
   "keep": false,
   "publishedAt": "2026-11-04T16:57:00.000Z"
@@ -373,10 +257,6 @@
   "content_type": "data",
   "competitors": [],
   "publishedAt": "2026-11-04T06:50:00.000Z"
- },
- "Reuters::CBMiwAFBVV95cUxNM01ic0VHVkhaaTh2RV9KVV8zNHFCNW1TZnRlc29mMDg5T200aGRFZkdhd0JtYmtiZGt4LVJRdTdzWlV4dnhnRk9WVW5NWE1QWEFXSmhnZFVDNHpUVk94b0NFOEt4MXNLRWFmYTQzZnlZN3VvTGNtVzZFNnFHQVJ6NWlISXlsNFFBYnVVMnhXTVlOUHE0MWk2TWhYUFgtQ2Yzc1JzVHVRNmo5RmpvQ3Qwc3E3bkJVQTRnQ2JIX2x5NVg": {
-  "keep": false,
-  "publishedAt": "2026-11-03T21:18:00.000Z"
  },
  "Reuters::CBMirgFBVV95cUxQMGV2UGo5V1FRUGxkUzdPWVo1NGhFM2lvM2N5NVUycUUya2VIX3N2aHM5am8tNUhCQ21oMng4LVQ2UllCWnRpdlNqUDd4MTM2ZVhpUTBlR3NQTTdBZFNMVlRDVV9LQ2d4Vjc1M0ZBcldwZmVEaGpDTENnVHR2bmp3Sm9ENnF6YWU1TDRjcmxiSWQwTjY5clQwb2V2a1JMdUhxLXRfLUZwUlNwR0Rob1E": {
   "keep": false,
