@@ -1,45 +1,43 @@
 {
- "updatedAt": "2026-12-07T09:51:05.566Z",
- "title": "Shopping now starts with AI, and our store must be ready for it",
- "summary": "Cyber Monday hit a record $15.6B with AI traffic to retail sites up 91% (Adobe); half of holiday shoppers plan to use AI (NRF); AWS added Stripe and PayPal agent checkout; IDC sees PCs falling by double digits in 2027.",
+ "updatedAt": "2026-12-08T00:51:13.102Z",
+ "title": "Shopping now starts with AI, and memory costs squeeze PC demand",
+ "summary": "Cyber Monday hit a record $15.6B with AI traffic to retail sites up 91% (Adobe); half of holiday shoppers plan to use AI (NRF); AWS added agent payments. IDC sees PCs falling by double digits in 2027 on memory costs.",
  "points": [
   {
-   "headline": "AI agents now influence peak sales and are gaining checkout rails",
-   "detail": "Salesforce credits agents for record Cyber Week, AWS added Stripe and PayPal agent payments, and NIQ and Similarweb now measure AI-to-sales. We should track agent traffic and test agent-ready checkout.",
+   "headline": "AI is now part of peak shopping, and agents can pay on merchant sites",
+   "detail": "AI traffic to retail sites rose 91% on Cyber Monday and half of holiday shoppers plan to use AI; AWS added agent payments. We should make our store readable and purchasable by agents.",
    "segment": "agentic",
    "storyIds": [
-    "Salesforce Shopping Research::CBMiigFBVV95cUxPVDVOU0FhMlAxTE9DNWhYcVlGUFZmak91Y1lxaXJtQmtfcFNNd0hxUmRCV3hQLWpFWVdXWEZ6Mmx0T0s1akIxd0N3ZUY4bGU2SVkzelUyR1RtV2Nlb2hCN0toUFNlZ2RBa2xGYk81V3g2Um9UMWhWOE90VFBGM0U2MTljVENzNUxRTkE",
-    "PYMNTS Data::CBMitAFBVV95cUxNd09pRXpCa0hOOTRtZGg3LS10Q2VPMU4xN3plRF9fdVl4NlJwM2RZSXpockJNU0ZMajB0UFFiX1dYaG9YaGozX0sxOVRNdVZ6a3kteDVqVXVlamp3Z2VsakNsbHBEb2x1STBncVBJN1EyMGtfc0pfNmlORlItYnRFcGJ3Q09DTEJENk1DSlh4VVc3RW9xQmtVV1NIOXFzcURzNDhiLUdwdEMyMy1mU0ZIRkJfSnM",
-    "NIQ::CBMigwJBVV95cUxOS0xDN3RPRTNlZXd2SEZqWHZ2TTY5UEk1QUVCYmhRUE1zWDJBWHZybkhMUzBteGlYcGpncEl1V25GYmZvYjZrRmxPUmhXcy1uUnoyTlEzZllCS2lyQVU2MElCZWNnRW0yV2lSLTdvaHZDU3dyYnhvdUJqZUVSV2NaNnhiV0dXek9VVFpPdFFpSGkzamV4WWMzUW9KOHZZeksyWGxKUS1SME1CQ1J5aVFSeWE5aVNoSVAwaXRxNW1JbWlPRTRKVFQ5eGF2dF9sTlRLTGQtbTNlNVdnQXJ4Z19zNGRhSk9wWGVodmd0ZmZfRm4tb05xSUZsbFFhOFBfZ1BnNGNB"
+    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
+    "NRF::CBMifEFVX3lxTFBES1ViSjJobENsejBBZlRsQnpzY0s4TXhNbGhhUWFCSXhBazZIaWFtWHFieWhVbUYxS2diVlJodmFsenBHTUQ4cTNTUDVjVDBXVXRNWGYyUTVWdGZuS1hVZUU5V3ZqV0E3UU9KMEdtN2pxZHlNQURlb091Zlc",
+    "PYMNTS::https://www.pymnts.com/?p=4438653"
    ]
   },
   {
-   "headline": "Holiday demand is strong online but fragile on value",
-   "detail": "Cyber Monday rose 9.5% to $15.6B, yet UK tech volumes hit a Black Friday low (NIQ). We should lead with value and financing rather than volume discounts.",
-   "segment": "trends",
-   "storyIds": [
-    "Retail Dive::https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
-    "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s",
-    "TWICE::https://www.twice.com/?p=167266"
-   ]
-  },
-  {
-   "headline": "Memory crisis threatens a double-digit PC decline in 2027",
-   "detail": "IDC sees PCs falling by double digits in 2027; Samsung is paying suppliers about 15% more for DDR5 substrates. We should plan pricing and mix for a thinner market.",
+   "headline": "Memory costs threaten a weaker 2027 PC market",
+   "detail": "IDC sees PCs falling by double digits in 2027; DigiTimes sees notebook shipments cut over 15%. We should plan pricing, mix and supply for tighter volumes.",
    "segment": "pc",
    "storyIds": [
     "IDC::CBMipgFBVV95cUxQbTZzcVM4Tnc0M2xna21laHlVRGVkajlBZWtXcDE3ZUt6OUJYdmY2NnpSM1M5em5DbmtmdVc4SjFMVkZ6cE1EenBMOUh5MjFfTXRmQ3JYMDBvNmpSYWVqVE5aSkFmNWJlVmZpMXlyQWkxY1lfQnhoQkp0MnBYWGNLUDZJWDFhTWw2MFpBVUY5c1ZPSEtMMm9NSGwwM2pabWhwaEFsLWJ3",
-    "DigiTimes::https://www.digitimes.com/news/a20261207VL219/samsung-ddr5-price-substrate-demand.html",
-    "DigiTimes::https://www.digitimes.com/news/a20261207PD207/ic-design-mediatek-google-tpu-taiwan-2027.html",
     "DigiTimes::https://www.digitimes.com/news/a20261202PD237/notebooks-shipments-manufacturing-memory-price-2027.html"
    ]
   },
   {
-   "headline": "Gaming lifts PC hardware at Best Buy to a five-year high",
-   "detail": "Best Buy beat Q3 as gaming drove computer hardware sales. We should align gaming promotions with this channel momentum.",
-   "segment": "marketplaces",
+   "headline": "Rivals are leaning on AI PCs while demand softens",
+   "detail": "AI PCs are nearly 60% of HP shipments, while UK tech volumes hit a Black Friday low (NIQ). We should check our AI PC merchandising and lean on value and financing.",
+   "segment": "pc",
    "storyIds": [
-    "Retail Dive::https://www.retaildive.com/news/best-buy-gaming-computer-hardware-sales-q3/875843/"
+    "HP Newsroom::CBMingFBVV95cUxQcnVtd2psS1NIVUk2amVoeW1LRTVVSXMyZzFPSkxZa0dCZjVaNTJpQU52MXhleU5WeDVFS0ZVZlhRd3ducl91bjIyem5mS1llN1VVc1BIQXBCM09kUFlmT0dfNXo1ZTd3ZWtMd015U0hIR1ZadHFoRGVZNVoxbkxsclZxeElfS2RQdzAtMWF0Y0Z5d3VRRHhBTmRTaFVVdw",
+    "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s"
+   ]
+  },
+  {
+   "headline": "Online demand is strong but holiday tech buyers are value-driven",
+   "detail": "Cyber Monday hit a record $15.6B (Adobe) and electronics held up, yet Circana flags delayed buyers. Offers should stress value and financing.",
+   "segment": "trends",
+   "storyIds": [
+    "Retail Dive::https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
+    "TWICE::https://www.twice.com/?p=167266"
    ]
   }
  ]
