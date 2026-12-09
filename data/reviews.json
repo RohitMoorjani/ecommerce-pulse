@@ -1,142 +1,4 @@
 {
- "DigiTimes::https://www.digitimes.com/news/a20261104VL219/supermicro-earnings-cash-flow-demand-2027.html": {
-  "keep": false,
-  "publishedAt": "2026-11-04T05:42:22.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104PD237/darfon-pc-asia-capacity-aidc.html": {
-  "keep": false,
-  "publishedAt": "2026-11-04T05:38:09.000Z"
- },
- "Modern Retail::https://www.modernretail.co/?p=174435": {
-  "keep": false,
-  "publishedAt": "2026-11-04T05:00:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104PD235/acer-its-home-appliance-revenue-sales.html": {
-  "keep": false,
-  "publishedAt": "2026-11-04T04:32:34.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104PD236/revenue-aeb-cloud-demand-profit.html": {
-  "keep": false,
-  "publishedAt": "2026-11-04T04:25:55.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104PD223/acer-pc-market-taiwan-2026.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Acer Taiwan consumer PC shipments up 15% as overall PC market slows",
-  "short_headline": "Acer Taiwan consumer PCs up 15% in a weak market",
-  "takeaway": "A rival is growing consumer share in a slumping market and is counting on Singles' Day promotions; we should check our own promo plans.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-04T04:06:14.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104PD206/utg-iphone-duo-production-sdc-shipments.html": {
-  "keep": false,
-  "publishedAt": "2026-11-04T03:47:13.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104VL216/hbm-us-chip-restrictions-huawei-china-chips.html": {
-  "keep": false,
-  "publishedAt": "2026-11-04T02:59:03.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104PD203/apple-revenue-growth-iphone-greater-china.html": {
-  "keep": false,
-  "publishedAt": "2026-11-04T02:51:59.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/industry/nexus-select-trust-q2-noi-rises-8-pc-to-rs-504-crore-declares-rs-359-crore-distribution/135519486": {
-  "keep": false,
-  "publishedAt": "2026-11-04T02:45:27.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104PD226/apple-macbook-2027-shipments-forecast.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Apple tells suppliers to plan 16M MacBook Neo units in 2027, double 2026",
-  "short_headline": "Apple plans to double MacBook Neo shipments in 2027",
-  "takeaway": "Apple is preparing a big laptop volume push; we should expect more price and promo pressure in the entry-level notebook segment.",
-  "importance": 4,
-  "content_type": "news",
-  "competitors": [
-   "Apple"
-  ],
-  "publishedAt": "2026-11-04T02:35:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104PD230/leo-pc-taiwan-revenue-syncmold-enterprise.html": {
-  "keep": false,
-  "publishedAt": "2026-11-04T02:33:12.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104PD202/samsung-africa-smartphone-market-sales.html": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "Samsung grows 34.8% in Africa's shrinking smartphone market with instalment plans",
-  "short_headline": "Instalment plans help Samsung lead Africa smartphones",
-  "takeaway": "Instalment financing drove growth in a market down 16.6%; it is a lever we could test for PCs in price-sensitive regions.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-04T02:31:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104PD201/apple-iphone-duo-growth-iphone-market.html": {
-  "keep": false,
-  "publishedAt": "2026-11-04T02:25:22.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104VL205/financing-samsung-demand-sk-hynix-chipmakers.html": {
-  "keep": false,
-  "publishedAt": "2026-11-04T02:16:39.000Z"
- },
- "Counterpoint Research::CBMivAFBVV95cUxOcGZOcmNueTh0eDFFRnlfcWZ5Tjc4VnhZWW43N3hnSG9vQjE1TTl6MExDZHlZUUIwVnpSdm9IM3VGYU0zdU9FTWI5NTF1bHlPQmJ3RllqNjZjNmdIUUJpRk9sSUZXaUJ3ZUdUOC0tM2hlVUcwMGtiX1E0UDRYSmEySkpNS3ZOTDN1N1NfLWxwVnE2emFsSnoxRWFhRllNel9KOTZqaDhGVDNiMEx3c2xPSGRBeFZYcVNrdVZyMA": {
-  "keep": false,
-  "publishedAt": "2026-11-04T02:06:20.000Z"
- },
- "Counterpoint Research::CBMihwFBVV95cUxPZTNfV0lBWE1qVGNUbG5vaktoS3MyYnpHdmNJd0NTUjZLb2FpeFNzNTNCRmFxMVIzTFhMOG5rM3A0eHdMUlpxdWEyRkd2UzhKZHlLTVozb2FlWXZrbF9DRkFobXZYd0lwSktMRlo2Wkc1bEVXOHlOcUk4Z0pweklpRzNHLUtXcTg": {
-  "keep": false,
-  "publishedAt": "2026-11-04T02:06:19.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104VL210/onsemi-automotive-data-center-revenue-2027.html": {
-  "keep": false,
-  "publishedAt": "2026-11-04T01:43:56.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104PD200/infrastructure-alphabet-funding-meta-amazon.html": {
-  "keep": false,
-  "publishedAt": "2026-11-04T01:36:30.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104PD214/foxtron-tesla-taiwan-brand-2026.html": {
-  "keep": false,
-  "publishedAt": "2026-11-04T01:14:51.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104VL209/amd-pc-growth-embedded-2027.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "AMD prepares for another difficult PC year in 2027 as data center demand soars",
-  "short_headline": "AMD plans for a weaker PC market in 2027",
-  "takeaway": "A key chip supplier expects PC demand to stay soft, so we should plan 2027 volumes and promotions conservatively.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-04T01:00:07.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261103PD239/revenue-winbond-gross-margin-profit-business.html": {
-  "keep": false,
-  "publishedAt": "2026-11-04T00:58:31.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104VL204/bosch-robotics-business-manufacturing-market.html": {
-  "keep": false,
-  "publishedAt": "2026-11-04T00:48:04.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104VL203/lges-recovery-incentives-demand-loss.html": {
-  "keep": false,
-  "publishedAt": "2026-11-04T00:19:39.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104VL201.html": {
-  "keep": false,
-  "publishedAt": "2026-11-03T23:58:16.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104VL200.html": {
-  "keep": false,
-  "publishedAt": "2026-11-03T23:56:34.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261103PD215/manufacturing-foxconn-vertical-integration-infrastructure-component.html": {
-  "keep": false,
-  "publishedAt": "2026-11-03T23:51:43.000Z"
- },
  "Retail Dive::https://www.retaildive.com/news/outdoor-voices-expands-uk-eu/873730/": {
   "keep": false,
   "publishedAt": "2026-11-04T16:57:00.000Z"
@@ -207,56 +69,6 @@
  "Retail TouchPoints::CBMiuwFBVV95cUxNbmNtRWNpSElaZXNRS2I1Z25OS29kVDB0eU1vV2xGaDhhdlcxaVhoVmY2VjBrRzZvNXgxZGROOWxQYnhoS3RoUm5kaER1bkgyT0k1ZEhkTHNNb2M0eE5GUGVsLV9wemFHUXNvWktxR2F6RzVYc1RFbFlPdGNUT3RVbHBzd2NKUlNSNkEyVUxGdkMtU2NoOG5fTksxampXdlI0ZzdzN2l4VzJiN0tFY0ZHSTFRMEhIdEhHcWdr": {
   "keep": false,
   "publishedAt": "2026-11-04T12:02:06.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76456": {
-  "keep": false,
-  "publishedAt": "2026-11-04T11:23:48.000Z"
- },
- "Inc42::https://inc42.com/?p=579242": {
-  "keep": false,
-  "publishedAt": "2026-11-04T10:42:21.000Z"
- },
- "PYMNTS Data::CBMinwFBVV95cUxOSkszT01PVGgwSzVCcFpzeUdLeEVzNGdrLUJydm0yWnF0UTdfVGdhQWcxSENBMmlyaGVFU29lZlg2emc0enU0SzJZRE5henFuR0JpNnp3VHJIeXFJRXZvZldLUFNqZXZXTHl5VDUydTc5aXBlaVNUdlprb0pnb0dGRUlEQ01XVHNfRXlaQ2FRZ3RCa1JUaTE5U1NGcG5hVzA": {
-  "keep": false,
-  "publishedAt": "2026-11-04T09:04:50.000Z"
- },
- "PYMNTS::https://www.pymnts.com/?p=4365948": {
-  "keep": false,
-  "publishedAt": "2026-11-04T09:00:52.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104VL221/samsung-broadcom-supreme-smartphone-2023.html": {
-  "keep": false,
-  "publishedAt": "2026-11-04T08:53:59.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104PR201/onsemi-processor-technology-revenue-growth.html": {
-  "keep": false,
-  "publishedAt": "2026-11-04T08:47:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104PD210/intel-ddr4-raptor-lake-pc.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Intel reportedly targets DDR4 with Raptor Lake Next as DDR5 prices climb",
-  "short_headline": "Intel reportedly revives DDR4 as DDR5 prices rise",
-  "takeaway": "Tight DRAM supply is pushing demand to DDR4 platforms; we should check our configurations and pricing for memory-cost-driven shifts.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-04T07:22:47.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104VL220/samsung-hbm-amd-texas-fab.html": {
-  "keep": false,
-  "publishedAt": "2026-11-04T06:57:15.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261104PD225/pc-2026-darfon-demand-revenue.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Darfon cites weak notebook and PC demand as Q3 revenue falls 6.7% on quarter",
-  "short_headline": "Weak PC demand hits Darfon’s Q3 revenue",
-  "takeaway": "Supplier softness hints at weak notebook demand; we should expect promotional pressure and plan inventory and offers accordingly.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-04T06:50:00.000Z"
  },
  "Reuters::CBMirgFBVV95cUxQMGV2UGo5V1FRUGxkUzdPWVo1NGhFM2lvM2N5NVUycUUya2VIX3N2aHM5am8tNUhCQ21oMng4LVQ2UllCWnRpdlNqUDd4MTM2ZVhpUTBlR3NQTTdBZFNMVlRDVV9LQ2d4Vjc1M0ZBcldwZmVEaGpDTENnVHR2bmp3Sm9ENnF6YWU1TDRjcmxiSWQwTjY5clQwb2V2a1JMdUhxLXRfLUZwUlNwR0Rob1E": {
   "keep": false,
@@ -518,23 +330,6 @@
  "NIQ::CBMixwFBVV95cUxNZmlrNnczWERvY1V1aXg2U05vQjRnU05QLXlHSjhOYktld2Y5aTBraWlkNUJkZnU2bkpUZFNhVUNNcnBBcUtwOHNQQ2NtdFd3TnlIc0FSb2RPVDM1YnVVMW9XNS1HZkZlUG91bXRpZF9SejdZOGNjeTNfSGZ0TFJ2QkRvRHN4OVE4emRZbGI1dlM2dXRHS0NoQm9UeVpKU0hqSzFOS3A0U1N1LU5xSEhVaUk3MnZWOW45Ukc0Zjd2eEk3ZE9Vb3hZ": {
   "keep": false,
   "publishedAt": "2026-11-04T13:17:07.000Z"
- },
- "NRF::CBMieEFVX3lxTE1UNlNZbmlRYkNDcUVsNy14WlZUOXQxRS1HZ29lMWNzM0o2YUthbkl5MTlZM2lVSl9ITUdNNUNMemNhclhLei1GaTBRaHVOWmpUT3hOMXJjTTg3UHZyVXBjWWQtLWg1MG1heUFfU2VNMkQ4YzZsc294aw": {
-  "keep": false,
-  "publishedAt": "2026-11-04T08:00:00.000Z"
- },
- "Counterpoint Research::CBMivAFBVV95cUxQaC1QaExrR0h1cWxFUlZrMW9lWFVGNkZOYWRMaldEaWV5dExYUnVjZzhnSXVpQnY1ZmhJcUZMdVdxTWRVbmFONEVqMnBoQzNidHFTd0s4VjdYeFFWbHlIc0p0YjZ6R05xMTFsQ21yZFBsQ0RmdFVHRW5kTHpFbXNiR3VtcGRCSnA4MGVIbzdWQ2VfNmlxcEFuRWdHZGJtWVNoSHFVMENKbThFSmYtYlNIakM3dU56dXBhT29Yaw": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Apple pushes OLED with new iPad mini and touch-enabled MacBook Pro",
-  "short_headline": "Apple moves iPad mini and MacBook Pro to OLED",
-  "takeaway": "Apple is raising the premium display bar across tablets and laptops, which could pressure our high-end line-up and pricing.",
-  "importance": 3,
-  "content_type": "analysis",
-  "competitors": [
-   "Apple"
-  ],
-  "publishedAt": "2026-11-04T02:06:20.000Z"
  },
  "DigiTimes::https://www.digitimes.com/news/a20261105PD239/e-commerce-logistics-capacity-expansion-investment.html": {
   "keep": true,
@@ -901,10 +696,6 @@
  "PYMNTS Data::CBMilAFBVV95cUxOUHdjZzA4NjBhUWs5bUdKSmNCTTJ5VzVKX2dxMk1xeXE1cUl2X1RSdlhvdXhLUENNOXFZbXFtVF9LUVcxbUpwNzdodXR6WGh2cVNScHlodTQ2LVp3Szl5dmo0aVNLWVlkd0V1WHVTM3RfU3JwZjR0ajROMHROYnJTYVYtZEZOb3BpTDhZZkJ2WWUxSVZV": {
   "keep": false,
   "publishedAt": "2026-11-06T23:47:08.000Z"
- },
- "NRF::CBMib0FVX3lxTE9WWkM0VDhNX2U1LS1aM3JkemNBWEQtWWt5dG1YeDE0cU5CTzBsMXlsR0NONFotOFNHMjJSbTVwOG5lS1JmWVpreGI3VWk0b2JLNlFrOUN3QjhqNXdjV1Axa2lhVGVhSTNZY29BMXM1dw": {
-  "keep": false,
-  "publishedAt": "2026-11-04T08:00:00.000Z"
  },
  "IDC::CBMiYkFVX3lxTE5LeGlGaC1wMkhIRExZVlN0Yk9ONWYycjNCdlZodU1SSFdUaGRMQkptT3NPUmlxaHkwYk9iY0d6SHhmNDdjekhYay1ZZU5HNU96aEZpMXhnLVIxaWJwUU9JZDVR": {
   "keep": false,
@@ -1589,19 +1380,6 @@
  "PYMNTS Data::CBMingFBVV95cUxNd3k3NEdoOVk1VG84eDhOYWt4bjhvdDdZNVlKazZkMEdQdm5nQWloUVVldjZGTjdZdDJsdDlwWUxBVGlvUHQta3lRLVJqYzBGRHNFSDEyS3dCZjJZVXVzbXZBVE5HVVd0TE1SZDFCWWpTdlBfM3ppYmZKeGl0V0FKeXVZTUxoTEd4RlJKbUpRcHJaenF4VEU2Uk9NNUdFUQ": {
   "keep": false,
   "publishedAt": "2026-11-10T21:57:05.000Z"
- },
- "Counterpoint Research::CBMivAFBVV95cUxOQ181d2owaWViT29vaHhiRjhncXNoNlp4RC1QdXBqd3NwcnRhREQtdzFORzFIc0g1VFE0Njd4a2pIbVFOSno3dzVVMVVPcjFTNHF6dEhRVUhCVDZodTVTczlVVDV5aXhydER5V1pNdVZlOG9PdEU3c1lrUS1yeTNwR1dKMGM1OFphaDQzbWRSNVM0eEtEY2t0NzVDbXpRLXpFc0VIeTR4X2hoYTJRbV85aWxJRVVOSFRxWlhHbA": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Apple adds OLED to new iPad mini and touch-enabled MacBook Pro",
-  "short_headline": "Apple moves iPad mini and MacBook Pro to OLED",
-  "takeaway": "Apple pushing OLED and touch into its premium range raises display expectations for our premium laptops and tablets online.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [
-   "Apple"
-  ],
-  "publishedAt": "2026-11-04T08:12:59.000Z"
  },
  "Retail TouchPoints::CBMixgFBVV95cUxPOU04REdzQ2g3UlZZZkpFTVF5bXZmNFhZMU5xNUt5bjBqX1V0Z1BwcUVSenhvWEJhTl9WSUdzazNoZ0g2ZlhLUEJ2RnFyUVVNYTVRNnNSUnQyRllZSHBuVjg0MTBDdHAyQkNyZERqNy1QQ0RHcndlVFRMaHdyUmt6RnNiN1p5djZUNVBQX0hwRFA1VGNRMDFTSlJ5UlVUREEwWFRtb3l5NEQ0eXFadDYtWjZTckxxQmx5RlpubTR3Yk81YzZPY2c": {
   "keep": false,
