@@ -7036,5 +7036,136 @@
  "PYMNTS Data::CBMiqwFBVV95cUxNcDVXS3FoSDU0dWlOQXF5T09fbDZOcTBIQm9LTkMzYWhPT0JqclRGLWhhNmFXa24tSVFfbW9lbnpkLVRKYm1qUGNNV2VZMEZCZXZDai1tZFBhU3RRTFpLRGF3UktUOHhxQkdOTm96ZzhJVU1uMzZXeUxKNmZxUGhRU1ZCam45MHcxTl9TZlVNOS1HOG9adTlocmxpc2djem9RRVZ2TVozTUcwMEk": {
   "keep": false,
   "publishedAt": "2026-12-07T02:19:57.000Z"
+ },
+ "Reuters::CBMi0gFBVV95cUxNLUVMMlAyeTFOaFNuR0tmbU9zVTdEVWtGRXBxLW1aUlFrRGY2Z2FaYXV2VjdORWQxZVlWanpuWjhpS0ViOGVoaUtkbjlGWEVINklhYzRSaC1La3lhUHlVbkJORnRiazR1RlFhdVVocmJPMkdSV1hiMF95WjdhUVRZaXZqZERrSFZYdUVkYUtWMlpUWHhiSFF5Y1ZQb1RHeWx3ZnpyMW41V3JwbTJwUk9NMEdYamdfRGlWcFF2azg5SWRTd3ZaLTlvdzAwZjBEZ3V5c1E": {
+  "keep": false,
+  "publishedAt": "2026-12-09T10:39:09.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261209VL239/chipmakers-sk-hynix-investment-manufacturing-production.html": {
+  "keep": false,
+  "publishedAt": "2026-12-09T09:06:16.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/industry/adb-raises-indias-growth-forecast-to-7-1-pc-on-household-spending-infrastructure-investment/136583405": {
+  "keep": false,
+  "publishedAt": "2026-12-09T06:52:22.000Z"
+ },
+ "Inc42::https://inc42.com/?p=584169": {
+  "keep": false,
+  "publishedAt": "2026-12-09T06:08:36.000Z"
+ },
+ "Inc42::https://inc42.com/?p=584159": {
+  "keep": false,
+  "publishedAt": "2026-12-09T05:48:30.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176454": {
+  "keep": false,
+  "publishedAt": "2026-12-09T05:00:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261209VL220/samsung-technology-nand-sk-hynix-design.html": {
+  "keep": false,
+  "publishedAt": "2026-12-09T03:55:00.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/instamart-to-scale-back-operations-in-10-cities-amid-quick-commerce-reset/136579372": {
+  "keep": false,
+  "publishedAt": "2026-12-09T03:49:15.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261209VL215/samsung-data-center-cooling-business-growth.html": {
+  "keep": false,
+  "publishedAt": "2026-12-09T03:15:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261209PD215/amd-nvidia-revenue-business-pc.html": {
+  "keep": false,
+  "publishedAt": "2026-12-09T03:00:21.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261209VL209/intel-2027-intel-3-roadmap-growth.html": {
+  "keep": false,
+  "publishedAt": "2026-12-09T02:47:33.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261208PD225/packaging-jcet-hpc-demand-hbm.html": {
+  "keep": false,
+  "publishedAt": "2026-12-09T01:22:30.000Z"
+ },
+ "Counterpoint Research::CBMikgFBVV95cUxQdzdJU290Wkd2ZDNUSDBtTFQ5V2EyT1lrc1dHUDVtQ3ZJYnltbDFvZlVSZHZZb1VLN1diUlZTdnRucmFhM1JqNTJJbTNIcWhCMUlTcGFIbzJkUzc5el9RZHFxQlBDV19Gdmt0QVZrTFU2TTJoTkR3aVI4R1Qxb0xaWkJxMktOdU5zdVptRUZ0YXM5dw": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Counterpoint publishes Apple shipment and revenue forecast by category for Q3 2026",
+  "short_headline": "Counterpoint: Apple shipments and revenue by category",
+  "takeaway": "Apple's category and regional split helps us benchmark its Mac and iPad momentum against our own mix.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [
+   "Apple"
+  ],
+  "publishedAt": "2026-12-09T01:20:54.000Z"
+ },
+ "Counterpoint Research::CBMioAFBVV95cUxOdXVISGhBTGdLLWE0NnhUb1l1V2RVOXZUSGtVeXo4NTZVUjd6UHo1N1cxS2JmVF9INDZxMGhla0ROOE1NNWk5eW1aOWtYN2paWjFYemRueEwybzBMWE1fYzFJbGx3eTVTV256T1MzMkhoc0dyWF9NaXJhNllxajlRXzFZUGl5Y1JjVU40ZEowWDlidzFOdHNjX0s1OWZlZnQ2": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Counterpoint releases preliminary Apple shipments and revenue by category, Q3 2026",
+  "short_headline": "Counterpoint: preliminary Apple Q3 2026 shipments",
+  "takeaway": "Early Apple regional and category numbers give us a first read on its share movements in PCs and tablets.",
+  "importance": 2,
+  "content_type": "data",
+  "competitors": [
+   "Apple"
+  ],
+  "publishedAt": "2026-12-09T01:20:54.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261209VL206/lg-electronics-telematics-production-2028-automotive.html": {
+  "keep": false,
+  "publishedAt": "2026-12-09T01:20:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261209VL204/plant-production-capacity-hyderabad-technology.html": {
+  "keep": false,
+  "publishedAt": "2026-12-09T00:47:56.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261208PD241/iei-integration-revenue-ipc-2026-pc.html": {
+  "keep": false,
+  "publishedAt": "2026-12-09T00:37:02.000Z"
+ },
+ "Inc42::https://inc42.com/?p=584112": {
+  "keep": false,
+  "publishedAt": "2026-12-09T00:30:54.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261208VL222/hbm-chips-2028-demand-google.html": {
+  "keep": false,
+  "publishedAt": "2026-12-09T00:20:00.000Z"
+ },
+ "Reuters::CBMivwFBVV95cUxNTmpwME5zYWVpR1ZqZkJ3YnExd2pJdXNULUJsNjYyUFZJVk90Z1hDR3VCeFVZdkUtT0tzcGs4VWJIREZ0QzFrdUh4Tms5X1ZZRHNYOUJsTWJ3dnd0VnNrQXJoWGFjMjRBcGhiOFJmTzllZFBsS2NJT2VRa3F3amtEbk1XcENLdGhIMU1vWHBqaDRjaXdRODFURmkyU2dsUVdNLU9GUzgzLWFDRGlLekY2TWg0OGgweld2b3RydjMwVQ": {
+  "keep": false,
+  "publishedAt": "2026-12-08T23:41:37.000Z"
+ },
+ "NIQ::CBMiqAFBVV95cUxOMGpsUWE1NEh2c1d6ckdZNktUTXdvTTMwWWVjbU5vdFF5OGhrUmItZTdOMEJlejNSdFo5RnZEenNKSUZ5TU1KMkRCdnczLWFVQ2ItZF9PYjR3aXloTXpJT2Q1NnY4MXE2Rktqc2d2OXRaNkpFYXJVOWVNX01WYUtDSDY4UHpUVjVXc2o0WXJoU1Vma2hTRFlmUXgwbU5wdW9OZDlMU3k4bDk": {
+  "keep": true,
+  "segment": "marketplaces",
+  "headline": "NIQ expands U.S. consumer tech measurement with Best Buy",
+  "short_headline": "NIQ widens U.S. tech measurement with Best Buy",
+  "takeaway": "Best Buy data feeding NIQ's tech measurement could sharpen our view of retail share and category trends in the US.",
+  "importance": 3,
+  "content_type": "announcement",
+  "competitors": [],
+  "publishedAt": "2026-12-08T12:00:00.000Z"
+ },
+ "PYMNTS Data::CBMirgFBVV95cUxQUVh2aXV5bWFPVWw3T3pRTlZ0QnBtYlFVYWdtYUNDcW1xdS1qTmpZUTJqOVVHeTJxWlhSbVhtWmJ6WFhteXMwMVRtdjV1TklBZW1wbXNjdXREc1M3a3RSbkJ5VnpaZ1BmVVBBUndfbU1KTU1zQmNyMEdyM3dUcUVBWHdGcmV1RjdtNG5tRVdDd05iR0FhWG9KMHR0OElCQVhHenRpWnVsd2tZT0dkT2c": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "PayPal says checkout may stop being the last step in shopping",
+  "short_headline": "PayPal: checkout may no longer end shopping",
+  "takeaway": "If payments move earlier in AI-led journeys, we should check our store's checkout and payment options fit shopping that starts elsewhere.",
+  "importance": 3,
+  "content_type": "analysis",
+  "competitors": [],
+  "publishedAt": "2026-12-08T09:08:50.000Z"
+ },
+ "NIQ::CBMiwwFBVV95cUxOZFFmeUo0VmFDNm1QVzR0Y09BZFE3cTBTU21TdGJYeldhMHJ1eWllQ0pELU5TcUhBbTIwalhhN2h0TUdCRXhXYXJ6c3RlajRuUEk0Y0NoaFR1eHlYNllMd2M5bDhYM3B4RHVxRTd5a24xd1B1R2p1bEMzdS1XNzVPa2p3YzYwMFFaTzlZblFOMHlJSERUYjdhMU1QUUVBNzJyNDE0SlZKUndQNHlxVjJjTS1MWXVORml0dFpTWmtTU1RlVW8": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Christmas favourites saved a muted November as Black Friday stole attention",
+  "short_headline": "Muted November as Black Friday stole attention",
+  "takeaway": "Black Friday pulling demand forward may squeeze the weeks after it; we should watch how our store's December demand holds up.",
+  "importance": 2,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-08T07:19:58.000Z"
  }
 }
