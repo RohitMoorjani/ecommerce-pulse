@@ -1,44 +1,48 @@
 {
- "updatedAt": "2026-12-10T03:50:46.541Z",
- "title": "AI now steers shopping while a shrinking PC market squeezes us",
- "summary": "AI traffic to retail sites rose 91% and AI influenced nearly $1 in $4 of Cyber Week spend (Adobe, Salesforce); Walmart sees higher AI-shopper conversion. Omdia: US PC shipments fell 13.6% in 3Q26; Samsung raised DRAM ~20%; HP AI PCs near 60%.",
+ "updatedAt": "2026-12-10T18:51:02.796Z",
+ "title": "Win on AI discovery and value while memory costs squeeze PC supply",
+ "summary": "AI influenced ~$1 in $4 of Cyber Week spend; Adobe: AI traffic to retail sites +91%. Samsung raised DRAM prices ~20%; Omdia: US PC shipments -13.6% in 3Q26. Google added YouTube checkout; HP AI PCs near 60% of shipments.",
  "points": [
   {
-   "headline": "AI shapes peak-season sales and converts better",
-   "detail": "AI influenced nearly $1 in $4 spent in Cyber Week and AI users spent more; Walmart sees higher AI-shopper conversion. We should make our store readable by AI assistants.",
+   "headline": "Memory costs and a shrinking US PC market squeeze 2027 supply and demand",
+   "detail": "Samsung lifted Q4 DRAM contract prices ~20%; DigiTimes sees notebook shipments cutting over 15% in 2027; Omdia: US PC shipments fell 13.6% in 3Q26. Plan pricing, mix and inventory for tighter supply.",
+   "segment": "pc",
+   "storyIds": [
+    "DigiTimes::https://www.digitimes.com/news/a20261202PD237/notebooks-shipments-manufacturing-memory-price-2027.html",
+    "DigiTimes::https://www.digitimes.com/news/a20261208VL208/samsung-dram-2027-demand-hbm.html"
+   ]
+  },
+  {
+   "headline": "AI is now a material sales channel: nearly $1 in $4 of Cyber Week spend",
+   "detail": "AI influenced nearly $1 in $4 of Cyber Week spend and AI users spent more; Adobe saw AI traffic to retail sites up 91%. Our store and product data must be readable by AI assistants.",
    "segment": "agentic",
    "storyIds": [
-    "Retail Dive::https://www.retaildive.com/news/ai-influenced-spending-cyber-week-holiday-retail/876674/",
-    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
-    "PYMNTS Data::CBMiwAFBVV95cUxONURlSGtZLTJiN0tzSFFFWGpheW54cFJockJtZUQzdzdBT01qcHZUYXk4aUhLUFFZQ0M0SkJsTk51RFAxQ25UWVV2WnNxMTh3ZF9tNUFvOVRsaklOQkU4RHQwTXduVnJKWlRxbFZ2dUpSYjh2YXczQWJYUHBxNTNPazR4N19IMFFmZTJ0Y3hFQlBVUS14Z0dXYXFFRGxjNDA0LUVtREw0eVBDUVktTDN3S0Q3djl3M3RhMENYZmo3NnU"
+    "Retail Dive::https://www.retaildive.com/news/ai-influenced-spending-cyber-week-holiday-retail/876674/"
    ]
   },
   {
-   "headline": "US PC demand is shrinking as memory costs climb",
-   "detail": "Omdia sees US PC shipments below 60M units in 2027 after a 13.6% 3Q26 drop; Samsung raised DRAM contract prices ~20%. We should plan pricing, mix and promotions for scarcity.",
-   "segment": "pc",
+   "headline": "Checkout moves into ads and AI: YouTube purchasing, Walmart’s AI conversion",
+   "detail": "Google’s shopping protocol now allows buying from YouTube ads in the US, and Walmart reports higher conversion from AI shoppers. We should check our catalog and checkout against these agent and ad flows.",
+   "segment": "agentic",
    "storyIds": [
-    "Omdia::CBMi5AFBVV95cUxQRllBVHc3WldZR2REbXBQVjZzYUZxX0ozSnhZSG1GOTNRQWRKUUFGMEFabVY1MFU0RV9nTGozOGtKYllFQ0ViY0J6SjlFcWFfa2FsUGNBNlFRN24ydVV0Y0VRX180SGtDVHlhNk9PUXV6T0JUT1dlUVhxNk9qYUlySmtSQVUtRE1UV25pYVNyZXNEUVJNejhHc1hIOFZVTU5XdmhCR2pXMDNGZGt4UXQyTVlUN1U4aE1Mb1BLREFWck0wNXpxck81SU1GWUt6bllkRTlwemNVWnhJUXV4WTF3U2VkUWs",
-    "DigiTimes::https://www.digitimes.com/news/a20261208VL208/samsung-dram-2027-demand-hbm.html",
-    "DigiTimes::https://www.digitimes.com/news/a20261202PD237/notebooks-shipments-manufacturing-memory-price-2027.html"
+    "TechCrunch::https://techcrunch.com/?p=3197650"
    ]
   },
   {
-   "headline": "Rivals double down on AI PCs",
-   "detail": "HP unveiled AI-ready workstations, notebooks and tablets at Amplify, and AI PCs are nearly 60% of its shipments. We should sharpen our AI PC positioning online.",
-   "segment": "pc",
-   "storyIds": [
-    "CRN::https://www.crn.com/news/ai/2026/hp-bets-on-hybrid-ai-at-the-edge-with-new-workstations-notebooks-tablets-printers",
-    "HP Newsroom::CBMingFBVV95cUxQcnVtd2psS1NIVUk2amVoeW1LRTVVSXMyZzFPSkxZa0dCZjVaNTJpQU52MXhleU5WeDVFS0ZVZlhRd3ducl91bjIyem5mS1llN1VVc1BIQXBCM09kUFlmT0dfNXo1ZTd3ZWtMd015U0hIR1ZadHFoRGVZNVoxbkxsclZxeElfS2RQdzAtMWF0Y0Z5d3VRRHhBTmRTaFVVdw"
-   ]
-  },
-  {
-   "headline": "Holiday demand is strong online but value-sensitive",
-   "detail": "Online holiday spend is up 9.1% (Adobe) while UK Tech & Durables volumes hit a Black Friday low (NIQ). We should lead with value and financing over volume discounts.",
+   "headline": "Peak demand is strong online but value-driven, with weak tech volumes in the UK",
+   "detail": "Cyber Monday hit a record $15.6B (+9.5%) with electronics in demand, while NIQ saw UK Tech & Durables volumes fall to their lowest on Black Friday. Lean on value and financing over deep discounts.",
    "segment": "trends",
    "storyIds": [
-    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364341",
+    "Retail Dive::https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
     "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s"
+   ]
+  },
+  {
+   "headline": "HP says AI PCs are nearly 60% of its shipments",
+   "detail": "AI PCs becoming the majority of a rival’s shipments means AI PC merchandising and messaging in our store needs review.",
+   "segment": "pc",
+   "storyIds": [
+    "HP Newsroom::CBMingFBVV95cUxQcnVtd2psS1NIVUk2amVoeW1LRTVVSXMyZzFPSkxZa0dCZjVaNTJpQU52MXhleU5WeDVFS0ZVZlhRd3ducl91bjIyem5mS1llN1VVc1BIQXBCM09kUFlmT0dfNXo1ZTd3ZWtMd015U0hIR1ZadHFoRGVZNVoxbkxsclZxeElfS2RQdzAtMWF0Y0Z5d3VRRHhBTmRTaFVVdw"
    ]
   }
  ]

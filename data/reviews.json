@@ -6950,5 +6950,232 @@
   "content_type": "news",
   "competitors": [],
   "publishedAt": "2026-12-04T19:24:28.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/lowes-walmart-marketplace-appliances-strategy/876972/": {
+  "keep": true,
+  "segment": "marketplaces",
+  "headline": "Lowe’s to sell appliances on Walmart’s marketplace as ‘fulfillment as a service’",
+  "short_headline": "Lowe’s joins Walmart’s marketplace",
+  "takeaway": "Retailers are renting out fulfillment and marketplaces; we should watch how Walmart’s third-party channel widens for big-ticket goods.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-10T17:29:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/retail-crime-bill-advances-as-part-of-military-spending-authorization/876966/": {
+  "keep": false,
+  "publishedAt": "2026-12-10T17:24:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/birkenstock-boston-clog-monster-us-business-q4-earnings-sales-growth/876937/": {
+  "keep": false,
+  "publishedAt": "2026-12-10T17:08:00.000Z"
+ },
+ "Retail TouchPoints::CBMiwgFBVV95cUxNMEg1djhhRE5jaU9EN1hCUDQ2SzVyQ1FCSUtaODdqVllUYTJiMmZPOFg4bURhODhvekdabjlwcDNkWEJMNkFacVNhT1pVc0Z3UDZRSlRUMGxEQTV1THN1RW1EWE9KelVHY2J4T1ZGS094UTdYNFlIbzcwMnZiQ3pQbWkyQjMyaU1hNTRvczhXeXFpcThCOWM0cjFpM3E2c19HbzZzMDl3N25kNkpwZ1cxd25UbHByMWFaZ2xmY3FOYkwtUQ": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Lifesight: 76% of shoppers would have made the same purchase without a discount",
+  "short_headline": "76% of shoppers would buy without a discount",
+  "takeaway": "If discounts are often unneeded, we should test cutting promotion depth and measure the effect on margin.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-10T17:04:34.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/lovesac-turnaround-plan-restore-competitive-value-q3/876968/": {
+  "keep": false,
+  "publishedAt": "2026-12-10T17:02:00.000Z"
+ },
+ "TechCrunch::https://techcrunch.com/?p=3197650": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Google’s shopping protocol update lets users buy directly from YouTube ads in the US",
+  "short_headline": "Google adds checkout inside YouTube ads",
+  "takeaway": "Video ads become a checkout surface; we should check that our catalog and checkout can plug into Google’s shopping protocol.",
+  "importance": 4,
+  "content_type": "announcement",
+  "competitors": [],
+  "publishedAt": "2026-12-10T17:00:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/petco-q3-earnings-sales-decline-cat-growth/876938/": {
+  "keep": false,
+  "publishedAt": "2026-12-10T16:27:00.000Z"
+ },
+ "Reuters::CBMiqgFBVV95cUxPRlZDNFI1NDdKcTZ6cWRrYnhFLVpBVEx0WUZqNkZ4aFRnRE9lOHNhQ1FTc3Z6dnlCbXFHOXhpLTJOS1FJUVBkbzNCeXdkZThwc1pBUmdoandZTS1EVVVlNDhhQURueHdiQ18wX3VaRzZGZUhIbXBic0hGSUx6Y2MyWDlGQ3A2MlJaRlREOUxDTVpBMGlBdEJXWEVQQUswSVJIamtxUDdrZml4Zw": {
+  "keep": false,
+  "publishedAt": "2026-12-10T16:01:20.000Z"
+ },
+ "Inc42::https://inc42.com/?p=584486": {
+  "keep": false,
+  "publishedAt": "2026-12-10T15:59:50.000Z"
+ },
+ "Inc42::https://inc42.com/?p=584484": {
+  "keep": false,
+  "publishedAt": "2026-12-10T15:41:33.000Z"
+ },
+ "Marketplace Pulse::https://www.marketplacepulse.com/articles/marketplace-pulse-launches-seller-intelligence-platform": {
+  "keep": true,
+  "segment": "marketplaces",
+  "headline": "Marketplace Pulse opens seller intelligence platform, starting with TikTok Shop US",
+  "short_headline": "Marketplace Pulse launches seller data platform",
+  "takeaway": "Ranking data on TikTok Shop US could help us benchmark competitors and brands selling there.",
+  "importance": 3,
+  "content_type": "announcement",
+  "competitors": [],
+  "publishedAt": "2026-12-10T15:30:00.000Z"
+ },
+ "Retail TouchPoints::CBMiwAFBVV95cUxObGU3dmlRcEVHX2hzQ05RQmZRVGc4QmVSeGhGYUh2UVZ6bkxxbTZMd1BmSXV5WTdiUTBRMFV4RGVHSVBIWEUzTEl3bWNBYmpWOUE1X1ZTQ3hzNnRqV3piU0g3ZmxLdDFYVkJxSTFfTk02WVlRaXV2RnltU05hR1hiVjlta25QS3JjM1R4MFVGLVUzZTlHdFd6OEhYOXhPSzQydjZoaFoxTDZPZDFXcVU1TmowYmxocEdhdzA5cXRIV18": {
+  "keep": false,
+  "publishedAt": "2026-12-10T15:04:34.000Z"
+ },
+ "NRF::CBMixAFBVV95cUxOSHpHbkpSQzdjSDNMZDBfckRMcDUyOHVEQmdMaExYQzM0YkhiS3U4emx1dGdLTF9QODZpZGVBbEpyN01BamVKcDhubmxKYjVXdlgzQlo1QzNIcjRPMTAxbnhjdjRKQk5YcmdTTEtwY3pXb09kajVhb21MWVBwSE5ZSHd2cHQyU0Y3SkI4SkttR2IxekNpZkc4dlQ4VHZzcjVmY0hlX3RobzlPTkJ6WUZGWmdFbzliQVdzZUlTN2RNdVFSWlph": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "NRF launches Trusted Agentic Commerce Initiative for responsible AI innovation",
+  "short_headline": "NRF launches agentic commerce initiative",
+  "takeaway": "Retail standards for AI shopping agents are forming; we should follow them to shape how agents see our store.",
+  "importance": 3,
+  "content_type": "announcement",
+  "competitors": [],
+  "publishedAt": "2026-12-10T15:04:08.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176500": {
+  "keep": true,
+  "segment": "marketplaces",
+  "headline": "Best Buy adds in-store experiences: trading cards, Google Gemini demos and a music shop",
+  "short_headline": "Best Buy adds Gemini and hobby store experiences",
+  "takeaway": "A key electronics retailer is using AI demos and experiences to draw traffic; consider how our products appear in its stores.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-10T15:00:00.000Z"
+ },
+ "Dell Blog::https://www.dell.com/en-us/blog/pqc-without-the-panic-building-trust-for-the-hybrid-intelligence-era": {
+  "keep": false,
+  "publishedAt": "2026-12-10T15:00:00.000Z"
+ },
+ "Dell Blog::https://www.dell.com/en-us/blog/how-to-choose-the-right-dock-for-your-setup": {
+  "keep": false,
+  "publishedAt": "2026-12-10T15:00:00.000Z"
+ },
+ "Inc42::https://inc42.com/?p=584474": {
+  "keep": false,
+  "publishedAt": "2026-12-10T14:34:16.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167451": {
+  "keep": false,
+  "publishedAt": "2026-12-10T14:01:41.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167442": {
+  "keep": false,
+  "publishedAt": "2026-12-10T14:01:13.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167416": {
+  "keep": false,
+  "publishedAt": "2026-12-10T14:00:15.000Z"
+ },
+ "InternetRetailing::https://internetretailing.net/?p=76733": {
+  "keep": false,
+  "publishedAt": "2026-12-10T12:30:22.000Z"
+ },
+ "Retail TouchPoints::CBMi5gFBVV95cUxQZ3FVelFGVHYyRkp0LUEzVThUWFRHbjZ0VnI4N2RkOWMxYklMRUkwZ2h6R3hncmRWNWVFZDd5QWZXYjZYaHZvbFk2dkNqSl9lalVFSUdjQV92bkpmaDZ0bVUtV0hSdHZxbjhodlFNZkdnYlZKVDU4bVlnMTE3QmRPMnF3UG1FZC1uRVltV1Q2cUVCXzZmaXVVTG1oNGlNZE0xbmVQZktGWndsZ0pNcFN2dTlnUF93cnlCR0I1QzZDa3hSZy1SemdPSGpSMUwxMUJWMGpYQ2U2M3BUWkxsaWViX2l2dUhtdw": {
+  "keep": false,
+  "publishedAt": "2026-12-10T12:04:33.000Z"
+ },
+ "InternetRetailing::https://internetretailing.net/?p=76730": {
+  "keep": false,
+  "publishedAt": "2026-12-10T11:57:24.000Z"
+ },
+ "Inc42::https://inc42.com/?p=584421": {
+  "keep": true,
+  "segment": "marketplaces",
+  "headline": "Amazon launches inventory-based ecommerce exports from India after FDI easing",
+  "short_headline": "Amazon starts inventory-based exports from India",
+  "takeaway": "Inventory-led cross-border selling from India could change how we reach global buyers through Amazon.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-10T11:06:32.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261210PD201/delta-electronics-liquid-cooling-revenue-2026.html": {
+  "keep": false,
+  "publishedAt": "2026-12-10T10:36:24.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261209VL242/samsung-sk-hynix-micron-ces-2027.html": {
+  "keep": false,
+  "publishedAt": "2026-12-10T10:19:05.000Z"
+ },
+ "PYMNTS Data::CBMinAFBVV95cUxPSEhqa2dyeVZweU0wcUd6MkVmSGxId3o2bkQwcVZ5c29fWGZiem5KUUlIekh3R1MybzRVRjZMVWpHOXMzNENTN1BJcDdtMnhYejk0VXByaEhWR2hBQVJrbG1aZ3hyTWJfMVV2aHdIRXhzN1d1S0NiVWloaGMzR0xST3U2eGJDODZidzVHU016OEpyZ3pCbDc0bjhtRkI": {
+  "keep": false,
+  "publishedAt": "2026-12-10T09:06:41.000Z"
+ },
+ "PYMNTS Data::CBMiogFBVV95cUxOdWJlWTlEMlQzYk54cC0yS3RhUTQtTEp0ZnZLLUd2TkdZb1ZvOFppdUhmaEJPS3ZfVklXT1gtNTcyemxJNlZEWWI4d2F1Q1gwT2tPMXJ3TEpDbXV1VXhOMkgwcVRmZXR6Z2hvOUdreW1jQVkwNlpSeFgyVWFxcm1Bbmwwa2pyRENqazliMjBzaDF1MXNYMDh5aXFUOWlRSkd3aHc": {
+  "keep": false,
+  "publishedAt": "2026-12-10T09:06:41.000Z"
+ },
+ "PYMNTS Data::CBMivAFBVV95cUxNbnkyLThfTzhRdHpSOW9VY3BmZDJMNE5DaXFSeHVGc0FudG1fYS1PVTYzOThVOWZRV19CdUxrX2ZoWFJ3ZjVsaGZJMWV2Uzl4NDFKZUhKbzdQSzByOFV3WFdNRXZPbGMxWUlVM3lrQlQxRW1KN3ZJTWNrc0dSMjd0dVZXY3JMZl90V19ycHNZS0kyU3hlanZVY2dINmNZSDJXbVJoeVZ2QjIxMDZzS0t4a2F6RDczT1VXaXphQw": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "28% of Gen Z shoppers may walk away over missing digital wallets",
+  "short_headline": "28% of Gen Z want digital wallets at checkout",
+  "takeaway": "Wallet support at checkout matters for younger buyers; we should confirm our store offers the major wallets.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-10T09:06:34.000Z"
+ },
+ "Inc42::https://inc42.com/?p=584390": {
+  "keep": false,
+  "publishedAt": "2026-12-10T08:38:10.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261210VL207/photomask-equipment-supplier-india-fab-manufacturing.html": {
+  "keep": false,
+  "publishedAt": "2026-12-10T07:53:35.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261210VL227/foxconn-hardware-production-dell-electronics.html": {
+  "keep": false,
+  "publishedAt": "2026-12-10T07:50:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261210VL216/samsung-sk-hynix-taiwan-licensing-equipment.html": {
+  "keep": false,
+  "publishedAt": "2026-12-10T07:11:55.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176297": {
+  "keep": false,
+  "publishedAt": "2026-12-10T05:00:00.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176499": {
+  "keep": false,
+  "publishedAt": "2026-12-10T05:00:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261209PD230/acer-pc-revenue-market-monitor.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Acer subsidiaries cushion PC market headwinds, with all 16 reporting November revenue",
+  "short_headline": "Acer subsidiaries cushion PC market headwinds",
+  "takeaway": "A competitor leans on subsidiaries amid PC market headwinds; we should keep watching demand and pricing signals.",
+  "importance": 2,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-10T04:49:44.000Z"
+ },
+ "McKinsey::CBMihAFBVV95cUxPcmlBN1owZHVoM19VbUlsNXNxSi1yRkZNWnh1WlJuSlZvTnEzaGRldXVRZXFGMThzYlRtM0pQWnNqZHlVRnRSbTJtcndaanFhOF90aDJGdG1MalVmelJVZGhFTUYtVE45MXVLeFNLX3p6dk9nQTZvVXNYUzM5WjBxdVFDUkM": {
+  "keep": false,
+  "publishedAt": "2026-12-10T03:47:48.000Z"
+ },
+ "Reuters::CBMiygFBVV95cUxOeTFTdTRibU10TEVTdVo1aFY1bDhrUDJQMEZlSGwzMW1wUlZWdXJISnB6ZEVIM080bjFiVTZ3NTczT1RyS2ZfWlZiTXBpam5qWkljOHZpa3ZJdDJqU1NLd3pjMlZXSmNySm90dnd2bzg2dG1pMnJDRzVhV2dfU2ZXY25Ja0ZheFY1NmhUdjZUOHZMRkZ5UnpCcjhjWGhtMUdrVGVQeVhVTFh4WmIzVVA3c094MDVhM0pSWnVpSDc2M1VrdlFoRVNGX0d3": {
+  "keep": false,
+  "publishedAt": "2026-12-08T21:56:28.000Z"
+ },
+ "Reuters::CBMi0wFBVV95cUxPTXpKNDRvamtFUFN4WkJOLTltcEdKcE1RMVhiNHdRQ29HQUpfZERZSl9HZVRidFA5QXpLVWVlQzNjRUhwX28za1lyS1NZS21pVm5rRkZCc3podm11VGNoakVsMG5oYk9ZRlFJX1E4YVFrVXNlSHNWVmZPVzBjalpIUVBTNlJveHFCUWdSMk5XR2g4SkxTT04yN21ieTBneWl3SWVHbVpsb3duU1RrR3ptZlZqTXctQXlEUHBrN3hnRElnblJPbmpkNDhhUU5nWm43UWFN": {
+  "keep": false,
+  "publishedAt": "2026-12-08T10:49:55.000Z"
+ },
+ "PYMNTS Data::CBMinAFBVV95cUxNRHloWHU2b1hXLWUwcTZ4Qjl5MXNKY0FWbllvclh4V0lSM0RidEkyWlptTmUzSXcxOTdmWmZBWkN2ckV5cmFkTG5nV3JnSnBiZmdGcVhOd1JqcjhfS3dGZVI2S09nQW91YnZmMFFwNk0zY2dtUTRMSFpjUVl0UnU2TDNKX0Y5V2NsZEpEMFdYajhXMHVLZXViM0pvZzQ": {
+  "keep": false,
+  "publishedAt": "2026-12-07T18:52:31.000Z"
+ },
+ "Capital One Shopping Research::CBMidEFVX3lxTE13Wm9sWjRMMTJNQURIdlN2ZXlKU3dMMzlxVkpzbkZXSm5MQXBYalA5R1lwR0ZQU1BxNU5ZR3pXNnFJd3ZzcUdNVnluWXN1N09RaU1kMHl3aV9uMTNvU3lEaFVQSmtxUk1QREpTWlJKMkZFanJ4": {
+  "keep": false,
+  "publishedAt": "2026-12-07T08:00:00.000Z"
  }
 }
