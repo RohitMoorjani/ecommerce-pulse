@@ -1,186 +1,258 @@
 [
  {
-  "id": "Reuters::CBMi0gFBVV95cUxNLUVMMlAyeTFOaFNuR0tmbU9zVTdEVWtGRXBxLW1aUlFrRGY2Z2FaYXV2VjdORWQxZVlWanpuWjhpS0ViOGVoaUtkbjlGWEVINklhYzRSaC1La3lhUHlVbkJORnRiazR1RlFhdVVocmJPMkdSV1hiMF95WjdhUVRZaXZqZERrSFZYdUVkYUtWMlpUWHhiSFF5Y1ZQb1RHeWx3ZnpyMW41V3JwbTJwUk9NMEdYamdfRGlWcFF2azg5SWRTd3ZaLTlvdzAwZjBEZ3V5c1E",
-  "source": "Reuters",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-09T10:39:09.000Z",
-  "title": "Pepco readies e-commerce launch, plans 150 new stores in Western Europe in 2027",
-  "snippet": ""
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261209VL239/chipmakers-sk-hynix-investment-manufacturing-production.html",
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261209PD246/plant-automotive-mexico-laster-production.html",
   "source": "DigiTimes",
   "sourceType": "Tech Press",
-  "publishedAt": "2026-12-09T09:06:16.000Z",
-  "title": "South Korea says chipmakers should decide on US investments",
-  "snippet": "South Korea's trade minister said chipmakers should decide for themselves whether to build factories in the US, as Washington presses Samsung Electronics and SK Hynix to expand American semiconductor production while…"
+  "publishedAt": "2026-12-10T02:55:46.000Z",
+  "title": "Laster Tech Mexico plant sees orders through 2029",
+  "snippet": "LED automotive lighting module maker Laster Tech said its plant in Mexico has begun initial production, with order intake remaining strong and visibility extending through 2029. The group aims to build a dual-growth…"
  },
  {
-  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/industry/adb-raises-indias-growth-forecast-to-7-1-pc-on-household-spending-infrastructure-investment/136583405",
-  "source": "ETRetail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-09T06:52:22.000Z",
-  "title": "ADB raises India's growth forecast to 7.1 pc on household spending, infrastructure investment",
-  "snippet": "The Asian Development Bank (ADB) has raised its growth forecast for India for fiscal year 2026 to 7.1 per cent, citing strong household spending and infrastructure investment, while retaining its projection of 7.1 per…"
- },
- {
-  "id": "Inc42::https://inc42.com/?p=584169",
-  "source": "Inc42",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-09T06:08:36.000Z",
-  "title": "PhonePe To Acquire Flipkart’s Lending Arm For ₹56.7 Cr",
-  "snippet": "Fintech major PhonePe is set to acquire Flipkart’s lending arm, Flipkart Finance Pvt Ltd (FFPL), for ₹56.7 Cr, subject to…"
- },
- {
-  "id": "Inc42::https://inc42.com/?p=584159",
-  "source": "Inc42",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-09T05:48:30.000Z",
-  "title": "Apple Outage Hits App Store, Music, TV In India And Other Countries",
-  "snippet": "Apple’s App Store, Apple Music, Apple TV, iTunes Store, and Podcasts faced disruptions today, affecting users across multiple countries, including…"
- },
- {
-  "id": "Modern Retail::https://www.modernretail.co/?p=176454",
-  "source": "Modern Retail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-09T05:00:00.000Z",
-  "title": "Grand Theft Auto VI’s in-game fashion is sparking real-life influence",
-  "snippet": "In the weeks since the game launched, social media has been flooded with in-game outfit pics, with users dressing the two protagonists, Jason and Lucia, in a wide array of realistic clothing. The game includes hundreds…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261209VL220/samsung-technology-nand-sk-hynix-design.html",
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261210PD210/pcb-2028-equipment-capacity-laser.html",
   "source": "DigiTimes",
   "sourceType": "Tech Press",
-  "publishedAt": "2026-12-09T03:55:00.000Z",
-  "title": "China weighs NAND tech export curbs that could hit Samsung, SK Hynix",
-  "snippet": "China is weighing export restrictions on NAND flash design technology that could affect Samsung Electronics and SK Hynix, both of which have reportedly licensed patents from Chinese rival Yangtze Memory Technologies…"
+  "publishedAt": "2026-12-10T02:35:24.000Z",
+  "title": "China's AI PCB boom hits a tool bottleneck running into 2028",
+  "snippet": "China's rush to build AI server boards has reached the companies that make the machines. Board makers are spending heavily on high-layer-count and advanced HDI lines. In response, Chinese PCB equipment suppliers report…"
  },
  {
-  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/instamart-to-scale-back-operations-in-10-cities-amid-quick-commerce-reset/136579372",
-  "source": "ETRetail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-09T03:49:15.000Z",
-  "title": "Instamart to scale back operations in 10 cities amid quick commerce reset",
-  "snippet": "Swiggy's Instamart, its rapid delivery service, is reassessing its strategy in smaller Indian cities. The brand plans to exit around 10 Tier II and III cities to better focus on areas with higher growth potential…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261209VL215/samsung-data-center-cooling-business-growth.html",
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261209PD225/apple-2026-demand-sales-iphone.html",
   "source": "DigiTimes",
   "sourceType": "Tech Press",
-  "publishedAt": "2026-12-09T03:15:00.000Z",
-  "title": "Samsung to buy data center cooling firm Modexus for US$14.5 billion",
-  "snippet": "Samsung Electronics has agreed to buy Modexus Solutions for about US$14.5 billion in cash. The deal, Samsung's largest to date, would expand its business supplying cooling equipment to North American cloud companies as…"
+  "publishedAt": "2026-12-10T02:03:05.000Z",
+  "title": "Higher prices, stronger demand? Apple nears 30% China smartphone share in October",
+  "snippet": "Apple shifted its product shipment strategy in 2026, focusing its third-quarter rollout on the high-end iPhone 18 Pro series and its first foldable phone, the iPhone Duo. Even without an entry-level iPhone 18 in the…"
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261209PD215/amd-nvidia-revenue-business-pc.html",
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261209PD219/ligitek-led-packaging-silicon-2027-growth.html",
   "source": "DigiTimes",
   "sourceType": "Tech Press",
-  "publishedAt": "2026-12-09T03:00:21.000Z",
-  "title": "AMD's China exposure: why its 22% revenue share doesn't carry Nvidia's export risk",
-  "snippet": "Congressional scrutiny of Nvidia's export-control compliance has drawn attention to AMD's large China business, but analysts say AMD's China exposure differs materially from Nvidia's. AMD says most of its China and Hong…"
+  "publishedAt": "2026-12-10T01:02:07.000Z",
+  "title": "Ligitek bets on silicon photonics, AI imaging, energy engineering to drive 2027 growth",
+  "snippet": "LED packaging supplier Ligitek Electronics has completed a phase of its organizational and production line transformation and will focus on three major growth engines from 2027: silicon photonics-based optical…"
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261209VL209/intel-2027-intel-3-roadmap-growth.html",
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261209VL213/design-cadence-growth-ceo-capex.html",
   "source": "DigiTimes",
   "sourceType": "Tech Press",
-  "publishedAt": "2026-12-09T02:47:33.000Z",
-  "title": "Intel says Intel 3 supply, not roadmap, will set the pace of its 2027 server growth",
-  "snippet": "Intel's ability to ride a fast-growing server CPU market in 2027 will depend less on its product roadmap than on how quickly it can add Intel 3 wafers and advanced packaging substrates, according to John Pitzer, Intel's…"
+  "publishedAt": "2026-12-10T00:54:03.000Z",
+  "title": "Cadence CEO says AI chip design demand is unaffected by capex jitters, with growth running at about 21%",
+  "snippet": "Cadence Design Systems says investor worries about AI capital spending haven't touched the chip design work that drives its business, with AI agents now speeding growth in its most profitable revenue stream. Speaking at…"
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261208PD225/packaging-jcet-hpc-demand-hbm.html",
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261209VL214/kla-equipment-2027-market-staff.html",
   "source": "DigiTimes",
   "sourceType": "Tech Press",
-  "publishedAt": "2026-12-09T01:22:30.000Z",
-  "title": "JCET unveils five advanced packaging technology strategies for AI, HPC, HBM",
-  "snippet": "As demand for AI infrastructure, high-performance computing (HPC), data centers, and high-bandwidth memory (HBM) heats up, these applications have become important growth drivers for the global semiconductor market…"
+  "publishedAt": "2026-12-10T00:51:21.000Z",
+  "title": "KLA expects to outgrow a US$200 billion equipment market in 2027 as its service business strains to staff new fabs",
+  "snippet": "KLA expects wafer fab equipment (WFE) spending to top US$200 billion in 2027 and says its backlog positions it to grow faster than that market, but the company's service arm faces a hiring challenge that it says will…"
  },
  {
-  "id": "Counterpoint Research::CBMikgFBVV95cUxQdzdJU290Wkd2ZDNUSDBtTFQ5V2EyT1lrc1dHUDVtQ3ZJYnltbDFvZlVSZHZZb1VLN1diUlZTdnRucmFhM1JqNTJJbTNIcWhCMUlTcGFIbzJkUzc5el9RZHFxQlBDV19Gdmt0QVZrTFU2TTJoTkR3aVI4R1Qxb0xaWkJxMktOdU5zdVptRUZ0YXM5dw",
-  "source": "Counterpoint Research",
-  "sourceType": "Analyst",
-  "publishedAt": "2026-12-09T01:20:54.000Z",
-  "title": "Apple 360: Shipments, Revenue Forecast by Category by Regions Q3 2026",
-  "snippet": ""
- },
- {
-  "id": "Counterpoint Research::CBMioAFBVV95cUxOdXVISGhBTGdLLWE0NnhUb1l1V2RVOXZUSGtVeXo4NTZVUjd6UHo1N1cxS2JmVF9INDZxMGhla0ROOE1NNWk5eW1aOWtYN2paWjFYemRueEwybzBMWE1fYzFJbGx3eTVTV256T1MzMkhoc0dyWF9NaXJhNllxajlRXzFZUGl5Y1JjVU40ZEowWDlidzFOdHNjX0s1OWZlZnQ2",
-  "source": "Counterpoint Research",
-  "sourceType": "Analyst",
-  "publishedAt": "2026-12-09T01:20:54.000Z",
-  "title": "Apple 360: Preliminary Shipments, Revenue by Product Category by Regions Q3 2026",
-  "snippet": ""
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261209VL206/lg-electronics-telematics-production-2028-automotive.html",
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261209VL241/forecast-bloomberg-financing-2030-capacity.html",
   "source": "DigiTimes",
   "sourceType": "Tech Press",
-  "publishedAt": "2026-12-09T01:20:00.000Z",
-  "title": "LG Electronics India enters automotive electronics with telematics production from 2028",
-  "snippet": "LG Electronics India is taking its first step beyond home appliances and televisions into the vehicle cockpit, betting that locally made connected-car hardware can lift its business-to-business revenue and give its…"
+  "publishedAt": "2026-12-10T00:40:37.000Z",
+  "title": "Neocloud spending forecast cut by 41% as financing tightens",
+  "snippet": "Bloomberg Intelligence (BI) has cut its 2027–2030 capital spending forecast for neocloud operators and high-performance computing (HPC) data center landlords by 41%, from about US$1.27 trillion to US$754.8 billion…"
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261209VL204/plant-production-capacity-hyderabad-technology.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-09T00:47:56.000Z",
-  "title": "India's first rare earth magnet plant to start production on December 14",
-  "snippet": "India will begin producing rare earth permanent magnets at home for the first time on December 14, when a Hyderabad plant run by Midwest Energy starts operations. The 500-tonne-a-year facility is small next to the…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261208PD241/iei-integration-revenue-ipc-2026-pc.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-09T00:37:02.000Z",
-  "title": "IEI Integration November 2026 revenue rises 51.82% MoM on networking and edge computing",
-  "snippet": "Industrial PC (IPC) maker IEI Integration's consolidated revenue rose 51.82% month-over-month and 98.64% year-over-year in November 2026, the latter from a low base a year earlier, supported by smooth shipments to…"
- },
- {
-  "id": "Inc42::https://inc42.com/?p=584112",
-  "source": "Inc42",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-09T00:30:54.000Z",
-  "title": "D2C Lunchbox Brand Basil Raises ₹60 Cr To Expand Into New Categories",
-  "snippet": "D2C houseware and lunchbox brand Basil has raised ₹60 Cr ($6.5 Mn) in a Series A funding round led by…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261208VL222/hbm-chips-2028-demand-google.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-09T00:20:00.000Z",
-  "title": "Custom AI chips could account for 57% of HBM demand by 2028, HSBC says",
-  "snippet": "Custom AI chips could account for 57% of global high-bandwidth memory (HBM) demand in 2028, up from 31% in 2025 and a projected 47% in 2027, South Korea's Money Today reported, citing HSBC. New accelerators from Amazon…"
- },
- {
-  "id": "Reuters::CBMivwFBVV95cUxNTmpwME5zYWVpR1ZqZkJ3YnExd2pJdXNULUJsNjYyUFZJVk90Z1hDR3VCeFVZdkUtT0tzcGs4VWJIREZ0QzFrdUh4Tms5X1ZZRHNYOUJsTWJ3dnd0VnNrQXJoWGFjMjRBcGhiOFJmTzllZFBsS2NJT2VRa3F3amtEbk1XcENLdGhIMU1vWHBqaDRjaXdRODFURmkyU2dsUVdNLU9GUzgzLWFDRGlLekY2TWg0OGgweld2b3RydjMwVQ",
-  "source": "Reuters",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-08T23:41:37.000Z",
-  "title": "New Lululemon boss cuts footwear, braces for underwhelming holiday sales",
-  "snippet": ""
- },
- {
-  "id": "NIQ::CBMiqAFBVV95cUxOMGpsUWE1NEh2c1d6ckdZNktUTXdvTTMwWWVjbU5vdFF5OGhrUmItZTdOMEJlejNSdFo5RnZEenNKSUZ5TU1KMkRCdnczLWFVQ2ItZF9PYjR3aXloTXpJT2Q1NnY4MXE2Rktqc2d2OXRaNkpFYXJVOWVNX01WYUtDSDY4UHpUVjVXc2o0WXJoU1Vma2hTRFlmUXgwbU5wdW9OZDlMU3k4bDk",
-  "source": "NIQ",
+  "id": "Circana::CBMimAFBVV95cUxQOXJGRk8tS3kzb3J5RjZtRmVPcXlFSHdDUUVzaEpzNEROckF3ZkUxYTViTUtNdV94UUF6RF83bTFyYnNpT3NjM0JYOU8tQW5mTk5vM2FVanFWdURXQ2xBSlBudGhhQ1BUazVDeVcxSUhHb2xvYy1XbUJGWV8xdy1kVTB6Ml9LTFBFajI2Z2hGWkowMXk5TklfRg",
+  "source": "Circana",
   "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-08T12:00:00.000Z",
-  "title": "NIQ Expands U.S. Consumer Tech Measurement with Best Buy",
+  "publishedAt": "2026-12-09T21:56:15.000Z",
+  "title": "AI Shopping, Measured: Where Your Brand Shows Up and What It Sells",
   "snippet": ""
  },
  {
-  "id": "PYMNTS Data::CBMirgFBVV95cUxQUVh2aXV5bWFPVWw3T3pRTlZ0QnBtYlFVYWdtYUNDcW1xdS1qTmpZUTJqOVVHeTJxWlhSbVhtWmJ6WFhteXMwMVRtdjV1TklBZW1wbXNjdXREc1M3a3RSbkJ5VnpaZ1BmVVBBUndfbU1KTU1zQmNyMEdyM3dUcUVBWHdGcmV1RjdtNG5tRVdDd05iR0FhWG9KMHR0OElCQVhHenRpWnVsd2tZT0dkT2c",
+  "id": "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364558",
+  "source": "Digital Commerce 360",
+  "sourceType": "Analyst",
+  "publishedAt": "2026-12-09T21:24:09.000Z",
+  "title": "Petco turns to ecommerce for growth as Q3 sales slow",
+  "snippet": "After scaling back unprofitable online sales in 2025, Petco is looking to grow its ecommerce business, even as overall sales dipped in its fiscal Q3 2026. For the quarter ended Oct. 31, the pet supplies retailer…"
+ },
+ {
+  "id": "PYMNTS Data::CBMirwFBVV95cUxPMERnTFRDa0R0LWJJNmlvSkMxd2tpR24zR1hIQkRIMGhjdUhrcVVXRFlGWjgxc1JDVUN2enhvZmJqU3VSQmtwY0xLTnMzMkdvd0FSOXF4UzlBeDhIMkduOUg5dVgxbmItclBHWFV2bE1wVXVvV0xwcTBsVzNhTFowNnZNYUdyclNSNlFreEZKVnlxM1BFUEQzTDZTNm04cXRKZE5RaVJTcnV1MTM2TThR",
   "source": "PYMNTS Data",
   "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-08T09:08:50.000Z",
-  "title": "PayPal Says Checkout May Stop Being the Last Step in Shopping",
+  "publishedAt": "2026-12-09T21:22:32.000Z",
+  "title": "Tight Budgets Can’t Stop Consumers From Paying for AI",
   "snippet": ""
  },
  {
-  "id": "NIQ::CBMiwwFBVV95cUxOZFFmeUo0VmFDNm1QVzR0Y09BZFE3cTBTU21TdGJYeldhMHJ1eWllQ0pELU5TcUhBbTIwalhhN2h0TUdCRXhXYXJ6c3RlajRuUEk0Y0NoaFR1eHlYNllMd2M5bDhYM3B4RHVxRTd5a24xd1B1R2p1bEMzdS1XNzVPa2p3YzYwMFFaTzlZblFOMHlJSERUYjdhMU1QUUVBNzJyNDE0SlZKUndQNHlxVjJjTS1MWXVORml0dFpTWmtTU1RlVW8",
-  "source": "NIQ",
+  "id": "Retail TouchPoints::CBMiwAFBVV95cUxPWVVGY3dSQ09EYWxGU2FxaEZfcVBuczhPWk1yOWhtSVROMGF1VjMxcXZRcm8xRGIxTE5tQVd1dkljeUdBYklpWHoyUDJLU2EzZVp2SEd2dEdCSEd1ZjRoVVBzMERqdmxLOUxsSXQ4QUx6UWlUa0NNU0xRejUxYWxDU0tTTHVmZ2FTaXpHVGhHT1ZFQWdRVlJvZDVmYmIwMXBUTUpZQnkxU0Q3aVhFOEMwOGUtVmlXNGpUU1dOakNrQTA",
+  "source": "Retail TouchPoints",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-09T20:04:12.000Z",
+  "title": "Bango Survey: Free Digital Subscriptions Can Influence Holiday Gift Purchases",
+  "snippet": ""
+ },
+ {
+  "id": "Reuters::CBMiwwFBVV95cUxOVnZ3czMxRnlMR0NGd0Z2Q3JNaWx1MGc2TERrREQ0Z3dyN0djS2xoQzdkNkRhaHJzdUNqbXpTcUpsU0o0NU13OUkzYWRTa0pHSTdEUWN0VVg0b3RRS3hELWpnY2hKUkJwdE5HTHd5cDgwcGU1Rmwzb0d0WENiWGJGSEhDcXdKbkxpVFVYNWQ2SU5PT2pHajVBaExMcWY3YWVBbnF5TFlUdmx5VVRrdVlMWlVzRGNqRGYycEppOGgwdmtRdnM",
+  "source": "Reuters",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-09T18:58:44.000Z",
+  "title": "Wells Fargo CEO says US consumers remain strong, sees pickup in lower-income spending",
+  "snippet": ""
+ },
+ {
+  "id": "CRN::https://www.crn.com/news/ai/2026/hp-bets-on-hybrid-ai-at-the-edge-with-new-workstations-notebooks-tablets-printers",
+  "source": "CRN",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-09T18:45:00.000Z",
+  "title": "HP Bets On Hybrid AI At The Edge With New Workstations, Notebooks, Tablets, Printers",
+  "snippet": "HP Amplify 2026 unveils AI-ready workstations, notebooks, tablets, security software, and printers, betting on hybrid AI at the edge for cost, performance, and data control."
+ },
+ {
+  "id": "Retail Dive::https://www.retaildive.com/news/jjill-scales-back-store-opening-plans-q3-earnings/876801/",
+  "source": "Retail Dive",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-09T17:29:00.000Z",
+  "title": "J. Jill scales back store plans",
+  "snippet": "The apparel retailer cut its full-year guidance as warm weather, fashion misses and higher returns hurt Q3 sales."
+ },
+ {
+  "id": "Retail Dive::https://www.retaildive.com/news/lululemon-ceo-outlines-strategy-reset-year/876823/",
+  "source": "Retail Dive",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-09T17:25:00.000Z",
+  "title": "Lululemon CEO outlines ‘reset year’",
+  "snippet": "In her first earnings call at the helm, Heidi O’Neill called for a SKU reduction and said the brand’s product issues are “structural and systemic.”"
+ },
+ {
+  "id": "Retail Dive::https://www.retaildive.com/news/gamestop-retreats-bitcoin-video-games-sales-drop/876829/",
+  "source": "Retail Dive",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-09T17:15:00.000Z",
+  "title": "GameStop retreats on bitcoin portfolio, video games sales drop",
+  "snippet": "The retailer's Q3 collectibles sales grew 47% compared to last year, but its video games category declined 42%."
+ },
+ {
+  "id": "Retail TouchPoints::CBMivwFBVV95cUxQQlk0eGkwRWZiMXoxZHNaVzdIM2NMVFJUZzBpV0NyODg3RUVHS2FZZWx3b3haMEJIS0ZONlhaOE5BaGRsZi1MU1BPcWc0RXl6b213VVR3MWdLRnFUQVk2SU1qbURrSllvUnVEZDZKZlRIVlU3cVdtSVN3TVZkSnVPQ0Z3VzkzNEgwWGZDTDhxNngtd3gwdnVOMmg1Wk5lUmRJc2lzdXRLVmhUOUt6UlRTYjZpcERmUjNMc2JId0FZVQ",
+  "source": "Retail TouchPoints",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-09T17:04:12.000Z",
+  "title": "New York’s Fifth Avenue Reclaims World’s Most Expensive Retail Street Ranking",
+  "snippet": ""
+ },
+ {
+  "id": "Retail Dive::https://www.retaildive.com/news/amazons-same-day-delivery-with-fresh-groceries-now-available-in-3000-plus/876813/",
+  "source": "Retail Dive",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-09T15:48:00.000Z",
+  "title": "Amazon’s same-day delivery with fresh groceries now available in 3,000-plus cities and towns",
+  "snippet": "The company has added hundreds of new markets to the service over the past year, and also added a dedicated “Grocery” tab to its Amazon Shopping app and website."
+ },
+ {
+  "id": "Reuters::CBMisAFBVV95cUxQVEFCSllDYzY1T1ZiVTNIODliUW9BVU8xY3FvczJSQzhiVXkxYm9jNWxqS0RoYmljTC1NVzE5VWNqVlZLUkFadHRhbmt1S0E3b0I3Qk43X2RSRVlwS2VNdG1PMzN0VzlkRGg2eUlCYjFld3pnOXFFVmJFSDlFTmVKdFVnNkFqbFhJVU5fUHU0bnNJYjQ4VFdfclZ4cTl4eHdLb1hjdEdsZkM4V3hIeEVrYw",
+  "source": "Reuters",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-09T15:28:36.000Z",
+  "title": "Campbell's sticks to annual targets on muted consumer spending, flags rising costs",
+  "snippet": ""
+ },
+ {
+  "id": "Omdia::CBMi5AFBVV95cUxQRllBVHc3WldZR2REbXBQVjZzYUZxX0ozSnhZSG1GOTNRQWRKUUFGMEFabVY1MFU0RV9nTGozOGtKYllFQ0ViY0J6SjlFcWFfa2FsUGNBNlFRN24ydVV0Y0VRX180SGtDVHlhNk9PUXV6T0JUT1dlUVhxNk9qYUlySmtSQVUtRE1UV25pYVNyZXNEUVJNejhHc1hIOFZVTU5XdmhCR2pXMDNGZGt4UXQyTVlUN1U4aE1Mb1BLREFWck0wNXpxck81SU1GWUt6bllkRTlwemNVWnhJUXV4WTF3U2VkUWs",
+  "source": "Omdia",
+  "sourceType": "Analyst",
+  "publishedAt": "2026-12-09T15:26:57.000Z",
+  "title": "Omdia: US PC shipments forecast to fall below 60 million units in 2027 following a 13.6% decline in 3Q26",
+  "snippet": ""
+ },
+ {
+  "id": "Retail Dive::https://www.retaildive.com/news/ai-influenced-spending-cyber-week-holiday-retail/876674/",
+  "source": "Retail Dive",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-09T15:07:00.000Z",
+  "title": "AI influenced nearly $1 in $4 spent during Cyber Week",
+  "snippet": "More consumers than ever turned to AI for shopping assistance between Thanksgiving and Cyber Monday, and those that did spent more, according to Salesforce data."
+ },
+ {
+  "id": "TWICE::https://www.twice.com/?p=167440",
+  "source": "TWICE",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-09T14:01:38.000Z",
+  "title": "ATSC Elects Three Members To Board of Directors",
+  "snippet": "Matthew Goldman joins the board, while Paul Hearty and Kerry Oslund are re-elected to three-year terms beginning in January 2027"
+ },
+ {
+  "id": "TWICE::https://www.twice.com/?p=167448",
+  "source": "TWICE",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-09T14:01:06.000Z",
+  "title": "Cleerline Adds Four To Commercial Team",
+  "snippet": "New hires expand leadership, sales, marketing and technical support"
+ },
+ {
+  "id": "TWICE::https://www.twice.com/?p=167386",
+  "source": "TWICE",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-09T14:00:36.000Z",
+  "title": "Executive Insight: Year-End Smart Home Trends",
+  "snippet": "Smart home growth won't be built on a single protocol"
+ },
+ {
+  "id": "InternetRetailing::https://internetretailing.net/?p=76723",
+  "source": "InternetRetailing",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-09T13:15:09.000Z",
+  "title": "Consumer enthusiasm for retail AI wanes despite growing investment from retailers",
+  "snippet": "Despite all the hype about AI and agentic shopping, and massive investment from retailers, consumers’ enthusiasm is waning, according to new data. The post Consumer enthusiasm for retail AI wanes despite growing…"
+ },
+ {
+  "id": "Reuters::CBMiwAFBVV95cUxQUzhua1V5V2l3SzYzaDIwbUxiNzBKY3Z0b0xYSE5jZktOR2oxQXdZb0ZFNWRLU1NxM2lOVURUQXdaWnpXamZHZXBZcERiZmFFbFFnblhHNEJzWUtlVlR3S1VBX2xIVWwzZU56eXVQd2FCS0pRVnk5QW0tRTRfYXMxaEw5a1VwOURFVjBENS13NFY5QkV0NHc3MG5PcHAyQmo3YkdqX2VBVmc2ZFc0QVJnWG13alphclQ3Mk9lMmpILUU",
+  "source": "Reuters",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-09T12:15:37.000Z",
+  "title": "India's IOC buys Basra Heavy crude for December-January delivery, sources say",
+  "snippet": ""
+ },
+ {
+  "id": "InternetRetailing::https://internetretailing.net/?p=76716",
+  "source": "InternetRetailing",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-09T11:32:18.000Z",
+  "title": "Black Friday fails to deliver as UK retail sales fall flat in November",
+  "snippet": "Data from the British Retail Consortium shows that, despite November hosting Black Friday and the launch of Grand Theft Auto VI, the month was a damp squib for UK retail. The post Black Friday fails to deliver as UK…"
+ },
+ {
+  "id": "TrendForce::CBMi5gFBVV95cUxQTlNCRGc5Wm5sdjc3ampCZDFPTDNlak43ZHVqNkM0TnVuajJmRkk1M2ZKcU9fTGRJZ092eF9yUU9LZV9oWFgxRlV5VUNvNUZYRlNIcVMycThzVWxlUmVjVjgwX2RpNXV5VnlSemlla3lJek5aTWFiNDl2bktWMURmUDdVSHJ0VzVOdnFHU2FSN3c5QjZ4a0NLMXJpc1haWnZQUWc4TGVJSUVxNjduYXlvTnFTckZhWWs1aWZZNHpuQ1FFZmp4eHZrYWM3TnFVU3p5Y3FYbXhPTjY4Ry0zM3JVenlTVDJpQQ",
+  "source": "TrendForce",
+  "sourceType": "Analyst",
+  "publishedAt": "2026-12-09T11:21:53.000Z",
+  "title": "[News] LG Innotek Reportedly Supplies PC CPU FC-BGA Substrates to a U.S. Tech Giant, Targets AI Servers in 2027",
+  "snippet": ""
+ },
+ {
+  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/health-and-beauty/pharmacy/from-periods-to-diapers-for-parents-niine-targets-rs-1000-crore-revenue-plans-rs-200-crore-fundraise/136585887",
+  "source": "ETRetail",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-09T08:30:42.000Z",
+  "title": "From periods to diapers for parents: Niine targets Rs 1,000 crore revenue, plans Rs 200 crore fundraise",
+  "snippet": "“We want to make Niine a personal hygiene assistant for your family. The intent is to have a complete basket of products that any consumer in any family will need,” Tulsiyan said in an interaction."
+ },
+ {
+  "id": "Salesforce Shopping Research::CBMiygJBVV95cUxQd01jcEJ4Y05oWVplbWh5cENScmlhV0F0UlBCSmFicWRRQVpXa0k4UkFOQWVJWmI4WVpjU01kSnlsQks3SGxfcmRqNmpCWEZzbmNTb3YyUmZ4U3NiUnZNN1F4U21ac3lVbWcwbGZSM3JVa0hNNjBQaGxQY3pJOHluNVNCUG8zSThUbExPdmlxTS0zX0k4czdSU2Z1bW5rLW9Ya01SLU8zMkxzUm9yQVpoRFlFVnVEdDBET1ZkZURCY0RnNlg0YXo0SkNzT0UybjJ2WWRzZWtFc2VvQ1lEX3lHUmRhRXJIVkpfMkJuTFVoWnJvcG9oaUdPQ1RlZ2xDck1BenF4aWNnbnNqQ293NFdicWFnbmRyR2dFVkxVaG56UE80RnF3Vm9qZzh5T1FoT1E1ckdlZXRqRWc1WDQ2TnNyMXVXcnB0ZExqYlE",
+  "source": "Salesforce Shopping Research",
   "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-08T07:19:58.000Z",
-  "title": "​​​Christmas favourites saved a muted November as Black Friday stole attention",
+  "publishedAt": "2026-12-08T17:19:37.000Z",
+  "title": "SMB Leaders Say AI Helps Them Stay Competitive and Lean, Even as 54% Lack In-House Agent-Building Expertise",
+  "snippet": ""
+ },
+ {
+  "id": "Capital One Shopping Research::CBMigAFBVV95cUxNYVgzcDVlVWhXUjZ1R0hOMUd4alFCakRZN0FES2YxZnRZdlB1d0lTYUpHZWxfQXVFQUZ1YXJVdjJ5ek9qYjF3Z0l5WEdKR083ZDB1RERWNkZvZkFGZmNYbDJaeldMWTJaQmduaXJWN3V5R2c0R0s3NWJsTmNfdWlkNQ",
+  "source": "Capital One Shopping Research",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-06T08:00:00.000Z",
+  "title": "Brick and Mortar (vs eCommerce) Statistics: Latest 2026 Data",
+  "snippet": ""
+ },
+ {
+  "id": "PYMNTS Data::CBMiswFBVV95cUxQSF9WUE50Wm5FcEJESzY2ekk1YzJibTA5ZEF4V1VkeTQ4SEtGMzFWbEI1V18zbDdLRHdxVFF2OHVBU2YxX29NWDE2OUxfQXlSa2tWejUzdGIzWDZRYk83N2d0NDBWaFZjbnhlYWZ3dzRqU1FJeGxkR0ZiN3pvVzQ0RVlBUm9xd2pJcnByYTZvVTdsNHJTd1FtZWJJc0F1YllrMU54UUpSdzE4TnBqZE5JdVBmUQ",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-04T19:24:28.000Z",
+  "title": "Instacart Tests Ads in AI Shopping Assistant Clementine",
   "snippet": ""
  }
 ]
