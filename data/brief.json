@@ -1,48 +1,45 @@
 {
- "updatedAt": "2026-12-10T18:51:02.796Z",
- "title": "Win on AI discovery and value while memory costs squeeze PC supply",
- "summary": "AI influenced ~$1 in $4 of Cyber Week spend; Adobe: AI traffic to retail sites +91%. Samsung raised DRAM prices ~20%; Omdia: US PC shipments -13.6% in 3Q26. Google added YouTube checkout; HP AI PCs near 60% of shipments.",
+ "updatedAt": "2026-12-11T09:51:18.053Z",
+ "title": "Win AI-led discovery and defend value as memory costs squeeze PCs",
+ "summary": "AI influenced ~$1 in $4 of Cyber Week spend; Cyber Monday hit $15.6B with AI traffic +91% (Adobe). Samsung raised DRAM prices ~20%; Omdia: US PC shipments -13.6% in 3Q26. Google added checkout to YouTube Ads; HP AI PCs near 60% of shipments.",
  "points": [
   {
-   "headline": "Memory costs and a shrinking US PC market squeeze 2027 supply and demand",
-   "detail": "Samsung lifted Q4 DRAM contract prices ~20%; DigiTimes sees notebook shipments cutting over 15% in 2027; Omdia: US PC shipments fell 13.6% in 3Q26. Plan pricing, mix and inventory for tighter supply.",
+   "headline": "AI now shapes peak-season buying, and checkout is moving into ads",
+   "detail": "AI influenced nearly $1 in $4 of Cyber Week spend and AI traffic to retail sites rose 91% (Adobe). Google added UCP checkout to YouTube Ads. We should make our catalog and checkout agent- and UCP-ready.",
+   "segment": "agentic",
+   "storyIds": [
+    "Retail Dive::https://www.retaildive.com/news/ai-influenced-spending-cyber-week-holiday-retail/876674/",
+    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
+    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364596"
+   ]
+  },
+  {
+   "headline": "Memory costs are squeezing PC supply, shipments and prices into 2027",
+   "detail": "Samsung raised Q4 DRAM contract prices ~20%; Omdia says US PC shipments fell 13.6% in 3Q26, and notebook demand stays soft into 2027. We should plan pricing, mix and promotions for tighter supply.",
    "segment": "pc",
    "storyIds": [
-    "DigiTimes::https://www.digitimes.com/news/a20261202PD237/notebooks-shipments-manufacturing-memory-price-2027.html",
-    "DigiTimes::https://www.digitimes.com/news/a20261208VL208/samsung-dram-2027-demand-hbm.html"
+    "DigiTimes::https://www.digitimes.com/news/a20261208VL208/samsung-dram-2027-demand-hbm.html",
+    "Omdia::CBMi5AFBVV95cUxQRllBVHc3WldZR2REbXBQVjZzYUZxX0ozSnhZSG1GOTNRQWRKUUFGMEFabVY1MFU0RV9nTGozOGtKYllFQ0ViY0J6SjlFcWFfa2FsUGNBNlFRN24ydVV0Y0VRX180SGtDVHlhNk9PUXV6T0JUT1dlUVhxNk9qYUlySmtSQVUtRE1UV25pYVNyZXNEUVJNejhHc1hIOFZVTU5XdmhCR2pXMDNGZGt4UXQyTVlUN1U4aE1Mb1BLREFWck0wNXpxck81SU1GWUt6bllkRTlwemNVWnhJUXV4WTF3U2VkUWs",
+    "DigiTimes::https://www.digitimes.com/news/a20261210PD223/market-supply-chain-2026-revenue-demand.html"
    ]
   },
   {
-   "headline": "AI is now a material sales channel: nearly $1 in $4 of Cyber Week spend",
-   "detail": "AI influenced nearly $1 in $4 of Cyber Week spend and AI users spent more; Adobe saw AI traffic to retail sites up 91%. Our store and product data must be readable by AI assistants.",
-   "segment": "agentic",
+   "headline": "A rival is leaning into AI PCs while holiday tech demand turns value-led",
+   "detail": "AI PCs reached nearly 60% of HP shipments. NIQ saw UK tech volumes hit a Black Friday low, and Circana ties tech sales to delayed buyers. We should stress value, financing and AI PC messaging.",
+   "segment": "pc",
    "storyIds": [
-    "Retail Dive::https://www.retaildive.com/news/ai-influenced-spending-cyber-week-holiday-retail/876674/"
+    "HP Newsroom::CBMingFBVV95cUxQcnVtd2psS1NIVUk2amVoeW1LRTVVSXMyZzFPSkxZa0dCZjVaNTJpQU52MXhleU5WeDVFS0ZVZlhRd3ducl91bjIyem5mS1llN1VVc1BIQXBCM09kUFlmT0dfNXo1ZTd3ZWtMd015U0hIR1ZadHFoRGVZNVoxbkxsclZxeElfS2RQdzAtMWF0Y0Z5d3VRRHhBTmRTaFVVdw",
+    "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s",
+    "TWICE::https://www.twice.com/?p=167266"
    ]
   },
   {
-   "headline": "Checkout moves into ads and AI: YouTube purchasing, Walmart’s AI conversion",
-   "detail": "Google’s shopping protocol now allows buying from YouTube ads in the US, and Walmart reports higher conversion from AI shoppers. We should check our catalog and checkout against these agent and ad flows.",
-   "segment": "agentic",
-   "storyIds": [
-    "TechCrunch::https://techcrunch.com/?p=3197650"
-   ]
-  },
-  {
-   "headline": "Peak demand is strong online but value-driven, with weak tech volumes in the UK",
-   "detail": "Cyber Monday hit a record $15.6B (+9.5%) with electronics in demand, while NIQ saw UK Tech & Durables volumes fall to their lowest on Black Friday. Lean on value and financing over deep discounts.",
+   "headline": "Small-business and holiday spending stay strong despite weaker volumes",
+   "detail": "Amex projects a 14-year high in small-business holiday spending and Adobe reports online holiday spend up 9.1%. We should push business bundles, financing and bulk offers.",
    "segment": "trends",
    "storyIds": [
-    "Retail Dive::https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
-    "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s"
-   ]
-  },
-  {
-   "headline": "HP says AI PCs are nearly 60% of its shipments",
-   "detail": "AI PCs becoming the majority of a rival’s shipments means AI PC merchandising and messaging in our store needs review.",
-   "segment": "pc",
-   "storyIds": [
-    "HP Newsroom::CBMingFBVV95cUxQcnVtd2psS1NIVUk2amVoeW1LRTVVSXMyZzFPSkxZa0dCZjVaNTJpQU52MXhleU5WeDVFS0ZVZlhRd3ducl91bjIyem5mS1llN1VVc1BIQXBCM09kUFlmT0dfNXo1ZTd3ZWtMd015U0hIR1ZadHFoRGVZNVoxbkxsclZxeElfS2RQdzAtMWF0Y0Z5d3VRRHhBTmRTaFVVdw"
+    "PYMNTS Data::CBMimAFBVV95cUxQMk5IN0ZvWjcxX2hDMFJQTHhpVzZPQlZ4T1NIdzZVWlFSMzQwNzB1TC13R3VFUUZONDR1ay1zNERJTG1rYUlYZERMZEYwTmt4TC1fNU1lNEZ3dEtJbDhSMkdvTDJjLVctN0JodWpRZDRjclVQTUdqM3J3S01YWDlGUGliZ091R3lWX193YzlyeFhhWHl1TlRfWg",
+    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364341"
    ]
   }
  ]
