@@ -1,314 +1,218 @@
 [
  {
-  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/amazon-launches-inventory-led-export-model-for-made-in-india-goods-starting-with-uae/136647828",
-  "source": "ETRetail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-11T08:21:41.000Z",
-  "title": "Amazon launches inventory-led export model for Made-in-India goods, starting with UAE",
-  "snippet": "Amazon has introduced an inventory-led online exports model focused on India-made products starting with the UAE. This initiative follows the government's approval for foreign-funded e-commerce firms to hold inventory…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261210VL205/seagate-price-data-data-center-cost.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-11T07:56:00.000Z",
-  "title": "Seagate says HDD orders locked in for next four quarters, price tests yet to find ceiling",
-  "snippet": "Seagate has purchase orders covering its next four quarters that set volumes, timing, and prices, while each quarter's small slice of extra supply still sells quickly at higher prices, chief financial officer Gianluca…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261209PD235/ai-server-pcb-hdi-high-end-2027.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-11T07:01:20.000Z",
-  "title": "DIGITIMES Insight: AI server multi-layer PCBs upgrade as HDI integration reshapes high-end board market",
-  "snippet": "As AI servers and high-speed switches continue to advance, printed circuit boards (PCBs) must simultaneously support high-speed signal transmission, dense routing, and high-current power delivery. Simply increasing…"
- },
- {
-  "id": "InternetRetailing::https://internetretailing.net/?p=76742",
-  "source": "InternetRetailing",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-11T06:07:00.000Z",
-  "title": "Retailers risk losing customers when communications go silent, new data finds",
-  "snippet": "More than six in 10 consumers are prepared to switch brands following retail communication failures, according to new research from Sinch. The post Retailers risk losing customers when communications go silent, new data…"
- },
- {
-  "id": "Counterpoint Research::CBMiugFBVV95cUxOaXlaNThHOFNwNHJKYlVsUDZLd2RzVVRHWi1ULUg3QUQ2U2ZEc2lvdXJtc2pMc0VFNElraGVzNnRuZ19CbUxJRlpWd2J2Y0FCZTd3TDJEY0l4MEJLTE1UWldfN3d1a3hES05JWVlON3lueENfMnBjTEg4U2RIWTllM1hBOHZobXBNTE1oOW1yQnIxWkExb2gtLU02TlNlZnRwNl9Dal81eC1UUi1jcmdzX3Uza09VR052dWc",
-  "source": "Counterpoint Research",
+  "id": "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1363215",
+  "source": "Digital Commerce 360",
   "sourceType": "Analyst",
-  "publishedAt": "2026-12-11T06:02:34.000Z",
-  "title": "Survey: 40% of Consumers Would Consider Refurbished Phones…",
+  "publishedAt": "2026-12-12T00:28:51.000Z",
+  "title": "Edible Brands’ plan to scale last-mile fulfillment",
+  "snippet": "[Editor’s note: A version of this article previously appeared in the 2026 Fulfillment Trend Report, which is available in full from the Digital Commerce 360 Industry Resources library.] Last-mile fulfillment and…"
+ },
+ {
+  "id": "Circana::CBMilgFBVV95cUxNX3ZRUGo5QVRCWThMWmg5elVRX0tKTE0wa3FmbW9ocUU2UEQ1S1dXOXFtMFpwejFyaVVfUjVaU3QwRlpuSWR3Mm4wRDFJajhNNC1fdVJPWWFCRk1nNzZZWG1pODhfei1NTC1kOXN0d2lqLVBEbUF3Z25EaS0ydVR5MmtCSk5CY3F3cHVQTnpNRE9ZZ1Z1cXc",
+  "source": "Circana",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-11T22:27:33.000Z",
+  "title": "Shoppers Are Asking AI What To Buy. Is Your Brand in the Answer?",
   "snippet": ""
  },
  {
-  "id": "IDC::CBMiZEFVX3lxTE5lUTkxMGszTVJiT2FrcTFlcnZqeDRJeTVHMWpMVW5wTUtkU1JlZjBobnhxSE9BcEdha19rVDB2NlJOTktVekhmNVkwdHptMXd0Z29aTUo2VlRsa1VuRGF6bTNOU04",
-  "source": "IDC",
-  "sourceType": "Analyst",
-  "publishedAt": "2026-12-11T05:07:20.000Z",
-  "title": "Nutanix Delivers Enterprise-Grade Virtualization to Small Business",
+  "id": "Retail TouchPoints::CBMiwwFBVV95cUxNQVVnaXN2d0JIREF6Wm9MLWdHek9lY2c0YzVWdDRfY05oc0xMQUZOdEtiaVJnUjhsMUFhLVRESU1weVN6eUZSY1FYNGZHQ2Z1VmFwbUtiQVN1d2h4LVZzUTJxMU5aYXJncUdidTJTYWVDcVByT21abkVMaWdBQmdhZEpCM05RbXVqV0s1aDVJbUFPaUxSMnQxeWtOQ2h4OFEwaTVTTWh4SmdhUTRsM0F0Z3l2RXBmbzNKLW9KUTRTQndQLWs",
+  "source": "Retail TouchPoints",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-11T20:05:14.000Z",
+  "title": "RetailTouchPoints.com Reflections 2026: AppsFlyer’s Elissa Brown",
   "snippet": ""
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261210PD213/samsung-meta-google-gemini-market.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-11T03:50:00.000Z",
-  "title": "Meta dominates screenless AI glasses as Samsung tests first pair in South Korea, US",
-  "snippet": "Samsung Electronics is partnering with Google and eyewear brands Gentle Monster and Warby Parker to extend mobile-device applications into visual recognition, voice interaction, and hands-free photography through its…"
+  "id": "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364608",
+  "source": "Digital Commerce 360",
+  "sourceType": "Analyst",
+  "publishedAt": "2026-12-11T19:33:45.000Z",
+  "title": "Lowe’s outlines plans to sell some products on Walmart Marketplace",
+  "snippet": "Lowe’s executives revealed that the home improvement retailer plans to begin selling appliances on Walmart Marketplace in 2027. The move, which they described during an Analyst and Investor Conference presentation on…"
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261210PD218/demand-kioxia-ssd-2026-training.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-11T03:50:00.000Z",
-  "title": "Kioxia boosts 2026 R&D spending 60% for agentic AI and SSD demand",
-  "snippet": "As AI shifts from training to inference, demand for storage and data transmission is rising. Kioxia is increasing investment in NAND flash and SSD technologies to target agentic AI and next-generation data centers."
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261211VL209/dram-nand-flash-usa-exports-regulation-capacity-equipment-2027.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-11T03:06:56.000Z",
-  "title": "US chip tool curbs on China could prolong memory shortages",
-  "snippet": "Proposed US restrictions on semiconductor manufacturing equipment exports to China could slow capacity expansion at Chinese memory chipmakers through 2028, prolonging global supply shortages and helping Samsung…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261211PD215/pmic-revenue-management-2026-ic.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-11T03:05:23.000Z",
-  "title": "PMIC suppliers post divergent November revenue as end markets split",
-  "snippet": "Power management IC (PMIC) suppliers posted sharply divergent revenue results in November 2026. Global Mixed-mode Technology (GMT) and ANPEC reported both month-over-month and year-over-year declines, while Leadtrend…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261209PD226/dell-data-center-infrastructure.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-11T02:28:50.000Z",
-  "title": "Dell CEO reveals Musk's 3 am calls over AI server delays, sees space data centers as 2030s prospect",
-  "snippet": "Dell Technologies founder and CEO Michael Dell recently revealed on the podcast Invest Like the Best that delays in server deliveries during the construction of the Colossus data center could prompt a phone call from…"
- },
- {
-  "id": "PYMNTS Data::CBMingFBVV95cUxPWUxsTFZCQWJyWVJwblJqNFBPRFJvWk1SSWlBUU9fV3VQTGdwNGQ1Vk53b2VSZGppZnVHbEt2eE13aUFQek1JbDRMTm1Qa1lLeHZicFNiLVE3cENBYkJtNGtlYnhIZzU1WUpLUEZfaDBucmxOTUFvQXJuYUxudnZmcjByVXBSZjZiN1hMM1RaeVdLMDl3TV8ycThrYU4tUQ",
+  "id": "PYMNTS Data::CBMiqwFBVV95cUxOZHlJeTBzT1dSVy1Gd3hfWWVEYVJScUU1emxlNnliSlR6Rm5uc0tETkw4OXQ0TXRYYmRXSXpiakszNk9ndkM0YzFoVnctcDVnZTlodmZiSjVfXzE5RlAyN21ZYTVyM0szelFTcWZTaFJ1aFRQWUVNNnY1cDVnaHZFbjc0S3dtZ3FOV3l4dF92cGhXYXA3RHdWZENOODd0YVBlQVFSWmVYLTBFQ2s",
   "source": "PYMNTS Data",
   "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-11T02:26:42.000Z",
-  "title": "Stitch Fix Woos Holiday Shoppers With Shoppable Gift Guides",
+  "publishedAt": "2026-12-11T19:02:02.000Z",
+  "title": "Consumers Are Sold on AI but Not on Paying for It",
   "snippet": ""
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261210VL235/samsung-sales-tv-lg-shipments.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-11T02:22:20.000Z",
-  "title": "Samsung bets on cheaper TVs as LG goes upmarket",
-  "snippet": "Samsung Electronics is expanding sales of televisions priced below US$1,000 while LG Electronics is focusing on models costing US$3,000 or more, as South Korea's two largest TV makers pursue different pricing strategies…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261210VL233/hbm-wafer-adoption-equipment-production.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-11T02:05:43.000Z",
-  "title": "HBM hybrid bonding could slip to HBM5",
-  "snippet": "Particle contamination during wafer dicing could delay widespread adoption of hybrid bonding in high-bandwidth memory (HBM) until HBM5, prolonging the use of conventional chip-stacking technologies at Samsung…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261211PD206/lg-silicon-valley-nvidia-lg-electronics-business.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-11T01:05:02.000Z",
-  "title": "LG Electronics reportedly opens first overseas robotics base in Silicon Valley",
-  "snippet": "LG Electronics has opened its first overseas robotics business base in Santa Clara, California, according to Asia Economy and Dong-A Ilbo, and several senior Nvidia figures are said to have visited the site recently."
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261211PD204/merry-revenue-business-e-commerce-2026.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-11T01:00:11.000Z",
-  "title": "V-color posts record monthly revenue as memory module sales grow",
-  "snippet": "Taiwanese apparel e-commerce operator V-color, formerly United Recommend International, posted record monthly revenue in November, as its newly launched memory module business expanded and its apparel e-commerce…"
- },
- {
-  "id": "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364596",
-  "source": "Digital Commerce 360",
-  "sourceType": "Analyst",
-  "publishedAt": "2026-12-11T00:42:55.000Z",
-  "title": "Google adds UCP support for purchases through YouTube Ads",
-  "snippet": "Google continued to expand use of its Universal Commerce Protocol (UCP) for online checkout, announcing that the technology would be put to use in YouTube Ads, as well as other integrations, following other rollouts in…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261210PD237/cmi-shipments-growth-commercial-revenue.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-10T23:56:33.000Z",
-  "title": "CMI shipments recover in November, new products target 2027 growth",
-  "snippet": "CMI said shipments for commercial laptops, consumer electronics, and military-grade products recovered in November, lifting its November 2026 revenue from October and bringing it broadly back to the level of a year…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261210PD239/shipments-revenue-2027-growth-2026.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-10T23:56:24.000Z",
-  "title": "Sysgration eyes 2-3x energy revenue growth in 2027 as BBU shipments ramp",
-  "snippet": "As battery backup unit (BBU) shipments ramp up, industrial PC (IPC) maker Sysgration posted consolidated revenue of NT$553 million (about US$16.75 million) in November 2026, marking a new monthly high for the fifth…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261210VL234/samsung-2027-tv-chips-shipments.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-10T23:56:12.000Z",
-  "title": "Samsung reportedly taps Chinese chipmaker for 2027 TVs",
-  "snippet": "Samsung Electronics is reportedly set to use chips from China's Amlogic in its 2027 entry-level television lineup, expanding a semiconductor supply chain traditionally served by its own chip designs and Taiwanese…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261209VL230/samsung-high-na-euv-asml-production-lam-research.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-10T23:55:41.000Z",
-  "title": "Samsung, Imec demonstrate 18nm-pitch wiring using High-NA EUV",
-  "snippet": "Samsung Electronics, Imec, ASML and Lam Research made ruthenium wires at an 18nm pitch with a single exposure of High-NA extreme ultraviolet (EUV) lithography and found no electrical defects in test structures with…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261210PD225/sinbon-equipment-2030-demand-electronic-components.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-10T23:55:23.000Z",
-  "title": "Sinbon sees semiconductor equipment demand through 2030, capex over 5x",
-  "snippet": "Sinbon, a designer of electronic components and provider of customized solutions, said at its investor conference on December 9, 2026, that order visibility for semiconductor equipment extends through 2030. The company…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261210PD226/packaging-roadmap-materials-technology-demand.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-10T23:52:47.000Z",
-  "title": "EMIB pioneer outlines five advanced packaging breakthroughs, urges 15-year roadmap",
-  "snippet": "Advanced packaging is taking on a growing role in the post-Moore era. Ravi Mahajan, a retired Intel Fellow known as the \"father of EMIB\", said advanced packaging must advance in five areas to support the continued surge…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261210PD223/market-supply-chain-2026-revenue-demand.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-10T23:52:18.000Z",
-  "title": "Notebook market slump to persist, with 5-year shipment CAGR seen at just 2%",
-  "snippet": "The notebook supply chain expects the lackluster peak season of the second half of 2026 to drag into the first half of 2027, with little relief in sight. Persistently high prices for memory and other key components are…"
- },
- {
-  "id": "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364562",
-  "source": "Digital Commerce 360",
-  "sourceType": "Analyst",
-  "publishedAt": "2026-12-10T23:16:53.000Z",
-  "title": "Chewy sees promise in vet clinics, agentic traffic as Q3 sales rise 8.3%",
-  "snippet": "Chewy Inc. boosted net sales and gross margin in its fiscal third quarter ended Nov. 1, with quarterly results showing some growth in its Autoship business, as well as net sales per active customer. Altogether, Chewy’s…"
- },
- {
-  "id": "Retail TouchPoints::CBMi8AFBVV95cUxNZGdyRDNoUC1DS3h2ODh3RXdQa1V5TFNQODhyYjlTU0xsMHg0eXlvQktaVzlXWnUxNno1Sk5fMWFVc3B3MFZ3SzJBQ2hNTC1TUFNrRUdQT1NJak9MamJTekZwRnBPRWcxQmpRbnJlSUVFYjYtXzhJWW04b3NDN1JJVVpCMkhTV05ZRVpscUdqcHBWdHFFSFBuaV9Yc214XzhLT3dXdU55UXJ1UEVJLXhmSmY3MFB2WW5qWFpnZzdjVEFwcDAxbjBJYjFzamFYYzBvVWw1VmpmMWNLN1hOSlI3Q3hPa3ZoYUs2aHRudU1NZUM",
+  "id": "Retail TouchPoints::CBMiwgFBVV95cUxNWEJxX2FmUWJjWnZ2VW9CZ2x5cGJ1M1lxUE9lVWlMSVo1UGU4T21zQWJEX3d4dDE5a3dURTZWekh6WXB0aW9nanIxeEkyX19udFB4R056bXFRaEVpZjdCcDRYWDI1dnctdGFYWEJMWk1EZUl6b1hoeHdRSjJ4TG9Hb2x6UXN5V2NoOHZEV2hFMDF3Q3ZvcjV6X3JJdy1qQ0ZjQnd4MGlXaWJ0SHUyZnRuSHBjRmhlenoyMXRiYXZYX21mZw",
   "source": "Retail TouchPoints",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-10T23:04:45.000Z",
-  "title": "ReatilTouchPpoints.com 2026 Reflections: Manhattan Associates Thomas Lichtwerch and Robby Dewling",
+  "publishedAt": "2026-12-11T18:05:35.000Z",
+  "title": "​​RetailTouchPoints.com Reflection 2026: Kinetic319’s Adam Ortman",
   "snippet": ""
  },
  {
-  "id": "Modern Retail::https://www.modernretail.co/?p=176669",
-  "source": "Modern Retail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-10T22:17:13.000Z",
-  "title": "Costco’s slowing membership growth puts a damper on earnings",
-  "snippet": "The wholesale retailer’s operating margin dipped to 3.85% in the first quarter ending Nov. 22, down from 3.99% in the prior quarter. Analysts say decelerating membership growth could be contributing to the lower…"
- },
- {
-  "id": "TechCrunch::https://techcrunch.com/?p=3197809",
-  "source": "TechCrunch",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-10T21:58:08.000Z",
-  "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
-  "snippet": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own."
- },
- {
-  "id": "PYMNTS::https://www.pymnts.com/?p=4465566",
-  "source": "PYMNTS",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-10T21:53:46.000Z",
-  "title": "Google Brings Direct Checkout to YouTube Ads Through Commerce Protocol",
-  "snippet": "Google is expanding its shopping infrastructure to let consumers purchase products directly from YouTube advertisements, bringing checkout closer to the point of product discovery. The company announced Thursday (Dec…"
- },
- {
-  "id": "Salesforce Shopping Research::CBMic0FVX3lxTE1iVmRtMjd3dldSOWZDX2JDVUN2eUNLTU42dF9rSGRQMUxGQ1hWWDlmX2ItbHhjSXNnQjllRWlWeTZnOUl3MjdjTlpjOFp5am5oS1Z3cXphSEFyUUlMNzZRSmEtY1lRV0tybWtNZjRTSGFpeW8",
-  "source": "Salesforce Shopping Research",
+  "id": "Circana::CBMioAFBVV95cUxPUHFoam1qcFRETTgwbExjaE5GX2ItRldreDhlcnpDYnEwTlRCMW1QUHFFY0JsRnk5WHI4QXc4UnB5bEF1YWw4M0ZqcXNRRXpRUnJ0cG4zVTlZelFoczl0MUtFcHJSR3FZQ3dLV3p6emdLZnNHMTMxNE9mME5ud3ozQzk5akhQMTEtc0dkbXZ0OHl1WTh4eTlJb2pqOHlrLVh5",
+  "source": "Circana",
   "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-10T21:21:14.000Z",
-  "title": "As Shopping Goes AI, Brand Agents Step up as Stores’ Star Associates",
+  "publishedAt": "2026-12-11T17:18:45.000Z",
+  "title": "Holiday 2026 Trends: Emotion Is Driving Shoppers",
   "snippet": ""
  },
  {
-  "id": "Retail TouchPoints::CBMisgFBVV95cUxNMUtmZDBRYVZZV1lZZEJlY195SlRwbHhGajNybG53VVByRVdvZzdZaUVqYXNaNnhEUll5cGlfdXVJR2VQSEhIaER5WkJJc3R4b1cxSFV4bUUtQjVGdjRlaXRDYkhJZXRNa2MwSHVBbXVYRDdpa1NQNDh5WTZzWXg2dm1FdFF4LWRpUWhjdG8zOWZLN2RscnFHQUg0WU9uaEtRaVk2VjBfLTdVLWJCMW1sNUJ3",
-  "source": "Retail TouchPoints",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-10T20:04:38.000Z",
-  "title": "AI Users Bend Truth to Get Past AI Customer Service: TELUS Digital",
-  "snippet": ""
- },
- {
-  "id": "Retail TouchPoints::CBMiyAFBVV95cUxPeFJvbmo1VUFvNkNwR2lDYnJPcGk2R2dKd1YxMFhJX2FRYXd4SVVYZzBCVzhPQUdyUHk0bVFiZGlWOU1LbVByeTR0NTBGY3BSVGhfWnRaeXd2ZnY1Ny1rajQzMVI3c01BUy00TkkxSTVCcVhTSTViUDZKd2dKQmU1Q1Q5RWpyQUpvUTI2ZldzUmQ2aktOMk9kYTg5d21WbXZVSnU3QWhYNmtZYzJTcUVFNUp0WVQtS0xVVVhrb1FZcEhiLWJrbEsydA",
-  "source": "Retail TouchPoints",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-10T18:44:36.000Z",
-  "title": "RetailTouchPoints.com Reflections 2026: CVS Health’s Akanksha Khanna",
-  "snippet": ""
- },
- {
-  "id": "Retail Dive::https://www.retaildive.com/news/meta-lab-opens-mall-of-america-experience/876964/",
+  "id": "Retail Dive::https://www.retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897/",
   "source": "Retail Dive",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-10T18:03:00.000Z",
-  "title": "Meta Lab opens Mall of America experience",
-  "snippet": "The boutique kiosk features Meta’s full lineup of AI glasses, and adds to the tech company’s retail presence."
+  "publishedAt": "2026-12-11T17:04:00.000Z",
+  "title": "Beauty, apparel set to win with last-minute holiday shoppers",
+  "snippet": "Consumers feeling economic pressures may give these categories a boost in the final weeks of seasonal shopping, according to a new report."
  },
  {
-  "id": "Retail TouchPoints::CBMi2wFBVV95cUxOZ2pSNXBBRWJzSTFkMFU1Z0RucFJNZXk0X1d2UUtZQkpwZmFwYzhkQkR1MFdMc25SeTRxcm1MYlJpMTFaV09VaFc0RjA3NzR0MDBlQy1ObEduZUxhRDNqSXlhMi1nVG9oUWJxaEp6QURXc3FhcUxud1B5SGZ1cldEVmRWVmRyanJ0WFhlVDBFclkxbVBvMGQza2hrMGV2U0pGekpEN1VIMktFX01GenZHQ2NWT1p1YlVHSE5uaHdaLTllOUVER21hR3Z2SXF0TDN2OWhad25sdHVSdHM",
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261209PD223/biotech-medical-taiwan-equipment-supply-chain.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-11T17:01:00.000Z",
+  "title": "Commentary: Electronics and biotech industries converge to reshape Taiwan's medical supply chain",
+  "snippet": "Electronics companies are moving beyond medical equipment to help biotech firms develop manufacturing processes, a shift that stands out at the 2026 Healthcare+ Expo Taiwan. Over the past decade, Taiwan's electronics…"
+ },
+ {
+  "id": "Retail Dive::https://www.retaildive.com/news/rh-blames-low-demand-on-housing-market-analysts-are-skeptical/877091/",
+  "source": "Retail Dive",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-11T16:53:00.000Z",
+  "title": "RH blames low demand on housing market. Analysts are skeptical.",
+  "snippet": "The luxury home furnishings company reported a Q3 earnings miss and lowered guidance more than expected by industry experts."
+ },
+ {
+  "id": "Retail Dive::https://www.retaildive.com/news/rent-the-runway-adds-another-nordstrom-alum-c-suite-chief-technology-officer/877060/",
+  "source": "Retail Dive",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-11T16:28:00.000Z",
+  "title": "Rent the Runway adds another Nordstrom alum to its C-suite",
+  "snippet": "The company appointed Chris Teufel as its new technology chief, filling a role that has been in transition since 2023."
+ },
+ {
+  "id": "Circana::CBMipwFBVV95cUxQdnVuLTJ4Ymp6N1dWcElMdVZKOFNPWTRIalROa0F5NUFYRTNFeW4zTXNFNXNvN3VDYlpsSGVnVDFEXzc4SHNjVm0tM2xUYlRGOFRObFlIMTItbDh4eWQ4SDFqOE5wVEg1a0R4SGtMNlJUeS10TW10SjJNLVUxNFBCLWM3Ujk3NkRBSEFKeTNJVm9PbmFRd2xEbHpraHFiN2pjWldkdkJiZw",
+  "source": "Circana",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-11T16:23:42.000Z",
+  "title": "Shoppers Trust AI To Research, Not To Buy: What It Means for Agentic Commerce",
+  "snippet": ""
+ },
+ {
+  "id": "Retail Dive::https://www.retaildive.com/news/creators-drive-sales-tiktok-shop-black-friday-campaign/877053/",
+  "source": "Retail Dive",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-11T15:53:00.000Z",
+  "title": "Creators drive $1B in sales on TikTok Shop during Black Friday campaign",
+  "snippet": "Multiple new brands and retailers have flocked to the app this year, including Sephora, Birkenstock and Stanley 1913."
+ },
+ {
+  "id": "Retail Dive::https://www.retaildive.com/news/ll-bean-exits-japan-and-vera-bradley-raises-outlook/877020/",
+  "source": "Retail Dive",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-11T15:23:00.000Z",
+  "title": "L.L. Bean exits Japan and Vera Bradley raises outlook",
+  "snippet": "The apparel retailer is closing its stores and website across the country by early next year. Meanwhile, Vera Bradley is “pleased with the progress” it has made on its turnaround."
+ },
+ {
+  "id": "Retail TouchPoints::CBMiwAFBVV95cUxOMGQ3Ml9WMDVwZ244Y0w5Mm5XZFZ5Qld5Z0w5d1B0UkZNVnhnMnNnbTNyeHlzM1FFcWhHR0RURmtSeHR1N2xycFY2UGlTYWkyWDdRcWYyWm1mQU5rNnI2bURBWU9MOG9mYXZkNHRYeUhhVDU0eFFZQ0RWZjFKT05tUWRlUm9wVUJPdGFQeHQzRVJ5MHJCRDBQSGllZlRLamtWQk1OQTZSMGlqR0hDc3R0M1ZPdml2cVlNWEtJSTRJOGk",
   "source": "Retail TouchPoints",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-10T14:19:54.000Z",
-  "title": "Shopping. Spending. Subscriptions.",
+  "publishedAt": "2026-12-11T15:04:45.000Z",
+  "title": "RetailTouchPoints.com 2026 Reflections: Volopay’s Rajith Shaji",
   "snippet": ""
  },
  {
-  "id": "Reuters::CBMi1wFBVV95cUxNdVhtVEtQOENuS3pKTk9LOU1wT2dlejFjUzhmVUE4S0lNZF9pV3NDbHVMNVdOYzY5R1k3NW1WaXN1cVFXZ0dpdVR3RmNnWXdpTDI0MFhscGhEaGlMYXg0UFc5OERNNnJuYk9aamVIajRvQXdIczV2ZGR3aHFmT3h6UC1tZ0VjcENmYVVNS3VpazBFamQ3UmtWS2E1MHZLT2czNzR4Vk0zR25nRGY4emtHVHNfVUstcnhHLVg0eXdXVFFZNFBRY3hKOHl3RjJkQ3Zhck0wODljMA",
+  "id": "Dell Blog::https://www.dell.com/en-us/blog/how-to-extend-pc-supply-chain-assurance-to-firmware",
+  "source": "Dell Blog",
+  "sourceType": "Competitor Newsroom",
+  "publishedAt": "2026-12-11T15:00:00.000Z",
+  "title": "How to Extend PC Supply Chain Assurance to Firmware",
+  "snippet": "See how Dell Secured Firmware Verification (SFV) helps IT and security teams compare PC firmware evidence with a signed reference during device deployment."
+ },
+ {
+  "id": "TWICE::https://www.twice.com/?p=167454",
+  "source": "TWICE",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-11T14:01:45.000Z",
+  "title": "Kwikset Launches Portable Door Lock For Travelers",
+  "snippet": "The $19.99 lock adds another layer of security to hotel rooms, vacation rentals and other inward-swinging doors"
+ },
+ {
+  "id": "TWICE::https://www.twice.com/?p=167458",
+  "source": "TWICE",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-11T14:01:25.000Z",
+  "title": "kGoal Brings Smart Technology To Pelvic Health",
+  "snippet": "kGoal offers three principal trainers, each designed for different preferences and training needs"
+ },
+ {
+  "id": "TWICE::https://www.twice.com/?p=167427",
+  "source": "TWICE",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-11T14:00:18.000Z",
+  "title": "Agility CEO Peggy Johnson To Keynote CES 2027 Leaders In Technology Dinner",
+  "snippet": "CNBC's Julia Boorstin will interview Johnson on physical AI and workplace automation"
+ },
+ {
+  "id": "Inc42::https://inc42.com/?p=584660",
+  "source": "Inc42",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-11T12:13:18.000Z",
+  "title": "Sachin Bansal Challenges Fresh ED Notice Over Flipkart’s Myntra Acquisition",
+  "snippet": "Flipkart cofounder and Navi founder Sachin Bansal has challenged a fresh show-cause notice from the ED over alleged foreign exchange…"
+ },
+ {
+  "id": "Retail TouchPoints::CBMi_wFBVV95cUxQakRnVDFOVkJZd3liQm8wN0djWEF5Z25kaUtqdUdHcl9JSHNmN3h1eTFTeDZMbkI4QTJRWTdGZEplYVB1eDFWUHg2aEUwMlpQbjBSOVBFRjdraUlzbVdIckdsb2gzMlVKUjhtR09GNHdGT2VuVnRybFhtY0JhNnlUbmtlOXUtX3d2US04eENJdmpfbnlDQ0d2WDBSMU9xRDZkVllRdHVuS3pyMURSdllUU3RnaXhWM3hKb2YyWnJIZE45RnRHSktlekVOZUd5dUszSHc3MWhRWDZrVnhway1HamtudVJBTm9tUnY4bG9KUkt3cEU2VFdRNlR6VmtUenM",
+  "source": "Retail TouchPoints",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-11T12:05:11.000Z",
+  "title": "Easing the Holiday Rush: Why the Frontline Employee Experience is Retail’s Most Critical Peak-Season Metric",
+  "snippet": ""
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261211RS400/notebooks-shipments-demand-2026-taiwan.html?chid=2",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-11T10:31:00.000Z",
+  "title": "Taiwan notebook industry, 3Q 2026",
+  "snippet": "This report tracks global notebook (NB) shipments and Taiwan-based NB ODM shipments for the third quarter of 2026 and the outlook for the fourth quarter, examining supply-side and demand-side factors, major NB vendor…"
+ },
+ {
+  "id": "TrendForce::CBMi0gFBVV95cUxNQnBCWUdCc2FRUjNJaTA5TVd6V2RGdUl5UzNXdUN1djZxS0xpZkRfOGtkMS1QWW05aDdaTjdoazItdjFtMVhzazc4Y1pxMHJxeGZfbldSU2pfa29sVG1XdndDd3UzeDNycjVBNGlIUHNnT0Y0QXJ0Zzh2cG1FQUluMWRBbUZQMEJZbFNpcjJVZTdjSzBzU3NrUGlEcDY2RnZTMW1zeWpmOExINWhtTGViNEI1Q1pNbHpFLVRja3k5LUxHcF83MDB6V3dSTTd0b0psZWc",
+  "source": "TrendForce",
+  "sourceType": "Analyst",
+  "publishedAt": "2026-12-11T05:11:58.000Z",
+  "title": "[News] U.S. ITC Launches DDR5 and SSD Patent Probe, Raising Import Risks for Kingston and Lenovo",
+  "snippet": ""
+ },
+ {
+  "id": "Gartner::CBMiV0FVX3lxTE82TGUyLXRWV09OUHdtRV9HTnVfWmtMbDJfcm5KLVUxNC1BbzI1WG91OVcyVnVoSDE2UjdJX2VlbVJaRkRDUXo5UEVFQmNzeHgtZ2l3Y1dfZw",
+  "source": "Gartner",
+  "sourceType": "Analyst",
+  "publishedAt": "2026-12-10T08:00:00.000Z",
+  "title": "IT Key Metrics Data 2027: Industry Measures — Public Cloud Spending Trends",
+  "snippet": ""
+ },
+ {
+  "id": "PYMNTS Data::CBMipwFBVV95cUxOLU1YOFYxcHlfMnlCYjcwWll5QVM2Y0hDMGRzU0FQQ05qN0NiVUw3M1JyOUp0TE5DMDNyZXNLN1RRb2ZRSjJtSHBVcVlORkxjYWJGUDlDeTRqcVA0dEhuWlBrRlhhVU5QY1hsckI2N1NLbWYxN1FsQnpHSUktSXpSbTZnckRPdFBZNTctdEQ4RF9DNTZHNm1RTmFDQUNXYUlfXzJrUlRnYw",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-08T20:47:34.000Z",
+  "title": "Amazon Deploys Robots Alongside Delivery Associates in Austin",
+  "snippet": ""
+ },
+ {
+  "id": "IDC::CBMiYkFVX3lxTE5vMlJPOXZCX1YxTHdmQXJTdVRJRUxzWlRzQWRJczc0WFJ5a0tpLWNGcXBGSEhfNUR4RVVSUVFVSk5NbWxjVi1peVhhWHFlTjMzRm0wYlE0bmFJb19pcWltbW93",
+  "source": "IDC",
+  "sourceType": "Analyst",
+  "publishedAt": "2026-12-08T03:28:12.000Z",
+  "title": "IDC Survey Spotlight: How Many U.S. Consumers Use an eSIM, and What Drives Adoption?",
+  "snippet": ""
+ },
+ {
+  "id": "Reuters::CBMivwFBVV95cUxOaEVLVzFYdGJNb21SWG42RTVPTkk1M3I0ZzQ1ZE9TVlRBS19xNm1zQWlhdkhXUlZZeXBQOUlqd2tJbUpMLS1iRVpFcE5kUk1Fb1NRcXlaZ0xxSmY5Sk1RRWpCbEZETVdjbzl1MzFjNzlhd0lsLTlHYnJVT0JuWnhiOTBESklhR292WldSdWRsTWZJZUxDT3VHRDBMOUNhZTlpUGFHNzhwNmwyWmJ6VEZrWVZoa2E4endzS01PcmpUZw",
   "source": "Reuters",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-09T19:17:43.000Z",
-  "title": "PepsiCo names new US food and beverage leaders, scraps delivery integration, internal letter shows",
-  "snippet": ""
- },
- {
-  "id": "PYMNTS Data::CBMipwFBVV95cUxNTjJMSjk4Z0pTN0FUX3Rab2dRQjE1NmxHZURodi1sUE1VaHhuLURMMzFGS0FqeEFyR2xuMU5LZWNEWmgxZkJfbHNRUlBGRmo2WUNKUGwzQlZVanVJWGt4c0thUzFwLUpKZExjTlpHOVZsbS1fV3pQS1Bjc2RXUFRjZEdtZ0FEY2JIRVR4UjlJNXFsTnBjaGZIVXkzRHNqX19YSHN1cGl1WQ",
-  "source": "PYMNTS Data",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-08T19:12:34.000Z",
-  "title": "Amazon Same-Day Fresh Grocery Delivery Reaches 3K Communities",
-  "snippet": ""
- },
- {
-  "id": "PYMNTS Data::CBMinAFBVV95cUxPeEpXWVBiM2ZzbDJsd2UzTGN3SHpCWDlPM1VPR1BPbkF6eFVKay1rd2Q2aU9QUmhGVHRqTlVPcnltVnk4eXpseHJpalF3WXJaeFVHMndNX0J4amt0OXJONk1EOGl4SzlnMHRfVGVGVERTaG4zeWFzQ25FVVh1YlNZTWhIT1dhdUZIU3pMZVd6MnZmdjF1WkJSLUhwaVY",
-  "source": "PYMNTS Data",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-08T14:07:34.000Z",
-  "title": "Grubhub and Instacart Vets Launch Food Delivery Firm Bites",
-  "snippet": ""
- },
- {
-  "id": "PYMNTS Data::CBMitAFBVV95cUxOQkhkUVRlcTk5UEtncmEtbWtpTTloNlFDeldqblFCUjlDUzdVaXZKR2lYeUlJUUJCNzZ5ZzZ4UG9LVzFOUndfWDdQcUxJTk02WWlkVnlqczU4dzR4VVp3Q1lia2FBY0xTUjRGMXlNYTg0VVFnR2l3ZDh6czA0cDlieDB1NlBEQ09uSFQ3c1Z0UVlRQ0NIM0ZOdkNqZE5DV3kxWEVEOHE3S1dJSGpvOTlmbzhReng",
-  "source": "PYMNTS Data",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-07T09:04:27.000Z",
-  "title": "Small Businesses Find Their Next Hire May Be an AI Agent",
-  "snippet": ""
- },
- {
-  "id": "Capital One Shopping Research::CBMid0FVX3lxTE1VYlZPMnYzZ0tqN09kdnhnSzNuazFNU25oWkVnbkxfWDNTLU1CbmhZSjBhWExTV0lKTlhHeXYydlRlMkJxQUlKMlBQMHVCWFNVcExrZC1xX3k4elZHT095SEVLaVpZNlRxUkZ5cGZ3Z0U3RmJrMnlJ",
-  "source": "Capital One Shopping Research",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-11-30T08:00:00.000Z",
-  "title": "Holiday Shopping Statistics by Year (2026): Sales Data & Behavior",
+  "publishedAt": "2026-12-07T10:12:06.000Z",
+  "title": "US banks face pushback on efforts to shift liability for AI agents to consumers",
   "snippet": ""
  }
 ]
