@@ -7206,5 +7206,59 @@
   "content_type": "news",
   "competitors": [],
   "publishedAt": "2026-12-07T10:12:06.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/east-india-most-open-to-fashion-trends-north-leads-adoption-says-myntra-kantar-report/136677266": {
+  "keep": false,
+  "publishedAt": "2026-12-12T09:33:05.000Z"
+ },
+ "Inc42::https://inc42.com/?p=584724": {
+  "keep": false,
+  "publishedAt": "2026-12-12T08:31:02.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/apparel-fashion/dockers-makes-india-debut-with-e-commerce-launch-thomas-scott-to-drive-retail-expansion/136674160": {
+  "keep": false,
+  "publishedAt": "2026-12-12T06:26:50.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/apparel-fashion/cupid-converts-84-lakh-style-baazar-warrants-into-shares-stake-valued-at-rs-520-crore/136674020": {
+  "keep": false,
+  "publishedAt": "2026-12-12T06:20:37.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261211VL217/lg-innotek-production-pc-cpu-fc-bga.html": {
+  "keep": false,
+  "publishedAt": "2026-12-12T06:20:03.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261211VL216/openai-hardware-chatgpt-shanghai-luxshare.html": {
+  "keep": false,
+  "publishedAt": "2026-12-12T06:19:44.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html": {
+  "keep": false,
+  "publishedAt": "2026-12-12T06:19:29.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261211PD230/revenue-2026-driver-ic-ddi-growth.html": {
+  "keep": false,
+  "publishedAt": "2026-12-12T06:17:48.000Z"
+ },
+ "Gartner::CBMiV0FVX3lxTE80emU5V2w4SVNmWDhxNXpiTE43TzJGODVqS0JCRFc5QzU1cUhFSzMxajJtWFd6dVZ2QmRqR2lsUWwtdjBGUzhybkR4OWN4N0RkbG14eVVxYw": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Gartner issues 4Q26 forecast for PCs, tablets and smartphones through 2030",
+  "short_headline": "Gartner 4Q26 PC and tablet forecast to 2030",
+  "takeaway": "Gartner’s updated outlook is a benchmark for our unit and pricing plans; we should check its PC and tablet assumptions against our own.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-11T08:00:00.000Z"
+ },
+ "PYMNTS Data::CBMi0gFBVV95cUxONEZFOVpmY01HbHZqUmhubTZObzdYVUZvbFF3Nl9VZnZ4ekpmSG8zTGhhV040ZWxVcXNQU05XRDEyaWZvcGhIQXU3dFVkc2NKRE5nbHhVcVl0b0tkQTVUdHMyRV91Y2RLaWhHbHFIejNZQl9MUlR2R0g2SWJmclVXMmRBZGJuTnZ4cmZGSnh4Nm11Q0pYVW9pY0l0WDZIR1d2TVJMYWVGai13WmpMb0JqazdOU2Zud1NmdGxtMDFXaGg1Zi11MWtxbUhlZk1PS1pLRHc": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Thredd CEO: agentic commerce has demand on its side but faces a payments problem",
+  "short_headline": "Agentic commerce has demand but a payments problem",
+  "takeaway": "Payments readiness may limit agent-led buying, so we should check how our checkout and payment partners would handle agent purchases.",
+  "importance": 3,
+  "content_type": "opinion",
+  "competitors": [],
+  "publishedAt": "2026-12-09T09:02:34.000Z"
  }
 }

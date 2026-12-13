@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-12T06:50:43.804Z",
- "title": "AI now shapes holiday buying, and memory costs squeeze our PC margins",
- "summary": "AI influenced nearly $1 in $4 of Cyber Week spend (Retail Dive); Cyber Monday hit $15.6B (Adobe). Samsung raised Q4 DRAM prices ~20%; Omdia: US PC shipments fell 13.6% in 3Q26. Google added UCP checkout to YouTube ads.",
+ "updatedAt": "2026-12-13T00:50:22.500Z",
+ "title": "Shopping starts with AI and PC costs are rising, so our store must adapt",
+ "summary": "AI influenced nearly $1 in $4 of Cyber Week spend (Retail Dive); Walmart sees higher conversion from AI shoppers. HP: AI PCs near 60% of shipments. Samsung raised Q4 DRAM ~20%; Omdia: US PC shipments fell 13.6% in 3Q26.",
  "points": [
   {
    "headline": "AI-assisted shopping is material at peak and checkout is moving into ads",
@@ -10,7 +10,16 @@
    "storyIds": [
     "Retail Dive::https://www.retaildive.com/news/ai-influenced-spending-cyber-week-holiday-retail/876674/",
     "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364596",
-    "TechCrunch::https://techcrunch.com/?p=3197650"
+    "TechCrunch::https://techcrunch.com/?p=3197650",
+    "PYMNTS Data::CBMiwAFBVV95cUxONURlSGtZLTJiN0tzSFFFWGpheW54cFJockJtZUQzdzdBT01qcHZUYXk4aUhLUFFZQ0M0SkJsTk51RFAxQ25UWVV2WnNxMTh3ZF9tNUFvOVRsaklOQkU4RHQwTXduVnJKWlRxbFZ2dUpSYjh2YXczQWJYUHBxNTNPazR4N19IMFFmZTJ0Y3hFQlBVUS14Z0dXYXFFRGxjNDA0LUVtREw0eVBDUVktTDN3S0Q3djl3M3RhMENYZmo3NnU"
+   ]
+  },
+  {
+   "headline": "HP says AI PCs are nearly 60% of its shipments, so AI PC is the default",
+   "detail": "HP reports AI PCs near 60% of shipments. Our store merchandising and AI PC messaging should treat AI PCs as the mainstream offer, not a niche.",
+   "segment": "pc",
+   "storyIds": [
+    "HP Newsroom::CBMingFBVV95cUxQcnVtd2psS1NIVUk2amVoeW1LRTVVSXMyZzFPSkxZa0dCZjVaNTJpQU52MXhleU5WeDVFS0ZVZlhRd3ducl91bjIyem5mS1llN1VVc1BIQXBCM09kUFlmT0dfNXo1ZTd3ZWtMd015U0hIR1ZadHFoRGVZNVoxbkxsclZxeElfS2RQdzAtMWF0Y0Z5d3VRRHhBTmRTaFVVdw"
    ]
   },
   {
