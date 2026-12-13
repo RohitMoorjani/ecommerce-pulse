@@ -1,82 +1,34 @@
 [
  {
-  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/east-india-most-open-to-fashion-trends-north-leads-adoption-says-myntra-kantar-report/136677266",
-  "source": "ETRetail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-12T09:33:05.000Z",
-  "title": "East India most open to fashion trends; North leads adoption, says Myntra-Kantar report",
-  "snippet": "Myntra-Kantar reports regional differences in Indian fashion preferences, experimentation, trend adoption, spending and style choices. Eastern shoppers experiment more, while northern consumers adopt trends and value…"
- },
- {
-  "id": "Inc42::https://inc42.com/?p=584724",
-  "source": "Inc42",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-12T08:31:02.000Z",
-  "title": "Meesho’s Year Of New Tricks",
-  "snippet": "Since its inception in 2015, Meesho has focused on making ecommerce affordable for India’s price-conscious consumers, especially in Tier II…"
- },
- {
-  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/apparel-fashion/dockers-makes-india-debut-with-e-commerce-launch-thomas-scott-to-drive-retail-expansion/136674160",
-  "source": "ETRetail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-12T06:26:50.000Z",
-  "title": "Dockers makes India debut with e-commerce launch; Thomas Scott to drive retail expansion",
-  "snippet": "Dockers launched its official India e-commerce website under an exclusive licensing agreement with Thomas Scott. Thomas Scott will manage product design, development, manufacturing, distribution, retail and e-commerce…"
- },
- {
-  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/apparel-fashion/cupid-converts-84-lakh-style-baazar-warrants-into-shares-stake-valued-at-rs-520-crore/136674020",
-  "source": "ETRetail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-12T06:20:37.000Z",
-  "title": "Cupid converts 84 lakh Style Baazar warrants into shares; stake valued at Rs 520 crore",
-  "snippet": "Cupid converted 39 lakh warrants, taking its Baazar Style Retail conversion total to 84 lakh shares. The converted shares are valued at Rs 520 crore, against an acquisition cost of Rs 275.73 crore. Cupid paid Rs 96.02…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261211VL217/lg-innotek-production-pc-cpu-fc-bga.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-12T06:20:03.000Z",
-  "title": "LG Innotek reportedly ships PC CPU substrates to North American tech giant",
-  "snippet": "LG Innotek has begun mass production of flip-chip ball grid array (FC-BGA) substrates for PC processors and is reportedly supplying them to a major North American technology company as established substrate…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261211VL216/openai-hardware-chatgpt-shanghai-luxshare.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-12T06:19:44.000Z",
-  "title": "OpenAI enters China for hardware, not ChatGPT",
-  "snippet": "OpenAI has set up its first company in China, and it is not there to sell ChatGPT. Aolian (Shanghai) Supply Chain Management Co. is registered for supply chain management, procurement, and electronics hardware sales…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-12T06:19:29.000Z",
-  "title": "Samsung, TSMC, Tesla compete for engineers in Texas",
-  "snippet": "Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261211PD230/revenue-2026-driver-ic-ddi-growth.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-12T06:17:48.000Z",
-  "title": "DDI firms post November 2026 revenue growth on base effects as outlook remains tough",
-  "snippet": "Five of six Taiwanese display driver IC (DDI) firms – Novatek Microelectronics, Raydium, Fitipower, Sitronix and ITH-KY – reported year-over-year revenue growth in November 2026, while FocalTech reported a decline…"
- },
- {
-  "id": "Gartner::CBMiV0FVX3lxTE80emU5V2w4SVNmWDhxNXpiTE43TzJGODVqS0JCRFc5QzU1cUhFSzMxajJtWFd6dVZ2QmRqR2lsUWwtdjBGUzhybkR4OWN4N0RkbG14eVVxYw",
-  "source": "Gartner",
-  "sourceType": "Analyst",
-  "publishedAt": "2026-12-11T08:00:00.000Z",
-  "title": "Forecast: PCs, Tablets and Smartphones, Worldwide, 2024-2030, 4Q26",
+  "id": "PYMNTS Data::CBMiugFBVV95cUxNQ2ZPdkhjeWNsRnJpUDJBZnAzdUR1djJUQlBpWTQ2RnZQcDdITFI2c0E2WmpvMmFfQnlaTGdOOUdmOUgtbkRxWnZjN3U2RzVHLUVkRVl3SmtnZUVxTURNVDFKMkQ0M21BakMzMGg4Ukk0YUd6Z0ZmTFRtY29JSWpMN29XdHRmVXZCMDQ0c0hvRnVlbGFrM29DQVRqZlFJbl9vb0pQUE1GNlBMSnVlR09UYzZSci16TXotcmc",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-10T22:01:40.000Z",
+  "title": "Google Brings Direct Checkout to YouTube Ads Through Commerce Protocol",
   "snippet": ""
  },
  {
-  "id": "PYMNTS Data::CBMi0gFBVV95cUxONEZFOVpmY01HbHZqUmhubTZObzdYVUZvbFF3Nl9VZnZ4ekpmSG8zTGhhV040ZWxVcXNQU05XRDEyaWZvcGhIQXU3dFVkc2NKRE5nbHhVcVl0b0tkQTVUdHMyRV91Y2RLaWhHbHFIejNZQl9MUlR2R0g2SWJmclVXMmRBZGJuTnZ4cmZGSnh4Nm11Q0pYVW9pY0l0WDZIR1d2TVJMYWVGai13WmpMb0JqazdOU2Zud1NmdGxtMDFXaGg1Zi11MWtxbUhlZk1PS1pLRHc",
+  "id": "PYMNTS Data::CBMioAFBVV95cUxPNUVFdXVaZm5wR1pNZ1EzWVdPMXZ4eXVaTXFuUW42ZTBFcWdMcGkwaV9zNUptdWxoSmNPbklrLXBSMzVyWlY5aUdJc0lDSm0tY3Yxd1NhYWswLU53dXNDV3FuTUI3eEo1SVVWekhYNTdTSVk2STRLTUpXRkFTNEVmcE9qc1FnS2s5UmZkV1FrQ1oteWxKTW56V2dCVkdMZlQw",
   "source": "PYMNTS Data",
   "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-09T09:02:34.000Z",
-  "title": "Thredd CEO Says Agentic Commerce Has a Demand Advantage and a Payments Problem",
+  "publishedAt": "2026-12-10T18:51:43.000Z",
+  "title": "U.S. Bank Finds AI Agents Shopping but Not Moving Deposits",
+  "snippet": ""
+ },
+ {
+  "id": "PYMNTS Data::CBMirwFBVV95cUxPa09UTzZLQ3U2Uld4d21lU1pKdWpMX0NrTEtBaVdjNEMwSGFmN1pFZllpdGluQ3diNnRGYXJHS0xEOW9hdkJJaXU3RDFudmdlRVZuZ1pnSkdHaDZQYy14X0FnSW4tXzd4SFRoaTlscHJBV3NpeWh2SlJiYkduRXBhVEd4V1dYWWhXTmdXbVpHamZsdGJhZzVXRXlhb19UQTBjbHlQMUx1UW91MURfa1c4",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-10T02:16:24.000Z",
+  "title": "Wells Fargo Sees Lower-Income Spending Rebound as Wages Improve",
+  "snippet": ""
+ },
+ {
+  "id": "Capital One Shopping Research::CBMidEFVX3lxTE52M0dzRHI5TWM1VHpYMkt2ZGI1ZjlZS19Fd21wTGpvdDNLejZfbmo3aXUxUE9yTHA1UUJudEphMl9QRW9TbFJ3TWpZQmxzc01faFhlRy1EQVFpTWNXMDlCdExLcXN5NTRqQkZDLTVfZzFOMm14",
+  "source": "Capital One Shopping Research",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-06T08:00:00.000Z",
+  "title": "Impulse Buying Statistics (2026): Consumer Spending Habits",
   "snippet": ""
  }
 ]
