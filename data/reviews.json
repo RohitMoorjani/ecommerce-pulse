@@ -7260,5 +7260,28 @@
   "content_type": "opinion",
   "competitors": [],
   "publishedAt": "2026-12-09T09:02:34.000Z"
+ },
+ "PYMNTS Data::CBMiugFBVV95cUxNQ2ZPdkhjeWNsRnJpUDJBZnAzdUR1djJUQlBpWTQ2RnZQcDdITFI2c0E2WmpvMmFfQnlaTGdOOUdmOUgtbkRxWnZjN3U2RzVHLUVkRVl3SmtnZUVxTURNVDFKMkQ0M21BakMzMGg4Ukk0YUd6Z0ZmTFRtY29JSWpMN29XdHRmVXZCMDQ0c0hvRnVlbGFrM29DQVRqZlFJbl9vb0pQUE1GNlBMSnVlR09UYzZSci16TXotcmc": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Google brings direct checkout to YouTube ads via its commerce protocol",
+  "short_headline": "Google adds direct checkout to YouTube ads",
+  "takeaway": "Ads that complete purchases in-place shorten the path to buy; we should check our store is ready for protocol-based checkout.",
+  "importance": 4,
+  "content_type": "announcement",
+  "competitors": [],
+  "publishedAt": "2026-12-10T22:01:40.000Z"
+ },
+ "PYMNTS Data::CBMioAFBVV95cUxPNUVFdXVaZm5wR1pNZ1EzWVdPMXZ4eXVaTXFuUW42ZTBFcWdMcGkwaV9zNUptdWxoSmNPbklrLXBSMzVyWlY5aUdJc0lDSm0tY3Yxd1NhYWswLU53dXNDV3FuTUI3eEo1SVVWekhYNTdTSVk2STRLTUpXRkFTNEVmcE9qc1FnS2s5UmZkV1FrQ1oteWxKTW56V2dCVkdMZlQw": {
+  "keep": false,
+  "publishedAt": "2026-12-10T18:51:43.000Z"
+ },
+ "PYMNTS Data::CBMirwFBVV95cUxPa09UTzZLQ3U2Uld4d21lU1pKdWpMX0NrTEtBaVdjNEMwSGFmN1pFZllpdGluQ3diNnRGYXJHS0xEOW9hdkJJaXU3RDFudmdlRVZuZ1pnSkdHaDZQYy14X0FnSW4tXzd4SFRoaTlscHJBV3NpeWh2SlJiYkduRXBhVEd4V1dYWWhXTmdXbVpHamZsdGJhZzVXRXlhb19UQTBjbHlQMUx1UW91MURfa1c4": {
+  "keep": false,
+  "publishedAt": "2026-12-10T02:16:24.000Z"
+ },
+ "Capital One Shopping Research::CBMidEFVX3lxTE52M0dzRHI5TWM1VHpYMkt2ZGI1ZjlZS19Fd21wTGpvdDNLejZfbmo3aXUxUE9yTHA1UUJudEphMl9QRW9TbFJ3TWpZQmxzc01faFhlRy1EQVFpTWNXMDlCdExLcXN5NTRqQkZDLTVfZzFOMm14": {
+  "keep": false,
+  "publishedAt": "2026-12-06T08:00:00.000Z"
  }
 }
