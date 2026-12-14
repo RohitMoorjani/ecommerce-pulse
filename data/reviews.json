@@ -7194,5 +7194,56 @@
  "Capital One Shopping Research::CBMidEFVX3lxTE52M0dzRHI5TWM1VHpYMkt2ZGI1ZjlZS19Fd21wTGpvdDNLejZfbmo3aXUxUE9yTHA1UUJudEphMl9QRW9TbFJ3TWpZQmxzc01faFhlRy1EQVFpTWNXMDlCdExLcXN5NTRqQkZDLTVfZzFOMm14": {
   "keep": false,
   "publishedAt": "2026-12-06T08:00:00.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176592": {
+  "keep": false,
+  "publishedAt": "2026-12-14T05:00:00.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176724": {
+  "keep": false,
+  "publishedAt": "2026-12-14T05:00:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261214VL207/samsung-investment-packaging-data-center-funding.html": {
+  "keep": false,
+  "publishedAt": "2026-12-14T04:34:15.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/itcs-dark-fantasy-looks-beyond-metros-to-fuel-growth-as-premium-biscuit-demand-rises/136713915": {
+  "keep": false,
+  "publishedAt": "2026-12-14T02:34:56.000Z"
+ },
+ "Inc42::https://inc42.com/?p=584938": {
+  "keep": false,
+  "publishedAt": "2026-12-14T02:30:51.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261211VL211/bmc-optics-power-supply-revenue-2026.html": {
+  "keep": false,
+  "publishedAt": "2026-12-14T02:08:22.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261211PD235/demand-abf-substrate-infrastructure-capacity-supply-chain.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "AI accelerator and server CPU demand extends ABF substrate shortage beyond 2029",
+  "short_headline": "ABF substrate shortage seen lasting beyond 2029",
+  "takeaway": "Tight substrate supply could keep component costs and PC and server availability under pressure, so we should plan pricing and stock accordingly.",
+  "importance": 3,
+  "content_type": "analysis",
+  "competitors": [],
+  "publishedAt": "2026-12-13T23:35:14.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261211PD237/samsung-hbm-development-dram-design.html": {
+  "keep": false,
+  "publishedAt": "2026-12-13T23:33:19.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261211VL223/equipment-samsung-manufacturing-component-2026.html": {
+  "keep": false,
+  "publishedAt": "2026-12-13T23:28:42.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261212VL200/electronics-investment-manufacturing-hardware-materials.html": {
+  "keep": false,
+  "publishedAt": "2026-12-13T23:27:34.000Z"
+ },
+ "PYMNTS Data::CBMiXEFVX3lxTFBHazlUbklaSHJScjBLaEhTdTd6Qi16M09TSVdycTdobTZYMlUxTTc5T1FQVFJMTVpvRk5DRGVLdWFsMW03UW5EWURKUC05T2dpTnl3Zll5TFREMkFB": {
+  "keep": false,
+  "publishedAt": "2026-12-03T08:00:00.000Z"
  }
 }

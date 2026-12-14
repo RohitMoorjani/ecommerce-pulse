@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T15:50:37.981Z",
+ "updatedAt": "2026-12-14T06:50:51.237Z",
  "title": "Shopping starts with AI and PC costs are rising, so our store must adapt",
  "summary": "AI influenced nearly $1 in $4 of Cyber Week spend (Retail Dive); Walmart sees higher conversion from AI shoppers. HP: AI PCs near 60% of shipments. Samsung raised Q4 DRAM ~20%; Omdia: US PC shipments fell 13.6% in 3Q26.",
  "points": [
@@ -23,12 +23,13 @@
    ]
   },
   {
-   "headline": "Memory costs are shrinking the notebook market into 2027",
-   "detail": "Samsung lifted Q4 DRAM contract prices about 20%; Omdia sees US PC shipments down 13.6% in 3Q26. Expect higher prices and tighter supply; review pricing and configuration mix.",
+   "headline": "Memory and substrate costs are squeezing the notebook market into 2027",
+   "detail": "Samsung lifted Q4 DRAM contract prices ~20%; Omdia sees US PC shipments down 13.6% in 3Q26; ABF substrate shortage seen beyond 2029. Review pricing and configuration mix.",
    "segment": "pc",
    "storyIds": [
     "DigiTimes::https://www.digitimes.com/news/a20261208VL208/samsung-dram-2027-demand-hbm.html",
-    "Omdia::CBMi5AFBVV95cUxQRllBVHc3WldZR2REbXBQVjZzYUZxX0ozSnhZSG1GOTNRQWRKUUFGMEFabVY1MFU0RV9nTGozOGtKYllFQ0ViY0J6SjlFcWFfa2FsUGNBNlFRN24ydVV0Y0VRX180SGtDVHlhNk9PUXV6T0JUT1dlUVhxNk9qYUlySmtSQVUtRE1UV25pYVNyZXNEUVJNejhHc1hIOFZVTU5XdmhCR2pXMDNGZGt4UXQyTVlUN1U4aE1Mb1BLREFWck0wNXpxck81SU1GWUt6bllkRTlwemNVWnhJUXV4WTF3U2VkUWs"
+    "Omdia::CBMi5AFBVV95cUxQRllBVHc3WldZR2REbXBQVjZzYUZxX0ozSnhZSG1GOTNRQWRKUUFGMEFabVY1MFU0RV9nTGozOGtKYllFQ0ViY0J6SjlFcWFfa2FsUGNBNlFRN24ydVV0Y0VRX180SGtDVHlhNk9PUXV6T0JUT1dlUVhxNk9qYUlySmtSQVUtRE1UV25pYVNyZXNEUVJNejhHc1hIOFZVTU5XdmhCR2pXMDNGZGt4UXQyTVlUN1U4aE1Mb1BLREFWck0wNXpxck81SU1GWUt6bllkRTlwemNVWnhJUXV4WTF3U2VkUWs",
+    "DigiTimes::https://www.digitimes.com/news/a20261211PD235/demand-abf-substrate-infrastructure-capacity-supply-chain.html"
    ]
   },
   {
