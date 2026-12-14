@@ -1,34 +1,90 @@
 [
  {
-  "id": "PYMNTS Data::CBMiugFBVV95cUxNQ2ZPdkhjeWNsRnJpUDJBZnAzdUR1djJUQlBpWTQ2RnZQcDdITFI2c0E2WmpvMmFfQnlaTGdOOUdmOUgtbkRxWnZjN3U2RzVHLUVkRVl3SmtnZUVxTURNVDFKMkQ0M21BakMzMGg4Ukk0YUd6Z0ZmTFRtY29JSWpMN29XdHRmVXZCMDQ0c0hvRnVlbGFrM29DQVRqZlFJbl9vb0pQUE1GNlBMSnVlR09UYzZSci16TXotcmc",
-  "source": "PYMNTS Data",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-10T22:01:40.000Z",
-  "title": "Google Brings Direct Checkout to YouTube Ads Through Commerce Protocol",
-  "snippet": ""
+  "id": "Modern Retail::https://www.modernretail.co/?p=176592",
+  "source": "Modern Retail",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-14T05:00:00.000Z",
+  "title": "How M.M.LaFleur uses Slack for customer engagement and IRL events",
+  "snippet": "M.M.LaFleur, which dresses women in the workforce, is using Slack to chat with customers, collect product feedback and plan VIP programming."
  },
  {
-  "id": "PYMNTS Data::CBMioAFBVV95cUxPNUVFdXVaZm5wR1pNZ1EzWVdPMXZ4eXVaTXFuUW42ZTBFcWdMcGkwaV9zNUptdWxoSmNPbklrLXBSMzVyWlY5aUdJc0lDSm0tY3Yxd1NhYWswLU53dXNDV3FuTUI3eEo1SVVWekhYNTdTSVk2STRLTUpXRkFTNEVmcE9qc1FnS2s5UmZkV1FrQ1oteWxKTW56V2dCVkdMZlQw",
-  "source": "PYMNTS Data",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-10T18:51:43.000Z",
-  "title": "U.S. Bank Finds AI Agents Shopping but Not Moving Deposits",
-  "snippet": ""
+  "id": "Modern Retail::https://www.modernretail.co/?p=176724",
+  "source": "Modern Retail",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-14T05:00:00.000Z",
+  "title": "The $300 blankets taking over your feed",
+  "snippet": "On Friday, Rare Beauty gave its official endorsement to Lola Blankets with a limited-edition collab. But the blanket brand isn’t lacking for hype. Like Stanley cups before them, Lola Blankets have refashioned an…"
  },
  {
-  "id": "PYMNTS Data::CBMirwFBVV95cUxPa09UTzZLQ3U2Uld4d21lU1pKdWpMX0NrTEtBaVdjNEMwSGFmN1pFZllpdGluQ3diNnRGYXJHS0xEOW9hdkJJaXU3RDFudmdlRVZuZ1pnSkdHaDZQYy14X0FnSW4tXzd4SFRoaTlscHJBV3NpeWh2SlJiYkduRXBhVEd4V1dYWWhXTmdXbVpHamZsdGJhZzVXRXlhb19UQTBjbHlQMUx1UW91MURfa1c4",
-  "source": "PYMNTS Data",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-10T02:16:24.000Z",
-  "title": "Wells Fargo Sees Lower-Income Spending Rebound as Wages Improve",
-  "snippet": ""
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261214VL207/samsung-investment-packaging-data-center-funding.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-14T04:34:15.000Z",
+  "title": "Samsung eyes stake in South Korean AI chipmaker Rebellions",
+  "snippet": "Samsung Electronics is considering an equity investment of about US$200 million or more in South Korean AI chip designer Rebellions, seeking closer ties with a foundry customer whose processors combine advanced chip…"
  },
  {
-  "id": "Capital One Shopping Research::CBMidEFVX3lxTE52M0dzRHI5TWM1VHpYMkt2ZGI1ZjlZS19Fd21wTGpvdDNLejZfbmo3aXUxUE9yTHA1UUJudEphMl9QRW9TbFJ3TWpZQmxzc01faFhlRy1EQVFpTWNXMDlCdExLcXN5NTRqQkZDLTVfZzFOMm14",
-  "source": "Capital One Shopping Research",
+  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/itcs-dark-fantasy-looks-beyond-metros-to-fuel-growth-as-premium-biscuit-demand-rises/136713915",
+  "source": "ETRetail",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-14T02:34:56.000Z",
+  "title": "ITC's Dark Fantasy looks beyond metros to fuel growth, as premium biscuit demand rises",
+  "snippet": "ITC is expanding Sunfeast Dark Fantasy beyond metros, targeting smaller towns amid rising premium demand. The brand leads India's cream biscuit category, holding 13 per cent share after recent gains. ITC attributes…"
+ },
+ {
+  "id": "Inc42::https://inc42.com/?p=584938",
+  "source": "Inc42",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-14T02:30:51.000Z",
+  "title": "How Meesho Got Going, Feuds And Fallouts Of 2026 & More",
+  "snippet": "Meesho’s Year Of New Tricks Meesho spent 2026 stretching beyond its affordable ecommerce roots. It bought Kirana Club, tested logistics…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261211VL211/bmc-optics-power-supply-revenue-2026.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-14T02:08:22.000Z",
+  "title": "AI server tracker: Taiwan's BMC, optics and power suppliers top 2025 sales a month early",
+  "snippet": "This article reviews November 2026 revenue at nine Taiwan-listed suppliers that sell into AI servers and data centres. They fall into three segments: Aspeed in baseboard management controllers (BMC); LandMark, Browave…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261211PD235/demand-abf-substrate-infrastructure-capacity-supply-chain.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-13T23:35:14.000Z",
+  "title": "AI accelerators, server CPUs drive ABF substrate shortage beyond 2029",
+  "snippet": "Global demand for AI computing infrastructure is sweeping through the technology industry, with orders from Nvidia, AMD, Google, Amazon Web Services (AWS) and other major cloud service providers (CSPs) rapidly turning…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261211PD237/samsung-hbm-development-dram-design.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-13T23:33:19.000Z",
+  "title": "Samsung Electronics reshapes HBM R&D, adds logic team for custom memory",
+  "snippet": "Samsung Electronics is continuing to reorganize its high-bandwidth memory (HBM) research and development structure, moving from a dedicated team in 2024 and integration into its DRAM design organization in 2025 to the…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261211VL223/equipment-samsung-manufacturing-component-2026.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-13T23:28:42.000Z",
+  "title": "Samsung pushes for equipment standards in autonomous chip fabs",
+  "snippet": "Samsung Electronics is pushing for common technical standards to automate equipment maintenance in semiconductor fabs, where inspections, component replacement and other servicing tasks still rely heavily on manual…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261212VL200/electronics-investment-manufacturing-hardware-materials.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-13T23:27:34.000Z",
+  "title": "India roundup: India's semiconductor and electronics supply chains expand amid investment hurdles",
+  "snippet": "India is pursuing domestic semiconductor materials, chip testing, rare earth magnets and AI hardware manufacturing, though import dependence, project uncertainties and regulatory challenges continue to complicate its…"
+ },
+ {
+  "id": "PYMNTS Data::CBMiXEFVX3lxTFBHazlUbklaSHJScjBLaEhTdTd6Qi16M09TSVdycTdobTZYMlUxTTc5T1FQVFJMTVpvRk5DRGVLdWFsMW03UW5EWURKUC05T2dpTnl3Zll5TFREMkFB",
+  "source": "PYMNTS Data",
   "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-06T08:00:00.000Z",
-  "title": "Impulse Buying Statistics (2026): Consumer Spending Habits",
+  "publishedAt": "2026-12-03T08:00:00.000Z",
+  "title": "Episode 4: Shopping With AI",
   "snippet": ""
  }
 ]
