@@ -1,44 +1,33 @@
 {
- "updatedAt": "2026-12-14T06:50:51.237Z",
- "title": "Shopping starts with AI and PC costs are rising, so our store must adapt",
- "summary": "AI influenced nearly $1 in $4 of Cyber Week spend (Retail Dive); Walmart sees higher conversion from AI shoppers. HP: AI PCs near 60% of shipments. Samsung raised Q4 DRAM ~20%; Omdia: US PC shipments fell 13.6% in 3Q26.",
+ "updatedAt": "2026-12-15T03:50:50.302Z",
+ "title": "AI now steers holiday buying, and our store must be agent-ready",
+ "summary": "AI influenced nearly $1 in $4 of Cyber Week spend; AI traffic to retail sites rose 91% (Adobe). Google added UCP checkout to YouTube ads; Walmart sees higher AI-shopper conversion. US PC shipments fell 13.6% (Omdia); India fell 8.9% (IDC).",
  "points": [
   {
-   "headline": "AI-assisted shopping is material at peak and checkout is moving into ads",
-   "detail": "AI influenced nearly $1 in $4 of Cyber Week spend and AI users spent more; Google added UCP checkout to YouTube ads. Our catalog data and checkout should be ready for AI and agent surfaces.",
+   "headline": "AI-assisted shopping is now a material share of peak-season sales",
+   "detail": "AI influenced nearly $1 in $4 of Cyber Week spend and AI users spent more; AI traffic to retail sites jumped 91%. We should make our catalog and product data readable by AI assistants.",
    "segment": "agentic",
    "storyIds": [
     "Retail Dive::https://www.retaildive.com/news/ai-influenced-spending-cyber-week-holiday-retail/876674/",
-    "PYMNTS Data::CBMiugFBVV95cUxNQ2ZPdkhjeWNsRnJpUDJBZnAzdUR1djJUQlBpWTQ2RnZQcDdITFI2c0E2WmpvMmFfQnlaTGdOOUdmOUgtbkRxWnZjN3U2RzVHLUVkRVl3SmtnZUVxTURNVDFKMkQ0M21BakMzMGg4Ukk0YUd6Z0ZmTFRtY29JSWpMN29XdHRmVXZCMDQ0c0hvRnVlbGFrM29DQVRqZlFJbl9vb0pQUE1GNlBMSnVlR09UYzZSci16TXotcmc",
-    "TechCrunch::https://techcrunch.com/?p=3197650",
+    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08"
+   ]
+  },
+  {
+   "headline": "Checkout is moving into ads and agents through shared protocols",
+   "detail": "Google added UCP checkout to YouTube ads in the US, and Walmart sees higher conversion from AI shoppers. We should check our catalog and checkout can plug into protocol-based purchasing.",
+   "segment": "agentic",
+   "storyIds": [
+    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364596",
     "PYMNTS Data::CBMiwAFBVV95cUxONURlSGtZLTJiN0tzSFFFWGpheW54cFJockJtZUQzdzdBT01qcHZUYXk4aUhLUFFZQ0M0SkJsTk51RFAxQ25UWVV2WnNxMTh3ZF9tNUFvOVRsaklOQkU4RHQwTXduVnJKWlRxbFZ2dUpSYjh2YXczQWJYUHBxNTNPazR4N19IMFFmZTJ0Y3hFQlBVUS14Z0dXYXFFRGxjNDA0LUVtREw0eVBDUVktTDN3S0Q3djl3M3RhMENYZmo3NnU"
    ]
   },
   {
-   "headline": "HP says AI PCs are nearly 60% of its shipments, so AI PC is the default",
-   "detail": "HP reports AI PCs near 60% of shipments. Our store merchandising and AI PC messaging should treat AI PCs as the mainstream offer, not a niche.",
+   "headline": "PC demand is shrinking in key markets while memory costs bite",
+   "detail": "US PC shipments fell 13.6% in 3Q26 (Omdia) and India fell 8.9% (IDC); notebook weakness may last into 2027. We should plan pricing, bundles and inventory for softer demand.",
    "segment": "pc",
    "storyIds": [
-    "HP Newsroom::CBMingFBVV95cUxQcnVtd2psS1NIVUk2amVoeW1LRTVVSXMyZzFPSkxZa0dCZjVaNTJpQU52MXhleU5WeDVFS0ZVZlhRd3ducl91bjIyem5mS1llN1VVc1BIQXBCM09kUFlmT0dfNXo1ZTd3ZWtMd015U0hIR1ZadHFoRGVZNVoxbkxsclZxeElfS2RQdzAtMWF0Y0Z5d3VRRHhBTmRTaFVVdw"
-   ]
-  },
-  {
-   "headline": "Memory and substrate costs are squeezing the notebook market into 2027",
-   "detail": "Samsung lifted Q4 DRAM contract prices ~20%; Omdia sees US PC shipments down 13.6% in 3Q26; ABF substrate shortage seen beyond 2029. Review pricing and configuration mix.",
-   "segment": "pc",
-   "storyIds": [
-    "DigiTimes::https://www.digitimes.com/news/a20261208VL208/samsung-dram-2027-demand-hbm.html",
     "Omdia::CBMi5AFBVV95cUxQRllBVHc3WldZR2REbXBQVjZzYUZxX0ozSnhZSG1GOTNRQWRKUUFGMEFabVY1MFU0RV9nTGozOGtKYllFQ0ViY0J6SjlFcWFfa2FsUGNBNlFRN24ydVV0Y0VRX180SGtDVHlhNk9PUXV6T0JUT1dlUVhxNk9qYUlySmtSQVUtRE1UV25pYVNyZXNEUVJNejhHc1hIOFZVTU5XdmhCR2pXMDNGZGt4UXQyTVlUN1U4aE1Mb1BLREFWck0wNXpxck81SU1GWUt6bllkRTlwemNVWnhJUXV4WTF3U2VkUWs",
-    "DigiTimes::https://www.digitimes.com/news/a20261211PD235/demand-abf-substrate-infrastructure-capacity-supply-chain.html"
-   ]
-  },
-  {
-   "headline": "Holiday demand is strong online but tech volumes are weak",
-   "detail": "Cyber Monday reached $15.6B, yet NIQ found UK tech volumes at a Black Friday low. Lean on value and financing rather than volume-led discounting.",
-   "segment": "trends",
-   "storyIds": [
-    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
-    "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s"
+    "IDC::CBMifkFVX3lxTE8tOXJJV2tpdjNaR2M5ajY2bENTWFVVbkp5N2xMaXFsaGlQVkFUZU9ISm5MbDFpYWxsS1RCdlpITDBUT1dUV0lRcTNnUU5CYzVYdjVmc0VkaFBqSnVrRlpzbVpVSDRRQVZwX3pUY05CNnhOX0RqOGVqNG9UaFdmQQ"
    ]
   }
  ]
