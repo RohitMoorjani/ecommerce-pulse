@@ -1,73 +1,4 @@
 {
- "Global Marketplaces::CBMiwgFBVV95cUxOd0ZRNDVrTEpZSnpqaDdwU01NX2c3SElnV09nZEsyQlpSSHlFR3FDQkt3Y1hYS0twOFJxMzk1Vm93aFZxTzZwUWlsRDJaZ1JtS0NJTE02VkdZaWpwMzFKYnRjV3BSYmxyTEtmYjhFRXZOZ1dnWEZfN0RCUVBsSUpkUGZQUUhCa3pSRW9IV1o5dkpacWxkVzVfcWthaXc2T0VwNG5ESVVFZW5tQ2dUcTYzM1RlWk1jaVBQMVhHNzdiY0UtQQ": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "China's Singles Day puts AI selling tools to the test",
-  "short_headline": "Singles Day tests AI selling in China",
-  "takeaway": "Singles Day is a live test of AI-assisted selling at scale; we should watch which AI features marketplaces push to shoppers.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-11T06:14:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261110PD247/altos-computing-revenue-acer-subsidiary-demand.html": {
-  "keep": false,
-  "publishedAt": "2026-11-11T04:49:34.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261110PD246/ast-acer-subsidiary-demand-revenue.html": {
-  "keep": false,
-  "publishedAt": "2026-11-11T04:49:28.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261111PD211/intel-ai-pc-processor-packaging-tsmc.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Intel brings 18A to mainstream notebooks with Core Series 3 Wildcat Lake",
-  "short_headline": "Intel Wildcat Lake targets mainstream AI PCs",
-  "takeaway": "New mainstream consumer and commercial chips will shape our next notebook lineup and how we market AI PCs online.",
-  "importance": 3,
-  "content_type": "announcement",
-  "competitors": [],
-  "publishedAt": "2026-11-11T04:36:24.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261111PD236/avc-liquid-cooling-ai-server-shipping-2027.html": {
-  "keep": false,
-  "publishedAt": "2026-11-11T04:20:27.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261111VL208/mems-ar-optics-200mm-production.html": {
-  "keep": false,
-  "publishedAt": "2026-11-11T03:55:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261111VL209/qualcomm-samsung-automotive-micron-revenue.html?chid=10": {
-  "keep": false,
-  "publishedAt": "2026-11-11T03:36:41.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261111PD213/2027-csp-2026-shipments-profit.html": {
-  "keep": false,
-  "publishedAt": "2026-11-11T02:18:57.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261111PD212/2027-industrial-revenue-shipments-profit.html": {
-  "keep": false,
-  "publishedAt": "2026-11-11T01:50:21.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261111PD210/taiwan-investment-infrastructure-exports-equipment.html": {
-  "keep": false,
-  "publishedAt": "2026-11-11T01:49:44.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261111PD241/nvidia-samsung-gpu-2026-materials.html": {
-  "keep": false,
-  "publishedAt": "2026-11-11T01:47:24.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261111PD207/inventec-growth-2027-revenue-shipments.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Inventec expects notebook shipments to stabilize as servers lead 2027 growth",
-  "short_headline": "Inventec: notebook shipments to stabilize",
-  "takeaway": "An ODM signalling flat notebook volume and server-led growth suggests tempered PC demand and a stronger server mix for us.",
-  "importance": 2,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-11T01:34:10.000Z"
- },
  "Retail TouchPoints::CBMixgFBVV95cUxPOU04REdzQ2g3UlZZZkpFTVF5bXZmNFhZMU5xNUt5bjBqX1V0Z1BwcUVSenhvWEJhTl9WSUdzazNoZ0g2ZlhLUEJ2RnFyUVVNYTVRNnNSUnQyRllZSHBuVjg0MTBDdHAyQkNyZERqNy1QQ0RHcndlVFRMaHdyUmt6RnNiN1p5djZUNVBQX0hwRFA1VGNRMDFTSlJ5UlVUREEwWFRtb3l5NEQ0eXFadDYtWjZTckxxQmx5RlpubTR3Yk81YzZPY2c": {
   "keep": false,
   "publishedAt": "2026-11-11T17:01:47.000Z"
@@ -114,81 +45,6 @@
  "PYMNTS::https://www.pymnts.com/?p=4385250": {
   "keep": false,
   "publishedAt": "2026-11-11T12:00:03.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76505": {
-  "keep": false,
-  "publishedAt": "2026-11-11T11:19:05.000Z"
- },
- "PYMNTS Data::CBMirgFBVV95cUxNd0RBZFpWaWEzSmxMWlN2SkxjS2IyOWxNRkNPMDEycENLWFFOXzRvcTh0ZEVTME43X2JwSndsQ1hicktkdk4xRi1kb3ZzRzU0NmkzbGU1WExOUUZYdGdxZU9WV2hMem1PWi10X3Z6SGc5M1UwRnFSLTk1My1oNUtudVBTa1oxLUNOa0hJdzJOd0EtazlWR2g3aUpuVms4QzJYZXVTbGdlQllVOHE4RHc": {
-  "keep": false,
-  "publishedAt": "2026-11-11T09:19:44.000Z"
- },
- "PYMNTS Data::CBMilAFBVV95cUxNNDVZZnQzWUdzbnNVZDRGamZyNjlFMXBuUl9lSko4d0JZdGZwWWxhMThqUDhENmdQb0Q1MlBmM1RzSjE4ZEpwdFU1dTJObS1DYXNnN2lMdHZWRURoRmQwMVJfTWh3eHBxMEVWbVhJeTZvb04ydmQ4YnZyS2d1dU1STGVVZS1uOXp6WG8tVjRua01tdzB3": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "PYMNTS Data examines how far consumers will let AI agents go when paying",
-  "short_headline": "How far consumers will let AI agents go",
-  "takeaway": "Consumer comfort with agent-led payments shapes how soon shoppers delegate buying; we should track it for our checkout.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-11T09:02:56.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261111VL219/samsung-silicon-photonics-2026-cpo.html": {
-  "keep": false,
-  "publishedAt": "2026-11-11T07:50:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261111VL210/samsung-3d-design-2027-technology.html": {
-  "keep": false,
-  "publishedAt": "2026-11-11T07:25:00.000Z"
- },
- "TrendForce::CBMicEFVX3lxTE85R21CTXlzRklJblE4ZkJTTmNNS0w4dERLcDNIbTl2QTlaSlJ4OGJkTVlBYWxTOWNDaG1LUWczMjVNTFIzWGZZemZHclpkd19tUWNScXdfVm95Vy1ONC1wYXZuVEd5dWRVeEJ6ckswSzg": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Rising finished-goods inventories lead some PC OEMs to trim 2027 memory purchases",
-  "short_headline": "PC OEMs adjust 2027 memory buys on rising inventory",
-  "takeaway": "Inventory build-up and shifting memory orders could ease component costs and sharpen PC promotions; we should watch pricing.",
-  "importance": 4,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-11T07:20:31.000Z"
- },
- "Reuters::CBMiqAFBVV95cUxOQzM1dGUzNzlPWFJ6dTlBMGc4OHdjSWlRZ0d6Y3NERDNEcmpzUGF0LUFYM0hrUDJRZDFFOE01YVFrWGpPSEtEVV9OelI5NnNXbXcxUkhuR2ZvNzFseWlTRkNfcGFzRVNHNjBiX055akdLaEM4eTh3NTFNcUx4RHdmUmtjTm1NTGNoWjRGQWdnbk9kN1M3eFRvMjVBeDYxbzdHcGdYUkdWV2E": {
-  "keep": false,
-  "publishedAt": "2026-11-11T07:14:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261110VL218/spot-market-electronics-hbm-chips-chairman.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "SK Hynix locks over half of 2027-28 capacity as smaller buyers turn to spot memory",
-  "short_headline": "SK Hynix books over half of 2027-28 capacity",
-  "takeaway": "Long-term deals favor big buyers while smaller ones face spot-market memory; we should lock in supply and plan for cost pressure.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-11T06:35:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261111PD244/ndb-price-electronics-ai-server-demand.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "AI server demand for high-end capacitors points to steeper consumer electronics prices",
-  "short_headline": "AI server demand squeezes capacitor supply",
-  "takeaway": "Capacitor shortages add to component cost pressure; we should expect higher input costs and plan pricing and promotions accordingly.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-11T06:25:00.000Z"
- },
- "Modern Retail::https://www.modernretail.co/?p=175124": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "Mattel opens branded TikTok Shop storefront to get ahead in live commerce",
-  "short_headline": "Mattel opens a branded TikTok Shop storefront",
-  "takeaway": "Brands are moving into TikTok Shop live commerce; we should weigh a branded presence and live selling for our accessories.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-11T05:00:00.000Z"
  },
  "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364069": {
   "keep": false,
@@ -457,10 +313,6 @@
  "PYMNTS Data::CBMi8wFBVV95cUxQX1lVMlRoR1dod0trQ3ZfOFdxQ1JWSHphU2tQcThKUmZDellFazJJYUdPZFVkcWwybzJvS19wbzJrc0xiU2c2T3Bzc1ZsNjEyUFBuaUl4ZlFaOEppWkhnYVR5SzVDSDZpd29Dby10VDlRbndjbFhBbWZnVEVHeW9nc3drUnZENXljQWd0bWQzYm5NdllheVVBNl9yUHJYb3R1WHkxbWlSeDhRWm4yaGFFMXluR3hHUkhtbjlPQ1d0ZkpuSVI0ZEZXMTNrRm5TQ2lIRm1HQlVHMWNLaDJXZEJFbWNnSUx4N05FM2dOaWczaXZVRDA": {
   "keep": false,
   "publishedAt": "2026-11-12T11:06:40.000Z"
- },
- "Reuters::CBMipAFBVV95cUxPNkUxMDd3Q0lDTkozUTF6eENfNXB2WmdXZUs5MElhZHVvZDNuMnJ0OV9Tc1RnVXluRWR2MWpHUjU0dFNTTDN2Rm1nNS1EMTdiRVQwNzcyc0lEUmNJQzBWWnBiaHRZS1VuN0Z2SUw1VTkwVUlyXzdsUFRIREZpeWxLT0RNU3NVVkNXeGY5U2hOd2o4S18xV0o1ejB0M2o4anRfejdUYg": {
-  "keep": false,
-  "publishedAt": "2026-11-11T06:16:00.000Z"
  },
  "InternetRetailing::https://internetretailing.net/?p=76512": {
   "keep": false,
@@ -818,10 +670,6 @@
   "keep": false,
   "publishedAt": "2026-11-12T08:00:00.000Z"
  },
- "Reuters::CBMiswFBVV95cUxNUVZoWU1fQUd2Y1M2Qnl1T2JaMTkwaXBkaDIwWjVHejZoQmdDUnVzUVlSWDVsWW1pVDRVcXQ2ZTdrRTRiMDdMNWJDS3Atem91bUpDMnFLUkZ6NjhjaTliYWV1ODRLMnk0Slh3Wk5wNGtHTDhvaEZpTFIyUlVpQ2tNdTUyb2ZLbEZGOHlTZWRJNzVScUpIS3V5a1FacGwzby00RURBa2htZFFqZmw3Z2pRS2NDWQ": {
-  "keep": false,
-  "publishedAt": "2026-11-11T10:43:00.000Z"
- },
  "Counterpoint Research::CBMi1AFBVV95cUxQMFlIMFdBcGpFTXNYX1BNVnJkZFU0WUZDaUxxTklKdUV0UjRPal9IdEFzVEZIalgyQkRaMmdaUzBrUk1ydkpGUDNqVWY0T0dzdUItRExuX0dUUl9xSDBFcURiVENldFV2dG9UOWN6SWhTRDk5N1dlUGZ2WTgyTHp4THlKN1l2OEVPbkZhaXNNblkydmRORjYzZFZnUkxtczlDRWNiWFNobHhidU5WbGFpc1JMcjFiZUx5WVM0UzNBclMtajYtWDVMN1dFVXNsR1Z6MHZINg": {
   "keep": true,
   "segment": "pc",
@@ -902,10 +750,6 @@
  "DigiTimes::https://www.digitimes.com/news/a20261113VL213/manufacturing-industrial-materials-production-region.html": {
   "keep": false,
   "publishedAt": "2026-11-15T23:20:51.000Z"
- },
- "NIQ::CBMioAFBVV95cUxQRUF4eVcwc0JvUFVfQlR3UGR3RDFQODNKNnZuZWdrVlNxSWVEc3RjM3RSSDVCTW1PVVc4ZXF5LXF3cTBwenFZTnM0czVENTluVTI4Nmxlbk53T0UtMkdsdVYxM3haTldRLTFzX2NBM2xIMDBDYW1oWjZ6czJZcVdBcGJnMW8tbHB3SnFkajg1TUR1UGFOVWtkcS0zVmpMbTlx": {
-  "keep": false,
-  "publishedAt": "2026-11-11T05:11:41.000Z"
  },
  "Retail Dive::https://www.retaildive.com/news/nike-turnaround-fatigue-sportswear-footwear-innovation-pipeline/874762/": {
   "keep": false,
