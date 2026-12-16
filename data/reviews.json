@@ -6929,5 +6929,333 @@
   "content_type": "data",
   "competitors": [],
   "publishedAt": "2026-12-11T07:04:37.000Z"
+ },
+ "Retail TouchPoints::CBMiywFBVV95cUxNbEdqS25vVDV4MGRWWF9rTWpZeG1Rakl2QVoyekR0V3MxalB0OTBEX2JINnZhdTNHbGZUVWs2S2h3R2hiajlHYnJLck55V2FhaUR6eWlIR2V1MVV6cW40RDdOUFR5eGxkMnBKbWxkRU1GR3ZQR1FJOGJ2dndlTS0wSFlPX3BmTTB5UnhOeTFrREpzY1FhaEtYR1o2MU1vbFpRMGJOQWhKN3NnaUJGMHVEaXpQdmFla2FDakJTR2lTNHV1UFJkRWxPT0RpTQ": {
+  "keep": false,
+  "publishedAt": "2026-12-15T23:03:47.000Z"
+ },
+ "PYMNTS Data::CBMiwAFBVV95cUxPNWVsOTZRZVNKTGFJcDluMjBOemNSZk1kblVOdmZYSWVOMl90cTZvZXNTdU45bE5pbzZFdlVJY0dselc1X3owZ25ONmZhaHZoMHp2THVYeEdXeWk0bHBqaUNjcEhfVEFQRzFpeVczNzBwUmlyZW1TZ2tLZTN5akF5aGpITjkyeTV0WGEzMnkxNzg5Q2twQU5QemQyaEIxdTNubjg0dmN0Ymp6VkR0eTV4U1hyRDNPNGl1WUZSU2xjdVA": {
+  "keep": false,
+  "publishedAt": "2026-12-15T23:01:48.000Z"
+ },
+ "Retail TouchPoints::CBMi0wFBVV95cUxQbG1OUkxWY0RHR3J1UUdQUEpaMlhtcmhjUE5DYnBwYVUzVDdYaGt0V2lCOTUydEFsQlZMWGlYUGZ0VWNUazMyUklVVEFab3hlb2ZVSENIakJWOWM5ZTNybU1UenBVclNUR2ZzUmlnaDFhUmMzLXlLUjFMbTcyaGFUVi1iUzJJWXFzQmNsUzctc01GSFl3TEJVVjd1UHNnN3JtZlVTQzZlcG1RTVJSWjYtcTFSeTU3VFpvZUtZWmNFZ0Q4dG5wcTNfZzh5bXh3WHZqMjBR": {
+  "keep": false,
+  "publishedAt": "2026-12-15T20:03:47.000Z"
+ },
+ "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364649": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Google adds agentic price monitoring and merchant calls to Gemini shopping",
+  "short_headline": "Gemini adds price tracking and merchant calls",
+  "takeaway": "Gemini can now watch prices and contact merchants for shoppers, so our store pricing and availability data must be agent-readable.",
+  "importance": 4,
+  "content_type": "announcement",
+  "competitors": [],
+  "publishedAt": "2026-12-15T19:31:26.000Z"
+ },
+ "Retail TouchPoints::CBMizwFBVV95cUxOSmFMbnEtZXhKV1Q0clNndU5fc3hoZTlORVA5YUZHeTQzWExfbHhlSThqY0M2eUVKQzhOM095YzNFZlFfLTlKOTZCa0lQalZPUXU3T1hGV0p4Z0N0UktQRUUtVWlKbzJtdTZKbkVnZnpYakRwMnBteDktM0xtVWRGV0lOOVVmWVBLbmRQSzJnV3pDWlRzRDlHMzV6SWJRZ3M1V25QTFVDUVpiTkZsR3JNLUp6QVIteDVjaHBDQjBMdGk0RmdNbzNNS29UeEJjSkU": {
+  "keep": false,
+  "publishedAt": "2026-12-15T18:33:22.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/lululemon-turnaround-two-nike-vets/877338/": {
+  "keep": false,
+  "publishedAt": "2026-12-15T17:25:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/new-york-city-retail-surveillance-pricing-ban-takes-effect/877372/": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "NYC surveillance pricing ban takes effect, with carve-outs for discounts and loyalty",
+  "short_headline": "NYC surveillance pricing ban takes effect",
+  "takeaway": "Personalized pricing now carries fines in New York; we should review any dynamic or personalized pricing and promotions used there.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-15T17:19:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/outdoor-retailer-cabelas-owner-acquires-sportsmans-warehouse/877350/": {
+  "keep": false,
+  "publishedAt": "2026-12-15T16:51:00.000Z"
+ },
+ "Inc42::https://inc42.com/?p=585344": {
+  "keep": true,
+  "segment": "marketplaces",
+  "headline": "Flipkart weighs shutting value-commerce platform Shopsy in profitability push",
+  "short_headline": "Flipkart weighs shutting Shopsy",
+  "takeaway": "Flipkart is trimming spend and businesses, which could change its seller and brand programs in India; we should monitor.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-15T16:45:50.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/amazon-expands-rapid-thirty-minute-delivery-hundreds-markets/877359/": {
+  "keep": false,
+  "publishedAt": "2026-12-15T16:25:00.000Z"
+ },
+ "TechCrunch::https://techcrunch.com/?p=3198804": {
+  "keep": false,
+  "publishedAt": "2026-12-15T16:07:47.000Z"
+ },
+ "Retail TouchPoints::CBMixgFBVV95cUxNR3NXa3paT2Q1Yzc2U1RudElwdFZzZDlhWF92LXRUZThrSy1qRTdNWUtCTEdDaGlObnQ1WUtMUWtyYXNVZkJZUDdIYURoWEQwV3E0ZE9LU2RSakJiLWpVNldSRjVBUG9TTW9faWVCUWdjcmJIdUJMTUx6NjNvU0Z0OTU2Vm9OWGtxdi1ZOTBIdHo1ZzBUcDVGaGtFYUlCMldCeGVxRjFfdU95LURlX01FZ0l4Sk9GajFDdkV1aFF5dXRLOXAtYlE": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Salesforce: shoppers and brands teamed up in the first agentic holiday season",
+  "short_headline": "Salesforce on the first agentic holiday season",
+  "takeaway": "Agentic shopping is now part of peak season; we should learn what shoppers and brands did with it before planning our own agent readiness.",
+  "importance": 3,
+  "content_type": "analysis",
+  "competitors": [],
+  "publishedAt": "2026-12-15T15:53:22.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/mattel-evolution-toymaker-entertainment-company-fandoms/877246/": {
+  "keep": false,
+  "publishedAt": "2026-12-15T15:30:58.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/victorias-secret-freight-costs-rise-q3/877201/": {
+  "keep": false,
+  "publishedAt": "2026-12-15T15:22:00.000Z"
+ },
+ "Circana::CBMixwFBVV95cUxOVF8wN3FiV252WlZrQnhCYl9zeURFdlBmd0d0TW91Z2p6MFpRb3BBTEt2cTBYaEhvZDlHdVBVQlBacXRjbTFKNzBOVEhOd29Gdkx4TUtfcEVDa1hGajZFNGdrSjhnamdGejRCZ3BWdkRONWREX3JNS2sxS1psaUE4UWEtUGwzTm5HVVZyNDlDaDVEUEozaVFNUU9iQUJ6RkcxelAwTGJqR1RTTmhrYTlIdXFQQ1U4dDRMSjcxaE9IQk1aYVk2R3BZ": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Circana: November retail up 1.7% as shoppers stay selective",
+  "short_headline": "November retail up 1.7% as shoppers stay selective",
+  "takeaway": "Modest growth with selective spending suggests we should lean on value and promotions in holiday tail and early-year campaigns.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-15T15:07:20.000Z"
+ },
+ "Retail TouchPoints::CBMixAFBVV95cUxPYkVqeWVNM252YnJBQ1pXbFB1dy1CeElmb0JUZ2JaUjNic0IxZXRWaVJrUTlkNDFXanBhWDdfVnNtcGhtd09QWWdKZkh5SXdvSnNNY2FWekV4ZFRwU1JET0xMbk9WcWtJa2thbEthMC13WGZCNFB6ZWtCbWZNNGk1V1drSE92Ry1ZR2FtUFBkaVhicFpyeEhiV19xeWhrN2tVM25ZeFptY09TM1ZlVGhRR2h3alJGcFJxZUdqMHpnRXRyWVZf": {
+  "keep": false,
+  "publishedAt": "2026-12-15T15:03:21.000Z"
+ },
+ "TechCrunch::https://techcrunch.com/?p=3198784": {
+  "keep": true,
+  "segment": "marketplaces",
+  "headline": "Amazon takes 30-minute delivery to 300+ cities, using discounts to drive Prime sign-ups",
+  "short_headline": "Amazon 30-minute delivery reaches 300+ cities",
+  "takeaway": "Faster Amazon delivery raises the speed bar for electronics and accessories; we should check our delivery promise against it.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-15T15:02:42.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176729": {
+  "keep": false,
+  "publishedAt": "2026-12-15T15:00:00.000Z"
+ },
+ "Inc42::https://inc42.com/?p=585315": {
+  "keep": false,
+  "publishedAt": "2026-12-15T14:37:40.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167523": {
+  "keep": false,
+  "publishedAt": "2026-12-15T14:01:44.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167491": {
+  "keep": false,
+  "publishedAt": "2026-12-15T14:01:37.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167520": {
+  "keep": false,
+  "publishedAt": "2026-12-15T14:01:15.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167527": {
+  "keep": false,
+  "publishedAt": "2026-12-15T14:01:05.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167475": {
+  "keep": false,
+  "publishedAt": "2026-12-15T14:00:47.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/build-a-bear-just-getting-started-holiday-toy-retail/877178/": {
+  "keep": false,
+  "publishedAt": "2026-12-15T12:30:00.000Z"
+ },
+ "Retail TouchPoints::CBMi2wFBVV95cUxOeFVzdzNDU3hVdjBPNXdSc0E0alFkeG44TkZTdjdraEQ0Y1czZjdKMjdoVkNJamN4TS1kd1laRWE3amN6QVMxVkpoSmZVWExRWWUyVElUSDNzR3RRRElGSDVsSXJmZEdmMk9IT3k0QmZ4Z1JfZTZuZnRVWHRreXZCVUdJSTJDTm5MLUNLQklPVlFuMDk2Tk5YZzVwX3l5aEJ6RjRjM1RqeUN4bzBoRUR0TmxicmRlUDhjVS1QdFZZdDJPZmJ4TTRBNmo5bmZYaGlRd0N1T21meTNpOEE": {
+  "keep": false,
+  "publishedAt": "2026-12-15T12:03:19.000Z"
+ },
+ "PYMNTS Data::CBMinwFBVV95cUxNQVlHQTVlbVNFV2tiNTZzdWJxTWd0UU0tczBvTlo0NmNRS1hnTi1uZWktaEs4WTBZWVlubUNlMDJpNVRkSGZhV0NfUm1JSjh2SDk3ekxXd3FiVjNKSEdzZjhrVjZsbnlnZ2IwYUNoWmF5Z0FDemcycVNLVHo0aVFPYXh3dGxFVWNxaWRudWNqS2t2Z0JSM214emwyWHY2cnc": {
+  "keep": false,
+  "publishedAt": "2026-12-15T12:01:44.000Z"
+ },
+ "Apple Newsroom::https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Apple begins shipping Mac mini built in Houston, reaching US customers next week",
+  "short_headline": "Apple ships Houston-built Mac mini",
+  "takeaway": "US-made Mac minis may help Apple on tariff exposure and supply; we should watch its desktop pricing and availability.",
+  "importance": 3,
+  "content_type": "announcement",
+  "competitors": [
+   "Apple"
+  ],
+  "publishedAt": "2026-12-15T12:00:05.709Z"
+ },
+ "CRN::https://www.crn.com/news/ai/2026/google-cloud-unveils-6-big-ai-distribution-deals-td-synnex-ingram-micro-pax8-softwareone-arrow-digicloud": {
+  "keep": false,
+  "publishedAt": "2026-12-15T12:00:00.000Z"
+ },
+ "CRN::https://www.crn.com/news/cloud/2026/exclusive-google-cloud-overhauls-reseller-strategy-bets-big-on-distributors-to-fuel-ai-for-smbs": {
+  "keep": false,
+  "publishedAt": "2026-12-15T12:00:00.000Z"
+ },
+ "InternetRetailing::https://internetretailing.net/?p=76756": {
+  "keep": true,
+  "segment": "plays",
+  "headline": "M&S opens automated returns centre as it aims to double online sales profitably",
+  "short_headline": "M&S opens automated returns centre",
+  "takeaway": "Returns automation is a lever for online profitability; we should look at our own returns cost and speed.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-15T11:15:26.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/industry/the-power-of-pink-falguni-nayar-on-turning-self-expression-into-a-business-movement/136755721": {
+  "keep": false,
+  "publishedAt": "2026-12-15T11:14:11.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261215PD218/ic-design-drones-electronics-healthcare-robot-2026.html": {
+  "keep": false,
+  "publishedAt": "2026-12-15T09:15:16.000Z"
+ },
+ "IDC::CBMiYkFVX3lxTE9qU2NOY3FEMi1zT05kSHI5TnRKNWxjcjVOMWJ0SVdwektvNG13N0NISmJwdVBBcGE3QmZiZkdiWlVEY0k4UHhEb2dVcWdQZ2dEdzN6aXQzbmdFanoyQ1ZOUEdB": {
+  "keep": false,
+  "publishedAt": "2026-12-15T09:06:17.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261215VL219/dram-samsung-sk-hynix-capacitor-design.html": {
+  "keep": false,
+  "publishedAt": "2026-12-15T07:27:38.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/apparel-fashion/jewellery/titans-beyon-targets-100-stores-plans-35-additions-next-year-explores-quick-commerce-for-lab-grown-diamonds/136750021": {
+  "keep": false,
+  "publishedAt": "2026-12-15T07:26:21.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261215PD224/alibaba-qwen-apple-intelligence-siri.html": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Alibaba’s Qwen joins Apple Intelligence in China, answering questions through Siri",
+  "short_headline": "Qwen joins Apple Intelligence in China",
+  "takeaway": "Qwen via Siri could shift where Chinese shoppers start product research; we should track it for discovery in China.",
+  "importance": 3,
+  "content_type": "announcement",
+  "competitors": [
+   "Apple"
+  ],
+  "publishedAt": "2026-12-15T07:08:12.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261215PD214/acer-pc-market-revenue-growth.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Weak peak season drags PC market; vendors expect Q4 shipments down at least 20%",
+  "short_headline": "Vendors expect Q4 PC shipments down 20%+",
+  "takeaway": "A sharp Q4 shipment drop points to heavy demand and promotion pressure; we should plan inventory and pricing accordingly.",
+  "importance": 4,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-15T07:02:05.000Z"
+ },
+ "TrendForce::CBMi4wFBVV95cUxPeEFiVi1uTjBfZUZHd2lYcDZQVjdaakJSdmFuRzVuX1R2cDl3anpHT0pyMHRzTEZuMTFBUjhHS3JfV1Z5MXRiUnoweGVIbUEtbEVDVk1mWXZDOEFyR25SSzE2ZmZtU3ExWkhBYk10ZW5ja1QyVWhUZURUYUJTWklENUpDZlFIbTJHTG9yOFk0dWNUczViVjREck9MNDYyb09tUXVmOUpYX0daN0ZMbGpCRlJXajZRTU5BUEpXMnVLbGRxWlpjTVE4SS1ZY1ByNTYway0zXzRsQUtucklINURSX1lLMA": {
+  "keep": false,
+  "publishedAt": "2026-12-15T06:58:15.000Z"
+ },
+ "Counterpoint Research::CBMieEFVX3lxTE10eEd0bnZyVkZ1UEpjT0ZwVHE5Y18zSWdkb1hKOFBuaHE3a2dzUUUtM200S1B4NWRMcFlkWTB3XzNFRXBrN3kyNEhJTHZnVzBNa05qNnU4OG5WV0I3SVphZGo2cVdKeElvQk5GUUs3Vnc2UDlaVVByTw": {
+  "keep": false,
+  "publishedAt": "2026-12-15T06:33:26.000Z"
+ },
+ "Counterpoint Research::CBMigAFBVV95cUxNZ2lZSkJZa0NxRUxCUlZJbXJzRXFVeTFRSmdFN0xNaGttN3FvWTRYY2tvWVFRV3dUU19GbDU3UVM0dWdLdWtnOC12Rk5CWHdJUWdLTWphREFNR1FPNUI2NnJHUWVmeS1NRFpZb1VvaHBVNmRzM2RJMXlVcmdySzdCNg": {
+  "keep": false,
+  "publishedAt": "2026-12-15T06:30:00.000Z"
+ },
+ "Counterpoint Research::CBMiigFBVV95cUxPQ0E0eG1KenNqZUsyb1hKcFdHenp0R05mTEZtTVIySWZ4UjllTlNFcTZJdzc3ZVh1cEZWWmRkLUZuLTNTc1QzSFNSNWZfSGtRWG1ydi1BVVNLRUFwdkUzSkFpNlFrck1sMHRSa0twQU5RYTZkWkt1dzlZRFgxeXdoNTBVZVowTmJSQXc": {
+  "keep": false,
+  "publishedAt": "2026-12-15T06:30:00.000Z"
+ },
+ "Counterpoint Research::CBMiiAFBVV95cUxORnhmcmRwZkVHSVBSUVpmTFg5U0JMc2hENDlMajl0bVQyRUd5ck5ZLVZTdXc2dWNYYVQxdThBMFI0aV9RX2xldTVTUVo0MC04SnBUVXA5Qk9hODkzNG9mdndQWm1wVFQ4cWNJX3ZjdUlTaUNjdi02NjJfeUFvdVVJSmtneDlFREdK": {
+  "keep": false,
+  "publishedAt": "2026-12-15T06:30:00.000Z"
+ },
+ "Counterpoint Research::CBMihgFBVV95cUxON2VBZjBxS05tZENaQmJjMlM5MVhtX2l0Qm9HdXRKM1JMcmRQOHc5cF9sS3VTeTREbktNVXBQZmUyc2hFc1M5YmV3RmR0eDFBZnV3WVlBZktkNHRaemlqUEY1NHYzUmVJeVJyRkwxVVVrSmRuTl9BcUdxenZJNjZiRU5kekVkQQ": {
+  "keep": false,
+  "publishedAt": "2026-12-15T06:30:00.000Z"
+ },
+ "Counterpoint Research::CBMihAFBVV95cUxQX29SN09kV28zNXBSMjNVSXZod1llY3k2clFoaFQ0STdZU21XbkxUMWY4OW9jY19raGtiWUlxVXVFM19UR2IweDI2MlVYdmlWVm0xNnFYTTBCVWxOX1kxNDBySzlETGZMV3FrMXpTT3dNY3Z5a3hJZTJocjRtUzVMVkx5a3Q": {
+  "keep": false,
+  "publishedAt": "2026-12-15T06:30:00.000Z"
+ },
+ "Omdia::CBMi1wFBVV95cUxOQVZaVlFQa1NXbU43eFFPRFRyeHRlMFlyYk13SjNYaXp4WVBzMm8yQnp5MnFyWE9VazdYTVA2YUE4aEhreHRQTy03VDVrNFkxV3dWRW16YkJiTTRqRzJNOUNEeEFrb0tmai1oLWE5UjhMeU9rSE1EVGp6UDVEUFFzTkRNQy1tSWNvSVROZ1hFeTdZdmtXUzU4RjZmR1pJS2JoRW1RQkVxaVd1cHZRVmtYWlFOV0V0SVpZdjRDUkNkRVRtaFFJVWtERVdvamlNV2JNcjlXeGExTQ": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Omdia: India PC market falls 8.8% in Q3 as early buying unwinds and component costs rise",
+  "short_headline": "India PC market down 8.8% in Q3",
+  "takeaway": "India demand is weakening while component costs climb; we should expect price pressure and softer volumes there.",
+  "importance": 4,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-15T06:06:06.000Z"
+ },
+ "Inc42::https://inc42.com/?p=585189": {
+  "keep": false,
+  "publishedAt": "2026-12-15T05:30:16.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176855": {
+  "keep": false,
+  "publishedAt": "2026-12-15T05:00:00.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176861": {
+  "keep": false,
+  "publishedAt": "2026-12-15T05:00:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261215VL216/samsung-hbm-hbm4-production-2027.html": {
+  "keep": false,
+  "publishedAt": "2026-12-15T04:14:25.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261215VL213/openai-chatgpt-apple-desktop-data.html": {
+  "keep": false,
+  "publishedAt": "2026-12-15T04:12:07.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/the-premiumisation-paradox-indian-consumers-want-better-but-they-still-want-value/136744978": {
+  "keep": false,
+  "publishedAt": "2026-12-15T02:58:23.000Z"
+ },
+ "InternetRetailing::https://internetretailing.net/?p=76752": {
+  "keep": false,
+  "publishedAt": "2026-12-15T02:22:00.000Z"
+ },
+ "Retail TouchPoints::CBMipAFBVV95cUxOSkJBeXlDMmYyLTJ2MTVCY3FielU4clFNREl0Mmo4TUQtZmU4R2xRLXB3QkttZGNIZFRyVFZtc0RPbHYxZnhmMU45Rl84MFFrbGxSZTIycXpGaEIzNlRiX0M0TUc5VkVXa1RCbFBPc2k0cThpWWc2NkdJUXFiamloWmJNTndlLWxIOTNXVldqUlJvNjhseXA0V29NMkNuMy12NHRMUQ": {
+  "keep": false,
+  "publishedAt": "2026-12-15T02:16:36.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261215VL201/samsung-smic-samsung-foundry-revenue-2nm.html": {
+  "keep": false,
+  "publishedAt": "2026-12-15T02:04:16.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261215VL200/oracle-rubin-capex-capacity-2027.html": {
+  "keep": false,
+  "publishedAt": "2026-12-15T01:46:35.000Z"
+ },
+ "PYMNTS Data::CBMiuwFBVV95cUxOYjJ0V0R6NnlQSEhIMGV6bDRqeXpxQlp5VjFMMWhGcmlKSGdXNFg2UTNJbkFlZGxKbVlvM1NLTnNXOFVvY2ZGNjVPTy1rSFlOemxNdTRLNktYQ0toakk3alptSzl2VGVQejhaRGJEbkNYdm1ISDdBcWhvVjRJLXhSQmZrYUI5Uml6SFp4b0FHSkg4YXluQ3NFSnpSeGhKVk9PdWtSdkJmanRmbnVnN0JxcDBzaVREcFRhbG9R": {
+  "keep": false,
+  "publishedAt": "2026-12-14T00:32:10.000Z"
+ },
+ "PYMNTS Data::CBMisgFBVV95cUxPNjQ3R21MQmJ0MlFPb29WUjUzWUhmSEZjeTF0Snd1N0psTmpCMWtSWU92bXA5U0EwSi1LV01lSW5QNmdYZEdHQlQxWUpuczBMWHVldnBfOV9zRWZQblktZGwxaks5cjUtaEN1NW9lVUF3WlBtcGJfVkZ4aGQ1eXJENGF2U21waFFBRjN2NnZ4ZDhIQ2V0SC1SQXBuaWQ4ZTNhTDhnR2FfV1BIWXR2U1FrVk9R": {
+  "keep": false,
+  "publishedAt": "2026-12-11T22:02:03.000Z"
+ },
+ "PYMNTS Data::CBMiwgFBVV95cUxPbkw4VDdoZkRReFZ2UXVnbzNoVDh1bkdOX0FrR3BOMHVwWUUyaWdTbm9xSlc4TkIzVXlRVjNCU0l3ODlNT2VObUhLaF9lcWpRbzI4TzFaM21meEVxcHRVMFNiVFQzSFlCd3hzZUdMU2wtaGlzR3ZmREpwa0dFNFFBQ282SjZ1X0tJd2FzekdETWVMVkI2NTNDeGFnVDZTMHZRbFViaTNNaXhJRW5uS2Fzc3JBSjdDZ0NWQkgydUNnSDF5dw": {
+  "keep": false,
+  "publishedAt": "2026-12-11T09:31:50.000Z"
+ },
+ "Counterpoint Research::CBMivgFBVV95cUxQYk1mYXgzbVpfaUV0cDlZNWdEYk50VjQ0Tlo5WFltc3pPTVVWMHBHeXctRFZlT2xaeW9hYklkN3N3dnJnSHhNYmRPRVVPVGZfR0N0cW5kcjZCNnpnU1R4S0tMUGlMbG16WkVHVURaVmpCWXk0MVEza3VnVGZhOE5pa0JaUEFlNFM3Y21xcmlOMHJqa0FnUUV6ME5TWWpPLWVJUEpXbEVGTXh1dkRKbzlJQTRZa1hyaHpFUVFoVlBR": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Survey: 40% of consumers would consider refurbished phones",
+  "short_headline": "40% of consumers would consider refurbished phones",
+  "takeaway": "Refurbished appeal suggests demand for trade-in and certified-refurbished PCs in our store, especially for budget shoppers.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-11T06:02:32.000Z"
  }
 }
