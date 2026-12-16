@@ -1,35 +1,43 @@
 {
- "updatedAt": "2026-12-16T00:50:49.631Z",
- "title": "Shopping now starts with AI, and our store must be agent-ready",
- "summary": "AI influenced nearly $1 in $4 of Cyber Week spend; AI traffic to retail sites rose 91% (Adobe). Google added agentic price monitoring to Gemini and UCP checkout to YouTube ads. US PC shipments fell 13.6% (Omdia); vendors expect Q4 down 20%+.",
+ "updatedAt": "2026-12-16T12:51:08.905Z",
+ "title": "Shopping starts with AI, and our store must be agent-ready and value-led",
+ "summary": "AI influenced nearly $1 in $4 of Cyber Week spend; AI traffic to retail sites rose 91% (Adobe). Google added UCP checkout to YouTube ads and agentic price monitoring to Gemini. US PC shipments fell 13.6% in 3Q26 (Omdia).",
  "points": [
   {
    "headline": "AI-assisted shopping is now a material share of peak-season sales",
-   "detail": "AI influenced nearly $1 in $4 of Cyber Week spend and AI users spent more; AI traffic to retail sites jumped 91%. We should make our catalog and product data readable by AI assistants.",
+   "detail": "AI influenced nearly $1 in $4 of Cyber Week spend and AI traffic to retail sites rose 91%. We should make our catalog, pricing and availability readable by AI assistants.",
    "segment": "agentic",
    "storyIds": [
     "Retail Dive::https://www.retaildive.com/news/ai-influenced-spending-cyber-week-holiday-retail/876674/",
-    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08"
+    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
+    "NRF::CBMifEFVX3lxTFBES1ViSjJobENsejBBZlRsQnpzY0s4TXhNbGhhUWFCSXhBazZIaWFtWHFieWhVbUYxS2diVlJodmFsenBHTUQ4cTNTUDVjVDBXVXRNWGYyUTVWdGZuS1hVZUU5V3ZqV0E3UU9KMEdtN2pxZHlNQURlb091Zlc"
    ]
   },
   {
-   "headline": "Google is turning Gemini and YouTube ads into shopping and checkout surfaces",
-   "detail": "Gemini adds agentic price monitoring and merchant calls; YouTube ads gain UCP checkout in the US. We should check our pricing feeds and checkout can plug into agent and protocol-based purchasing.",
+   "headline": "Google turns ads and Gemini into shopping and checkout surfaces",
+   "detail": "YouTube ads now support UCP checkout in the US, and Gemini adds price monitoring and merchant calls. We should check our store can plug into UCP and serve agents.",
    "segment": "agentic",
    "storyIds": [
-    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364649",
-    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364596"
+    "TechCrunch::https://techcrunch.com/?p=3197650",
+    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364649"
    ]
   },
   {
-   "headline": "PC demand is shrinking in key markets while memory costs bite",
-   "detail": "US PC shipments fell 13.6% in 3Q26 (Omdia); India fell 8.8-8.9% (Omdia, IDC); vendors expect Q4 shipments down 20%+. We should plan pricing, bundles and inventory for softer demand.",
+   "headline": "PC demand is weakening into 2027 as memory costs weigh",
+   "detail": "US PC shipments fell 13.6% in 3Q26, vendors expect Q4 shipments down at least 20%, and the notebook slump may persist. We should plan pricing, bundles and inventory for softer demand.",
    "segment": "pc",
    "storyIds": [
     "Omdia::CBMi5AFBVV95cUxQRllBVHc3WldZR2REbXBQVjZzYUZxX0ozSnhZSG1GOTNRQWRKUUFGMEFabVY1MFU0RV9nTGozOGtKYllFQ0ViY0J6SjlFcWFfa2FsUGNBNlFRN24ydVV0Y0VRX180SGtDVHlhNk9PUXV6T0JUT1dlUVhxNk9qYUlySmtSQVUtRE1UV25pYVNyZXNEUVJNejhHc1hIOFZVTU5XdmhCR2pXMDNGZGt4UXQyTVlUN1U4aE1Mb1BLREFWck0wNXpxck81SU1GWUt6bllkRTlwemNVWnhJUXV4WTF3U2VkUWs",
-    "IDC::CBMifkFVX3lxTE8tOXJJV2tpdjNaR2M5ajY2bENTWFVVbkp5N2xMaXFsaGlQVkFUZU9ISm5MbDFpYWxsS1RCdlpITDBUT1dUV0lRcTNnUU5CYzVYdjVmc0VkaFBqSnVrRlpzbVpVSDRRQVZwX3pUY05CNnhOX0RqOGVqNG9UaFdmQQ",
     "DigiTimes::https://www.digitimes.com/news/a20261215PD214/acer-pc-market-revenue-growth.html",
-    "Omdia::CBMi1wFBVV95cUxOQVZaVlFQa1NXbU43eFFPRFRyeHRlMFlyYk13SjNYaXp4WVBzMm8yQnp5MnFyWE9VazdYTVA2YUE4aEhreHRQTy03VDVrNFkxV3dWRW16YkJiTTRqRzJNOUNEeEFrb0tmai1oLWE5UjhMeU9rSE1EVGp6UDVEUFFzTkRNQy1tSWNvSVROZ1hFeTdZdmtXUzU4RjZmR1pJS2JoRW1RQkVxaVd1cHZRVmtYWlFOV0V0SVpZdjRDUkNkRVRtaFFJVWtERVdvamlNV2JNcjlXeGExTQ"
+    "DigiTimes::https://www.digitimes.com/news/a20261210PD223/market-supply-chain-2026-revenue-demand.html"
+   ]
+  },
+  {
+   "headline": "Weak tech unit demand favours value and financing over volume discounts",
+   "detail": "UK tech and durables volumes hit a Black Friday low (NIQ). We should lead with financing and value offers rather than volume-led discounting.",
+   "segment": "trends",
+   "storyIds": [
+    "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s"
    ]
   }
  ]
