@@ -7171,5 +7171,179 @@
   "content_type": "data",
   "competitors": [],
   "publishedAt": "2026-12-01T08:00:00.000Z"
+ },
+ "PYMNTS Data::CBMipAFBVV95cUxNa09DNjJEUFBVcU5xekpjemRvMm53SzBsOWVCem50S3lvczEtOThmZE9WMmRPNElVU0F5Mlh0U0FRZGFiSXRRUzN3NDloQmt5UmhKWDV4ZEExTmd2LW9Dc2ZKRDFIcHp6VjlFSUNVUnBKLW9oWV9SN2JoOXN4VUFNZ1R5N180RVhWYmlVVjBwUWNLYTI4THAxTmx3VS1mU3pjTDVEZQ": {
+  "keep": false,
+  "publishedAt": "2026-12-16T21:01:48.000Z"
+ },
+ "PYMNTS Data::CBMiwAFBVV95cUxOLTRlWldiWklFY3VnZmt2TlJCTHdqd3h5c3B5NFpHTzk1ZXZ4bDltU3hkYjMwNG05UmlrMXFoLUNJY0ZvYnEtWEdDdG9WV2QzRzg3VUNYNVVNWng1LXBWM0JKRVZYRXRDNDNVTzZfc0VBYVJfYU52Wi14dkdCTnFzY0RaRnM1NjloRGYzb1hIcERScEhrRnBHeDJsNU1PbXVNTnJ5UmFtTHlRM0Z5ckd2a1BBdTgyUGhBRHRmTVlKZ3Q": {
+  "keep": false,
+  "publishedAt": "2026-12-16T20:21:42.000Z"
+ },
+ "Retail TouchPoints::CBMivwFBVV95cUxNUzJYenZaQkpITFdzb194SC1yNlIxaDNRUUtSRzhmV1JsUE9ad2VvSnVsS1JqVEFoemE3ZDQxc1lHN1h2ZG5DYUV3Zk1vZzlGVkplNUlnZDVfR1pCc2lldHB4OV9keC1xRWVNYlJ3ZkoyMHRtR3dZMGJBTUYxYlg2dHdZcE4tOTJ1MC1uZThkakdnVEQzcWNfZGFrTVJuTFkzYjFZYU9sUDlpREh3WnRPNzlOYXVUb0pvYXExUUNwRQ": {
+  "keep": false,
+  "publishedAt": "2026-12-16T20:04:34.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/amazon-tests-robots-texas-assist-delivery-drivers/877199/": {
+  "keep": false,
+  "publishedAt": "2026-12-16T19:05:00.000Z"
+ },
+ "Retail TouchPoints::CBMiuAFBVV95cUxNM3FtajByVnBJM01EcFhGdzZHLUVKcktfaHlCOXNhZ2VzODdRS0hwZEZnTmRjb2FWR0N2dkhfMWFSbnhCbDUyM3I0RFhrcUJKcGhHUFNrNDA2TEVzcjI1STNOQzBSTFFFMVc2emV1eTZVM25ZdW9tWnh6LWJFWnhlNzg0cFhySzZVZzUyd181czdIcHFDa0NIc25tcmF3aVFreURmWGdPaDJZNjdZcnRBNVdZbHNZMG53": {
+  "keep": false,
+  "publishedAt": "2026-12-16T18:31:12.000Z"
+ },
+ "Reuters::CBMikgFBVV95cUxOQUV1UlhjSkVJem13WHpjY0JNY1VhR2RqaUw3RmNYT1lwVDRrSlpSaDNCV3k4c1ZwUVo4elhxaUN3eHh0azdDZnh4dFBicGY5Y0RlU3Jua1dVRl9xLTgwWXNBazBWUzBBWGZqWFk3ejVBMHB6am9BcWJwYXVHY29GS0lJVmNJZ3FEcVhCSjQyZjJCdw": {
+  "keep": false,
+  "publishedAt": "2026-12-16T17:31:11.000Z"
+ },
+ "Retail TouchPoints::CBMixwFBVV95cUxOZUZsdlZpSnZZSmFuYTV6S0xaSmxFQ0pNRGFidVotYkJPV3hFR1hjeVpteE5mMlFGSzAwZWdMVWtDVlc3eTZlcVZ3VnMzRFNKSWc4cWFtYk5tRXZUb2FpcnB0NENFRXNJNzRMMTVoNVBEUFFxeVp3cFFiZjR1WmRHTjY3emJTQUQ0WXZ3bGF2YUhNXzN4Y2ZzN2NQTE1vY1JWTGdzTG9YQWNwaE9wc1RpMnNhVzhjSXB5Q281U3dPc1ZfTmJlWlA0": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Inflation and budget pressure continue to shape holiday spending decisions, YouGov finds",
+  "short_headline": "Budget pressure shapes holiday spending",
+  "takeaway": "Price-conscious holiday shoppers favor clear deals and financing; we should keep our offers and payment options visible.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-16T17:04:49.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/walmart-completes-twenty-five-rapid-store-remodels-2026/886026/": {
+  "keep": false,
+  "publishedAt": "2026-12-16T16:37:00.000Z"
+ },
+ "PYMNTS::https://www.pymnts.com/?p=4479377": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Online sellers outpace retail in November as overall retail spending stalls",
+  "short_headline": "Online sales outpace retail in November",
+  "takeaway": "Holiday demand is shifting online while total spending stalls, so we should favor online promotions over broad discounting.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-16T16:36:36.000Z"
+ },
+ "Reuters::CBMitAFBVV95cUxPTjVtMVFQSlM4UjVFRVJoWjRjLXhFSVFpd0VqeUdSb2RJY0ZVOGxmSUJvV3N6V1ppc1hlbjlHZFY2X0NudlpoWHlHQUd6R3ByQTVjQ0phRnpXYU9OM2hZMC1sM3RpMnpVZXJGdW1meThwSEEzZTBVN29sUUJfYWxXYVNuVmUzOVl5Nm1HRVYzZUxXNGVYLWdRYWJvUmpMOHc3UFhRWFZTTVprVXg0bkFXWjJNYXI": {
+  "keep": true,
+  "segment": "marketplaces",
+  "headline": "NYC safety bill could disrupt Amazon's low-cost delivery model",
+  "short_headline": "NYC bill could disrupt Amazon delivery model",
+  "takeaway": "If Amazon delivery costs or speeds shift, shopper expectations and our fulfillment comparisons could change.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-16T16:31:01.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/abercrombie-fitch-brings-back-ruehl-subbrand/886010/": {
+  "keep": false,
+  "publishedAt": "2026-12-16T16:11:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261216PD240/acer-jason-chen-2027-tca-high-end.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Acer CEO: low-end memory eases but high-end memory stays tight through 2027",
+  "short_headline": "High-end memory stays tight through 2027",
+  "takeaway": "Cheaper memory will not quickly lower PC prices; we should plan pricing and premium-config supply around tight high-end memory.",
+  "importance": 4,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-16T16:10:00.000Z"
+ },
+ "Retail TouchPoints::CBMivwFBVV95cUxNSGJscE1kcXNzV005aEN3a2RBYXNsZ1g3c1RoSUwzUnFLRk9yMmNWQnAtcmFZQlRia2d1VkZSWFpqaTZpOHJLZVZNREJRaTJZU1JXeUNwMHRhdzFfZEdpZktneWg4UklXaGRUNVBoR3Z6SG9UOXhHNHNaVU1Ea2Y1Wjk0WXBVSXVLVW80MzlkcTJ0WlpaNzJfSkJkNVFfR19GbmZKZjZNNGJIQmxScGRPcl96THRWeUszRmlfdjVCMA": {
+  "keep": false,
+  "publishedAt": "2026-12-16T15:04:24.000Z"
+ },
+ "HP Newsroom::CBMijgFBVV95cUxNWG1MNU5yYjlPeF9qY3RiMC1MdVlNcVZ4STQ4Nk1kaDhZX3VobXhZUU9VUkpfUWVwZGdVSFF1WVpLYVVjaUV4RTNIeHdINzFrMHNrVUc2eU9FTUYxalQxVEZzRGc0eE40eTJSeXFvWXFNUDVHZnEwOG1qUUVGRzNmbzBHODRmTGNzTWcycnZR": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "HP outlines the four promises of the agentic PC",
+  "short_headline": "HP outlines promises of the agentic PC",
+  "takeaway": "HP is framing its PC lineup around agentic AI; we should prepare how our store explains AI PCs to buyers.",
+  "importance": 3,
+  "content_type": "announcement",
+  "competitors": [
+   "HP"
+  ],
+  "publishedAt": "2026-12-16T15:02:55.000Z"
+ },
+ "Dell Blog::https://www.dell.com/en-us/blog/dell-pro-rugged-durability-explained": {
+  "keep": false,
+  "publishedAt": "2026-12-16T15:00:00.000Z"
+ },
+ "Retail TouchPoints::CBMi2gFBVV95cUxOeUpTZmd5Y0M4WjBQd2NackRNa3I2OWJlbURfcXJGSVEtdVhvNTZZT1dRenhDRWVMc3pCTXpHTTNESUhmRUpCOUp6WTVwdWpXaUVCM1ZuUGQ3OW41aUhOeVlnVndzdkdGa2ZaMWtDT3JzeWxiWmVWTlRkLTdnZDNkVlRuNWZOS2piYXF2Y2d2c2VKblZwYVl3ZExvN2FKYURqNFdvTkFuVGQ5S3VzZHFVdVp5ZUhuWnFkdzJLVlFaOXlNbmt3SE53TEZ4cUY0Z3hOcFV2eDMwbVVwZw": {
+  "keep": false,
+  "publishedAt": "2026-12-16T14:45:46.000Z"
+ },
+ "PYMNTS Data::CBMisAFBVV95cUxPRExURGpIY3B6ZmV3ai10bUpaTTQzWEtjRnpXdzlWUGIwZ3NZVzVwRmYtTVJRUFYxTFRxOTBzRVhDWFBIWjNzd2FsUExzNmwxTUI5anB1akpLeVFPcEtfTGVxQjNLbVNMYTJCV3ZrWUNEUk8zbktjOFFCcTg2SGhTbkh0bDlkQ1FGVlgtOE9rR1A2clF5WU1weXBLWnlGR1ktUjJtdEZEVGllYm5WdVdPZw": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Adobe equips brands to win personal AI agent shoppers",
+  "short_headline": "Adobe equips brands for AI agent shoppers",
+  "takeaway": "Vendors are productizing agent-facing commerce tooling; we should evaluate how we appear to shopper agents.",
+  "importance": 3,
+  "content_type": "announcement",
+  "competitors": [],
+  "publishedAt": "2026-12-16T14:11:38.000Z"
+ },
+ "Inc42::https://inc42.com/?p=585547": {
+  "keep": false,
+  "publishedAt": "2026-12-16T14:05:50.000Z"
+ },
+ "Retail TouchPoints::CBMiigFBVV95cUxNSXp5aFlPbElrRXVqRVdTY1dEQ2R0emxkU3NvVHZvaHB4bWhrbE16aWZOa1VjSmhlZGpUYkVBcDN1cDhOclQxWUNSTUF1aXlfMEhMUmp3TVNoTHFRQzZNYkgta2hjandRdWllU0xLNVpOSlJyLUJpekV3RWg3bkdhWl9sNlpOYzRzRHc": {
+  "keep": false,
+  "publishedAt": "2026-12-16T14:04:52.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167530": {
+  "keep": false,
+  "publishedAt": "2026-12-16T14:01:50.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167477": {
+  "keep": false,
+  "publishedAt": "2026-12-16T14:01:46.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167506": {
+  "keep": false,
+  "publishedAt": "2026-12-16T14:00:39.000Z"
+ },
+ "Apple Newsroom::https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/": {
+  "keep": false,
+  "publishedAt": "2026-12-16T13:59:05.309Z"
+ },
+ "CRN::https://www.crn.com/news/ai/2026/ingram-micro-google-cloud-resellers-to-get-massive-financial-and-technical-benefits": {
+  "keep": false,
+  "publishedAt": "2026-12-16T13:00:00.000Z"
+ },
+ "CRN::https://www.crn.com/news/ai/2026/google-cloud-s-huge-ai-distribution-bet-will-3x-your-business-in-2027-google-s-partner-head-explains": {
+  "keep": false,
+  "publishedAt": "2026-12-16T13:00:00.000Z"
+ },
+ "Inc42::https://inc42.com/?p=585507": {
+  "keep": false,
+  "publishedAt": "2026-12-16T12:45:13.000Z"
+ },
+ "Adobe Digital Insights::CBMia0FVX3lxTE9GQWhia2dKLVJoUnVXRHlEZTBKSW91UUZYN0h3U1VKTUF0N3JVX2d3TlZhNHVucjFWWXlBNjludkY5d0dFa1JoREs4VFd0ODBYSHlEMXN6VE16a0x2cng4TmVYSVVrY080T3VJ": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Adobe unveils tools to help brands win customers as personal AI agents reshape shopping",
+  "short_headline": "Adobe launches tools for AI-agent shoppers",
+  "takeaway": "Shopping agents will increasingly choose products for buyers; we should check how our store content is read by agents.",
+  "importance": 3,
+  "content_type": "announcement",
+  "competitors": [],
+  "publishedAt": "2026-12-16T10:00:31.000Z"
+ },
+ "Capital One Shopping Research::CBMieEFVX3lxTE1CLVdmdnNZSHF3dG9ObUFhbk5jRXJMSXotVXUyWW9jYk90TTBKVWMza2UtWnRnSzdQTGsxemZBRC1oazN2aVZhQVQ1RzFDMUEtSVhCWFdYRWZsUlFlNFN0MXI5VUcxdEZuNno2dDllOHI4TDlBd2pIZw": {
+  "keep": false,
+  "publishedAt": "2026-12-06T08:00:00.000Z"
+ },
+ "NRF::CBMilgFBVV95cUxNUnMwblM0dEVPaVhJMWN3cFNuWWxETDJkVmlMTnBVdTNvaDIwTHQxREZJc2hjU3lQOV9FT2RYV1lEQ0VhUl95SldGeVZ4NkFwTlF2MElUR0xTbnlkbWRyVnBZc3ZQQ081OGwxLUlfWjdpbnlUakxjVldIb050dEhzdVozdVhmY1hJaS1KLUduVGJwUDBCNmc": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "NRF: consumers remain resilient as holiday shopping enters the home stretch",
+  "short_headline": "NRF: holiday shoppers remain resilient",
+  "takeaway": "Resilient late-season demand suggests we should keep inventory and delivery promises solid through the final days.",
+  "importance": 2,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-11-18T08:00:00.000Z"
  }
 }
