@@ -1,81 +1,7 @@
 {
- "Retail TouchPoints::CBMixgFBVV95cUxPOU04REdzQ2g3UlZZZkpFTVF5bXZmNFhZMU5xNUt5bjBqX1V0Z1BwcUVSenhvWEJhTl9WSUdzazNoZ0g2ZlhLUEJ2RnFyUVVNYTVRNnNSUnQyRllZSHBuVjg0MTBDdHAyQkNyZERqNy1QQ0RHcndlVFRMaHdyUmt6RnNiN1p5djZUNVBQX0hwRFA1VGNRMDFTSlJ5UlVUREEwWFRtb3l5NEQ0eXFadDYtWjZTckxxQmx5RlpubTR3Yk81YzZPY2c": {
-  "keep": false,
-  "publishedAt": "2026-11-11T17:01:47.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/capri-holdings-michael-kors-jimmy-choo-new-ceo-justin-boxford/874377/": {
-  "keep": false,
-  "publishedAt": "2026-11-11T16:51:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/amazon-black-friday-cyber-monday-holiday-deals/874359/": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "Amazon touts record Black Friday and Cyber Monday exclusives, pushes AI personalization",
-  "short_headline": "Amazon adds record BF/CM exclusives and AI picks",
-  "takeaway": "Amazon is leaning on exclusives and AI personalization for Cyber 5; we should check our offers and Amazon listings against them.",
-  "importance": 4,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-11T16:23:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/bed-bath-beyond-parent-to-close-maryland-distribution-center/874363/": {
-  "keep": false,
-  "publishedAt": "2026-11-11T15:20:00.000Z"
- },
- "TWICE::https://www.twice.com/?p=167019": {
-  "keep": false,
-  "publishedAt": "2026-11-11T14:01:28.000Z"
- },
- "TWICE::https://www.twice.com/?p=167025": {
-  "keep": false,
-  "publishedAt": "2026-11-11T14:01:08.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76516": {
-  "keep": false,
-  "publishedAt": "2026-11-11T14:00:48.000Z"
- },
- "TWICE::https://www.twice.com/?p=167002": {
-  "keep": false,
-  "publishedAt": "2026-11-11T14:00:08.000Z"
- },
- "Retail TouchPoints::CBMilAFBVV95cUxNQ2l6Y0g0RHNzS09takVXM1dtM3dVNnMwXzR3aTVyZ2ZYcVZONTZFbmRiRWlWYVJ2SGVNdTkzakNXcGhONUdLb1M2MjE2TUtFNGJXR3E5VXVLT245cXRiXzRMMXc5RTkzS3BsSy1pLUc5bk5EeHRpYkRDdG5La1VVaTBMdFFjT3hXYUpSWnRtRzB0Y0hv": {
-  "keep": false,
-  "publishedAt": "2026-11-11T12:02:19.000Z"
- },
- "PYMNTS::https://www.pymnts.com/?p=4385250": {
-  "keep": false,
-  "publishedAt": "2026-11-11T12:00:03.000Z"
- },
  "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364069": {
   "keep": false,
   "publishedAt": "2026-11-11T22:14:11.000Z"
- },
- "Retail TouchPoints::CBMilgFBVV95cUxPTF8ySFdrelREZFpHQmlWWEtDZ0RpTS02MWlmQnl3RkJxbUtheXZ2OFVvdWZwX2ZRUHVJQ1N1NC12WlR3aG1rOUN0UVpfSEFmSzA0a24wUW5lNWVWR2ZxN3ZvWEpZMGd6RWthVHlTZjJtNnU0eElKd0JaQTBLTHMweGVZUzNSWG9JV2RuYnExcS0tVlhvQnc": {
-  "keep": false,
-  "publishedAt": "2026-11-11T20:02:09.000Z"
- },
- "NIQ::CBMitwFBVV95cUxOVkVpRXdZWXE1ZWo4eWE4cldkZnk5RDNvWml5SmtLM1ZwN1pkLXlHM0pVeTBqcFYxbGZSLTZQNkRLdnpOVzB6ZlFTdlVrUGdHSkw5dG5ONjEwYmRhOF9RbFNtRWVZREszV3FjUVNyNGVPTUpIMjJMZFlCRHUwVjUtWjh3X0tNcGhiYWRBaVl5Q3VZNG4yeGJvMjdKUk5JT3lHaERRLXJiRkFYTmtyLUNxMkRhMFdKUVU": {
-  "keep": false,
-  "publishedAt": "2026-11-11T18:12:12.000Z"
- },
- "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364059": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "eBay lets sellers go from a photo straight to an AI-generated listing",
-  "short_headline": "eBay adds photo-to-listing AI for sellers",
-  "takeaway": "Easier AI listing creation could widen eBay's electronics supply; we should check how our products and data appear on such marketplaces.",
-  "importance": 2,
-  "content_type": "announcement",
-  "competitors": [],
-  "publishedAt": "2026-11-11T17:30:11.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/dicks-sporting-goods-foot-locker-signs-caitlin-clark/874141/": {
-  "keep": false,
-  "publishedAt": "2026-11-11T17:20:00.000Z"
- },
- "PYMNTS Data::CBMisgFBVV95cUxPTFhxci1pNVJPSXJTR2I5V1YyN0RmU256emd6NVh3bWRFcG9mX01hR3ZON3Vpd1J3ZFNoVHBqQnJldV95MGF1bmN6YTVSMmoxdUNxZVdTYTk2c2x0dmhCNFd0TzRETVEzbnBkaF94QlZSc3pwTXd5amt0NUVOUkZtS3JESHV1bWN0UmV0VUN3YlFGVjN2TE1CVFR5clhyMnU1WXlQR01IVTlhUkRwZmJSdWdn": {
-  "keep": false,
-  "publishedAt": "2026-11-11T12:09:44.000Z"
  },
  "DigiTimes::https://www.digitimes.com/news/a20261112PD243/quanta-2027-capex-ai-server-revenue.html": {
   "keep": false,
@@ -175,10 +101,6 @@
  "DigiTimes::https://www.digitimes.com/news/a20261111PD224/equipment-taiwan-academia-talent-technology.html": {
   "keep": false,
   "publishedAt": "2026-11-12T01:34:14.000Z"
- },
- "PYMNTS Data::CBMi8gFBVV95cUxPb3pTSUV6YUlrdnpQWk1iMjdnUHJ5ZVljdEd4cW1wX0tVT004THpNLU1YX3ViaTJYTERXRHViRUJqTTFIUmxDMkJTYTJTTi0tRDR6Wjk0alhhM1FMbEFJZXRLN2ZWWHAtSG1mOFR3SGNodThJcUlvTHlkWEZ5ZVI2eDZ5RzVKSUlZVzVHSUxfbHNSTUtfaXlDcHUzYnVodjZ4RTBTQ29Nd3RtMnR3Y3A4WXl0WjAzNG9WZFAzRkFOc1JySmFySFpYdThQWmVpSW5pSWJDMk1DVENxbnBEV2pLRVpQTExlSnlDTVVoZVlQZm4tQQ": {
-  "keep": false,
-  "publishedAt": "2026-11-11T19:26:28.000Z"
  },
  "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364098": {
   "keep": true,
