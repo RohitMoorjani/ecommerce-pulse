@@ -7314,5 +7314,51 @@
   "content_type": "news",
   "competitors": [],
   "publishedAt": "2026-11-18T08:00:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261216PD239/merry-primax-alliance-sensor-technology.html": {
+  "keep": false,
+  "publishedAt": "2026-12-16T23:54:13.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261217VL203/cxmt-samsung-technology-dram-2026.html": {
+  "keep": false,
+  "publishedAt": "2026-12-16T23:54:01.000Z"
+ },
+ "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364682": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Walmart, Newegg and Gap adapt their ecommerce sites for AI shopping agents",
+  "short_headline": "Retailers adapt sites for AI shopping agents",
+  "takeaway": "Newegg and Walmart are already preparing for agent traffic; we should check that our store is readable and purchasable by shopping agents.",
+  "importance": 4,
+  "content_type": "analysis",
+  "competitors": [],
+  "publishedAt": "2026-12-16T23:13:26.000Z"
+ },
+ "Retail TouchPoints::CBMivgFBVV95cUxQQXc0blU1T2FJUF9WeVJpV0NuSG16Z2M2aUdaT2NyRmZ4UXI2YzJBdHNhOTY5U3U2dnpDZlh0a2lEZ1lwTGNsM0dXYmhaQkZMVlc5Z3VmTGcxdThMM0hjYld5UVJwakxwSWdfQWl6Y0ZnMlJSWndzUER1NTBLMzU2LVdLcktlb0cyeHZQN19iM0V2MVljdU5UMVhRc2NQNkZCUDk2MWloT1I3YWF6bEhhT01pZUlDTFVnSGVrb3pR": {
+  "keep": false,
+  "publishedAt": "2026-12-16T23:05:17.000Z"
+ },
+ "PYMNTS Data::CBMiqgFBVV95cUxQaHZYQW9MTm9CZ2VNbC1PMmhJRnpOMTlDRzdGWHdnbHFxZC1sdUE1cGdJdTRoVEVYWENpYXFhczhvSHpQUGNNREhJODdNaTNOU25aNnkxQ1ktVHJ4NWZOZUNPQndhaWFjZ3pvUjRWSllEbElUYkF0NmU5NjVIMHk1SlpudWRXYlNYS3JSbUh6a09wazlIZG9nSVFMSnl1b1JhcVg1dF9QV19HUQ": {
+  "keep": false,
+  "publishedAt": "2026-12-16T21:51:39.000Z"
+ },
+ "Retail TouchPoints::CBMiuAFBVV95cUxPUi01aDZkUndNMjZOY3hSREhPUHY5STVjcEplemFOVWxUMkVpaUhXTTJselRTTm9xNVI4dlFVWVU2RmZkbFhNdDAxVEs4WnNtdnFhbFFwQ3lGUEtKbFVKZVBicUZRZ3dfMWJ5dG52a2lMTmFicERERkN5M3Zka0pBbVY2N29mZkN5cFI3NkZmalEwOV9QM09HeDNBWnNjRnhjSURPajRqOGFxQWtIR1Y2STdQQk9iazhO": {
+  "keep": false,
+  "publishedAt": "2026-12-16T21:21:11.000Z"
+ },
+ "Reuters::CBMitAFBVV95cUxQUmdqcEdjZDFydE01aW9JeElDNFdtVnBtbldOc3huaEN2cWpnZHdjQWpoUUkwZjZxTjUtdWN1aGpMTFh6eExwUG5YQWMtMmFiYXVRZ3A4OXFQRjdpVEIyLU9GMVlNM1lYc00zeThlcXpWcjVoUXRhUzY1a0pUckZ3Z2VyZ2xHS0VhWjJ2M1dBR1IyQzV0UHVNQVhLR3NoWlc2WThDZkRYak8wYnBIQmY3OGVkLVk": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Adobe launches AI agent to help brands sell via personal shopping agents",
+  "short_headline": "Adobe launches agent for selling via shopping agents",
+  "takeaway": "Tools for brands to reach consumer shopping agents are arriving; we should assess how our store and catalog appear to them.",
+  "importance": 4,
+  "content_type": "announcement",
+  "competitors": [],
+  "publishedAt": "2026-12-16T16:05:40.000Z"
+ },
+ "Circana::CBMicEFVX3lxTE5jd2otZTZJV3IwSE9nU2JfTl9wN0NRM0tyY2FOUU12c0VnN1FQQVp6d3hRdVdCZEZETzhtZ3VJVTRqSzg0TEd4RGozQ19ybVhEYjlrZ1hzYmhQcngzR0l2MkxWbi1oV2tLX3czSlQ1LVc": {
+  "keep": false,
+  "publishedAt": "2026-11-30T08:00:00.000Z"
  }
 }

@@ -1,39 +1,42 @@
 {
- "updatedAt": "2026-12-16T21:50:47.168Z",
- "title": "Shopping starts with AI, and our store must be agent-ready and value-led",
- "summary": "Cyber Monday hit a record $15.6B as AI traffic to retail sites rose 91% (Adobe). Google added UCP checkout to YouTube ads and agentic price monitoring to Gemini. Vendors expect Q4 PC shipments down 20%+; high-end memory stays tight into 2027.",
+ "updatedAt": "2026-12-17T03:50:45.824Z",
+ "title": "Our store must be agent-ready as AI reshapes shopping and PC demand softens",
+ "summary": "Cyber Monday hit a record $15.6B with AI traffic to retail sites up 91% (Adobe). Google added YouTube ad checkout and Gemini price monitoring; Walmart, Newegg and Gap adapt for agents; Adobe launched a brand agent. Q4 PC shipments seen down 20%+.",
  "points": [
   {
-   "headline": "AI-driven traffic is material at peak events",
-   "detail": "Cyber Monday reached $15.6B with AI traffic to retail sites up 91%, and half of holiday shoppers planned to use AI (NRF). We should make our catalog and pages readable by AI assistants.",
+   "headline": "AI agents are becoming a purchase channel, and retailers are adapting",
+   "detail": "Google added UCP checkout in YouTube ads and Gemini price monitoring; Walmart, Newegg and Gap adapt sites for agents; Adobe launched a brand agent. We should make our catalog, pricing and checkout agent-readable.",
+   "segment": "agentic",
+   "storyIds": [
+    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364682",
+    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364596",
+    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364649",
+    "Reuters::CBMitAFBVV95cUxQUmdqcEdjZDFydE01aW9JeElDNFdtVnBtbldOc3huaEN2cWpnZHdjQWpoUUkwZjZxTjUtdWN1aGpMTFh6eExwUG5YQWMtMmFiYXVRZ3A4OXFQRjdpVEIyLU9GMVlNM1lYc00zeThlcXpWcjVoUXRhUzY1a0pUckZ3Z2VyZ2xHS0VhWjJ2M1dBR1IyQzV0UHVNQVhLR3NoWlc2WThDZkRYak8wYnBIQmY3OGVkLVk"
+   ]
+  },
+  {
+   "headline": "Peak-season demand is strong online but AI-driven and value-sensitive",
+   "detail": "Cyber Monday reached $15.6B with AI traffic to retail sites up 91%, while UK tech volumes fell on Black Friday (NIQ). We should track AI-referred visits and lean on value and financing offers.",
    "segment": "trends",
    "storyIds": [
     "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
+    "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s",
     "NRF::CBMifEFVX3lxTFBES1ViSjJobENsejBBZlRsQnpzY0s4TXhNbGhhUWFCSXhBazZIaWFtWHFieWhVbUYxS2diVlJodmFsenBHTUQ4cTNTUDVjVDBXVXRNWGYyUTVWdGZuS1hVZUU5V3ZqV0E3UU9KMEdtN2pxZHlNQURlb091Zlc"
    ]
   },
   {
-   "headline": "Google turns ads and Gemini into checkout and agent surfaces",
-   "detail": "Google added UCP checkout to YouTube ads and agentic price monitoring and merchant calls to Gemini. We should check our catalog and checkout readiness for protocol-based buying.",
-   "segment": "agentic",
-   "storyIds": [
-    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364596",
-    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364649"
-   ]
-  },
-  {
-   "headline": "PC demand stays soft while memory costs stay high",
-   "detail": "Notebook demand is forecast to stay weak into 2027, vendors expect Q4 shipments down at least 20%, and high-end memory stays tight. We should plan pricing, bundles and promotions for value.",
+   "headline": "PC demand is weak and memory costs keep pricing under pressure",
+   "detail": "Vendors expect Q4 shipments down at least 20%, notebooks stay soft into 2027, and high-end memory stays tight (Acer). We should plan pricing, bundles and inventory for cost pressure.",
    "segment": "pc",
    "storyIds": [
-    "DigiTimes::https://www.digitimes.com/news/a20261210PD223/market-supply-chain-2026-revenue-demand.html",
     "DigiTimes::https://www.digitimes.com/news/a20261215PD214/acer-pc-market-revenue-growth.html",
+    "DigiTimes::https://www.digitimes.com/news/a20261210PD223/market-supply-chain-2026-revenue-demand.html",
     "DigiTimes::https://www.digitimes.com/news/a20261216PD240/acer-jason-chen-2027-tca-high-end.html"
    ]
   },
   {
-   "headline": "India PC market falls sharply in Q3 as demand unwinds",
-   "detail": "IDC and Omdia both report India PC shipments down about 9% in Q3 as early buying unwinds and component costs rise. We should rethink regional volume and pricing assumptions.",
+   "headline": "India PC market is shrinking as component costs rise",
+   "detail": "IDC reports a 8.9% fall and Omdia 8.8% in Q3 as early buying unwinds. We should revisit promotions and channel mix in India.",
    "segment": "pc",
    "storyIds": [
     "IDC::CBMifkFVX3lxTE8tOXJJV2tpdjNaR2M5ajY2bENTWFVVbkp5N2xMaXFsaGlQVkFUZU9ISm5MbDFpYWxsS1RCdlpITDBUT1dUV0lRcTNnUU5CYzVYdjVmc0VkaFBqSnVrRlpzbVpVSDRRQVZwX3pUY05CNnhOX0RqOGVqNG9UaFdmQQ",
