@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T03:50:45.824Z",
+ "updatedAt": "2026-12-17T12:51:01.094Z",
  "title": "Our store must be agent-ready as AI reshapes how PCs get bought",
  "summary": "Cyber Monday hit a record $15.6B with AI traffic to retail sites up 91% (Adobe). Google added YouTube ad checkout and Gemini price monitoring; Walmart, Newegg and Gap adapt for agents; Adobe launched a brand agent. Q4 PC shipments seen down 20%+.",
  "points": [
@@ -16,22 +16,24 @@
   },
   {
    "headline": "Peak-season demand is strong online but AI-driven and value-sensitive",
-   "detail": "Cyber Monday reached $15.6B with AI traffic to retail sites up 91%, while UK tech volumes fell on Black Friday (NIQ). We should track AI-referred visits and lean on value and financing offers.",
+   "detail": "Cyber Monday hit $15.6B with AI traffic up 91%, UK tech volumes fell on Black Friday (NIQ), and 1 in 5 consumers postponed a major purchase (PYMNTS). We should track AI visits and lean on value and financing.",
    "segment": "trends",
    "storyIds": [
     "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
     "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s",
-    "NRF::CBMifEFVX3lxTFBES1ViSjJobENsejBBZlRsQnpzY0s4TXhNbGhhUWFCSXhBazZIaWFtWHFieWhVbUYxS2diVlJodmFsenBHTUQ4cTNTUDVjVDBXVXRNWGYyUTVWdGZuS1hVZUU5V3ZqV0E3UU9KMEdtN2pxZHlNQURlb091Zlc"
+    "NRF::CBMifEFVX3lxTFBES1ViSjJobENsejBBZlRsQnpzY0s4TXhNbGhhUWFCSXhBazZIaWFtWHFieWhVbUYxS2diVlJodmFsenBHTUQ4cTNTUDVjVDBXVXRNWGYyUTVWdGZuS1hVZUU5V3ZqV0E3UU9KMEdtN2pxZHlNQURlb091Zlc",
+    "PYMNTS Data::CBMiogFBVV95cUxNNmNZRkVrYTd5WkZ5aHVjTTZscEZTTVVtcGcwZnhoTm5rQ0Rwa2FKbDNJV2ZLeGFHcFdEWGRMVnZQaTNoSU40V1ZCY3BOSVhoelgyZUd6Ui1NMXZYbTJkeUVQTFNrWld3RmZvVVFvTFhqdTFkRFB1dVZueXFpcHY4QlZuNEVtQkg5am5OYjFwLXg5eWlReVc0ZXcyRGY5dnMxUnc"
    ]
   },
   {
    "headline": "PC demand is weak and memory costs keep pricing under pressure",
-   "detail": "Vendors expect Q4 shipments down at least 20%, notebooks stay soft into 2027, and high-end memory stays tight (Acer). We should plan pricing, bundles and inventory for cost pressure.",
+   "detail": "Q4 shipments are seen down 20%+, notebooks stay soft into 2027 and high-end memory stays tight (Acer). Apple is winding down Vision Pro sales. We should plan pricing, bundles and inventory for cost pressure.",
    "segment": "pc",
    "storyIds": [
     "DigiTimes::https://www.digitimes.com/news/a20261215PD214/acer-pc-market-revenue-growth.html",
     "DigiTimes::https://www.digitimes.com/news/a20261210PD223/market-supply-chain-2026-revenue-demand.html",
-    "DigiTimes::https://www.digitimes.com/news/a20261216PD240/acer-jason-chen-2027-tca-high-end.html"
+    "DigiTimes::https://www.digitimes.com/news/a20261216PD240/acer-jason-chen-2027-tca-high-end.html",
+    "DigiTimes::https://www.digitimes.com/news/a20261217VL213/apple-sales-smart-glasses-bloomberg-headset.html"
    ]
   },
   {

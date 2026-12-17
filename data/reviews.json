@@ -7246,5 +7246,73 @@
  "Circana::CBMicEFVX3lxTE5jd2otZTZJV3IwSE9nU2JfTl9wN0NRM0tyY2FOUU12c0VnN1FQQVp6d3hRdVdCZEZETzhtZ3VJVTRqSzg0TEd4RGozQ19ybVhEYjlrZ1hzYmhQcngzR0l2MkxWbi1oV2tLX3czSlQ1LVc": {
   "keep": false,
   "publishedAt": "2026-11-30T08:00:00.000Z"
+ },
+ "PYMNTS Data::CBMiogFBVV95cUxNNmNZRkVrYTd5WkZ5aHVjTTZscEZTTVVtcGcwZnhoTm5rQ0Rwa2FKbDNJV2ZLeGFHcFdEWGRMVnZQaTNoSU40V1ZCY3BOSVhoelgyZUd6Ui1NMXZYbTJkeUVQTFNrWld3RmZvVVFvTFhqdTFkRFB1dVZueXFpcHY4QlZuNEVtQkg5am5OYjFwLXg5eWlReVc0ZXcyRGY5dnMxUnc": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "1 in 5 consumers postponed a major purchase in the past 90 days, PYMNTS data shows",
+  "short_headline": "1 in 5 shoppers delayed a major purchase",
+  "takeaway": "Deferred big-ticket buying could affect PC and laptop demand; we should watch financing and promotion levers that convert hesitant buyers.",
+  "importance": 2,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-17T09:04:02.000Z"
+ },
+ "PYMNTS Data::CBMiowFBVV95cUxORkd5OTVhVlAxQUZxUF9jLWJPaE5wQWtZN3QtOWlwR1lBNGVFdXFPRFkxS0JLTzZqbzZTQkN0R29vTk1vZV95cXJyT2dXSkYyZ2QxbFg1cFplYlZrUlVKbnF1a05YSFl2WVFndnNBMVB0dkZqQTdaZVZ1STVZbXVMZlRlOHEyRTh5cEtIRHBMWjlOTFJSZVZSenFhZDJQU2Y0MFE0": {
+  "keep": false,
+  "publishedAt": "2026-12-17T09:02:37.000Z"
+ },
+ "PYMNTS Data::CBMimAFBVV95cUxNRTlRRWF3dFh4UDAzU0hIUGFBQS12QkxucDJfTy0wd0pZcUMtdGxnS3pVY1NCTVJ4ZG9KaF9FbXRuZ2QzWXBvMDZSRnhSOHotWXZLVjZwNy1jV25DU0xFSGp3NkU5NGN2S2xjb1NpU1dDclN6UFRoOWJyaUhHVG94RTRiUHdPWTJzajRpSm5jSE9JbTQyVk1ZXw": {
+  "keep": false,
+  "publishedAt": "2026-12-17T09:01:46.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261217PD228/fortune-electric-supply-chain-2030-data-revenue.html": {
+  "keep": false,
+  "publishedAt": "2026-12-17T08:33:00.000Z"
+ },
+ "InternetRetailing::https://internetretailing.net/?p=76767": {
+  "keep": false,
+  "publishedAt": "2026-12-17T07:50:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261216VL221/semco-launch-2027-silicon-mlcc.html": {
+  "keep": false,
+  "publishedAt": "2026-12-17T07:25:00.000Z"
+ },
+ "NIQ::CBMivwFBVV95cUxPeUZIaVpfNmJGLVZJUWhXakoybS1KYkJzYnFyNTBreGJYTUxtaGR0VGRJZ1lJNDY4bjVaOThjRVVhYnVQOTROeWNlY1FldkZ4Sm1IMWp2ZEhPZFlYOURGak1FWU13SkM5TG52WkpXbTRRVXEyc1BBUDJZbE9ZU2FNRGIyNjZZWE9TZGJmSmlvU0g3dEE5d0l2Y21CZnJEZDdPVkZXQ0N6VVlYSUtHNjVuNUJDM092Q1E2UlY3X2RSOA": {
+  "keep": false,
+  "publishedAt": "2026-12-17T06:37:15.000Z"
+ },
+ "Inc42::https://inc42.com/?p=585601": {
+  "keep": false,
+  "publishedAt": "2026-12-17T05:00:51.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176991": {
+  "keep": false,
+  "publishedAt": "2026-12-17T05:00:00.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=177071": {
+  "keep": false,
+  "publishedAt": "2026-12-17T05:00:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261217VL213/apple-sales-smart-glasses-bloomberg-headset.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Apple winds down Vision Pro sales as stock dries up in US stores and focus shifts to glasses",
+  "short_headline": "Apple quietly winds down Vision Pro sales",
+  "takeaway": "Apple is pulling back on a premium headset; we should expect its online hardware focus to shift toward smart glasses and other devices.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [
+   "Apple"
+  ],
+  "publishedAt": "2026-12-17T04:24:24.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261217VL208/samsung-investment-texas-hbm-austin.html": {
+  "keep": false,
+  "publishedAt": "2026-12-17T03:07:48.000Z"
+ },
+ "Inc42::https://inc42.com/?p=585578": {
+  "keep": false,
+  "publishedAt": "2026-12-17T02:30:52.000Z"
  }
 }
