@@ -1,106 +1,218 @@
 [
  {
-  "id": "PYMNTS Data::CBMiogFBVV95cUxNNmNZRkVrYTd5WkZ5aHVjTTZscEZTTVVtcGcwZnhoTm5rQ0Rwa2FKbDNJV2ZLeGFHcFdEWGRMVnZQaTNoSU40V1ZCY3BOSVhoelgyZUd6Ui1NMXZYbTJkeUVQTFNrWld3RmZvVVFvTFhqdTFkRFB1dVZueXFpcHY4QlZuNEVtQkg5am5OYjFwLXg5eWlReVc0ZXcyRGY5dnMxUnc",
-  "source": "PYMNTS Data",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-17T09:04:02.000Z",
-  "title": "1 in 5 Consumers Postponed a Major Purchase in 90 Days",
-  "snippet": ""
+  "id": "Retail Dive::https://www.retaildive.com/news/adidas-appoints-cio-executive-board/885908/",
+  "source": "Retail Dive",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-17T17:30:00.000Z",
+  "title": "Adidas appoints CIO to executive board",
+  "snippet": "Dan Barnicle has been selected for a term of three years as the company integrates tech more into its business."
  },
  {
-  "id": "PYMNTS Data::CBMiowFBVV95cUxORkd5OTVhVlAxQUZxUF9jLWJPaE5wQWtZN3QtOWlwR1lBNGVFdXFPRFkxS0JLTzZqbzZTQkN0R29vTk1vZV95cXJyT2dXSkYyZ2QxbFg1cFplYlZrUlVKbnF1a05YSFl2WVFndnNBMVB0dkZqQTdaZVZ1STVZbXVMZlRlOHEyRTh5cEtIRHBMWjlOTFJSZVZSenFhZDJQU2Y0MFE0",
-  "source": "PYMNTS Data",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-17T09:02:37.000Z",
-  "title": "94% of Retail Shoppers Return to Familiar Stores",
-  "snippet": ""
+  "id": "Retail Dive::https://www.retaildive.com/news/nrf-super-saturday-record-number-shoppers/886166/",
+  "source": "Retail Dive",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-17T17:16:00.000Z",
+  "title": "NRF: Super Saturday will set record-breaking numbers",
+  "snippet": "A full six days before Christmas, shoppers are expected to come out in droves as they look for last-minute gifts and bargains."
  },
  {
-  "id": "PYMNTS Data::CBMimAFBVV95cUxNRTlRRWF3dFh4UDAzU0hIUGFBQS12QkxucDJfTy0wd0pZcUMtdGxnS3pVY1NCTVJ4ZG9KaF9FbXRuZ2QzWXBvMDZSRnhSOHotWXZLVjZwNy1jV25DU0xFSGp3NkU5NGN2S2xjb1NpU1dDclN6UFRoOWJyaUhHVG94RTRiUHdPWTJzajRpSm5jSE9JbTQyVk1ZXw",
-  "source": "PYMNTS Data",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-17T09:01:46.000Z",
-  "title": "Small Businesses May Be Counting the Wrong Cost at Checkout",
-  "snippet": ""
+  "id": "Retail Dive::https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/",
+  "source": "Retail Dive",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-17T17:13:00.000Z",
+  "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+  "snippet": "Edward Markey of Massachusetts sent letters to the leadership at companies with the biggest reimbursements, including Amazon, Walmart and Target."
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261217PD228/fortune-electric-supply-chain-2030-data-revenue.html",
-  "source": "DigiTimes",
+  "id": "CRN::https://www.crn.com/news/cloud/2026/td-synnex-on-huge-google-cloud-ai-push-we-only-grow-if-our-partners-grow",
+  "source": "CRN",
   "sourceType": "Tech Press",
-  "publishedAt": "2026-12-17T08:33:00.000Z",
-  "title": "Fortune Electric transformer orders stretch to 2030 despite AI supply chain valuation correction",
-  "snippet": "Fortune Electric general manager Hsu Yi-te said Taipower's grid resilience program, US infrastructure spending, AI data centers and the broader energy transition will keep driving growth in 2027, and the company's…"
+  "publishedAt": "2026-12-17T17:10:00.000Z",
+  "title": "TD Synnex On ‘Huge’ Google Cloud AI Push: ‘We Only Ever Grow If Our Partners Grow’",
+  "snippet": "TD Synnex expands its Google Cloud partnership to accelerate AI adoption, boost partner sales and drive growth across the SMB and midmarket in 2027."
  },
  {
-  "id": "InternetRetailing::https://internetretailing.net/?p=76767",
+  "id": "PYMNTS Data::CBMilwFBVV95cUxOMzl2UndBVzNFMFFUQ1lDcUFZTWNzQWxMMHBNOG55c3VybElHU2V3bmEzSzBfeDlfNmlnaHhEcGFtZGdxMmtVXzJmU1QtRXdWS1NYcUVqX0E5ODBkcTMtVmp6cUNsNTdJRnJiZ2R1ZFlQcE5NVzRvNlp6d2pKaDRlLUdIZHRsRmdjOWFvWWtsaXVmcE02LUxZ",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-17T17:07:34.000Z",
+  "title": "SMB Finance Providers Look Beyond Lending to Win Customers",
+  "snippet": ""
+ },
+ {
+  "id": "Retail TouchPoints::CBMi0gFBVV95cUxQcG1aaXM1ZFpoVVk2N3B3N1N4MlVrb1FPYnVuaWJnLUdpT01veVVZbWhCbXJudjRrQUxPMUtKRjFmVHZIQ3VGX2ZZekptNGdZSmNsMTkzOHNtWUdzWDhJOVdhalluN1JxQUFhbWxfVFhjX0FFNThOVm40RDNBZUhwSkZNcWlOZUZWNldxZ1BNQWdsVmN4RFFESlhOWGtkT09vbGNldmRhZDE0cHZLUUJpQnNqZ2tEdGVnTXZlS28zQmw3SUFfMW0wRndRcFFTWVJnU1E",
+  "source": "Retail TouchPoints",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-17T17:01:57.000Z",
+  "title": "Two In Five Buyers Came In Just Browsing. Are Your Stores Staffed For Them?",
+  "snippet": ""
+ },
+ {
+  "id": "Retail Dive::https://www.retaildive.com/news/gap-layoffs-corporate-emplyoees/886168/",
+  "source": "Retail Dive",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-17T16:54:00.000Z",
+  "title": "Gap Inc. lays off 124 corporate employees",
+  "snippet": "The retailer, whose Old Navy and Athleta brands have struggled, is making cuts at its San Francisco headquarters, several of them in merchandising."
+ },
+ {
+  "id": "Retail Dive::https://www.retaildive.com/news/kohls-last-minute-holiday-shoppers-deals-extended-hours/886054/",
+  "source": "Retail Dive",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-17T16:36:00.000Z",
+  "title": "Kohl’s makes bid for last-minute holiday shoppers",
+  "snippet": "With expanded store hours, discounts and promotional rewards available until the final hours of the holiday season, the retailer is appealing to eleventh-hour shoppers and bargain hunters alike."
+ },
+ {
+  "id": "Marketplace Pulse::https://www.marketplacepulse.com/articles/the-categories-winning-tiktok-shops-holiday-season",
+  "source": "Marketplace Pulse",
+  "sourceType": "Analyst",
+  "publishedAt": "2026-12-17T16:10:00.000Z",
+  "title": "The Categories Winning TikTok Shop's Holiday Season",
+  "snippet": "Toys are the fastest-growing category on TikTok Shop this holiday season. Units sold rose 123% in the four weeks through December 6, a period that includes Black Friday and Cyber Monday, compared with the four weeks…"
+ },
+ {
+  "id": "PYMNTS Data::CBMinAFBVV95cUxPY2lwUHRnMzRQZ013TWx4ZjNaVnFFc2sxSFhDSHNwUkM4SVV4b2NxX015ZHM2UU5GRi01QzhoU2JxbUktNDJOTzd1THM1Wm1QMVBOb095R2NRR3ViOGVicThBZXBfdlFsQjlEcUZ2RVdpaVlnejNYMVZuM09JRlBLazA2MjhCNFNmSnpXZFdPTWFCZlZ5dE5LTUo3QnY",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-17T15:36:48.000Z",
+  "title": "Affirm Partners With FARFETCH to Bring BNPL to Luxury Shoppers",
+  "snippet": ""
+ },
+ {
+  "id": "Retail TouchPoints::CBMiwwFBVV95cUxNb3MxUXVJUF9YYV83MHJkcjA2dUx0dWFjMWd6UzI3NDVybE94bndvMmFBZmFJcEtJVEdsbWFLSDNBanRmdDVnZkVqZk5CZTh6QzF1SnZXTFJyLWd3eEt4cVQzYkZjYk5qcFc2TWVGVnRmTExhNUtFNmhldUZPb2tlQ0dUV2VJeFg1dzdROUZGMzNyT3RBRl9YbEV0dXg5ZmVBVDB5d3FvbXF3dUt3NDZEOTN2aU90RFdQeTl4aEY1THJ5VG8",
+  "source": "Retail TouchPoints",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-17T15:05:18.000Z",
+  "title": "Retail TouchPoints.com Predictions 2027: LiveRamp’s Laura Carrier",
+  "snippet": ""
+ },
+ {
+  "id": "Dell Blog::https://www.dell.com/en-us/blog/how-long-should-a-laptop-last-before-replacing-it",
+  "source": "Dell Blog",
+  "sourceType": "Competitor Newsroom",
+  "publishedAt": "2026-12-17T15:00:00.000Z",
+  "title": "How Long Should A Laptop Last Before Replacing It",
+  "snippet": "Learn the average laptop lifespan, what affects longevity, warning signs it’s time to replace it, and tips to extend its useful life."
+ },
+ {
+  "id": "Inc42::https://inc42.com/?p=585717",
+  "source": "Inc42",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-17T14:42:49.000Z",
+  "title": "Peak XV Partners Offloads Honasa Consumers Shares Worth ₹1,636 Cr",
+  "snippet": "Honasa Consumer’s early backer Peak XV Partners has sold about 3.2 Cr shares of the company via multiple bulk deals…"
+ },
+ {
+  "id": "TWICE::https://www.twice.com/?p=167542",
+  "source": "TWICE",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-17T14:01:59.000Z",
+  "title": "Cool Brands To Manage iHome Brand Licensing",
+  "snippet": "iHome will operate under the Cool Brands umbrella"
+ },
+ {
+  "id": "TWICE::https://www.twice.com/?p=167588",
+  "source": "TWICE",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-17T14:01:56.000Z",
+  "title": "SoftAtHome, Gemtek Expand Wi-Fi 7 And Wi-Fi 8 Partnership",
+  "snippet": "The companies plan to deploy integrated home connectivity solutions in 2027, targeting broadband operators"
+ },
+ {
+  "id": "TWICE::https://www.twice.com/?p=167580",
+  "source": "TWICE",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-17T14:01:43.000Z",
+  "title": "Government Leaders To Address Tech Policy At CES 2027",
+  "snippet": "U.S. and international officials will discuss AI, autonomous driving, cybersecurity, energy and other technology issues"
+ },
+ {
+  "id": "TWICE::https://www.twice.com/?p=167583",
+  "source": "TWICE",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-17T14:01:07.000Z",
+  "title": "Karofi Targets U.S. Market With Expanded Water Solutions at CES 2027",
+  "snippet": "Water treatment, purification and beverage solutions will be featured in the company's Las Vegas showcase"
+ },
+ {
+  "id": "TWICE::https://www.twice.com/?p=167543",
+  "source": "TWICE",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-17T14:00:47.000Z",
+  "title": "Closing Soon! Enter Your Products In The 2027 TWICE Picks Awards Today!",
+  "snippet": "Enter your new products for a chance to win a Picks Award at CES 2027 and get recognized by the industry's leading publications"
+ },
+ {
+  "id": "Retail TouchPoints::CBMiqAFBVV95cUxNSkhlaUJyaGxmRkF0cW1TUTktUXBiRXJBSFRNckVCc1Mtc211dVJqelJhRWJQZ3I4S2lLMm1PWnhpN3k1N0ZyVjUtNXdMb2lkM3FYWUF3U1hSeGo2clVxTjcxWURyUnV3LUtlRXdmTm9NRzBkSy10NS12N3dSOVJ5RUs2YzBoRkRxS0p6SjFTd01Wak5RY0NDMFFEWVdPdGdTWHZ2NkRvSDg",
+  "source": "Retail TouchPoints",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-17T12:05:31.000Z",
+  "title": "A Super Saturday Shaping Up for Retailers This Weekend: NRF",
+  "snippet": ""
+ },
+ {
+  "id": "Global Marketplaces::CBMiuwFBVV95cUxPWGFjc0EtbUVOMVF1OUNXWVI5NlZVdUVQS3podVUtWU5ZSkQ1N3hFS3JnN3pZdFl0WHg5VVN6Mm9rTEd5Z3dCMHk3QlZDMWlMeWwtZmRad1hjVDFJamFDdllfUXozUjFuV1lrS0ZMWEtrV1cyQW1nLVQxU3pBdi0wcGx0QlZ0S1p5RGFWNUI1c1V3MHVEbkx4cXhveWRKa1AyUksxT1laMFFQbGlIb194MFBHaVRDMnZBS2Jv",
+  "source": "Global Marketplaces",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-17T11:54:34.000Z",
+  "title": "UK's Currys shares tumble as gaming console shortage slows sales growth",
+  "snippet": ""
+ },
+ {
+  "id": "Inc42::https://inc42.com/?p=585612",
+  "source": "Inc42",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-17T11:30:21.000Z",
+  "title": "How Shiprocket Is Embedding AI Across Its Business And Merchant Ecosystem",
+  "snippet": "For India’s small and medium businesses (SMBs), succeeding in ecommerce involves much more than establishing an online presence. It is…"
+ },
+ {
+  "id": "InternetRetailing::https://internetretailing.net/?p=76780",
   "source": "InternetRetailing",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-17T07:50:00.000Z",
-  "title": "GUEST COMMENT Retail media’s next chapter: getting the foundations right",
-  "snippet": "Sean Crawford, managing director, North America, SMG, looks at what is set to shape the next phase of commerce media in 2027 and beyond. The post GUEST COMMENT Retail media’s next chapter: getting the foundations right…"
+  "publishedAt": "2026-12-17T10:14:28.000Z",
+  "title": "Poundland bought out of administration in last-ditch rescue deal",
+  "snippet": "Poundland has been bought out of administration in a deal that could save thousands of jobs. The post Poundland bought out of administration in last-ditch rescue deal appeared first on InternetRetailing."
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261216VL221/semco-launch-2027-silicon-mlcc.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-17T07:25:00.000Z",
-  "title": "Samsung Electro-Mechanics to launch ultrathin MLCCs in 2027",
-  "snippet": "Samsung Electro-Mechanics plans to launch ultrathin four-terminal multilayer ceramic capacitors (MLCCs) in the second quarter of 2027 to meet the power delivery requirements of high-performance processors."
+  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/industry/bmws-chocolates-wines-more-what-could-get-cheaper-in-india-after-india-eu-trade-deal/136808396",
+  "source": "ETRetail",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-17T03:41:57.000Z",
+  "title": "BMWs, chocolates, wines & more: What could get cheaper in India after EU trade deal",
+  "snippet": "India and the European Union are set to sign an agreement lowering tariffs on imports of cars, wine, spirits, beer, chocolate, medicines, machinery and medical equipment. Indian exports worth nearly $33 billion will…"
  },
  {
-  "id": "NIQ::CBMivwFBVV95cUxPeUZIaVpfNmJGLVZJUWhXakoybS1KYkJzYnFyNTBreGJYTUxtaGR0VGRJZ1lJNDY4bjVaOThjRVVhYnVQOTROeWNlY1FldkZ4Sm1IMWp2ZEhPZFlYOURGak1FWU13SkM5TG52WkpXbTRRVXEyc1BBUDJZbE9ZU2FNRGIyNjZZWE9TZGJmSmlvU0g3dEE5d0l2Y21CZnJEZDdPVkZXQ0N6VVlYSUtHNjVuNUJDM092Q1E2UlY3X2RSOA",
-  "source": "NIQ",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-17T06:37:15.000Z",
-  "title": "63% of Consumers Expect Hospitality Spending to Remain Steady in 2027",
+  "id": "Reuters::CBMixAFBVV95cUxOTkhaVWVObEFtcDZ5djRfSkVybjhqcGV4WUU2UWVmUjFkam1xVDAzaW9VYmlxZFJRQlRwMk5zT3cwUTV6Tk9ldkNjVlpVME1IN25QRGtnQkViZjJOYkhRRlJyaktkWkpqOWk5dlNnQkxwMDNfVENqOXltWHAwLTdXLXNVNVVuZWJlV3lQV0xzS25ESU4xRzRFV3VyUjNtNUtUZ0V6cEttUm9WZG1idklJZE1rOUpUU01vNXdob0ZPZmVMMFhz",
+  "source": "Reuters",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-14T23:07:03.000Z",
+  "title": "Burnham says UK will meet defence spending targets, private money can help",
   "snippet": ""
  },
  {
-  "id": "Inc42::https://inc42.com/?p=585601",
-  "source": "Inc42",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-17T05:00:51.000Z",
-  "title": "D2C Jewellery Brand Jewelbox Raises $3.9 Mn To Scale Store Network",
-  "snippet": "D2C lab-grown diamond jewellery brand Jewelbox has raised $3.9 Mn (about ₹35 Cr ) in a Series A funding round…"
+  "id": "PYMNTS Data::CBMiswFBVV95cUxQdGp5TmJIWFZ2dDhGX2tTdkZYNE9LWE5Ka3laem1JX0YwbEVKMHkxT2xsakhpWWxJYkRGRHp5TXNpM1ZlNG1JWWhZODgzZXY3M2daYzVtQm5CRmJTNEFqdVZzMmRIVncwR1BhU2Z0ZXJSSG9HQ2JlSWVueGkwRjJwYlVzamdSY0h6UlZySGVRdDkyS1J6OFY1eU11ei1vZ0hwRlRRcGNiOXM4MDlCU251SE1fOA",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-14T20:47:14.000Z",
+  "title": "AI Shopping Hosts Are Coming for the Influencer Economy",
+  "snippet": ""
  },
  {
-  "id": "Modern Retail::https://www.modernretail.co/?p=176991",
-  "source": "Modern Retail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-17T05:00:00.000Z",
-  "title": "How THC brands are pivoting following the federal hemp ban",
-  "snippet": "The federal hemp ban pushes THC brands toward pivots like offering zero-THC kanna and kava as they prepare for dispensary-only sales."
+  "id": "Capital One Shopping Research::CBMicEFVX3lxTE0wazljSTJmNUNsWnpPbzFPOW5DTTNVem5RSURMeWNablZVUFdFd3dzbmZTQktnMnNHN0d1NEJFN2xPSnZvNW9ubmxObHVGcGMyRUpBOTUyUGdsRk12akhxSGE2Z0pOcTZ3N1lmak5NcTI",
+  "source": "Capital One Shopping Research",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-14T08:00:00.000Z",
+  "title": "Online Shopping Trends (2026): Buying Behaviors & Growth Rates",
+  "snippet": ""
  },
  {
-  "id": "Modern Retail::https://www.modernretail.co/?p=177071",
-  "source": "Modern Retail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-17T05:00:00.000Z",
-  "title": "Marketers seeking distinctive ads mull limits of creator-led production",
-  "snippet": "Brands are paying more for creators to produce their ads, but can they balance the hands-off approach recommended for influencers with the need for consistent, distinctive branding in creative?"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261217VL213/apple-sales-smart-glasses-bloomberg-headset.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-17T04:24:24.000Z",
-  "title": "Apple's Vision Pro retreat: sales dry up amid shift to smart glasses",
-  "snippet": "Apple is quietly winding down sales of the Vision Pro, less than three years after the US$3,699 headset went on sale in February 2024, and stock is drying up in US stores. Separate reports compiled by DIGITIMES point to…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261217VL208/samsung-investment-texas-hbm-austin.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-17T03:07:48.000Z",
-  "title": "Samsung raises Texas chip investment to US$133 billion",
-  "snippet": "Samsung Electronics plans to raise its semiconductor investment in Texas to as much as US$133 billion and build three more fabs in Taylor to make advanced logic chips, including base dies for high-bandwidth memory (HBM)."
- },
- {
-  "id": "Inc42::https://inc42.com/?p=585578",
-  "source": "Inc42",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-17T02:30:52.000Z",
-  "title": "Rapido’s Foodtech War, EV Market’s Next Frontier & More",
-  "snippet": "Rapido’s 2026: Food, Fee & Fight Rapido spent most of 2026 challenging Swiggy and Zomato with its zero-commission food delivery…"
+  "id": "Capital One Shopping Research::CBMidEFVX3lxTE5QTkRMTFdKcVAzUHk4eFROZGlMdWVmU200ZTNHRkFkTktOSUtIcS1TTm91ejczOXA4OWNVN1pfYXctWVN4WHVyOVFhZTlubUZROGlOU05JWWViaUxwbmVzdFZHZ1YyQ0dzaTFLcnlVdnNFNWdO",
+  "source": "Capital One Shopping Research",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-06T08:00:00.000Z",
+  "title": "Voice Shopping Statistics (2026): Trends & Rate of Growth",
+  "snippet": ""
  }
 ]
