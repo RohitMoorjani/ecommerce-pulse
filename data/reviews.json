@@ -1,8 +1,4 @@
 {
- "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364069": {
-  "keep": false,
-  "publishedAt": "2026-11-11T22:14:11.000Z"
- },
  "DigiTimes::https://www.digitimes.com/news/a20261112PD243/quanta-2027-capex-ai-server-revenue.html": {
   "keep": false,
   "publishedAt": "2026-11-12T08:56:09.000Z"
@@ -90,18 +86,6 @@
   "keep": false,
   "publishedAt": "2026-11-12T01:50:24.000Z"
  },
- "DigiTimes::https://www.digitimes.com/news/a20261112PD209/samsung-robot-testing-startup-development.html": {
-  "keep": false,
-  "publishedAt": "2026-11-12T01:37:48.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261111PD231/data-center-capacity-demand-policy-hardware.html": {
-  "keep": false,
-  "publishedAt": "2026-11-12T01:35:41.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261111PD224/equipment-taiwan-academia-talent-technology.html": {
-  "keep": false,
-  "publishedAt": "2026-11-12T01:34:14.000Z"
- },
  "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364098": {
   "keep": true,
   "segment": "agentic",
@@ -180,17 +164,6 @@
    "Dell"
   ],
   "publishedAt": "2026-11-12T15:00:00.000Z"
- },
- "PYMNTS Data::CBMi2AFBVV95cUxOa0xheHdjcDRONGMtTEUtVTl1aGlvS1JaaHo5YnNmWkJHZFBvSm9qUkJZSjVtSFBSOU9URUV3cDhudWFfbmNCSEhVdVRTMDM3NzVINlJhLTFrdWJDNU9UNnN6TWlrYldLdGlJRFdsLTkxMUx3QzM0S3pUX2kxTDI5aDh0ZzRhdXdKN2JEQmFYaWNnUGx3TWNwVDJrWXByU0Uzdmh6MEotTzRTMzJPTGZmRjRYQ3dnOHpSUWxMeWZSUkVvSzZRU0x2c2tiQVMwWWhyclJwOENicjI": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "AI agents are bringing shoppers to merchants, who must still close the sale",
-  "short_headline": "AI agents send shoppers; merchants must convert",
-  "takeaway": "If AI agents send us shoppers, our store must be ready to convert them at checkout; we should review agent-readiness.",
-  "importance": 3,
-  "content_type": "analysis",
-  "competitors": [],
-  "publishedAt": "2026-11-11T23:33:24.000Z"
  },
  "PYMNTS Data::CBMisgFBVV95cUxQUVVleDNKS2Z0WHVUMUQxamZ0Y05kbW82aEFBWEJFZjZmOXhlOWpLWWN0OXVscElORTBxa2Nma2JHNWtHeTdYWDExbTFMM0hJeERMSHBaZDVVY2g0NDlGaFR3cTViT0ZQX1pfS3pOaFlFaHZlYmtUdkF6SWtKSmVsbUxQbTZXSDdOWVZScGFZOG55aVUyYmxlZFhkb0ZpcW93SURveVUyYjE5WjVabHRmOGF3": {
   "keep": false,
@@ -936,10 +909,6 @@
   "content_type": "news",
   "competitors": [],
   "publishedAt": "2026-11-13T20:34:43.000Z"
- },
- "McKinsey::CBMisAFBVV95cUxQWjQ2XzZfNUFUUUxvbzE4OUZmR3pLN2lqX21VS2xmT19LSmdfZjl4a0d0ZndiOW1KTHByS1VFZW1mbW9XeW5kZWxDUlVkVGI2eVBYRlIyV0VmZ2ZrRlhXcjNucjAyQVI0U2g3UDhqalVzbHAzSEZQZU5Ec1k0MFZjRGVrNmVUWTlncTB2cUV3cWFYakNfSjlsTlF6RF9pS2sxYjhpUGkzVUMxUUh5eEVLag": {
-  "keep": false,
-  "publishedAt": "2026-11-12T00:00:00.000Z"
  },
  "Modern Retail::https://www.modernretail.co/?p=175368": {
   "keep": false,
