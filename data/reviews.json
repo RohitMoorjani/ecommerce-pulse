@@ -7244,5 +7244,78 @@
  "IDC::CBMigAFBVV95cUxNRUxjUFZOQ29Pc0FvZTA0UERTMVgzRDVYNjRJZmZUc181TDBqcTk2cjVITG16TTlBYWZ5MGRwM0U3TXNyVXh1VldLR1RqOWJYN0l5bGZZZm1Fdy1YZGdKcHZHa05zRFdycHhZZ2NKcmZLeFI2X0VvSmZJVHNVUkJONg": {
   "keep": false,
   "publishedAt": "2026-12-16T05:28:50.000Z"
+ },
+ "InternetRetailing::https://internetretailing.net/?p=76801": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "UK retail volumes rise 0.3% in November on Black Friday, but underlying growth is weak",
+  "short_headline": "UK November sales up 0.3% on Black Friday",
+  "takeaway": "Event-driven spikes are masking soft underlying demand, so we should not read Black Friday strength as a lasting recovery in UK spending.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-18T12:22:12.000Z"
+ },
+ "Retail TouchPoints::CBMixAFBVV95cUxNa2NiVU1fSFdTbW1iSGNDSldMNHVpR2FpV2p0WDVpd3JzMDJiU0V1NzJ1Q3l0S1c2WUV6eTV4WmxSVXowa090bW5tNkFVal9PdGFmOXJKUUJqbmc1VFlod0NpeEh0RDMzaDJ1aURYdlM2ZTd2TmhpdG43X1FwcVBpNUNMYThHV1A1X3pWX1ZqLXVTQkgzR2NIU3Q1djVUN2JIX3BLV3MwX3FJVGsxeXVFXzZMOWlZWWdDSzlrb3gyTXdSaEtk": {
+  "keep": false,
+  "publishedAt": "2026-12-18T12:02:29.000Z"
+ },
+ "Inc42::https://inc42.com/?p=585882": {
+  "keep": false,
+  "publishedAt": "2026-12-18T11:46:04.000Z"
+ },
+ "PYMNTS Data::CBMixwFBVV95cUxOUzdTTkhFZ0Fkc2pLU3JmVTdSOEo5cjJiN0k5WHh3bEo4Sk9sUTBCcUI3UExITlR4akEyT0QxNDF2OXpwczJVWjdsUHVpX3ZIdVRZYXFSSkloYnVWWUgyS2NNa0tFamdfTXk3aGtUQXhPOUVXTFI2VjdXem9Nc2dqRVNOdTZtM0pLb3JSQUVzR0ZtN2JwVVFPYTlKWEdKN3FSVzRBa25ON1FrMFZmR1ZTSGFmZDZkMmNsVnVzaDlEdGljU05Qdm5z": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "49% of AI-curious consumers would let AI agents make big purchases",
+  "short_headline": "Half of AI-curious shoppers would let agents buy",
+  "takeaway": "Openness to agent-led big purchases suggests we should prepare our store and product data for agent-driven discovery and checkout.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-18T09:07:02.000Z"
+ },
+ "IDC::CBMigAFBVV95cUxQS1J5Wi1aOWNYeEpMeGVad1VSeFJiYThfeWdLenUta1JxeURZbWpXbDJwTGFlbl9SUnhYZHMzbXlsUThhVUhXY1Q1UHBJdExPZHJ5bm91TnloQktseGlnMTlpNGFzMllKdXVYSjdFckpGRXRkMXdLck9XOTZjLXlKbw": {
+  "keep": false,
+  "publishedAt": "2026-12-18T09:06:00.000Z"
+ },
+ "IDC::CBMigAFBVV95cUxPdVRMa3NfVWdvYWVNd0RLdW5JX19QVjRfV3Z3QTFiSDFiclFmTW1pUldPSXpPS1c1RWxpOVd2eHRiSnNkcmVMN3cxcDFXNHhRYzRCa1NSRGtxYTRFWlZxb212d3h4d2NYVjg0ZGl2VHRSTkdOczYyc2hMV1FZVjJYeg": {
+  "keep": false,
+  "publishedAt": "2026-12-18T09:06:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261218VL225/micron-earnings-2027-demand-samsung.html": {
+  "keep": false,
+  "publishedAt": "2026-12-18T08:43:00.000Z"
+ },
+ "InternetRetailing::https://internetretailing.net/?p=76794": {
+  "keep": false,
+  "publishedAt": "2026-12-18T07:57:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261217VL222/inp-capacity-substrate-investment-production.html": {
+  "keep": false,
+  "publishedAt": "2026-12-18T07:55:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261218VL224/samsung-equipment-nand-nand-flash-plant.html": {
+  "keep": false,
+  "publishedAt": "2026-12-18T07:51:09.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261218VL216/micron-dram-manufacturing-capacity-technology.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Micron: more factories may not end the DRAM shortage in the AI era",
+  "short_headline": "More fabs may not end the DRAM shortage",
+  "takeaway": "Memory costs may stay elevated, so we should plan for continued PC pricing and margin pressure rather than a quick supply recovery.",
+  "importance": 3,
+  "content_type": "analysis",
+  "competitors": [],
+  "publishedAt": "2026-12-18T06:17:03.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html": {
+  "keep": false,
+  "publishedAt": "2026-12-18T05:46:37.000Z"
+ },
+ "PYMNTS Data::CBMilgFBVV95cUxOMGZ1Z2t5NGhHT0M1V1g3YS15QjMxNUgxQnpFQzN4MnVGMHlxWmhmU0ROOVFuUHZycVhOdUp0dFBDeFRQR25mODNWSjZBUFotd0VrUlRBYlhRNDM1ODg3VWUya0VBZVVLSVl2VVVWS1lsZU9obGtWdDVrU21RTTBRUXBjYzNTWGF5emVyOTFHNkYzZm9RREE": {
+  "keep": false,
+  "publishedAt": "2026-12-15T20:36:52.000Z"
  }
 }
