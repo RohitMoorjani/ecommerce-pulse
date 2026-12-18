@@ -1,72 +1,4 @@
 {
- "PYMNTS Data::CBMivAFBVV95cUxPN0VQQllGYkUzdmxKc3pKRTN0Y1JXbkVoVHZUZ3FRZDZuOU9qbTBMdTRpM3FNTVJVREZvOHBhenFYaC1sLUdwT1IxanVDeUdiUF8tZlpWcGYtT0xmbC1BUHVPY0dCWVhlTXFKZ0ZSSkZab29LYkNERHM3OWhucjE5MnZvRXdGcllLRE5WTldvY0xuT2ZGNDc4RUFLc2o3MW83ZkNsYXNlU1VFa1VndWJnSktrV2RINF9HV3BJZA": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "60% of small-business AI users get more done without adding staff",
-  "short_headline": "60% of SMB AI users do more without hiring",
-  "takeaway": "SMBs are buying capability instead of headcount, so we should pitch AI-ready PCs to our small-business buyers as a productivity lever.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-13T09:05:05.000Z"
- },
- "PYMNTS Data::CBMipwFBVV95cUxPaW1TS2lvQVh6RFZJQjVGXzlYRHVJbkNTTkp1NVF0RndwamVlS004NnVMbDMxeXFnTWlwUUZhZnB0WFlXSUgwaHlQRWw4aHRZSTR5aUZSUkpwMmVINFF5NS10WTZ2QzdoYktSNTVVcmFiM0xoekJ1WnZvLTBrLVdHX0VvYVZySzNpR1VxcS1FbkFuUTFIMk40SzhNWDE4MWFHOVNMUERNNA": {
-  "keep": false,
-  "publishedAt": "2026-11-13T09:05:05.000Z"
- },
- "PYMNTS Data::CBMipwFBVV95cUxNU01MUVg3UUZOSWIyeHFFaTZmQ3R4NDRPSUE4UnhVdkhlT2lEYWR1VTNGNzlRQnhlVGZFS2VsM0VYcDdWTEJ3VUJiR0o1UDVhVlNmQ19QemhKTjVobF81ZXJKbFdfVmx2MGFmZ3RMVkNsSWtvTjJBd1ZBOWo2TkN3MzdSd0tOVjFpNFNaazFFR3pXaGVXQXBWNEYtSC1jS0xxcmFsMkMzSQ": {
-  "keep": false,
-  "publishedAt": "2026-11-13T09:01:19.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261113VL232/ai-chip-samsung-2nm-production-processor.html": {
-  "keep": false,
-  "publishedAt": "2026-11-13T08:35:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261113VL233/samsung-mobile-development-revenue-business.html": {
-  "keep": false,
-  "publishedAt": "2026-11-13T07:55:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261113VL230/samsung-data-center-cooling-acquisition-2026.html": {
-  "keep": false,
-  "publishedAt": "2026-11-13T07:20:51.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261113VL225/samsung-sk-hynix-ssd-data-center-infrastructure-demand.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Samsung and SK Hynix redirect enterprise SSD supply from China to US cloud buyers",
-  "short_headline": "Enterprise SSDs shift from China to US cloud",
-  "takeaway": "Cloud buyers are absorbing enterprise SSD supply, so we should lock in storage pricing early for our server and workstation lines.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-13T07:08:47.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261113VL229/samsung-ai-chip-manufacturing-2028-2nm.html": {
-  "keep": false,
-  "publishedAt": "2026-11-13T06:44:47.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261113VL228/dram-cxmt-market-ai-server-automotive.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "CXMT pushes into DDR5 server and LPDDR6 memory, adding supply to a squeezed market",
-  "short_headline": "CXMT moves up to DDR5 server and LPDDR6 memory",
-  "takeaway": "A third DRAM supplier moving upmarket could eventually ease the memory costs squeezing our PC pricing; worth tracking for sourcing.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-13T06:43:49.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261113PD238/acer-education-management-taiwan-business.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Acer builds a smart-campus business around AI teaching assistants and agents",
-  "short_headline": "Acer expands into AI smart-campus platforms",
-  "takeaway": "Education buyers are being sold platforms, not just devices; we should check what software our store bundles with school hardware.",
-  "importance": 3,
-  "content_type": "announcement",
-  "competitors": [],
-  "publishedAt": "2026-11-13T06:30:00.000Z"
- },
  "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364118": {
   "keep": false,
   "publishedAt": "2026-11-13T19:40:59.000Z"
@@ -121,18 +53,6 @@
  "Modern Retail::https://www.modernretail.co/?p=175342": {
   "keep": false,
   "publishedAt": "2026-11-13T14:00:00.000Z"
- },
- "Counterpoint Research::CBMikwFBVV95cUxQRkxPaXJmVTBkZTdOcFlMMTdPaHE5eXFab2poS2xoNWJub0t2czBYVi1HSTlmajFwYTVaSnNVWHhxZnB4VTVaNVV5YkZyV3oxVTlHOTg1YU96NTNYTnBZcWV5YzhVNUstdFFSSjZnZ1V6MVpDaHVCbEpfcDdQTDFETFFJajNVb0RWbEhmVW5lZHNqT0k": {
-  "keep": false,
-  "publishedAt": "2026-11-13T12:25:30.000Z"
- },
- "Retail TouchPoints::CBMiuAFBVV95cUxPcGZ0M3VVcHg0QktzTXZxbTRLTnk3NUZGMzQ2cFNiVjUxV1QzVWg2cXAyZ3M3cWVUV2ZsbE9tcXc3TXQ2SkgyQWhjOEM0U1RpMUZONGRBLVVBM1dYY3ZpRkNSbUtyLVF6R3IydERpYk1hRkJnRHpQTW02M3ZCNnpSTC1zeU00eU9tWHk1Qy1PamhwbXBLck1oOHFERmJBSDZZZmdtYTVFTGlhb1l1LVpBejZISVl4eFlX": {
-  "keep": false,
-  "publishedAt": "2026-11-13T12:08:47.000Z"
- },
- "Inc42::https://inc42.com/?p=580145": {
-  "keep": false,
-  "publishedAt": "2026-11-13T11:36:54.000Z"
  },
  "Inc42::https://inc42.com/?p=580218": {
   "keep": false,

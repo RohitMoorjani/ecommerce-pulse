@@ -1,130 +1,106 @@
 [
  {
-  "id": "Modern Retail::https://www.modernretail.co/?p=177074",
-  "source": "Modern Retail",
+  "id": "InternetRetailing::https://internetretailing.net/?p=76801",
+  "source": "InternetRetailing",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-18T05:00:00.000Z",
-  "title": "How Walmart is testing the premium beauty proposition",
-  "snippet": "FabFitFun is bringing prestige beauty to Walmart’s shelves—and giving the big-box giant a low-risk way to test luxury demand."
+  "publishedAt": "2026-12-18T12:22:12.000Z",
+  "title": "Black Friday boosts November retail sales, but underlying growth remains weak",
+  "snippet": "UK retail sales volumes rose by 0.3% in November, boosted by stronger-than-usual Black Friday trading and the launch of GTA VI. The post Black Friday boosts November retail sales, but underlying growth remains weak…"
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261218VL217/semco-lg-innotek-substrate-production-capacity.html",
-  "source": "DigiTimes",
+  "id": "Retail TouchPoints::CBMixAFBVV95cUxNa2NiVU1fSFdTbW1iSGNDSldMNHVpR2FpV2p0WDVpd3JzMDJiU0V1NzJ1Q3l0S1c2WUV6eTV4WmxSVXowa090bW5tNkFVal9PdGFmOXJKUUJqbmc1VFlod0NpeEh0RDMzaDJ1aURYdlM2ZTd2TmhpdG43X1FwcVBpNUNMYThHV1A1X3pWX1ZqLXVTQkgzR2NIU3Q1djVUN2JIX3BLV3MwX3FJVGsxeXVFXzZMOWlZWWdDSzlrb3gyTXdSaEtk",
+  "source": "Retail TouchPoints",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-18T12:02:29.000Z",
+  "title": "Retail Marketers Are Confident They’re Visible. That’s The Problem",
+  "snippet": ""
+ },
+ {
+  "id": "Inc42::https://inc42.com/?p=585882",
+  "source": "Inc42",
   "sourceType": "Tech Press",
-  "publishedAt": "2026-12-18T04:45:00.000Z",
-  "title": "Samsung Electro-Mechanics, LG Innotek bet US$7.3 billion on AI chip substrates",
-  "snippet": "In less than three months, Samsung Electro-Mechanics and LG Innotek have announced semiconductor substrate investments totaling about KRW9.78 trillion (approx. US$7.3 billion), betting on sustained demand from…"
+  "publishedAt": "2026-12-18T11:46:04.000Z",
+  "title": "Exclusive: D2C Brand Tuco Kids In Talks To Raise $8 Mn From Sorin Investments, Existing Investors",
+  "snippet": "D2C children’s personal care brand Tuco Kids is in talks to raise around $8 Mn (about ₹74 Cr) at a…"
  },
  {
-  "id": "PYMNTS Data::CBMixAFBVV95cUxOZDVHUzh2TElZZjRQSHhjT1oyV3dlbWtTWG1qTE5uU055dEN0UUlBYmpNVVdpV0d2TDZfZzA2cW9CMGpkS2VkTUdEdEZMcGY3aXp3ZklQMUY0QXhiT3NvdzhSNXpEMGFmZnJsNDhhd005VDZqdGRxdFFsR1VsSXM1TkF1NjMxRVhoS2ljbUpBN1labXJZc3dZUzhITmxvMlg5ZGtXb19hTWtLNnAxZEx4ZWhpd1M4djVuUjBVVjdHbWplMFNN",
+  "id": "PYMNTS Data::CBMixwFBVV95cUxOUzdTTkhFZ0Fkc2pLU3JmVTdSOEo5cjJiN0k5WHh3bEo4Sk9sUTBCcUI3UExITlR4akEyT0QxNDF2OXpwczJVWjdsUHVpX3ZIdVRZYXFSSkloYnVWWUgyS2NNa0tFamdfTXk3aGtUQXhPOUVXTFI2VjdXem9Nc2dqRVNOdTZtM0pLb3JSQUVzR0ZtN2JwVVFPYTlKWEdKN3FSVzRBa25ON1FrMFZmR1ZTSGFmZDZkMmNsVnVzaDlEdGljU05Qdm5z",
   "source": "PYMNTS Data",
   "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-18T04:02:01.000Z",
-  "title": "84% of Cross-Border Shoppers Say One-Click Checkout Influences Merchant Choice",
+  "publishedAt": "2026-12-18T09:07:02.000Z",
+  "title": "49% of AI-Curious Consumers Would Let Agents Make Big Purchases",
   "snippet": ""
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261218PD221/taiwan-design-technology-tsmc-gaa.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-18T03:49:17.000Z",
-  "title": "US backside power controls add uncertainty to Taiwan's A16 design schedule",
-  "snippet": "The US Department of Commerce's Bureau of Industry and Security (BIS) export controls on back-side power delivery technology took effect on December 15, 2026. Taiwan is not covered by the Strategic Trade Authorization…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261218PD201/data-supply-chain-production-taiwan-plant.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-18T03:22:56.000Z",
-  "title": "AI supply chain expansion drives Japan, Taiwan factory conversion wave",
-  "snippet": "Demand for data centers and AI chips is rising rapidly, but capacity expansion cannot keep pace, while building new factories often takes years. Japanese companies are therefore taking an alternative route by acquiring…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261218VL207/alibaba-bytedance-demand-tencent-data.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-18T02:23:23.000Z",
-  "title": "Chinese tech giants seek memory contract cuts as AI demand cools",
-  "snippet": "Alibaba Group, ByteDance and Tencent Holdings are seeking to reduce memory volumes agreed under multiyear contracts with Samsung Electronics and SK Hynix, as China's slowing AI infrastructure demand leaves cloud…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261217PD239/topco-taiwan-equipment-investment-wafer.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-18T02:11:29.000Z",
-  "title": "Topco Scientific takes stake in Taiwan e-chucks maker to localize supply",
-  "snippet": "Topco Scientific (TSC) on December 17 announced a strategic investment of NT$42 million (US$1.27 million) in Taiwan-based Jinheung Electronics' Series A funding round, taking a 10% stake to develop a supply chain for…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261217PD200/hdd-data-capacity-demand-market.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-18T00:33:53.000Z",
-  "title": "AI data centers draw HDD capacity as prices rise for 7th straight quarter",
-  "snippet": "Hard disk drive (HDD) prices continue to rise as expanding demand from AI data centers keeps supplies tight. Prices for general-purpose HDDs used in PCs and other applications rose about 10% quarter-over-quarter in the…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261217PD202/materials-eps-2025-electronics-development.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-18T00:33:42.000Z",
-  "title": "Nam Liong enters AI, semiconductor markets as EPS for first three quarters of 2026 tops prior year",
-  "snippet": "Nam Liong Global is expanding into AI servers, semiconductors, electronics, and defense protection by applying its long-established material technologies to new markets. Supported by an optimized product mix, improved…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261217PD203/weblink-growth-cybersecurity-2027-subsidiary.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-18T00:33:32.000Z",
-  "title": "Weblink International eyes five 2027 growth engines in AI, cloud, cybersecurity",
-  "snippet": "Weblink International, a subsidiary of Acer, expects five growth drivers centered on AI, cloud, and cybersecurity in 2027, with profit likely to exceed 2026 levels, chairman Chia-chang Lin said. The outlook is supported…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261217PD216/samsung-management-earnings-labor-performance.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-18T00:32:42.000Z",
-  "title": "Samsung Compliance Committee eyes direct talks with unions as chip bonus rift deepens",
-  "snippet": "Even as the memory boom lifts its earnings, Samsung Electronics is struggling to contain an internal dispute over performance bonuses."
- },
- {
-  "id": "Modern Retail::https://www.modernretail.co/?p=177212",
-  "source": "Modern Retail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-17T23:46:09.000Z",
-  "title": "Nike finds a win in ‘Grand Theft Auto’ merch, even as it reports revenue miss",
-  "snippet": "Nike is celebrating sales of jerseys and sneakers tied to the recent release of \"Grand Theft Auto VI.\""
- },
- {
-  "id": "Circana::CBMiX0FVX3lxTE1CZnFfanhkWWZnNHE1Y3pNaXVsalc3b2drLWVxMGNOaU96QmJ4cy1uTkFMUWM1V0dTQTlyeFdjanpIRFZSZ2xmSjduOFFTRzhld2huTnd6Snp5WFctVC1n",
-  "source": "Circana",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-17T20:42:40.000Z",
-  "title": "Vice President I, Digital Platforms & Ecommerce",
-  "snippet": ""
- },
- {
-  "id": "Circana::CBMiekFVX3lxTFBzSFR4ZC1hZm5vMDhCeWtfOTY3VUNacy0xeFFZOC01OTQ2LWcycWpsbXNtdEp1X0lKakFWc3VIT0ZBUm5hUEUzNmNvbFZTNlU2ZWFHc2ZUWTBvX0d2czNXekV2Z2J2clVZUjlEMGwxbUJTM0NkT2dYRk9n",
-  "source": "Circana",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-17T20:13:38.000Z",
-  "title": "Production & Delivery Lead | Circana",
-  "snippet": ""
- },
- {
-  "id": "PYMNTS Data::CBMiqwFBVV95cUxOZXRhMmJpMXZyeGhBS3VYZzVSeVNfTWQyc1JrR2F5RC1QN19sZWVhQXZ2UjJfMWVLUWFiNTVCRGhtUUFaMWI0TW1KdGlOZU5sMWRRblhOZEotZm5XLWJ1b2lQRjRGVlFld0pmakZOQkMzeWNnMDJLUElyUHVBTWttbGhqMndLa05mUmR5SWs5SHpOSk53aXJhUlVzZ29hay1KZTgxYmJnWUd5Snc",
-  "source": "PYMNTS Data",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-16T09:12:23.000Z",
-  "title": "Zuy Bets on Custom AI Software Over SaaS for SMBs",
-  "snippet": ""
- },
- {
-  "id": "IDC::CBMigAFBVV95cUxNRUxjUFZOQ29Pc0FvZTA0UERTMVgzRDVYNjRJZmZUc181TDBqcTk2cjVITG16TTlBYWZ5MGRwM0U3TXNyVXh1VldLR1RqOWJYN0l5bGZZZm1Fdy1YZGdKcHZHa05zRFdycHhZZ2NKcmZLeFI2X0VvSmZJVHNVUkJONg",
+  "id": "IDC::CBMigAFBVV95cUxQS1J5Wi1aOWNYeEpMeGVad1VSeFJiYThfeWdLenUta1JxeURZbWpXbDJwTGFlbl9SUnhYZHMzbXlsUThhVUhXY1Q1UHBJdExPZHJ5bm91TnloQktseGlnMTlpNGFzMllKdXVYSjdFckpGRXRkMXdLck9XOTZjLXlKbw",
   "source": "IDC",
   "sourceType": "Analyst",
-  "publishedAt": "2026-12-16T05:28:50.000Z",
-  "title": "Lenovo Lays Out Its Solutions and Services Group Evolution for AI-Led, Outcome-Focused Solutions",
+  "publishedAt": "2026-12-18T09:06:00.000Z",
+  "title": "State of the Market: Black Book IT Spending Forecasts November 2026",
+  "snippet": ""
+ },
+ {
+  "id": "IDC::CBMigAFBVV95cUxPdVRMa3NfVWdvYWVNd0RLdW5JX19QVjRfV3Z3QTFiSDFiclFmTW1pUldPSXpPS1c1RWxpOVd2eHRiSnNkcmVMN3cxcDFXNHhRYzRCa1NSRGtxYTRFWlZxb212d3h4d2NYVjg0ZGl2VHRSTkdOczYyc2hMV1FZVjJYeg",
+  "source": "IDC",
+  "sourceType": "Analyst",
+  "publishedAt": "2026-12-18T09:06:00.000Z",
+  "title": "Worldwide IT Spending: November 2026 Update",
+  "snippet": ""
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261218VL225/micron-earnings-2027-demand-samsung.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-18T08:43:00.000Z",
+  "title": "Micron says it has no strategic memory deals with China-based customers",
+  "snippet": "Micron Technology said it has no strategic customer agreements (SCAs) with China-based customers, as Chinese technology giants reportedly seek to reduce memory purchase commitments under multiyear contracts with Samsung…"
+ },
+ {
+  "id": "InternetRetailing::https://internetretailing.net/?p=76794",
+  "source": "InternetRetailing",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-18T07:57:00.000Z",
+  "title": "Retail in 2027: 10 predictions for the year ahead",
+  "snippet": "From AI agents reshaping product discovery to changing consumer spending habits, new payment risks and mounting delivery pressures, retail faces another year of change. The post Retail in 2027: 10 predictions for the…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261217VL222/inp-capacity-substrate-investment-production.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-18T07:55:00.000Z",
+  "title": "JX Advanced Metals to expand InP substrate capacity tenfold",
+  "snippet": "Japan's JX Advanced Metals has approved JPY120 billion (approx. US$741 million) in capital spending to expand production of indium phosphide (InP) substrates, a key material for optical communications, as data center…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261218VL224/samsung-equipment-nand-nand-flash-plant.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-18T07:51:09.000Z",
+  "title": "Samsung reportedly ends three-year freeze on NAND test equipment as V9 shift gathers pace",
+  "snippet": "Samsung Electronics is preparing to restart large-scale purchases of NAND flash test equipment after roughly three years of almost no new spending, Korean outlet FETV reported on December 18, citing industry sources…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261218VL216/micron-dram-manufacturing-capacity-technology.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-18T06:17:03.000Z",
+  "title": "Micron's memory paradox: Why more factories may not end the DRAM shortage",
+  "snippet": "The memory industry's response to a supply shortage has historically followed a familiar playbook: increase capital spending, expand manufacturing capacity, and accelerate technology migrations. The AI era, however, is…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-18T05:46:37.000Z",
+  "title": "Samsung says KV cache demand could rise 150% a year",
+  "snippet": "Samsung Electronics expects demand for key-value (KV) cache capacity to rise 150% annually as artificial intelligence (AI) inference workloads become more complex, creating new opportunities for low-power DRAM and NAND…"
+ },
+ {
+  "id": "PYMNTS Data::CBMilgFBVV95cUxOMGZ1Z2t5NGhHT0M1V1g3YS15QjMxNUgxQnpFQzN4MnVGMHlxWmhmU0ROOVFuUHZycVhOdUp0dFBDeFRQR25mODNWSjZBUFotd0VrUlRBYlhRNDM1ODg3VWUya0VBZVVLSVl2VVVWS1lsZU9obGtWdDVrU21RTTBRUXBjYzNTWGF5emVyOTFHNkYzZm9RREE",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-15T20:36:52.000Z",
+  "title": "Visa and GIDX Team to Improve Telehealth Checkout",
   "snippet": ""
  }
 ]
