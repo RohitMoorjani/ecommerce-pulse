@@ -7270,5 +7270,71 @@
  "Capital One Shopping Research::CBMidEFVX3lxTE5QTkRMTFdKcVAzUHk4eFROZGlMdWVmU200ZTNHRkFkTktOSUtIcS1TTm91ejczOXA4OWNVN1pfYXctWVN4WHVyOVFhZTlubUZROGlOU05JWWViaUxwbmVzdFZHZ1YyQ0dzaTFLcnlVdnNFNWdO": {
   "keep": false,
   "publishedAt": "2026-12-06T08:00:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886254/": {
+  "keep": true,
+  "segment": "marketplaces",
+  "headline": "New York City passes bill tightening oversight of Amazon delivery model",
+  "short_headline": "NYC tightens oversight of Amazon delivery",
+  "takeaway": "Local rules on Amazon last-mile could reshape delivery promises that our marketplace listings depend on; we should watch for spread to other cities.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-17T22:01:00.000Z"
+ },
+ "Retail TouchPoints::CBMixgFBVV95cUxPckh0QmxxOWR6Qm04QWN4Y25vVW5GcktndXJsVFF2UWREQXV3VVVvSk1hQ3czWUJGd1JxdThrSjY3R2NuSVdGQk1rVndtdUVoUGZPbDFNMVBfR2FTc3hQd19tMmpxdDJTeFQ3RVFDc2VDam5rZDZpTHN2VEhJNlM3WTU3NmxuOGh3OUVEM3RxR010cnlBalZjUmtFS0hMN0VIX2g4cE1vODV3dVRFdXc3a0cwcENLTy1YTHkzcjJZRlBoMW1VVnc": {
+  "keep": false,
+  "publishedAt": "2026-12-17T21:01:33.000Z"
+ },
+ "Dell Blog::https://www.dell.com/en-us/blog/are-your-servers-ready-for-post-quantum-cryptography-": {
+  "keep": false,
+  "publishedAt": "2026-12-17T21:00:00.000Z"
+ },
+ "PYMNTS Data::CBMiugFBVV95cUxOdTBqWlZfZWVFZkduRm9URGFCNkZydVNjUlNLeVpaeGppWlVHSTRSdGQ1UHkzSDNRR3BNcm1CaExqcjdIb3BZaVFhMEpWTmFlRkF4VkZsZEpUMFBOZ3B6WmYxNTVqcmt0QjB0aWJTTDNOdVBGTmdPXzh1bmRRczV1SXRPalM0SXdDcE5jbUFDUklsM1JnUnBXRUxBZnFzSFlzUm95YlZHZktDR3hvWWZUeWFzVFZsSnd1REE": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "General Mills puts one team in charge of winning over AI shoppers",
+  "short_headline": "General Mills creates one team for AI shoppers",
+  "takeaway": "A big brand is centralizing ownership of AI-shopper visibility; we should decide who owns discovery in AI assistants for our store.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-17T20:56:47.000Z"
+ },
+ "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364691": {
+  "keep": false,
+  "publishedAt": "2026-12-17T20:50:38.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176279": {
+  "keep": false,
+  "publishedAt": "2026-12-17T20:08:40.000Z"
+ },
+ "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364635": {
+  "keep": false,
+  "publishedAt": "2026-12-17T20:06:44.000Z"
+ },
+ "PYMNTS Data::CBMipgFBVV95cUxNQ0xfeXZYVzJVdDF2WHZoOXBOdFJFYUZZa01XVEtjMHI0cU1YM1NFMkRLZmZqUEJsY1psLVhQRzRHY0p3MDhPY1R1cXBONG9HTVZVOHdhcE5XblJqRDhmeXpBbWdESU5iRWVINE1JZzFLUDdRZWwwTkM5RVZhclJNM3J0M3ZwQk9FVDZzV3U2ZWdfNnVfOHdSeWlnZWlOUnN1aG9TUVN3": {
+  "keep": false,
+  "publishedAt": "2026-12-17T19:31:57.000Z"
+ },
+ "Retail TouchPoints::CBMiywFBVV95cUxNOEREMkpiV2dwcFdmUE9lWml1WmRlNzBvZTJ1dXBRRHotc2tOUHoxQ3UyblRFVWp4akFUZWFRVGdpSlFIV3h2TENwWFBKS1UxNWdON1Ffck5pRlBFSzEwOWtfWDBSTV9BXzFRdl80Ql84cko1ZnBrLUtzQ2lNb1EtcUQzTHNveE1NZllQWWItb01IRWpiYllqTm5jUXFGamtmYy01aVcwbzN3dVFIcnRzemtPbTNXSmEtaHZXUnZ4eDdraUhuczFpMmJ0dw": {
+  "keep": false,
+  "publishedAt": "2026-12-17T18:31:30.000Z"
+ },
+ "CRN::https://www.crn.com/news/ai/2026/accenture-s-22-ai-agents-show-where-managed-services-is-headed": {
+  "keep": false,
+  "publishedAt": "2026-12-17T17:59:00.000Z"
+ },
+ "CRN::https://www.crn.com/news/channel-news/2026/naitiv-acquires-mavennext-for-servicenow-delivery-scale-nearshore-capacity-ceo": {
+  "keep": false,
+  "publishedAt": "2026-12-17T17:55:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261217PD220/samsung-2030-demand-bandwidth-technology.html": {
+  "keep": false,
+  "publishedAt": "2026-12-17T17:19:00.000Z"
+ },
+ "PYMNTS Data::CBMinAFBVV95cUxPSExCSGxTb05ZNmtRWXZPZjNQWlFFRVVHMFB2V0F3bWF1VE5zejRfMlR4TkJJaDVCT0x5bWxNQTd0X1hjbHM2NTNxSldXTnNCYkQ4bjg4OVA5bGhlMU5fc2lDOExybTA1aS04ck1ReThFaEJWcUFEOTZzaEVHSl9RM0ZiWlY5dWNSSnE3eUhOS1c2T0lqMzNDRmpsLVI": {
+  "keep": false,
+  "publishedAt": "2026-12-10T22:26:46.000Z"
  }
 }
