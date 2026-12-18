@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T00:50:33.878Z",
+ "updatedAt": "2026-12-18T06:51:06.074Z",
  "title": "Our store must sell to AI shopping agents while PC demand softens",
  "summary": "Cyber Monday hit a record $15.6B with AI traffic to retail sites up 91% (Adobe). Google added agentic price monitoring to Gemini; Walmart, Newegg and Gap adapted sites for agents. Vendors expect Q4 PC shipments down 20%+; India PCs fell ~9%.",
  "points": [
@@ -23,12 +23,13 @@
    ]
   },
   {
-   "headline": "Memory costs and India weakness squeeze PC pricing",
-   "detail": "Acer's CEO sees high-end memory tight through 2027, and India PC shipments fell about 9% in Q3. We should plan premium-config supply and India promotions carefully.",
+   "headline": "Component costs and India weakness squeeze PC pricing",
+   "detail": "High-end memory stays tight through 2027 (Acer CEO), PC HDD prices rose ~10% QoQ, and India PC shipments fell about 9% in Q3. We should plan premium-config supply and India promotions carefully.",
    "segment": "pc",
    "storyIds": [
     "DigiTimes::https://www.digitimes.com/news/a20261216PD240/acer-jason-chen-2027-tca-high-end.html",
-    "IDC::CBMifkFVX3lxTE8tOXJJV2tpdjNaR2M5ajY2bENTWFVVbkp5N2xMaXFsaGlQVkFUZU9ISm5MbDFpYWxsS1RCdlpITDBUT1dUV0lRcTNnUU5CYzVYdjVmc0VkaFBqSnVrRlpzbVpVSDRRQVZwX3pUY05CNnhOX0RqOGVqNG9UaFdmQQ"
+    "IDC::CBMifkFVX3lxTE8tOXJJV2tpdjNaR2M5ajY2bENTWFVVbkp5N2xMaXFsaGlQVkFUZU9ISm5MbDFpYWxsS1RCdlpITDBUT1dUV0lRcTNnUU5CYzVYdjVmc0VkaFBqSnVrRlpzbVpVSDRRQVZwX3pUY05CNnhOX0RqOGVqNG9UaFdmQQ",
+    "DigiTimes::https://www.digitimes.com/news/a20261217PD200/hdd-data-capacity-demand-market.html"
    ]
   }
  ]
