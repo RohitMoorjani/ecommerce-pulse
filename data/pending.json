@@ -1,106 +1,130 @@
 [
  {
-  "id": "Retail Dive::https://www.retaildive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886254/",
-  "source": "Retail Dive",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-17T22:01:00.000Z",
-  "title": "New York City passes bill tightening oversight on Amazon delivery model",
-  "snippet": "Amazon has threatened to move last-mile operations out of the city if the Delivery Protection Act passed. Now, the bill is a step away from becoming law."
- },
- {
-  "id": "Retail TouchPoints::CBMixgFBVV95cUxPckh0QmxxOWR6Qm04QWN4Y25vVW5GcktndXJsVFF2UWREQXV3VVVvSk1hQ3czWUJGd1JxdThrSjY3R2NuSVdGQk1rVndtdUVoUGZPbDFNMVBfR2FTc3hQd19tMmpxdDJTeFQ3RVFDc2VDam5rZDZpTHN2VEhJNlM3WTU3NmxuOGh3OUVEM3RxR010cnlBalZjUmtFS0hMN0VIX2g4cE1vODV3dVRFdXc3a0cwcENLTy1YTHkzcjJZRlBoMW1VVnc",
-  "source": "Retail TouchPoints",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-17T21:01:33.000Z",
-  "title": "RetailTouchPoints.com Predictions 2027: Jumpmind’s Lauren Cevallos",
-  "snippet": ""
- },
- {
-  "id": "Dell Blog::https://www.dell.com/en-us/blog/are-your-servers-ready-for-post-quantum-cryptography-",
-  "source": "Dell Blog",
-  "sourceType": "Competitor Newsroom",
-  "publishedAt": "2026-12-17T21:00:00.000Z",
-  "title": "Are your servers ready for post-quantum cryptography?",
-  "snippet": "Learn how IT leaders can prepare Dell PowerEdge servers for post-quantum cryptography with a phased server refresh, dual-signed firmware and five planning steps."
- },
- {
-  "id": "PYMNTS Data::CBMiugFBVV95cUxOdTBqWlZfZWVFZkduRm9URGFCNkZydVNjUlNLeVpaeGppWlVHSTRSdGQ1UHkzSDNRR3BNcm1CaExqcjdIb3BZaVFhMEpWTmFlRkF4VkZsZEpUMFBOZ3B6WmYxNTVqcmt0QjB0aWJTTDNOdVBGTmdPXzh1bmRRczV1SXRPalM0SXdDcE5jbUFDUklsM1JnUnBXRUxBZnFzSFlzUm95YlZHZktDR3hvWWZUeWFzVFZsSnd1REE",
-  "source": "PYMNTS Data",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-17T20:56:47.000Z",
-  "title": "General Mills Puts One Team in Charge of Winning AI Shoppers",
-  "snippet": ""
- },
- {
-  "id": "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364691",
-  "source": "Digital Commerce 360",
-  "sourceType": "Analyst",
-  "publishedAt": "2026-12-17T20:50:38.000Z",
-  "title": "Ikea begins daily driverless trucking service with Kodiak AI in Texas",
-  "snippet": "Ikea and Kodiak AI followed through with previously announced plans to begin using the technology provider’s driverless truck service for a daily route between Houston and Dallas. Kodiak revealed that its vehicles are…"
- },
- {
-  "id": "Modern Retail::https://www.modernretail.co/?p=176279",
+  "id": "Modern Retail::https://www.modernretail.co/?p=177074",
   "source": "Modern Retail",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-17T20:08:40.000Z",
-  "title": "Unpacked: The cart abandonment crisis and how agentic commerce helps solve it",
-  "snippet": "This Unpacked guide, sponsored by Swap, examines the persistent challenge of cart abandonment, the friction points that cause shoppers to leave purchases unfinished and how agentic commerce offers a solution that could…"
+  "publishedAt": "2026-12-18T05:00:00.000Z",
+  "title": "How Walmart is testing the premium beauty proposition",
+  "snippet": "FabFitFun is bringing prestige beauty to Walmart’s shelves—and giving the big-box giant a low-risk way to test luxury demand."
  },
  {
-  "id": "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364635",
-  "source": "Digital Commerce 360",
-  "sourceType": "Analyst",
-  "publishedAt": "2026-12-17T20:06:44.000Z",
-  "title": "AI Shopping Agents Are Ready to Buy. Is Your Business Ready to Trust Them?",
-  "snippet": "Sponsor content is created on behalf of and in collaboration with Visa by DigitalCommerce360. Our editorial staff is not involved in the creation of the sponsored content. AUTHOR: Swee-May Ngeow, Head of Digital…"
- },
- {
-  "id": "PYMNTS Data::CBMipgFBVV95cUxNQ0xfeXZYVzJVdDF2WHZoOXBOdFJFYUZZa01XVEtjMHI0cU1YM1NFMkRLZmZqUEJsY1psLVhQRzRHY0p3MDhPY1R1cXBONG9HTVZVOHdhcE5XblJqRDhmeXpBbWdESU5iRWVINE1JZzFLUDdRZWwwTkM5RVZhclJNM3J0M3ZwQk9FVDZzV3U2ZWdfNnVfOHdSeWlnZWlOUnN1aG9TUVN3",
-  "source": "PYMNTS Data",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-17T19:31:57.000Z",
-  "title": "Consumers Agree They Want Payout Options but Disagree on How to Get Paid",
-  "snippet": ""
- },
- {
-  "id": "Retail TouchPoints::CBMiywFBVV95cUxNOEREMkpiV2dwcFdmUE9lWml1WmRlNzBvZTJ1dXBRRHotc2tOUHoxQ3UyblRFVWp4akFUZWFRVGdpSlFIV3h2TENwWFBKS1UxNWdON1Ffck5pRlBFSzEwOWtfWDBSTV9BXzFRdl80Ql84cko1ZnBrLUtzQ2lNb1EtcUQzTHNveE1NZllQWWItb01IRWpiYllqTm5jUXFGamtmYy01aVcwbzN3dVFIcnRzemtPbTNXSmEtaHZXUnZ4eDdraUhuczFpMmJ0dw",
-  "source": "Retail TouchPoints",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-17T18:31:30.000Z",
-  "title": "Retail TouchPoints.com Predictions 2027: Usercentrics’ Tilman Harmeling",
-  "snippet": ""
- },
- {
-  "id": "CRN::https://www.crn.com/news/ai/2026/accenture-s-22-ai-agents-show-where-managed-services-is-headed",
-  "source": "CRN",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-17T17:59:00.000Z",
-  "title": "Accenture’s 22 AI Agents Show Where Managed Services Is Headed",
-  "snippet": "Accenture’s AI agents signal a shift in managed services delivery."
- },
- {
-  "id": "CRN::https://www.crn.com/news/channel-news/2026/naitiv-acquires-mavennext-for-servicenow-delivery-scale-nearshore-capacity-ceo",
-  "source": "CRN",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-17T17:55:00.000Z",
-  "title": "Naitiv Acquires MavenNext For ServiceNow Delivery Scale, Nearshore Capacity: CEO",
-  "snippet": "Naitiv CEO Jon Reynolds explained to CRN why the ServiceNow consulting firm acquired MavenNext, and shared Naitiv’s 2027 priorities."
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261217PD220/samsung-2030-demand-bandwidth-technology.html",
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261218VL217/semco-lg-innotek-substrate-production-capacity.html",
   "source": "DigiTimes",
   "sourceType": "Tech Press",
-  "publishedAt": "2026-12-17T17:19:00.000Z",
-  "title": "Samsung expects DDR6 to debut in 2030 as LPDDR gains ground in servers",
-  "snippet": "Growing demand for higher memory bandwidth and energy efficiency in AI servers is accelerating the adoption of low-power double data rate (LPDDR) memory beyond mobile devices. Samsung Electronics expects LPDDR to…"
+  "publishedAt": "2026-12-18T04:45:00.000Z",
+  "title": "Samsung Electro-Mechanics, LG Innotek bet US$7.3 billion on AI chip substrates",
+  "snippet": "In less than three months, Samsung Electro-Mechanics and LG Innotek have announced semiconductor substrate investments totaling about KRW9.78 trillion (approx. US$7.3 billion), betting on sustained demand from…"
  },
  {
-  "id": "PYMNTS Data::CBMinAFBVV95cUxPSExCSGxTb05ZNmtRWXZPZjNQWlFFRVVHMFB2V0F3bWF1VE5zejRfMlR4TkJJaDVCT0x5bWxNQTd0X1hjbHM2NTNxSldXTnNCYkQ4bjg4OVA5bGhlMU5fc2lDOExybTA1aS04ck1ReThFaEJWcUFEOTZzaEVHSl9RM0ZiWlY5dWNSSnE3eUhOS1c2T0lqMzNDRmpsLVI",
+  "id": "PYMNTS Data::CBMixAFBVV95cUxOZDVHUzh2TElZZjRQSHhjT1oyV3dlbWtTWG1qTE5uU055dEN0UUlBYmpNVVdpV0d2TDZfZzA2cW9CMGpkS2VkTUdEdEZMcGY3aXp3ZklQMUY0QXhiT3NvdzhSNXpEMGFmZnJsNDhhd005VDZqdGRxdFFsR1VsSXM1TkF1NjMxRVhoS2ljbUpBN1labXJZc3dZUzhITmxvMlg5ZGtXb19hTWtLNnAxZEx4ZWhpd1M4djVuUjBVVjdHbWplMFNN",
   "source": "PYMNTS Data",
   "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-10T22:26:46.000Z",
-  "title": "New Inflation Data Shows Uneven Relief for Holiday Spending",
+  "publishedAt": "2026-12-18T04:02:01.000Z",
+  "title": "84% of Cross-Border Shoppers Say One-Click Checkout Influences Merchant Choice",
+  "snippet": ""
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261218PD221/taiwan-design-technology-tsmc-gaa.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-18T03:49:17.000Z",
+  "title": "US backside power controls add uncertainty to Taiwan's A16 design schedule",
+  "snippet": "The US Department of Commerce's Bureau of Industry and Security (BIS) export controls on back-side power delivery technology took effect on December 15, 2026. Taiwan is not covered by the Strategic Trade Authorization…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261218PD201/data-supply-chain-production-taiwan-plant.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-18T03:22:56.000Z",
+  "title": "AI supply chain expansion drives Japan, Taiwan factory conversion wave",
+  "snippet": "Demand for data centers and AI chips is rising rapidly, but capacity expansion cannot keep pace, while building new factories often takes years. Japanese companies are therefore taking an alternative route by acquiring…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261218VL207/alibaba-bytedance-demand-tencent-data.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-18T02:23:23.000Z",
+  "title": "Chinese tech giants seek memory contract cuts as AI demand cools",
+  "snippet": "Alibaba Group, ByteDance and Tencent Holdings are seeking to reduce memory volumes agreed under multiyear contracts with Samsung Electronics and SK Hynix, as China's slowing AI infrastructure demand leaves cloud…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261217PD239/topco-taiwan-equipment-investment-wafer.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-18T02:11:29.000Z",
+  "title": "Topco Scientific takes stake in Taiwan e-chucks maker to localize supply",
+  "snippet": "Topco Scientific (TSC) on December 17 announced a strategic investment of NT$42 million (US$1.27 million) in Taiwan-based Jinheung Electronics' Series A funding round, taking a 10% stake to develop a supply chain for…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261217PD200/hdd-data-capacity-demand-market.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-18T00:33:53.000Z",
+  "title": "AI data centers draw HDD capacity as prices rise for 7th straight quarter",
+  "snippet": "Hard disk drive (HDD) prices continue to rise as expanding demand from AI data centers keeps supplies tight. Prices for general-purpose HDDs used in PCs and other applications rose about 10% quarter-over-quarter in the…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261217PD202/materials-eps-2025-electronics-development.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-18T00:33:42.000Z",
+  "title": "Nam Liong enters AI, semiconductor markets as EPS for first three quarters of 2026 tops prior year",
+  "snippet": "Nam Liong Global is expanding into AI servers, semiconductors, electronics, and defense protection by applying its long-established material technologies to new markets. Supported by an optimized product mix, improved…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261217PD203/weblink-growth-cybersecurity-2027-subsidiary.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-18T00:33:32.000Z",
+  "title": "Weblink International eyes five 2027 growth engines in AI, cloud, cybersecurity",
+  "snippet": "Weblink International, a subsidiary of Acer, expects five growth drivers centered on AI, cloud, and cybersecurity in 2027, with profit likely to exceed 2026 levels, chairman Chia-chang Lin said. The outlook is supported…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261217PD216/samsung-management-earnings-labor-performance.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-18T00:32:42.000Z",
+  "title": "Samsung Compliance Committee eyes direct talks with unions as chip bonus rift deepens",
+  "snippet": "Even as the memory boom lifts its earnings, Samsung Electronics is struggling to contain an internal dispute over performance bonuses."
+ },
+ {
+  "id": "Modern Retail::https://www.modernretail.co/?p=177212",
+  "source": "Modern Retail",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-17T23:46:09.000Z",
+  "title": "Nike finds a win in ‘Grand Theft Auto’ merch, even as it reports revenue miss",
+  "snippet": "Nike is celebrating sales of jerseys and sneakers tied to the recent release of \"Grand Theft Auto VI.\""
+ },
+ {
+  "id": "Circana::CBMiX0FVX3lxTE1CZnFfanhkWWZnNHE1Y3pNaXVsalc3b2drLWVxMGNOaU96QmJ4cy1uTkFMUWM1V0dTQTlyeFdjanpIRFZSZ2xmSjduOFFTRzhld2huTnd6Snp5WFctVC1n",
+  "source": "Circana",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-17T20:42:40.000Z",
+  "title": "Vice President I, Digital Platforms & Ecommerce",
+  "snippet": ""
+ },
+ {
+  "id": "Circana::CBMiekFVX3lxTFBzSFR4ZC1hZm5vMDhCeWtfOTY3VUNacy0xeFFZOC01OTQ2LWcycWpsbXNtdEp1X0lKakFWc3VIT0ZBUm5hUEUzNmNvbFZTNlU2ZWFHc2ZUWTBvX0d2czNXekV2Z2J2clVZUjlEMGwxbUJTM0NkT2dYRk9n",
+  "source": "Circana",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-17T20:13:38.000Z",
+  "title": "Production & Delivery Lead | Circana",
+  "snippet": ""
+ },
+ {
+  "id": "PYMNTS Data::CBMiqwFBVV95cUxOZXRhMmJpMXZyeGhBS3VYZzVSeVNfTWQyc1JrR2F5RC1QN19sZWVhQXZ2UjJfMWVLUWFiNTVCRGhtUUFaMWI0TW1KdGlOZU5sMWRRblhOZEotZm5XLWJ1b2lQRjRGVlFld0pmakZOQkMzeWNnMDJLUElyUHVBTWttbGhqMndLa05mUmR5SWs5SHpOSk53aXJhUlVzZ29hay1KZTgxYmJnWUd5Snc",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-16T09:12:23.000Z",
+  "title": "Zuy Bets on Custom AI Software Over SaaS for SMBs",
+  "snippet": ""
+ },
+ {
+  "id": "IDC::CBMigAFBVV95cUxNRUxjUFZOQ29Pc0FvZTA0UERTMVgzRDVYNjRJZmZUc181TDBqcTk2cjVITG16TTlBYWZ5MGRwM0U3TXNyVXh1VldLR1RqOWJYN0l5bGZZZm1Fdy1YZGdKcHZHa05zRFdycHhZZ2NKcmZLeFI2X0VvSmZJVHNVUkJONg",
+  "source": "IDC",
+  "sourceType": "Analyst",
+  "publishedAt": "2026-12-16T05:28:50.000Z",
+  "title": "Lenovo Lays Out Its Solutions and Services Group Evolution for AI-Led, Outcome-Focused Solutions",
   "snippet": ""
  }
 ]

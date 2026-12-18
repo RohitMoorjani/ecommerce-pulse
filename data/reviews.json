@@ -1,8 +1,4 @@
 {
- "InternetRetailing::https://internetretailing.net/?p=76512": {
-  "keep": false,
-  "publishedAt": "2026-11-13T01:39:00.000Z"
- },
  "PYMNTS Data::CBMivAFBVV95cUxPN0VQQllGYkUzdmxKc3pKRTN0Y1JXbkVoVHZUZ3FRZDZuOU9qbTBMdTRpM3FNTVJVREZvOHBhenFYaC1sLUdwT1IxanVDeUdiUF8tZlpWcGYtT0xmbC1BUHVPY0dCWVhlTXFKZ0ZSSkZab29LYkNERHM3OWhucjE5MnZvRXdGcllLRE5WTldvY0xuT2ZGNDc4RUFLc2o3MW83ZkNsYXNlU1VFa1VndWJnSktrV2RINF9HV3BJZA": {
   "keep": true,
   "segment": "trends",
@@ -71,84 +67,6 @@
   "competitors": [],
   "publishedAt": "2026-11-13T06:30:00.000Z"
  },
- "Modern Retail::https://www.modernretail.co/?p=175315": {
-  "keep": true,
-  "segment": "plays",
-  "headline": "Quince adds curated third-party brands to its private-label store",
-  "short_headline": "Quince opens its store to third-party brands",
-  "takeaway": "A first-party store widening assortment with vetted partners is a model we could borrow for accessories and software on our store.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-13T05:00:00.000Z"
- },
- "Modern Retail::https://www.modernretail.co/?p=175335": {
-  "keep": false,
-  "publishedAt": "2026-11-13T05:00:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261113VL201/robot-taiwan-chips-manufacturing-electronics.html": {
-  "keep": false,
-  "publishedAt": "2026-11-13T03:57:05.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261113VL219/samsung-hbm-packaging-production-capacity.html": {
-  "keep": false,
-  "publishedAt": "2026-11-13T03:46:11.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261113PD234/samsung-google-smart-glasses-2026-camera.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Samsung enters AI glasses with 30 models built with Google and eyewear brands",
-  "short_headline": "Samsung enters AI glasses with 30 models",
-  "takeaway": "A new AI device category is opening with fashion partners; we should decide whether our store carries and merchandises AI wearables.",
-  "importance": 3,
-  "content_type": "announcement",
-  "competitors": [],
-  "publishedAt": "2026-11-13T03:43:20.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261113VL200/industrial-business-silicon-manufacturing-region.html": {
-  "keep": false,
-  "publishedAt": "2026-11-13T03:22:26.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261113PD224/apple-iphone-duo-foldable-smartphone-huawei.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Apple's first foldable stumbles in China on app glitches and falling resale prices",
-  "short_headline": "Apple's foldable stumbles in China",
-  "takeaway": "Resale value and app readiness shape premium demand, so we should keep trade-in values visible when we push new form factors.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [
-   "Apple"
-  ],
-  "publishedAt": "2026-11-13T03:16:39.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261113PD235/nvidia-ceo-jensen-huang-policy-business.html?chid=10": {
-  "keep": false,
-  "publishedAt": "2026-11-13T02:54:41.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261113VL217/sk-hynix-hbm4-production-packaging-samsung.html": {
-  "keep": false,
-  "publishedAt": "2026-11-13T02:18:28.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261113PD204/asus-market-pc-2027-demand.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Asus expects the 2027 PC market to shrink 10-15% as memory prices surge",
-  "short_headline": "Asus sees the 2027 PC market shrinking 10-15%",
-  "takeaway": "If memory costs lift PC prices and cool demand next year, we should plan promo depth, mix and financing offers for a smaller market.",
-  "importance": 5,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-13T02:12:39.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261113PD202/compal-sales-subsidiary-business-cloud.html": {
-  "keep": false,
-  "publishedAt": "2026-11-13T01:54:59.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/itc-foods-right-shift-clocks-300-pc-growth-plans-quarterly-format-launches-to-expand-40-plus-nutrition-portfolio/135760667": {
-  "keep": false,
-  "publishedAt": "2026-11-13T01:40:00.000Z"
- },
  "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364118": {
   "keep": false,
   "publishedAt": "2026-11-13T19:40:59.000Z"
@@ -215,21 +133,6 @@
  "Inc42::https://inc42.com/?p=580145": {
   "keep": false,
   "publishedAt": "2026-11-13T11:36:54.000Z"
- },
- "Global Marketplaces::CBMipwFBVV95cUxNelhFWTRsaFl2M1lKZVByUHdldjVBOWZkaFJYMVl0LXhHdDFjek5aQlZLZ0JwSnlpOG11TlVwQ2xveGJwX1puYV9LRzl0X21WRWtQMW1FUDlYRU02eFFCQVR2S1hLZGpIU2ZHWFRkbVI1dE9oY1hrRmRRYXN5QmpjYjlWZEtxTG13ZnNQRjRQT2dUZWdrMlBwcjZZVmZxcU5JZ1FuSzJYYw": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "Korean regulatory pressure hounds Coupang as it tries to stage a comeback",
-  "short_headline": "Seoul pressure weighs on Coupang comeback",
-  "takeaway": "Regulatory heat on Coupang could shift how we work with a key Korean marketplace; we should watch for changes affecting sellers.",
-  "importance": 2,
-  "content_type": "opinion",
-  "competitors": [],
-  "publishedAt": "2026-11-13T04:23:00.000Z"
- },
- "McKinsey::CBMiswFBVV95cUxOcU5tcE1RRk1MMzZIT0F2SnhZWFR1VVJBQ001ekFkUDJRYW1tZlpLMDBORHd3NHJzYXpVNVNOWllJOXlXdUpQakh0YXRXZ25DdnNaVExPbmVWX0Rsdy1saTFNdGdPdVR2ZXBfUjFKMU5FVlAwd1VWZzVFSC12QmxSMFZ4VEY3d3pYb1MzazBEME1BbDZDYUx5UWxUQzVGUHp4bmZVNGtwWE9VRTlZZGU0WjVONA": {
-  "keep": false,
-  "publishedAt": "2026-11-13T00:00:00.000Z"
  },
  "Inc42::https://inc42.com/?p=580218": {
   "keep": false,
