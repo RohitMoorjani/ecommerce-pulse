@@ -1,26 +1,42 @@
 [
  {
-  "id": "Gartner::CBMi9AFBVV95cUxPUURIWTZOWXRlQzViVTAwb19ldUNrSDJMR3lLbGdXNGFKUTA5Z21YZ0xkWWYtZEdQa3BzUXhmelRRZ21NOGVEcXAwOUVETkd2ZGVPd19FSmRoTFNMbnlGZUJaNW9IQVlxdGhVdENXNnQ2VkdwcGR0cmV0alJsT2tXOEZvN2x0aGFFaHdueEhsSjktQ2k2di1iM25ZQTA5X2Q5aGpYMUVzel9CWHN0RzJfd0JtcHlaMEhoSGdGUnRkZEUweDZpMUZ5YVFKeDA2VE8tLVZwVmZfTTRvWDVodWlDWW1PMGZVZ0RKVHRyeXRCazdkaF9F",
-  "source": "Gartner",
-  "sourceType": "Analyst",
-  "publishedAt": "2026-12-19T04:43:18.000Z",
-  "title": "Gen Z Doesn't Want a Different Workplace Design the Respectful One They Want",
+  "id": "TWICE::https://www.twice.com/?p=167545",
+  "source": "TWICE",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-19T14:00:00.000Z",
+  "title": "Deadline EXTENDED For The TWICE Picks Awards At CES 2027!",
+  "snippet": "Deadline Extended! Enter Today!"
+ },
+ {
+  "id": "Inc42::https://inc42.com/?p=585590",
+  "source": "Inc42",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-19T10:30:53.000Z",
+  "title": "‘Scale Fast And Leverage AI’: IFA Chief On How Indian Consumer Electronics Startups Can Compete With Giants",
+  "snippet": "Indian consumer electronics brands are increasingly looking beyond the home turf, driven by a growing conviction to build global businesses. …"
+ },
+ {
+  "id": "NIQ::CBMiswFBVV95cUxNWE41bV9DaDZJc0dCS01hbjBVOWg2X0NfM3AzdzNoQU9hbThOOHVLWVJlN2FpSThiY0haRkZVejgzYl9ySWtUZEpWaF9saUd4TDZTOUQ2bzhuUzNsWXdEZ1hkQXk3R3UxQ285bEM5d2VsajE5cmQ1MWhxM1E0a3lTNzE2dEFmcVRidVZQallZZkN4YmtoSk5sTlVRcEFPdHZNSm9VcGxCNlBYazlBUDd2cjAtQQ",
+  "source": "NIQ",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-18T13:41:15.000Z",
+  "title": "Launching new products in the age of AI shopping agents",
   "snippet": ""
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261218VL228/samsung-2027-production-operating-profit-2026.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-19T00:18:07.000Z",
-  "title": "Samsung freezes pay for 600 executives as memory costs soar",
-  "snippet": "Samsung Electronics will freeze the 2027 salaries of approximately 600 executives in its Device eXperience (DX) division as soaring memory chip prices squeeze profitability in its smartphone, television, and home…"
+  "id": "PYMNTS Data::CBMiqwFBVV95cUxNcUo5ZGpaUFRnRDh1MGgzTEJUNTNHajFySHF2YnpEM0hSTDQwMEZsVUhVbDRHVk50a2kxYWItandKQUVCMWVFZFVvSEVKT1BQUmRPSFcyVFVlbVpwa0JqdDZCQXF5aV9yazVsVVdOR1hzTWZVQlNlckg4WTR0YmFmSlhxd2VmeHFzR1hHZzAzXzAyM3Q5bE1mc2VrMUwtaFNhVC1rSUI0dGpnamM",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-14T23:37:59.000Z",
+  "title": "FedEx’s AI Sees Holiday Storms Coming 72 Hours Out",
+  "snippet": ""
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261216VL219/samsung-nand-investment-equipment-technology.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-19T00:17:30.000Z",
-  "title": "Samsung reportedly plans faster V8, V9 NAND amid V10 investment delays",
-  "snippet": "Samsung Electronics is reportedly developing faster versions of its eighth- and ninth-generation NAND flash chips to meet demand for high-performance storage as large-scale investment in its next-generation V10 NAND…"
+  "id": "Circana::CBMihwFBVV95cUxNWU5ndXhRVlRZQVlSMGZHbVlnc0JzaWRBOW9pSHF5c1V2OFhIekdkQU9iS3dobDZJc0lLR2gyNkNXSC1VTVlweUZ2Uk8xWlJXaXBFMEpjMHRrZ25vSFQtS1c1YktmbUE1eGN6WHpKVDQtaHJaZ2tYanNRLVA3b3BUTi1Sa1NSdm8",
+  "source": "Circana",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-10T22:17:48.000Z",
+  "title": "Production & Delivery Lead",
+  "snippet": ""
  }
 ]
