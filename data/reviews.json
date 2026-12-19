@@ -1,23 +1,4 @@
 {
- "Inc42::https://inc42.com/?p=580218": {
-  "keep": false,
-  "publishedAt": "2026-11-13T22:09:36.000Z"
- },
- "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364096": {
-  "keep": false,
-  "publishedAt": "2026-11-13T21:03:08.000Z"
- },
- "PYMNTS Data::CBMitwFBVV95cUxOLVkyZ3dqNUtiRGVSenZyc29oTjFBNEpKeTJiVi1uLUxlMXhxNkNMZVg1Z3pOMWlNdGhBLUV6VDRiM0VwOTFjd1ZoNFIzaG5zRjVWWkx4Z3RJWUJXRTF4R0dKd3VIaVNELTlfOWJzaHp1SFpWTVpwQ2dlR0VTdl9FY1JISUp5eHh0TnFoVlRKdlBxdXBmS0VhSVFaSUJBU095R25ZMTFNOHd3ZkpnNGNhN0xDeEZhSVU": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "Amazon plans to catalog every product online, taking aim at Google and Walmart",
-  "short_headline": "Amazon plans a catalog of every product online",
-  "takeaway": "A universal Amazon catalog could shift where shoppers start product searches, so we should keep our product data complete and well structured.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-13T20:35:05.000Z"
- },
  "Modern Retail::https://www.modernretail.co/?p=175319": {
   "keep": false,
   "publishedAt": "2026-11-14T05:00:00.000Z"
@@ -391,17 +372,6 @@
   "content_type": "data",
   "competitors": [],
   "publishedAt": "2026-11-16T11:59:04.000Z"
- },
- "PYMNTS::https://www.pymnts.com/?p=4394634": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "Amazon plans to catalog every product online, even items it does not stock",
-  "short_headline": "Amazon plans a catalog of every product online",
-  "takeaway": "Amazon aims to be the starting point for all product discovery; we need our listings and data to show up accurately there.",
-  "importance": 4,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-13T20:34:43.000Z"
  },
  "Modern Retail::https://www.modernretail.co/?p=175368": {
   "keep": false,
