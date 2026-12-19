@@ -1,12 +1,4 @@
 {
- "Modern Retail::https://www.modernretail.co/?p=175319": {
-  "keep": false,
-  "publishedAt": "2026-11-14T05:00:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261113PD245/taiwan-nvidia-jensen-huang-ceo-acer.html": {
-  "keep": false,
-  "publishedAt": "2026-11-14T03:40:57.000Z"
- },
  "DigiTimes::https://www.digitimes.com/news/a20261112PD247/launch-plant-electricity-demand-management.html?chid=10": {
   "keep": false,
   "publishedAt": "2026-11-14T17:59:00.000Z"
@@ -30,17 +22,6 @@
  "DigiTimes::https://www.digitimes.com/news/a20261112PD249/pegatron-electronics-growth-2027-recovery.html": {
   "keep": false,
   "publishedAt": "2026-11-14T12:58:53.000Z"
- },
- "PYMNTS Data::CBMixwFBVV95cUxQTjJ0QjVpelBlWS1pRGMxZk1RVGRUb2ZLRlpSMXZVVnVDLVJDeUF5aEJuWTBCS0hxclNueW9TTlFCeS1zcWt6cFpJVTQ2V0FQS1B6QlE4M3Y4RTBkUFhwTEdrMG1QYWplRVNuUUFfd3pwQ3Jab2tXVUY0RTN6bk5LRGxDYktXakhqU0lpVXJWTmdoTU9kV2NxTnZFakdiaFRHT1QzcjlqUEF2X21JWE5lNHZQa3JIWVNiaUwtZ0I0VkI4dTVDLXp3": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Amazon takes Alexa for Shopping to 15 countries and opens it to text-based shopping",
-  "short_headline": "Amazon rolls Alexa shopping out to 15 countries",
-  "takeaway": "Amazon is scaling AI shopping assistance globally; we should check how our listings and content surface in Alexa answers.",
-  "importance": 4,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-14T01:15:06.000Z"
  },
  "PYMNTS Data::CBMiowFBVV95cUxOc1E4b1RPSXFtb1hqaEhXc2d0RG9NUVN6bFNuLXJNU1Z1dGlJbGpMU21IcDBaei1iU2EzX3hfeVRMZUQzOXhuZFZKQ2V2QXg0NGlwZGFyNUpYUHBQUG5JMWJlSDJHbEhydVQyRzktZ3ZEUm5wMG1zS3prTVdoUDVtOHlTdFRrekgyZHRuVll5c1VzRXhTSFl6T1l6RDNjSHdhMmRV": {
   "keep": false,
@@ -1485,10 +1466,6 @@
  "Retail TouchPoints::CBMiY0FVX3lxTE50QjktYXFqZGZ6SlRLbWo3VkY4cHQzUnpCTGxVWEk2elVxem90SDZQdlNNSFhXbjNOVjZWQnhJOUU1bFdwRDBudnZWQzY2RDVNTE5Ed05HRUMxenpjV1FvNVpCZw": {
   "keep": false,
   "publishedAt": "2026-11-16T08:00:00.000Z"
- },
- "McKinsey::CBMibkFVX3lxTE1GSFhYb1V2dWFibVlhTkIzMG01Z0VwajdlVTVmdDc4amJwOUp6dUtxT2R2cWJkLXNRa2czbWdpY3pXaVhLWTZYX3cyTkJFWnZoRENxYjM1dXZmTnVma2xlNjE3SHdINmJoZUVMQzJ3": {
-  "keep": false,
-  "publishedAt": "2026-11-14T06:45:05.000Z"
  },
  "Inc42::https://inc42.com/?p=581660": {
   "keep": false,
