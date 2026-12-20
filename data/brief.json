@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-19T15:50:33.757Z",
- "title": "AI agents are our new shelf, and PC demand is soft and costly",
- "summary": "Gemini added price monitoring and merchant calls; Walmart, Newegg and Gap adapted sites for AI agents; Adobe: AI traffic to retail up 91% on Cyber Monday ($15.6B). Vendors expect Q4 PC shipments down 20%+; India PCs fell ~8.9%.",
+ "updatedAt": "2026-12-20T12:50:35.335Z",
+ "title": "Our store must be agent-ready while PC demand weakens",
+ "summary": "Adobe: Cyber Monday hit $15.6B with AI traffic to retail sites up 91%. Google added agentic price monitoring to Gemini; Walmart, Newegg and Gap adapted sites for AI agents; Stripe lets agents take a sales cut. Vendors expect Q4 PC shipments down 20%+.",
  "points": [
   {
-   "headline": "Shopping agents are becoming a core sales channel",
-   "detail": "Google's Gemini monitors prices and calls merchants; Walmart, Newegg and Gap adapted sites for agents; Adobe launched an agent for brands. Our store's pricing, stock and catalog data should be agent-readable and purchasable.",
+   "headline": "AI shopping agents are becoming a real sales channel",
+   "detail": "Gemini now monitors prices and contacts merchants, Walmart, Newegg and Gap adapt sites for agents, Adobe launched a brand-side agent. We should make our pricing and stock agent-readable.",
    "segment": "agentic",
    "storyIds": [
     "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364649",
@@ -14,29 +14,30 @@
    ]
   },
   {
-   "headline": "AI is already steering peak-season shopping traffic",
-   "detail": "Adobe saw AI traffic to retail sites jump 91% on a record $15.6B Cyber Monday, and NRF found half of holiday shoppers plan to use AI. We should track and optimise AI-referred visits.",
-   "segment": "trends",
+   "headline": "Agent payments may reward agents for steering sales",
+   "detail": "Stripe lets AI shopping agents take a cut of sales. Commission-driven agents could shape which PCs get recommended; we should consider how our offers and margins fit.",
+   "segment": "agentic",
    "storyIds": [
-    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
-    "NRF::CBMifEFVX3lxTFBES1ViSjJobENsejBBZlRsQnpzY0s4TXhNbGhhUWFCSXhBazZIaWFtWHFieWhVbUYxS2diVlJodmFsenBHTUQ4cTNTUDVjVDBXVXRNWGYyUTVWdGZuS1hVZUU5V3ZqV0E3UU9KMEdtN2pxZHlNQURlb091Zlc"
+    "PYMNTS Data::CBMirAFBVV95cUxQLTMxMzF3VzJFU0VZVXJlMGRzRml5OVc3aDk0ZW5yNzZDYWNPNVZxTlNqNnQtYWs1Zmd4Uzh1ekZsdkZGaFBlcXJTc1B5M0FtblRRS1V3UTVkSUpZZ0U3YnluZ01kVVFFRUZZQnJWUFpDRFZqTVppZkl6Y1hweS0ybkZkM0J0ejRiSXF6STRXMzFaNm9vWHhGZDdfMmt0YjVIRHEtSzNWTExkZEkw"
    ]
   },
   {
-   "headline": "PC demand is weakening just as memory stays tight",
-   "detail": "Vendors expect Q4 shipments down at least 20% and Acer sees high-end memory tight through 2027. Plan inventory, pricing and premium configurations around soft volumes and higher costs.",
+   "headline": "PC demand is softening while memory costs stay tight",
+   "detail": "Vendors expect Q4 shipments down at least 20%, India fell about 9% in Q3, and Acer says high-end memory stays tight through 2027. We should plan pricing and inventory for pressure.",
    "segment": "pc",
    "storyIds": [
     "DigiTimes::https://www.digitimes.com/news/a20261215PD214/acer-pc-market-revenue-growth.html",
+    "IDC::CBMifkFVX3lxTE8tOXJJV2tpdjNaR2M5ajY2bENTWFVVbkp5N2xMaXFsaGlQVkFUZU9ISm5MbDFpYWxsS1RCdlpITDBUT1dUV0lRcTNnUU5CYzVYdjVmc0VkaFBqSnVrRlpzbVpVSDRRQVZwX3pUY05CNnhOX0RqOGVqNG9UaFdmQQ",
     "DigiTimes::https://www.digitimes.com/news/a20261216PD240/acer-jason-chen-2027-tca-high-end.html"
    ]
   },
   {
-   "headline": "India PC market is falling sharply",
-   "detail": "IDC and Omdia both report India's Q3 PC market down about 8.8-8.9% as early buying unwinds and component costs rise. We should revisit promotions and channel mix there.",
-   "segment": "pc",
+   "headline": "Peak online spend is strong, but tech volumes are weak",
+   "detail": "Cyber Monday reached a record $15.6B with AI traffic up 91%, yet NIQ reports UK Tech & Durables volumes at their lowest on Black Friday. We should lean on value and financing.",
+   "segment": "trends",
    "storyIds": [
-    "IDC::CBMifkFVX3lxTE8tOXJJV2tpdjNaR2M5ajY2bENTWFVVbkp5N2xMaXFsaGlQVkFUZU9ISm5MbDFpYWxsS1RCdlpITDBUT1dUV0lRcTNnUU5CYzVYdjVmc0VkaFBqSnVrRlpzbVpVSDRRQVZwX3pUY05CNnhOX0RqOGVqNG9UaFdmQQ"
+    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
+    "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s"
    ]
   }
  ]

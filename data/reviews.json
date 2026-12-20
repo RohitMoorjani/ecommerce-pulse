@@ -7261,5 +7261,20 @@
  "Inc42::https://inc42.com/?p=585593": {
   "keep": false,
   "publishedAt": "2026-12-20T03:30:22.000Z"
+ },
+ "PYMNTS Data::CBMiugFBVV95cUxPbHBFNVJETEVEMG5WSXdDZVNNekJXRFIxYVhsaFg1TUtyeEhGWVRNZnhPaWVEOUN3ZlNNdFhtVF9KVXlfTm5la2VmNlA2d1BGVFo0MXNRVjE0Q1V4QmczY2xVa0REams0ZmlVYm4xV1oyVEp2OGVqaWY3b3o3UFYyd2JCdC14MnA2NU9pVU1pWW1SdXF3bHQxOHFLdXF1RWRNZ1lPQ2s0ZWxvdmxnVHZOQmxqaVJIdWEzRVE": {
+  "keep": false,
+  "publishedAt": "2026-12-19T01:27:16.000Z"
+ },
+ "PYMNTS Data::CBMirAFBVV95cUxQLTMxMzF3VzJFU0VZVXJlMGRzRml5OVc3aDk0ZW5yNzZDYWNPNVZxTlNqNnQtYWs1Zmd4Uzh1ekZsdkZGaFBlcXJTc1B5M0FtblRRS1V3UTVkSUpZZ0U3YnluZ01kVVFFRUZZQnJWUFpDRFZqTVppZkl6Y1hweS0ybkZkM0J0ejRiSXF6STRXMzFaNm9vWHhGZDdfMmt0YjVIRHEtSzNWTExkZEkw": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Stripe lets AI shopping agents take a cut of sales",
+  "short_headline": "Stripe lets AI shopping agents earn a sales cut",
+  "takeaway": "If agents can earn commissions, they may steer shoppers by payout; we should watch how this affects PC discovery and our margins.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-18T20:14:11.000Z"
  }
 }
