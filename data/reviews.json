@@ -7272,5 +7272,20 @@
   "content_type": "news",
   "competitors": [],
   "publishedAt": "2026-12-18T20:14:11.000Z"
+ },
+ "Circana::CBMiX0FVX3lxTE5ucmx6N2VTMVVuY3dkQnh5UFMzdGM5eWJwSDJzMTJJWUs4VURoYU1acEI5NU1HdnJkRjZwNkNsYjlhV2FXeWp3RE50bVlITWpEOTZuUkd6bDRVZ2xXc2pr": {
+  "keep": false,
+  "publishedAt": "2026-12-17T08:50:47.000Z"
+ },
+ "Counterpoint Research::CBMieEFVX3lxTFBubTNzWGJURWgtNUhfa3ZnR2Q4N1pQQ1UtZzlHUlJkM2RGNmJoLUI4ajBIN3ZteVExYlY4eV82WTBvZWpCbnNXRHpQM25udlZON3ZOVWVWUzFBdmZxcVkySUtRcFRkT3FDOHU0QVl1NDRPNzZkLVZGbg": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Counterpoint publishes Global PC Tracker for Q3 2026",
+  "short_headline": "Counterpoint's Q3 2026 Global PC Tracker",
+  "takeaway": "New quarterly PC market data worth checking for shipment and share shifts that affect our store's demand and pricing.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-15T06:30:00.000Z"
  }
 }
