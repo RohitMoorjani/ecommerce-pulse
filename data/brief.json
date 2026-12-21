@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-20T21:50:26.628Z",
- "title": "Our store must be agent-ready while PC demand weakens",
- "summary": "Adobe: Cyber Monday hit $15.6B with AI traffic to retail sites up 91%. Google added agentic price monitoring to Gemini; Walmart, Newegg and Gap adapted sites for AI agents; Stripe lets agents take a sales cut. Vendors expect Q4 PC shipments down 20%+.",
+ "updatedAt": "2026-12-21T12:51:26.878Z",
+ "title": "Shopping now runs through AI agents, so our store must sell to them",
+ "summary": "Cyber Monday hit a record $15.6B with AI traffic to retail sites up 91% (Adobe). Walmart, Newegg and Gap adapted sites for shopping agents; Gemini added price monitoring. India PCs fell ~8.8% in Q3; Q4 shipments seen down 20%+.",
  "points": [
   {
-   "headline": "AI shopping agents are becoming a real sales channel",
-   "detail": "Gemini now monitors prices and contacts merchants, Walmart, Newegg and Gap adapt sites for agents, Adobe launched a brand-side agent. We should make our pricing and stock agent-readable.",
+   "headline": "Shopping agents are becoming a buying channel",
+   "detail": "Google added agentic price monitoring and merchant calls to Gemini; Walmart, Newegg and Gap adapted sites for agents; Adobe launched an agent for brands. Our catalog, pricing and stock data must be agent-readable.",
    "segment": "agentic",
    "storyIds": [
     "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364649",
@@ -14,30 +14,22 @@
    ]
   },
   {
-   "headline": "Agent payments may reward agents for steering sales",
-   "detail": "Stripe lets AI shopping agents take a cut of sales. Commission-driven agents could shape which PCs get recommended; we should consider how our offers and margins fit.",
-   "segment": "agentic",
+   "headline": "AI-driven traffic is material at peak events",
+   "detail": "Adobe counted record $15.6B Cyber Monday with AI traffic to retail sites up 91%, and NRF found half of holiday shoppers planned to use AI. We should track and optimise AI-referred visits.",
+   "segment": "trends",
    "storyIds": [
-    "PYMNTS Data::CBMirAFBVV95cUxQLTMxMzF3VzJFU0VZVXJlMGRzRml5OVc3aDk0ZW5yNzZDYWNPNVZxTlNqNnQtYWs1Zmd4Uzh1ekZsdkZGaFBlcXJTc1B5M0FtblRRS1V3UTVkSUpZZ0U3YnluZ01kVVFFRUZZQnJWUFpDRFZqTVppZkl6Y1hweS0ybkZkM0J0ejRiSXF6STRXMzFaNm9vWHhGZDdfMmt0YjVIRHEtSzNWTExkZEkw"
+    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
+    "NRF::CBMifEFVX3lxTFBES1ViSjJobENsejBBZlRsQnpzY0s4TXhNbGhhUWFCSXhBazZIaWFtWHFieWhVbUYxS2diVlJodmFsenBHTUQ4cTNTUDVjVDBXVXRNWGYyUTVWdGZuS1hVZUU5V3ZqV0E3UU9KMEdtN2pxZHlNQURlb091Zlc"
    ]
   },
   {
-   "headline": "PC demand is softening while memory costs stay tight",
-   "detail": "Vendors expect Q4 shipments down at least 20%, India fell about 9% in Q3, and Acer says high-end memory stays tight through 2027. We should plan pricing and inventory for pressure.",
+   "headline": "PC demand is weak while high-end memory stays tight",
+   "detail": "Vendors expect Q4 shipments down at least 20%, India PCs fell about 8.8-8.9% in Q3, and Acer sees high-end memory tight through 2027. We should plan value offers, financing and premium-config supply.",
    "segment": "pc",
    "storyIds": [
     "DigiTimes::https://www.digitimes.com/news/a20261215PD214/acer-pc-market-revenue-growth.html",
     "IDC::CBMifkFVX3lxTE8tOXJJV2tpdjNaR2M5ajY2bENTWFVVbkp5N2xMaXFsaGlQVkFUZU9ISm5MbDFpYWxsS1RCdlpITDBUT1dUV0lRcTNnUU5CYzVYdjVmc0VkaFBqSnVrRlpzbVpVSDRRQVZwX3pUY05CNnhOX0RqOGVqNG9UaFdmQQ",
     "DigiTimes::https://www.digitimes.com/news/a20261216PD240/acer-jason-chen-2027-tca-high-end.html"
-   ]
-  },
-  {
-   "headline": "Peak online spend is strong, but tech volumes are weak",
-   "detail": "Cyber Monday reached a record $15.6B with AI traffic up 91%, yet NIQ reports UK Tech & Durables volumes at their lowest on Black Friday. We should lean on value and financing.",
-   "segment": "trends",
-   "storyIds": [
-    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
-    "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s"
    ]
   }
  ]

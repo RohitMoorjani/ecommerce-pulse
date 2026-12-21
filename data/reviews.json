@@ -7152,5 +7152,118 @@
  "DigiTimes::https://www.digitimes.com/news/a20261218PD233/arm-security-ip-automotive-hardware.html": {
   "keep": false,
   "publishedAt": "2026-12-20T23:27:07.000Z"
+ },
+ "Inc42::https://inc42.com/?p=586194": {
+  "keep": false,
+  "publishedAt": "2026-12-21T09:35:43.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261221VL221/samsung-usa-investment-dram-hbm-fab.html": {
+  "keep": false,
+  "publishedAt": "2026-12-21T09:15:27.000Z"
+ },
+ "PYMNTS Data::CBMinwFBVV95cUxPVnNpUkFzdXV3enVWZ0wxVVZJNHEyLXNTSXdjMUNTNlNIWnBDM3podGN6bDhPdFB3QXVIUHkxQUdRR2EzMVg2a0ZYMzJKVGRtNWZ6cWx5UzdzU0RQOEpSdVYydDc5RURGaUQ4eUJ4LW0xUVFuRUMydFE1VTlSOUZWbEgtN3BhbkZVamVXMEkwU1hKN3c0OEJOdzc3R3ozVU0": {
+  "keep": false,
+  "publishedAt": "2026-12-21T09:08:27.000Z"
+ },
+ "PYMNTS Data::CBMimwFBVV95cUxQMzJjM1BBajljZmFPeVJNWDhqTk1iYXZRZHhOWmxMcDB0UlhwcHVyY3owd1k1RUtJbHBWSVlZNHZ6d3RqaTBuZmlmVG1sLVUzUWsyS25NWkNRMWJ4V0pFWXM2dDVOay1XSGFkZGVzT1lfUkdFN200TWVNaGI5MkJxTHBjTjBNTTl6NE8ydTVJUDRndkJSNkY0aVhFVQ": {
+  "keep": false,
+  "publishedAt": "2026-12-21T09:02:29.000Z"
+ },
+ "InternetRetailing::https://internetretailing.net/?p=76805": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Super Saturday fails to lift festive trading as UK shopper numbers fall 6.5%",
+  "short_headline": "Super Saturday footfall falls 6.5%",
+  "takeaway": "Weak last-Saturday footfall may push late holiday demand online; we should keep delivery cut-offs and last-minute offers visible.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-21T08:43:53.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261221VL219/samsung-sk-hynix-2026-investment-equipment.html": {
+  "keep": false,
+  "publishedAt": "2026-12-21T07:42:47.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261218VL229/samsung-sk-hynix-dram-operating-profit-2027.html": {
+  "keep": false,
+  "publishedAt": "2026-12-21T07:08:03.000Z"
+ },
+ "Inc42::https://inc42.com/?p=586148": {
+  "keep": false,
+  "publishedAt": "2026-12-21T05:46:49.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=177313": {
+  "keep": false,
+  "publishedAt": "2026-12-21T05:00:00.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=177317": {
+  "keep": false,
+  "publishedAt": "2026-12-21T05:00:00.000Z"
+ },
+ "Inc42::https://inc42.com/?p=586144": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Blume-backed agentic commerce startup Flash AI shuts down after failing to raise capital",
+  "short_headline": "Agentic commerce startup Flash AI shuts down",
+  "takeaway": "Agentic shopping startups still struggle to build fundable businesses; we should favour proven platforms over niche agent vendors.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-21T04:32:17.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261218VL227/samsung-equipment-sk-hynix-production-2026.html": {
+  "keep": false,
+  "publishedAt": "2026-12-21T03:25:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261221VL205/materials-manufacturing-government-plant-semicon.html": {
+  "keep": false,
+  "publishedAt": "2026-12-21T03:10:00.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/fmcg-consumption-turns-value-conscious-in-2026-sector-bets-on-broader-recovery-in-2027/136909240": {
+  "keep": false,
+  "publishedAt": "2026-12-21T03:03:59.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261221VL210/samsung-dram-cxmt-revenue-sk-hynix.html": {
+  "keep": false,
+  "publishedAt": "2026-12-21T02:54:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261217VL219/samsung-sdi-2027-samsung-manufacturing-capacity.html": {
+  "keep": false,
+  "publishedAt": "2026-12-21T01:41:22.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261220VL200/india-photomask-manufacturing-localization-production.html": {
+  "keep": false,
+  "publishedAt": "2026-12-21T01:34:29.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261221PD209/asus-inventory-revenue-2027-business.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Asus inventory hits record high as it stocks scarce, pricier components for AI servers",
+  "short_headline": "Asus inventory hits record on costly components",
+  "takeaway": "Scarce, costlier components are squeezing PC makers; we should watch for Asus pricing and supply shifts in our categories.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-21T01:16:43.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261221VL207/meta-lg-electronics-lg-xr-chips.html": {
+  "keep": false,
+  "publishedAt": "2026-12-21T01:11:16.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261221PD205/taiwan-2027-market-investigation-testing.html": {
+  "keep": false,
+  "publishedAt": "2026-12-21T00:06:03.000Z"
+ },
+ "Counterpoint Research::CBMiiAFBVV95cUxPSmhJUWFuTG9vQ3NzOWNfd1FfM3NqUTZnblhYVjhfZURmeG9GQURkc01STmw4TGNSQTlnMmp4TUdzRWtuMEVDekIzNVBOWHNLNFNGbWhweFlTanlaWXZhbzZKYU1RcjFGUUhGU2o4VUZFaEVud24tOTlSRjA2RTk4amY3aVNHMl9S": {
+  "keep": false,
+  "publishedAt": "2026-12-20T02:55:52.000Z"
+ },
+ "Reuters::CBMiuwFBVV95cUxPV1Q3RndyU1EyYlMtc1Q0SThsbTRfYlk5TDN5VTJvMGxaeUxTYkpOYVg5X19QY1pVWWkyNW5pM0puSGpiUF9SUkU0Nkk5QU56YTZjRXJkVUo1dU96M0R2dWZicS1UWW9jUEJ2LUVkVkZIT0F3TV91dVpBcXFkQ1RBMmE1alBSeDI3Wnl0WGJNdFJiem0xMGpXUkhrcnZTSTRvUWNNcEw3RUZ5UjU3eS1JS0c5SThfbGVYNHRv": {
+  "keep": false,
+  "publishedAt": "2026-12-18T14:35:10.000Z"
+ },
+ "McKinsey::CBMiygFBVV95cUxNcWdWVXBXbWVpT2F4MW1ia1Zsd0JnSkM4clZuNmFlUy1tN1pzeTFjVmZPQVVONm1ESGZ0ZE1fb0VWNmh2di1Eb2FqaU1JbmJnV2xORGpQQVlVTndrcHZYTG9ORk1hVkZmMUJmZ3pfLVhjbFdFWWtSa0tvczNlOEQzaHhsVzhiNTFLaGZ4VG1QTzZULUNfbFk3MVNUdHRvbjlNckFEYndRbV9Vb003MUhpWFlJUllYd1YtbWFKeDhfOVNZRVdSZkZrVUJn": {
+  "keep": false,
+  "publishedAt": "2026-12-03T08:00:00.000Z"
  }
 }
