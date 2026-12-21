@@ -1,99 +1,4 @@
 {
- "Retail Dive::https://www.retaildive.com/news/nike-turnaround-fatigue-sportswear-footwear-innovation-pipeline/874762/": {
-  "keep": false,
-  "publishedAt": "2026-11-16T17:32:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/dillards-grabs-market-share-weak-sales-growth/874735/": {
-  "keep": false,
-  "publishedAt": "2026-11-16T17:29:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/j-crew-introduces-ai-style-advisor/874596/": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "J. Crew launches AI Style Advisor built with Anthropic for desktop shoppers",
-  "short_headline": "J. Crew launches AI Style Advisor",
-  "takeaway": "Guided AI advisors that go beyond product search are reaching retail sites; we should test one for configuring PCs.",
-  "importance": 3,
-  "content_type": "announcement",
-  "competitors": [],
-  "publishedAt": "2026-11-16T17:09:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/toy-sales-growth-adults-circana/874706/": {
-  "keep": false,
-  "publishedAt": "2026-11-16T17:05:00.000Z"
- },
- "Inc42::https://inc42.com/?p=580543": {
-  "keep": false,
-  "publishedAt": "2026-11-16T16:20:51.000Z"
- },
- "PYMNTS Data::CBMivwFBVV95cUxQc0NnYlM4ekd1OEZWOVBrRWhoXzkyVFViZlhONzBpbEJmV3pCc2UtVGUyRWVUUkZydFdReFhBRXdkNWN4S0JtNno1RFQ4R0J5WHgyVFctai1nWFAyN1RZbzZOWTlCTGlxaTh2OC0yNHdiOUpmOGxDMEVRYUViYlR3TTZLQW1Bc2RYMFlfZGZ4OWxsWXQ3elFGNlJyTko5TXFnd0NIVy1fN0Y0U0xMckhTSU9ocy0wdlNWYV9ZOERabw": {
-  "keep": false,
-  "publishedAt": "2026-11-16T15:32:40.000Z"
- },
- "Circana::CBMiogFBVV95cUxNX3luWFRrTFNGVzdhSndCRWpnaU5KZ2xFTFJHZWlpOGQ2ZTl6TUFubGlCX2ZCTDkzeFRCZm5CQkV6NDNvMUhEODU5cDlXSGhKOF90QjFoSlg0WHNNYUZ2MEdLUlJESUlKN0RFZzlsTnhxdHZxYVVlbE5tMld5NnNtcGJ1WEdWWWdfUWxRcEloQUNLNTRfUVE2RWo4cjk1ZTZwS1E": {
-  "keep": false,
-  "publishedAt": "2026-11-16T15:26:59.000Z"
- },
- "Modern Retail::https://www.modernretail.co/?p=175360": {
-  "keep": false,
-  "publishedAt": "2026-11-16T15:00:00.000Z"
- },
- "Circana::CBMitwFBVV95cUxOa2ZORDRjSlRybzhOck1OMmdVeEtQMGZGODhLdVVfZkRLZ2FBVl8xOXl0TzJmUk1xWDRLLVEtQkdmREZTdHdVdTJYM2pwYWU3bGxIWVlXdDhoemVTN3VkZFplQ1N5NFlJS1dENW1kQ19yVHJRZW5odGtqV1dOZWZ2OF9Bcm9jNnk1aEJEYXBlMC1TbmlzN0U2d3dOU1NBaHBwbWpGMFBrZklMa1pNVmF0SmdrQVUxdWs": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "Best Buy Gateway gives suppliers clearer performance insights",
-  "short_headline": "Best Buy Gateway adds supplier insights",
-  "takeaway": "Better supplier analytics at Best Buy could help us tune our assortment and performance on that channel.",
-  "importance": 2,
-  "content_type": "announcement",
-  "competitors": [],
-  "publishedAt": "2026-11-16T14:27:09.000Z"
- },
- "TWICE::https://www.twice.com/?p=167010": {
-  "keep": false,
-  "publishedAt": "2026-11-16T14:01:37.000Z"
- },
- "TWICE::https://www.twice.com/?p=167017": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "78% of US shoppers consider trade-in, but only half were offered one at last purchase",
-  "short_headline": "Trade-in demand outpaces retailer offers",
-  "takeaway": "A gap between trade-in interest and offers suggests our store could win by making trade-in visible at checkout.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-16T14:01:30.000Z"
- },
- "TWICE::https://www.twice.com/?p=167051": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Global tablet shipments fall 23% in Q3 to 32 million, a near three-year low (Omdia)",
-  "short_headline": "Tablet shipments fall 23% in Q3",
-  "takeaway": "Supply constraints are choking tablet volume; we should expect tighter stock and firmer pricing in this category.",
-  "importance": 4,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-16T14:00:57.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/asics-boosts-inventory-management-using-warehouse-drones/874481/": {
-  "keep": false,
-  "publishedAt": "2026-11-16T14:00:00.000Z"
- },
- "Dell Blog::https://www.dell.com/en-us/blog/one-view-of-your-infrastructure-from-server-to-rack": {
-  "keep": false,
-  "publishedAt": "2026-11-16T13:45:00.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76557": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "Amazon’s Black Friday lead looks secure as Boots emerges as a likely breakout winner",
-  "short_headline": "Amazon seen leading Black Friday again",
-  "takeaway": "Amazon is expected to dominate Black Friday demand again, so we should plan promotions and listings accordingly.",
-  "importance": 3,
-  "content_type": "analysis",
-  "competitors": [],
-  "publishedAt": "2026-11-16T11:42:01.000Z"
- },
  "ETRetail::https://retail.economictimes.indiatimes.com/news/home-and-decor/furniture-and-decor/geeken-targets-rs-3000-crore-revenue-by-2030-plans-rs-350-crore-manufacturing-investment-and-200-stores/135908323": {
   "keep": false,
   "publishedAt": "2026-11-17T02:57:43.000Z"
@@ -140,52 +45,6 @@
  "DigiTimes::https://www.digitimes.com/news/a20261116PD230/apple-launch-2027-siri-iphone.html": {
   "keep": false,
   "publishedAt": "2026-11-16T23:52:03.000Z"
- },
- "Inc42::https://inc42.com/?p=580569": {
-  "keep": false,
-  "publishedAt": "2026-11-16T20:24:08.000Z"
- },
- "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364135": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "OpenAI launches ChatGPT Wallet so AI shopping agents can pay at retailer checkouts",
-  "short_headline": "ChatGPT Wallet lets AI agents pay at checkout",
-  "takeaway": "Agent payments via retailer checkouts are arriving; we should check our store checkout is ready for agent-initiated orders.",
-  "importance": 4,
-  "content_type": "announcement",
-  "competitors": [],
-  "publishedAt": "2026-11-16T20:20:22.000Z"
- },
- "Retail TouchPoints::CBMiugFBVV95cUxPUV9vUnN5ZTg1U0hvVW5PUDYxWXhYRjhYeUQ5bGQ2RzFtZG1lVUhXY1o0NGY4SHhpdV9feDFHdEZmNHc3TVp3WXd1LVYtbFk3TzZzMGZZb1dNT0cyX005MjZMdjB2OFBuSXY4YzZvRHJZb3k1NFBWaUZmUDZNV1hSdGhGWVN1bWZLQUQ5bDdJTDZEWkNmNWtFMnVDbkdGc0xNalFxVTZHUzBWaUhzNjVUZ2pwM09ySXBCRlE": {
-  "keep": false,
-  "publishedAt": "2026-11-16T20:03:50.000Z"
- },
- "Retail TouchPoints::CBMijgFBVV95cUxQaG9KUDlqZ2FaRmxoRDRQWGJmc0NYVDV6U1F3R2M4VDdhd0pkZFEwRW5uVFBxZFgxVnVlMjBfR191UU9BeWc3MklIT1hzcXM3bVFUZk95U3lOc2JObzZiaThfdTNvVVV3REhBdXRVQ3QyVUpTTUJaZFFiX3A5VUdPR2Y2TGRQczNCY3FIN3JB": {
-  "keep": false,
-  "publishedAt": "2026-11-16T17:03:14.000Z"
- },
- "Retail TouchPoints::CBMixAFBVV95cUxOR0dSRXhtTTAxU2lMMDVFN0V0VUVBYkN0ZU9LM3N4UU5OQVN4WllVX2Zpd0hia3Nfd0Y3cUpLc3NGWWFLd3NKd2l3TXZ1bVQzTUZXblN6QUpzeHg1cGZ0Ulpoc3Q4eENRMFhkSUZkSE04ajFoWTd4SGFYNW9uQTRXYnJRYy1QQ2tOUDA4QkUxM3dldGlkbEluS2x4TkJuS3phRkw4VFd0OEl2aXZHYXBpNUpOSkIydXJTbmdkVEFDSTVNY3Bz": {
-  "keep": false,
-  "publishedAt": "2026-11-16T15:31:38.000Z"
- },
- "Retail TouchPoints::CBMilwFBVV95cUxOaWRzMFFSVTBNUUNBRElNV0RvMWFjel9CTWZkbVlJQ1M4cWplbGhoY2I1SlNkRFBYNGl3UFJfdm1tVGlWbWxOWVBrOEh5aGFUejFob1luNzhsdjJweFdqMWU3ZGxMN0NPeUJuWTdCaHNTakgtb1dRaU1zem9rbnYwRDVEQ0szQlJFLWdfUTBlY3U4Rlh0a3FJ": {
-  "keep": false,
-  "publishedAt": "2026-11-16T15:03:42.000Z"
- },
- "Retail TouchPoints::CBMi1gFBVV95cUxQLXBaZFdSRkJUNXZFWHRWaUN2Z052aDRHTUwzZ3Q1dTRXWWJpUGdDdUNlUVpYdnJ4VGRxSGlIdlVrZzFYMW5pNW5ILWxVcGNGXzBXSzFITjN4UUVna0NOVGVycGRVX3J3c0lldHREU0RFNXlseHFMOEV1MmFlczJlZWIwYlRYd2Rvd0hFeEQtVWVwcmYycWV6T0ROYlEydmVKNVJ3dG94bWtCRnYzZ0gxMElLOVRtQmJGT3JBajFNUjNHTTJtWU12TnpJVzIxWTRsZWdZcVZB": {
-  "keep": false,
-  "publishedAt": "2026-11-16T12:02:10.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/diwali-2026-online-retail-sales-rise-2-pc-home-dcor-apparel-and-gifting-see-higher-demand-report/135888193": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "Diwali 2026 online retail sales rise 2%, led by home décor, apparel and gifting",
-  "short_headline": "Diwali 2026 online sales rise 2%",
-  "takeaway": "Modest festive growth in India favours gifting and décor over tech; we should plan Diwali offers around gifting-led demand.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-16T11:59:04.000Z"
  },
  "Modern Retail::https://www.modernretail.co/?p=175368": {
   "keep": false,
@@ -399,19 +258,6 @@
  "Gartner::CBMiwgFBVV95cUxNc3ByWElnVXdqRUJpWTQwVldnS3Q2T2ZVMHp2UElJSzJyNjJGeWRwcUhUNTdNLThUMUNJSDlXQS0yZTJJX1dOZXNDaUF4US0wWXRkeGxCM1dxR05IM1RJUjNaemtrclI4OVpmTU1hX0RTcmZRMklqX0c3aU1yZmlWUU81N2ZpOEdfVy1DckF4bzA2WGNzS01NVG9HT2ZudDZFeVdqd1ZFZTB4OW8yV0dkSDYyUnk5T1h2NGRxc3g1Vm9wdw": {
   "keep": false,
   "publishedAt": "2026-11-17T07:13:07.000Z"
- },
- "Dell Blog::https://www.dell.com/en-us/blog/dell-technologies-and-amd-offer-more-ways-to-deploy-ai-from-first-node-to-full-rack": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Dell expands AI Factory with AMD: new PowerEdge server and rack-scale options",
-  "short_headline": "Dell widens AI Factory with AMD servers",
-  "takeaway": "Dell is pushing AMD-based AI server configurations, a competitor move in our server business to track.",
-  "importance": 3,
-  "content_type": "announcement",
-  "competitors": [
-   "Dell"
-  ],
-  "publishedAt": "2026-11-16T14:00:00.000Z"
  },
  "PYMNTS Data::CBMitAFBVV95cUxNU2JaWFVWN3BBbmp1UDZSZF9FUHh4eUpLNXlQemUtMkpuS3Y0alAzbTZpajhKeXJ3ekRla2ZRV3ltc0RaYTRxNVVwVFFUZnhqSFUwaXlfa3lhR3BGR0NjMnpvV1pNYmI0XzBBd3FqZEVfT3VzRmZhaEpzUE0yYlJvYVJMbkRKTW1HMFZuLUY2SWRfcTZDbldiRkpOVVJZVW52TjJJcnZOMmNMMnZPVkNTSHFmMVA": {
   "keep": false,
@@ -1218,10 +1064,6 @@
   "content_type": "news",
   "competitors": [],
   "publishedAt": "2026-11-19T13:22:23.000Z"
- },
- "Retail TouchPoints::CBMiW0FVX3lxTE5sZ1ZVRzBXcVptekpqYmZFTTY2X1VGZVJyclgxOUFrNXF6bE9vNUpicGZBbWxqRm9TUTlwd1VIbGh0cHVaQzU5bUxjX1FndFpQSk5XRHdab0ZTUFU": {
-  "keep": false,
-  "publishedAt": "2026-11-16T18:36:49.000Z"
  },
  "Retail TouchPoints::CBMixgFBVV95cUxOc3c0SVhlNnF2ZmlRaUwxYnVWSnRid1haSE82ZjFvNHJYSVBUUFNYYzVKMTZ3NHdIa01KNEEwV3RYYjdrNlVuWnY5SUllR1RVb0VnRS1iRVNBV2hxMGY4dXl1Ym9nazAwaFBla1JhZXZKMk9Pdkd5WmF6dXNjSXRHZ2NxaU1CNXRPd1RJc1NoZW15RWZnQnlpOVV5Vm1FM1FCSjAxblh1T2N3T0tqbW01Y2x0Ti1KN1M0U0xndDVvX3g3eVRYcnc": {
   "keep": false,
