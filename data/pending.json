@@ -1,18 +1,18 @@
 [
  {
-  "id": "Circana::CBMiX0FVX3lxTE5ucmx6N2VTMVVuY3dkQnh5UFMzdGM5eWJwSDJzMTJJWUs4VURoYU1acEI5NU1HdnJkRjZwNkNsYjlhV2FXeWp3RE50bVlITWpEOTZuUkd6bDRVZ2xXc2pr",
-  "source": "Circana",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-17T08:50:47.000Z",
-  "title": "Delivery Management Analyst",
-  "snippet": ""
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261221VL204/design-funding-workforce-semicon-chips.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-20T23:35:19.000Z",
+  "title": "India opens Semicon 2.0 design funding, aims for 40% of global chip design workforce by 2032",
+  "snippet": "India is putting chip design and chip intellectual property owned in India at the front of its semiconductor policy. Union Minister for Electronics and IT Ashwini Vaishnaw launched the design pillar of Semicon 2.0 on…"
  },
  {
-  "id": "Counterpoint Research::CBMieEFVX3lxTFBubTNzWGJURWgtNUhfa3ZnR2Q4N1pQQ1UtZzlHUlJkM2RGNmJoLUI4ajBIN3ZteVExYlY4eV82WTBvZWpCbnNXRHpQM25udlZON3ZOVWVWUzFBdmZxcVkySUtRcFRkT3FDOHU0QVl1NDRPNzZkLVZGbg",
-  "source": "Counterpoint Research",
-  "sourceType": "Analyst",
-  "publishedAt": "2026-12-15T06:30:00.000Z",
-  "title": "Global PC Tracker, Q3 2026",
-  "snippet": ""
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261218PD233/arm-security-ip-automotive-hardware.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-20T23:27:07.000Z",
+  "title": "Arm China integrates PQC into security IP for AI and automotive markets",
+  "snippet": "Arm China has recently integrated post-quantum cryptography (PQC) functionality into its \"Shanhai\" S30FP and S30P security processor IP, targeting the needs of Chinese SoC developers across data centers, servers, AI…"
  }
 ]
