@@ -7279,5 +7279,13 @@
   "content_type": "data",
   "competitors": [],
   "publishedAt": "2026-12-15T06:30:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261221VL204/design-funding-workforce-semicon-chips.html": {
+  "keep": false,
+  "publishedAt": "2026-12-20T23:35:19.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261218PD233/arm-security-ip-automotive-hardware.html": {
+  "keep": false,
+  "publishedAt": "2026-12-20T23:27:07.000Z"
  }
 }
