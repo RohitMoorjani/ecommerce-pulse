@@ -1,77 +1,4 @@
 {
- "Counterpoint Research::CBMi1AFBVV95cUxQMFlIMFdBcGpFTXNYX1BNVnJkZFU0WUZDaUxxTklKdUV0UjRPal9IdEFzVEZIalgyQkRaMmdaUzBrUk1ydkpGUDNqVWY0T0dzdUItRExuX0dUUl9xSDBFcURiVENldFV2dG9UOWN6SWhTRDk5N1dlUGZ2WTgyTHp4THlKN1l2OEVPbkZhaXNNblkydmRORjYzZFZnUkxtczlDRWNiWFNobHhidU5WbGFpc1JMcjFiZUx5WVM0UzNBclMtajYtWDVMN1dFVXNsR1Z6MHZINg": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "India laptop buyers put performance first as AI features and Snapdragon gain traction",
-  "short_headline": "India laptop buyers favor performance over AI",
-  "takeaway": "Performance still leads purchase criteria in India; we should lead laptop messaging there with speed, with AI as a secondary draw.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-16T06:12:27.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261116PD217/flytech-revenue-2026-pc-profit.html": {
-  "keep": false,
-  "publishedAt": "2026-11-16T05:41:36.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261116VL209/india-cnc-equipment-electronics-manufacturing.html": {
-  "keep": false,
-  "publishedAt": "2026-11-16T05:36:51.000Z"
- },
- "Circana::CBMitAFBVV95cUxNUU5VUFpGekZUblBRMV92by1KbVVNQnZzQ1BGajFsVy01cEZKa2doUWpMU0lsZnlNd2hCUjZHWkJ3Z0Jsc2JzamxfU3J2aDdrTmtxUEM5dVZleHRzZmthZ1ZqbEdfS2VILWdrOGdBTURPYzNFNERRaG1LNmJLYkNuR0ZvaTVzUlRLQjNfT2Q0dF8ydnJpZnM1aUtqWDdoUmtrVGdLZzMwNjNodEs3ZHVlUG9DZUM": {
-  "keep": false,
-  "publishedAt": "2026-11-16T05:00:19.000Z"
- },
- "Modern Retail::https://www.modernretail.co/?p=174981": {
-  "keep": false,
-  "publishedAt": "2026-11-16T05:00:00.000Z"
- },
- "Modern Retail::https://www.modernretail.co/?p=175222": {
-  "keep": false,
-  "publishedAt": "2026-11-16T05:00:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261116PD204/samsung-sk-hynix-labor-plant-wafer.html": {
-  "keep": false,
-  "publishedAt": "2026-11-16T04:19:26.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261116PD210/dram-samsung-euv-winbond-sk-hynix.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Nanya and Winbond adopt EUV as HBM shift tightens conventional DRAM supply",
-  "short_headline": "HBM shift tightens conventional DRAM supply",
-  "takeaway": "Tight conventional DRAM supply could keep memory costs, and PC pricing pressure, elevated; we should watch costs and plan pricing.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-16T04:05:21.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261116VL210/kaynes-technology-profit-packaging-component-manufacturing.html": {
-  "keep": false,
-  "publishedAt": "2026-11-16T03:35:00.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/consumer-spending-on-itc-acquired-brands-savlon-nimyle-to-double-in-medium-term/135870616": {
-  "keep": false,
-  "publishedAt": "2026-11-16T02:47:20.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261116PD211/nvidia-technology-samsung-roadmap-ceo.html": {
-  "keep": false,
-  "publishedAt": "2026-11-16T02:22:05.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261116VL205/tcl-csot-glass-substrate-panel-packaging.html": {
-  "keep": false,
-  "publishedAt": "2026-11-16T02:17:13.000Z"
- },
- "PYMNTS Data::CBMimAFBVV95cUxQMk5IN0ZvWjcxX2hDMFJQTHhpVzZPQlZ4T1NIdzZVWlFSMzQwNzB1TC13R3VFUUZONDR1ay1zNERJTG1rYUlYZERMZEYwTmt4TC1fNU1lNEZ3dEtJbDhSMkdvTDJjLVctN0JodWpRZDRjclVQTUdqM3J3S01YWDlGUGliZ091R3lWX193YzlyeFhhWHl1TlRfWg": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "Amex projects 14-year high in small business holiday spending",
-  "short_headline": "Amex sees 14-year high in SMB holiday spend",
-  "takeaway": "Strong small-business holiday budgets point to a window for our store to push business bundles, financing and bulk offers.",
-  "importance": 4,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-16T01:53:16.000Z"
- },
  "Retail Dive::https://www.retaildive.com/news/nike-turnaround-fatigue-sportswear-footwear-innovation-pipeline/874762/": {
   "keep": false,
   "publishedAt": "2026-11-16T17:32:00.000Z"
@@ -166,60 +93,6 @@
   "content_type": "analysis",
   "competitors": [],
   "publishedAt": "2026-11-16T11:42:01.000Z"
- },
- "Retail Dive::https://www.retaildive.com/spons/how-much-warehouse-automation-do-you-really-need-and-should-you-build-or-o/874469/": {
-  "keep": false,
-  "publishedAt": "2026-11-16T10:00:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/spons/the-shrinking-store-how-retailers-and-restaurants-are-doing-more-with-less/874147/": {
-  "keep": false,
-  "publishedAt": "2026-11-16T10:00:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/spons/the-mall-advantage-how-shopping-centers-fuel-retail-growth/873797/": {
-  "keep": false,
-  "publishedAt": "2026-11-16T10:00:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/spons/holiday-retails-ai-test-from-skeptical-shoppers-to-agents-they-trust-afte/874054/": {
-  "keep": false,
-  "publishedAt": "2026-11-16T10:00:00.000Z"
- },
- "Inc42::https://inc42.com/?p=580491": {
-  "keep": false,
-  "publishedAt": "2026-11-16T09:15:12.000Z"
- },
- "PYMNTS Data::CBMiogFBVV95cUxONmp6b2oyXzZLV3QzNnJFZmM0emhEbDBtNkxiTmtvQjFlOWZLRDRiU1NnSXpSdjgwQ2Jka1puQzJJdWhKa05mcE9ldmhaaFA3VjQ1LU51NlkzdWkxT0lqd29TSWdxd0FsMV9fMVpwTkhlZV8xWW1ZcWh2TU9hcng5S212TkZ2U1oteXVnV1VDMGREMk9QUUU5aXJaQVZ6cDZCS1E": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Nuvei says merchants need their own AI shopping agents",
-  "short_headline": "Nuvei: merchants need their own AI agents",
-  "takeaway": "Payments providers are pushing merchant-side agents; we should consider an agent on our store to meet shopper agents.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-16T09:07:40.000Z"
- },
- "PYMNTS Data::CBMirAFBVV95cUxOZ2JUNHlsODNFM2pNLTdaVHd1U2ZpTmFScWdtdVlJYlNCbllhNVFFZ0xCS3BmblZSeVoxc2lTcjA3Y0VldHdWVmxIRnhrdzZWdThZYTNIcVdGRWlBc2stT05vSXRoV3NGekMwUmVrM1RZU2hLaWUwSFlDWXVmYndJc19HQXBwazR5R3dxNl9lMXlmRHV1MWVmbTFBTnlJOUVuSzR5b2h3ZGpMMTdJ": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Google and Nvidia bring banks into AI checkout testing",
-  "short_headline": "Google and Nvidia bring banks to AI checkout",
-  "takeaway": "Banks joining agent checkout tests signals payments rails for agent purchases are maturing; we should track readiness.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-16T09:07:26.000Z"
- },
- "PYMNTS Data::CBMinwFBVV95cUxQX2UyWkU5OVhUYU9Cbkhhdi1RQlFYV256ZzRMeTVVTXdvR01RYmVsaGFidlhRc09TTHlQNm5ROUFiT0lZdXZ0WXdMNHN0UXJqLTVQZm9HZjQ0Nk1zMVJPMGI5YlVMeG16ZHp0TlRsMDNwTE1WS2JFd0N0eklJbFB6SS1kbE0xRVU4RVlNb1YtdjV0NnhScDZaTERRekpOUWc": {
-  "keep": false,
-  "publishedAt": "2026-11-16T09:02:26.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261116PD207/getac-2027-growth-disruption-business.html": {
-  "keep": false,
-  "publishedAt": "2026-11-16T03:08:05.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/air-purifier-sales-surge-as-delhi-ncr-aqi-continues-to-deteriorate/135870425": {
-  "keep": false,
-  "publishedAt": "2026-11-16T02:39:36.000Z"
  },
  "ETRetail::https://retail.economictimes.indiatimes.com/news/home-and-decor/furniture-and-decor/geeken-targets-rs-3000-crore-revenue-by-2030-plans-rs-350-crore-manufacturing-investment-and-200-stores/135908323": {
   "keep": false,
@@ -1419,10 +1292,6 @@
   "competitors": [],
   "publishedAt": "2026-11-18T12:30:00.000Z"
  },
- "Retail TouchPoints::CBMiY0FVX3lxTE50QjktYXFqZGZ6SlRLbWo3VkY4cHQzUnpCTGxVWEk2elVxem90SDZQdlNNSFhXbjNOVjZWQnhJOUU1bFdwRDBudnZWQzY2RDVNTE5Ed05HRUMxenpjV1FvNVpCZw": {
-  "keep": false,
-  "publishedAt": "2026-11-16T08:00:00.000Z"
- },
  "Inc42::https://inc42.com/?p=581660": {
   "keep": false,
   "publishedAt": "2026-11-21T16:15:56.000Z"
@@ -1449,10 +1318,6 @@
  "Reuters::CBMivwFBVV95cUxQMTZjMmJLMy1BbVp6U0ZCVzJxb3JwUU1NOGxnQ3BQSEoyTWNTekRPY21uZ25ISmFqMkNhdVJPYXk3LXRJaWMtNk1ZaVoxQzlWYWhWQjZqQ3BiOWFET2p1UVYwMGQtWVNYRG1vdGdTRy1qdHA2WF96YkhaNEJTWVJiV3BDcng3ZGM4T2RubnRGVlh3aThfU0ptSWVzVmk4VWFQdk9xUE9Ec1l0M2JFa18wcnBBeXRpMi1BeEFNcUROOA": {
   "keep": false,
   "publishedAt": "2026-11-17T16:33:43.000Z"
- },
- "Retail TouchPoints::CBMiZkFVX3lxTE9xQjJzT1c1a1dyNkhmWmNQSDd1UGN0QmZLRG5pRnc3dHpCNjZiX2tTZ1NpQmtoMzdITl9jNVdsNlZuXzFZSWd3ZEZVU0NMbl9Jb0poY0RJUzA0VUtXTlh0RVd2clQwUQ": {
-  "keep": false,
-  "publishedAt": "2026-11-16T08:00:00.000Z"
  },
  "Retail TouchPoints::CBMiakFVX3lxTE9TN3M1c1E3bXBZZ1BWSDlkQk0yOGFFUXp1Q05HSURDSjNHdW5HdXpnTWQ1WjlIV0xPV24zQVJybFFlbDVjbUlUREIzTG5sOHFqSDAxUTJwR0h6MVVZTEZrMk45cHAwUUJiOEE": {
   "keep": false,
