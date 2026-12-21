@@ -1,21 +1,11 @@
 {
- "updatedAt": "2026-12-21T12:51:26.878Z",
- "title": "Shopping now runs through AI agents, so our store must sell to them",
- "summary": "Cyber Monday hit a record $15.6B with AI traffic to retail sites up 91% (Adobe). Walmart, Newegg and Gap adapted sites for shopping agents; Gemini added price monitoring. India PCs fell ~8.8% in Q3; Q4 shipments seen down 20%+.",
+ "updatedAt": "2026-12-21T21:51:02.484Z",
+ "title": "Shoppers are moving to AI agents, so our store must be agent-ready",
+ "summary": "Adobe: AI traffic to retail sites up 91% on Cyber Monday ($15.6B record); NRF: half of holiday shoppers plan to use AI. Amazon opened its catalogue to Instinct; Walmart, Newegg, Gap adapted sites. Omdia: China PC shipments -9% in 3Q26.",
  "points": [
   {
-   "headline": "Shopping agents are becoming a buying channel",
-   "detail": "Google added agentic price monitoring and merchant calls to Gemini; Walmart, Newegg and Gap adapted sites for agents; Adobe launched an agent for brands. Our catalog, pricing and stock data must be agent-readable.",
-   "segment": "agentic",
-   "storyIds": [
-    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364649",
-    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364682",
-    "Reuters::CBMitAFBVV95cUxQUmdqcEdjZDFydE01aW9JeElDNFdtVnBtbldOc3huaEN2cWpnZHdjQWpoUUkwZjZxTjUtdWN1aGpMTFh6eExwUG5YQWMtMmFiYXVRZ3A4OXFQRjdpVEIyLU9GMVlNM1lYc00zeThlcXpWcjVoUXRhUzY1a0pUckZ3Z2VyZ2xHS0VhWjJ2M1dBR1IyQzV0UHVNQVhLR3NoWlc2WThDZkRYak8wYnBIQmY3OGVkLVk"
-   ]
-  },
-  {
-   "headline": "AI-driven traffic is material at peak events",
-   "detail": "Adobe counted record $15.6B Cyber Monday with AI traffic to retail sites up 91%, and NRF found half of holiday shoppers planned to use AI. We should track and optimise AI-referred visits.",
+   "headline": "AI is now a material route to purchase at peak season",
+   "detail": "Cyber Monday hit $15.6B with AI traffic to retail sites up 91% (Adobe); NRF found half of holiday shoppers plan to use AI. We should track and optimise AI-referred visits.",
    "segment": "trends",
    "storyIds": [
     "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
@@ -23,13 +13,24 @@
    ]
   },
   {
+   "headline": "Retailers and platforms are opening up to shopping agents",
+   "detail": "Amazon let the Instinct agent browse its catalogue but keeps checkout with Alexa; Walmart, Newegg and Gap adapted sites; Gemini now monitors prices. We should make our store agent-readable.",
+   "segment": "agentic",
+   "storyIds": [
+    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364746",
+    "TechCrunch::https://techcrunch.com/?p=3201831",
+    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364682",
+    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364649"
+   ]
+  },
+  {
    "headline": "PC demand is weak while high-end memory stays tight",
-   "detail": "Vendors expect Q4 shipments down at least 20%, India PCs fell about 8.8-8.9% in Q3, and Acer sees high-end memory tight through 2027. We should plan value offers, financing and premium-config supply.",
+   "detail": "China PC shipments fell 9% in 3Q26 with a further 14% drop seen in 2027; India fell 8.8%; Acer sees high-end memory tight through 2027. Plan pricing and inventory for margin pressure.",
    "segment": "pc",
    "storyIds": [
-    "DigiTimes::https://www.digitimes.com/news/a20261215PD214/acer-pc-market-revenue-growth.html",
-    "IDC::CBMifkFVX3lxTE8tOXJJV2tpdjNaR2M5ajY2bENTWFVVbkp5N2xMaXFsaGlQVkFUZU9ISm5MbDFpYWxsS1RCdlpITDBUT1dUV0lRcTNnUU5CYzVYdjVmc0VkaFBqSnVrRlpzbVpVSDRRQVZwX3pUY05CNnhOX0RqOGVqNG9UaFdmQQ",
-    "DigiTimes::https://www.digitimes.com/news/a20261216PD240/acer-jason-chen-2027-tca-high-end.html"
+    "Omdia::CBMi3AFBVV95cUxPVldkby1TSEQ5QU9Oa3g5WGd5bC0xMXltRmZvNUJTM1BrTEJrZ3hoemdFenVINzhzTWtnZFo0YmZxYVgwS3JZVUZZVm5QUHNEZUFaXzlobTJNMm5uOXlYS0FGeDhFQVBPUThKS0F5emNUSGd4TGNXWGgxVGxCTlZFbHdkMHdscmxsNndTd1NnTm1aQWxpZG0tZkl0VGIxVVFJSk0weHJSUW5wc3dTMHQtdUdoOHV6eXBwbTRscXd2Y19tU0ctZ21lQVduTThRTGVTOHAxRGxQYjdDY3JI",
+    "DigiTimes::https://www.digitimes.com/news/a20261216PD240/acer-jason-chen-2027-tca-high-end.html",
+    "DigiTimes::https://www.digitimes.com/news/a20261215PD214/acer-pc-market-revenue-growth.html"
    ]
   }
  ]

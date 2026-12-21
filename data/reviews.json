@@ -7107,5 +7107,127 @@
  "McKinsey::CBMiygFBVV95cUxNcWdWVXBXbWVpT2F4MW1ia1Zsd0JnSkM4clZuNmFlUy1tN1pzeTFjVmZPQVVONm1ESGZ0ZE1fb0VWNmh2di1Eb2FqaU1JbmJnV2xORGpQQVlVTndrcHZYTG9ORk1hVkZmMUJmZ3pfLVhjbFdFWWtSa0tvczNlOEQzaHhsVzhiNTFLaGZ4VG1QTzZULUNfbFk3MVNUdHRvbjlNckFEYndRbV9Vb003MUhpWFlJUllYd1YtbWFKeDhfOVNZRVdSZkZrVUJn": {
   "keep": false,
   "publishedAt": "2026-12-03T08:00:00.000Z"
+ },
+ "Retail TouchPoints::CBMivAFBVV95cUxOSVo3NU5HUmx6WXZ3RnlRR3AwcW9CS09qRGlYTHdlajFYdDQwRjZSRHI4b3ZjcGk2WGtsTDlzdmZhNWVzQUJIUGp2VWNzOUNJN3RZYTYtc3F4eERTS0xjb1FjQl83SUt1Vk9zb0U2emNIY1hPem5sVXNtZ2x0US14T0ozZURKMkJFYUtibFhVS1JoQUpHWF9hNURHUGYzcTZudktENEJ4ZVVCTjFsZUY2aHYxSGhEeEd1akJNQw": {
+  "keep": false,
+  "publishedAt": "2026-12-21T20:57:03.000Z"
+ },
+ "Retail TouchPoints::CBMixgFBVV95cUxON1ZqcUNkUXhGMEhVaE9yQzM2UmpEWjZCaUoxVmYwbk9HNG1NODRscXpfVmpKNW1hb1BwbjJZVmJHNzR6bFNnREdHRG9qNGgtNmE5cHRWaEpFWHZXd2s5TVhVbUM4Mno3aEpvSUh4WmVlRXFaWHNnNmxpeHNGdExfUzQya1RrMHU1YlhrejNmVU9KMm5KMURFZXRCSVlkc012MmJEbHo1SG5iS184dFBPakt0eU4yX1lOS1VCWmQzQ2RCVlN0NEE": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Google extends UCP-powered checkout to YouTube ads and more e-commerce platforms",
+  "short_headline": "Google brings UCP checkout to YouTube ads",
+  "takeaway": "Agent-ready checkout is spreading across Google surfaces; we should check our store is compatible with UCP-style protocols.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-21T20:02:12.000Z"
+ },
+ "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364746": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Amazon makes an exception to open its site and catalogue to the Instinct AI agent",
+  "short_headline": "Amazon opens catalogue to Instinct AI agent",
+  "takeaway": "Amazon is selectively letting third-party agents in; we should plan how our listings appear to such agents.",
+  "importance": 4,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-21T19:13:37.000Z"
+ },
+ "Retail TouchPoints::CBMivwFBVV95cUxPaUxSdk9EWmV3dlR3TE9XVVlSblYxX0lpQnNhdmdMMjhnb2NldzBKTGZEVkN6a3psVDJ5c0cydEtnT2VTREtUSm5kT05VbTlyMERscDMzRnZ5WnYyWjJ3UDZfZzk4RkV4VDlra2NLbUtyM1ZteDE1cHQ5Z0ViZzJUTHlaS3oyOUxSTFFXQ3dlcGNjS2kxS21CRjJtaHFlY3BlQ2NaTTA5Mk5MTlNFUUZmeE1VOTVCaFJMaEkyMmRXUQ": {
+  "keep": false,
+  "publishedAt": "2026-12-21T18:32:54.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/skechers-signs-9-athletes-aero-running/886440/": {
+  "keep": false,
+  "publishedAt": "2026-12-21T17:11:00.000Z"
+ },
+ "Retail TouchPoints::CBMitwFBVV95cUxQcVRaeFJ4NlJyNk5FXzdIUkZrU3o4WEVUY0dWdTllNkhwMDVTMFNQVm1mWEZCM3hucDNpQXV3VnI5TVg0dm5UUGQ2VHBJQktSVUlMSWwtT0lFTGNSUldpaG1hdDRFZUNOX1BFQnRoUEZqVVFIc3hwRGhyYjhVNkZKMk9OQU1FX0FNSVVHbUt6QTlrcW9VdnQ0U3JUd3R4akMyUjdockx4M1lMOWF4TnNTYUdHenFtck0": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Clearco: holiday shoppers walk away when deals are not deep enough",
+  "short_headline": "Shoppers walk away from shallow holiday deals",
+  "takeaway": "Deal depth appears to drive abandonment; we should test promotion levels on late-season PC offers.",
+  "importance": 2,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-21T17:02:46.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/ikea-opening-three-hundred-small-format-stores/886444/": {
+  "keep": false,
+  "publishedAt": "2026-12-21T17:02:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/walmart-last-minute-holiday-shopping-delivery-options/886436/": {
+  "keep": true,
+  "segment": "marketplaces",
+  "headline": "Walmart touts expanded last-minute holiday delivery options as Christmas nears",
+  "short_headline": "Walmart pushes last-minute holiday delivery",
+  "takeaway": "Delivery speed is a late-season competitive lever; we should check our own cut-offs against Walmart.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-21T16:52:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/nike-limits-hiring-cuts-travel-budget-turnaround/886438/": {
+  "keep": false,
+  "publishedAt": "2026-12-21T16:27:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261221VL213/ems-market-electronics-manufacturing-price.html": {
+  "keep": false,
+  "publishedAt": "2026-12-21T16:05:00.000Z"
+ },
+ "Retail Dive::https://www.retaildive.com/news/helly-hansen-to-close-washington-distribution-center/886076/": {
+  "keep": false,
+  "publishedAt": "2026-12-21T14:57:00.000Z"
+ },
+ "NIQ::CBMivgFBVV95cUxOWDNXTjkyNUhNaUpkV1dzMFVYaEVMMGc1QjkyZ3VqcXhqcTZuZHpPMFo2MUZYMHBUWkhRcHdzR2tsMS1ValR0WjItRl91aWp4N3RRQ1FEZkZPNmZ4S3N4bEFmeEpxS2k4a3B2RGplMHRlQlB4VGZ3aXN5dWtuazR6emN6QV9BSEVPTFEybHlXOVZucGNkVS1aRFkydWdvT1hoS0ZtY1E5U2lxc3J0M3RreDc2bi11NVhKRXpaMk13": {
+  "keep": false,
+  "publishedAt": "2026-12-21T14:56:23.000Z"
+ },
+ "TechCrunch::https://techcrunch.com/?p=3201831": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Instinct AI agent can browse Amazon, but checkout must go through Alexa",
+  "short_headline": "Instinct browses Amazon, but Alexa handles checkout",
+  "takeaway": "Amazon keeps Alexa in the purchase flow of outside agents, so agent shopping on Amazon stays under its control.",
+  "importance": 4,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-21T14:52:36.000Z"
+ },
+ "Gartner::CBMiiAJBVV95cUxPRDg2amFvZm9kMHRlRFhiNHBwVjB5N1EtYUFQVE5zYkUtVXlFSzE0VEFXWU42bF9MNzlLNGt6c1JCcUZvN2pmTDdfalhQLU1EZEt6Z0wyRFVFNWhEM3ltcVRTeWpnME5iMFBSdml1N1A0RU1SX3M4ZDRoQ1BfQ255N1ZLQmQ5eVlDdHlsRkthQ2JaZVhndXpPWC1JX1oxVTVibDFhM0ZuNEpEZ01vSnJsQVVyR1NZTDh4Y1I3WUpqTEFGWEhCT05BTndzTWE0WXJkSFhEUWFtX2ZVeDdBVVpaNVFMRkpnYTdXS1h3U2haWVgtUW9uRmZnRzB5XzhvNlMwY2lHZmk4VmY": {
+  "keep": false,
+  "publishedAt": "2026-12-21T14:43:44.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167633": {
+  "keep": false,
+  "publishedAt": "2026-12-21T14:01:56.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167628": {
+  "keep": false,
+  "publishedAt": "2026-12-21T14:01:44.000Z"
+ },
+ "Dell Blog::https://www.dell.com/en-us/blog/agentic-ai-and-you-sizing-an-ai-workstation": {
+  "keep": false,
+  "publishedAt": "2026-12-21T14:00:00.000Z"
+ },
+ "Retail TouchPoints::CBMi3gFBVV95cUxNR0xTMUxicHBJQjZRZENmSVhzcVZPNC1ySldZRXdONnVobzZoWmpMZzJBWjNobXRKSXVJMVYwQWQwTWtCRkY4SVlsN291cVJ4aUtjOVhVMzVNcFJtNkNNSC1xNS1ELUJFVGZmM25aUjNMd21nTXBsYWRoSGVGWW5XRlFrVkZaZHBTMVU5Zy1ndGJ0cDA2ckFCU2VJY1M1eW1HeGJvU1JIN1VCcTIyN0RuOWlJZ0lWM0UzM09aTkpaTjJUa2tIdEk4RktwSW1TMk1VWjE1ekQzODFzRWpraGc": {
+  "keep": false,
+  "publishedAt": "2026-12-21T12:44:45.000Z"
+ },
+ "Omdia::CBMi3AFBVV95cUxPVldkby1TSEQ5QU9Oa3g5WGd5bC0xMXltRmZvNUJTM1BrTEJrZ3hoemdFenVINzhzTWtnZFo0YmZxYVgwS3JZVUZZVm5QUHNEZUFaXzlobTJNMm5uOXlYS0FGeDhFQVBPUThKS0F5emNUSGd4TGNXWGgxVGxCTlZFbHdkMHdscmxsNndTd1NnTm1aQWxpZG0tZkl0VGIxVVFJSk0weHJSUW5wc3dTMHQtdUdoOHV6eXBwbTRscXd2Y19tU0ctZ21lQVduTThRTGVTOHAxRGxQYjdDY3JI": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Omdia: mainland China PC shipments fall 9% in 3Q26, with a 14% drop seen in 2027",
+  "short_headline": "China PC shipments fall 9%; 14% drop seen in 2027",
+  "takeaway": "A weakening China PC market affects our regional demand planning and channel mix for 2027.",
+  "importance": 4,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-21T06:01:04.000Z"
+ },
+ "TrendForce::CBMi2gFBVV95cUxQQ0RzMDUtcWtMNXRBSWhxY1JXUWdEN3ZvZlRJTmh5ZzBOUzUzNDJFUXA0b052eWhPRTd3QUhkS3NHWEpCMUloY3E2Q3RTc09tRFdUdzRWR0o0SDdmU2wwNlZmaVphYjMwUDdTNndkZDhWUXRHc08yQTd1QVZESWlmeVlxdlFCd0NBMG5UVW5uOFhhc2g5RnFMb1JxdW5MMHF2Q0gySTRBbTRKM2d5QUdFQUJCTk13TWJYTzllZ3BCTkdHVGh5WHBoZDA4cVk5WjlzWjQ3NjlkVTVDdw": {
+  "keep": false,
+  "publishedAt": "2026-12-21T00:39:38.000Z"
  }
 }
