@@ -57,6 +57,7 @@ export const financials = parsed.success ? parsed.data : { updatedAt: null, peri
  */
 export function calendarQuarter(periodEnd: string) {
   const d = new Date(`${periodEnd}T00:00:00Z`);
+  d.setUTCDate(1); // avoid day overflow (Oct 31 minus a month must be Sep, not Oct 1)
   d.setUTCMonth(d.getUTCMonth() - 1);
   return { year: d.getUTCFullYear(), q: Math.floor(d.getUTCMonth() / 3) + 1 };
 }
