@@ -7,45 +7,6 @@
   "keep": false,
   "publishedAt": "2026-11-17T02:54:03.000Z"
  },
- "Inc42::https://inc42.com/?p=580574": {
-  "keep": false,
-  "publishedAt": "2026-11-17T02:30:42.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261116VL219/taiwan-uk-manufacturing-production-commercial.html": {
-  "keep": false,
-  "publishedAt": "2026-11-17T02:15:30.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261117VL202/samsung-db-hitek-8-inch-wafer-foundry-expansion-capacity.html": {
-  "keep": false,
-  "publishedAt": "2026-11-17T02:00:57.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76559": {
-  "keep": false,
-  "publishedAt": "2026-11-17T00:28:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261116VL218/amazon-data-online-meta-e-commerce.html": {
-  "keep": false,
-  "publishedAt": "2026-11-16T23:54:09.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261116PD236/powerlogic-gaming-supply-chain-loss-pc.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Powerlogic posts 9M26 revenue down 40% as PC supply chain shipments enter a downturn",
-  "short_headline": "PC supply chain shipments enter a downturn",
-  "takeaway": "Weakening gaming and PC component demand may signal softer sell-through; we should watch gaming hardware demand and promotions.",
-  "importance": 2,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-16T23:53:13.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261116PD231/acer-subsidiary-brand-gaming-taiwan.html": {
-  "keep": false,
-  "publishedAt": "2026-11-16T23:52:38.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261116PD230/apple-launch-2027-siri-iphone.html": {
-  "keep": false,
-  "publishedAt": "2026-11-16T23:52:03.000Z"
- },
  "Modern Retail::https://www.modernretail.co/?p=175368": {
   "keep": false,
   "publishedAt": "2026-11-17T15:00:00.000Z"
@@ -360,10 +321,6 @@
  "DigiTimes::https://www.digitimes.com/news/a20261117PD224/capacitor-ai-server-gpu-performance-transmission.html": {
   "keep": false,
   "publishedAt": "2026-11-18T00:18:45.000Z"
- },
- "PYMNTS Data::CBMimgFBVV95cUxOM05kZXdUeE9yS1F5ZFRxdVc4dkZEUG01eVMybVVvS1BCb2VlUGpQbzlyMURhMnpuMHlHSGNLZ1BnYUJHSW5ZRHU1Z0lNRHBOdXJOT3dDa01kN1dWeXNCRDZVZDVqcEdnSWxXdlkxWDg0SWNzWnpUV3BHLUVwVkJEZFhlV29pcmtCblA0YXRvT002OElzcGJXTzFB": {
-  "keep": false,
-  "publishedAt": "2026-11-16T21:29:44.000Z"
  },
  "Retail TouchPoints::CBMirwFBVV95cUxQUkE0clFrQkE1Z0dtSkd2UGtIR3BubTFFRmFfTmFTUDE3aVptWEZXRlFOMzJsRmcyUnJRTFpqRDEtbXZVLVZuTGNVR3Y3c2lTSE5iNWNyc1A0Q09sNmdrcFAyd2V2MW5sbXVKd0JDa3piZXdUVjI3eEU3Sk9kejlwc3lPWVdUckVQRW1CX1pZbVh1QlZhMDBSZlB5TmIxN0VoRzdrQVNhdkx1eHo0Y2Vr": {
   "keep": false,
