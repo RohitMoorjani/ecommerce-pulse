@@ -1,12 +1,4 @@
 {
- "ETRetail::https://retail.economictimes.indiatimes.com/news/home-and-decor/furniture-and-decor/geeken-targets-rs-3000-crore-revenue-by-2030-plans-rs-350-crore-manufacturing-investment-and-200-stores/135908323": {
-  "keep": false,
-  "publishedAt": "2026-11-17T02:57:43.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/pepsico-india-nearly-doubles-electric-truck-fleet-to-15-expands-freight-operations-to-three-plants/135908236": {
-  "keep": false,
-  "publishedAt": "2026-11-17T02:54:03.000Z"
- },
  "Modern Retail::https://www.modernretail.co/?p=175368": {
   "keep": false,
   "publishedAt": "2026-11-17T15:00:00.000Z"
@@ -53,53 +45,6 @@
  "ETRetail::https://retail.economictimes.indiatimes.com/news/industry/what-the-next-decade-holds-for-organised-retail-premiumisation-and-consumer-demand-in-india/135921311": {
   "keep": false,
   "publishedAt": "2026-11-17T10:37:17.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261117PD208/samsung-nand-packaging-plant-hbm.html": {
-  "keep": false,
-  "publishedAt": "2026-11-17T09:14:58.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/indias-electronics-market-to-hit-rs-10-trillion-by-2030-non-metros-emerge-as-growth-drivers-report/135915447": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "India electronics market seen growing from Rs 7 trillion to Rs 10 trillion by 2030",
-  "short_headline": "India electronics market to hit Rs 10 trillion by 2030",
-  "takeaway": "Premiumisation and smaller-city demand point to where we could focus growth and assortment in India.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-17T07:26:11.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261117PD236/medical-iei-integration-pc-ipc-2026.html": {
-  "keep": false,
-  "publishedAt": "2026-11-17T06:56:28.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261117PD239/nvidia-samsung-hbm-market-amd.html": {
-  "keep": false,
-  "publishedAt": "2026-11-17T06:46:13.000Z"
- },
- "Inc42::https://inc42.com/?p=580591": {
-  "keep": false,
-  "publishedAt": "2026-11-17T05:31:40.000Z"
- },
- "Modern Retail::https://www.modernretail.co/?p=175406": {
-  "keep": false,
-  "publishedAt": "2026-11-17T05:00:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261117PD229/market-infrastructure-rubin-nvidia-investment.html": {
-  "keep": false,
-  "publishedAt": "2026-11-17T04:29:01.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261117PD220/samsung-foundry-ai-chip-samsung-chips-manufacturing.html": {
-  "keep": false,
-  "publishedAt": "2026-11-17T04:21:33.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261117PD225/samsung-hbm-meta-2nm-nvidia.html": {
-  "keep": false,
-  "publishedAt": "2026-11-17T03:45:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261117PD207/samsung-launch-meta-google-market.html": {
-  "keep": false,
-  "publishedAt": "2026-11-17T03:13:56.000Z"
  },
  "Inc42::https://inc42.com/?p=580708": {
   "keep": false,
@@ -204,21 +149,6 @@
  "NIQ::CBMizwFBVV95cUxPTnZ1TFZZMU1QMldwOHBkTFNBRGpZWk5KTFRjbnVjZDNIM1FsVHhDZ3VaUjhQZ2l5WVJxdlpwWDl6ZmZiYjcwVmRvUzl6SV9SX0k1WGx0SFhVQ3hJTGtGaVJpanBMM3lVU2Z3dmV0XzRvdUVXTm1GVHJ5YW4yVGhMNEcwSzRWa2dqeHZPcGZncFlPT0I0TmZjNHhnUkx1akg4VV9TV3lqV2h0V1JmS2VLM3h4dFZ6QlNvVG9qVnVTWkgtbTNsa1Itdjd2aEtCdWM": {
   "keep": false,
   "publishedAt": "2026-11-17T10:44:40.000Z"
- },
- "PYMNTS Data::CBMipgFBVV95cUxQNTA2NWY2TktUVTZJYTgtLVlPR3pEdmdhOUE1czQtWFNaY2w5MjQ2MEptS3Q3N3pwd2QwN0dOTU9TU0pJTVduYVBneWdoSllmSnZYWE1lei1jMmJRTU1MeWpRbnJndUE4OEJQMkxsQWdWdzEwZEJHdzZxMzBmQThsVGxzR0ExN3BNRGh2Z2R1b3JyREt6dmpVSDlGRzR2czdYcFd0UVh3": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "Some paycheck-to-paycheck shoppers plan bigger holiday budgets",
-  "short_headline": "Budget-stretched shoppers plan bigger holiday spend",
-  "takeaway": "Even stretched households plan to spend more; financing and instalment options could help us capture it.",
-  "importance": 2,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-17T09:09:01.000Z"
- },
- "Gartner::CBMiwgFBVV95cUxNc3ByWElnVXdqRUJpWTQwVldnS3Q2T2ZVMHp2UElJSzJyNjJGeWRwcUhUNTdNLThUMUNJSDlXQS0yZTJJX1dOZXNDaUF4US0wWXRkeGxCM1dxR05IM1RJUjNaemtrclI4OVpmTU1hX0RTcmZRMklqX0c3aU1yZmlWUU81N2ZpOEdfVy1DckF4bzA2WGNzS01NVG9HT2ZudDZFeVdqd1ZFZTB4OW8yV0dkSDYyUnk5T1h2NGRxc3g1Vm9wdw": {
-  "keep": false,
-  "publishedAt": "2026-11-17T07:13:07.000Z"
  },
  "PYMNTS Data::CBMitAFBVV95cUxNU2JaWFVWN3BBbmp1UDZSZF9FUHh4eUpLNXlQemUtMkpuS3Y0alAzbTZpajhKeXJ3ekRla2ZRV3ltc0RaYTRxNVVwVFFUZnhqSFUwaXlfa3lhR3BGR0NjMnpvV1pNYmI0XzBBd3FqZEVfT3VzRmZhaEpzUE0yYlJvYVJMbkRKTW1HMFZuLUY2SWRfcTZDbldiRkpOVVJZVW52TjJJcnZOMmNMMnZPVkNTSHFmMVA": {
   "keep": false,
@@ -881,17 +811,6 @@
  "NIQ::CBMivwFBVV95cUxOWVk2X2M3Mmc3TWppSHVxRmllMzR3ckRJVHV6Tzk5eWpvU1Z1UHRuaHBlT3ZYc2tpY2szLXBFNHowZGFSS0gxNkRjOE4tWXFtRzlSekZnVlJLUFctM2RvZHh6b1NYTEFWM1p4cnduMFhyelc0T01IZk5FV2VhMVRuUTZvU0toZnNBVkNmMlRRaVR1MFpPWS1kNk9nYVlIcl82WEZsSGJaZWgwLWhfZHdNMjZqTFc1YnEwNkNZN3VPdw": {
   "keep": false,
   "publishedAt": "2026-11-18T09:11:40.000Z"
- },
- "Gartner::CBMiV0FVX3lxTE9VbFJfY2pYNGpnaGdTa2tUbThSaTJTX1F3MHZoQnotNnhza183QkZTOUlxc284SmZubHRZV1ZjTnZZMURmaVB2cHdfTkFrcFBidGljRzNIdw": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Gartner: AI agents are gaining purchasing power, CIOs must define their mandate first",
-  "short_headline": "Gartner: define AI agents' purchasing mandate",
-  "takeaway": "Business buyers may let agents purchase; we should prepare our store and B2B catalog to be agent-readable and transactable.",
-  "importance": 3,
-  "content_type": "analysis",
-  "competitors": [],
-  "publishedAt": "2026-11-17T08:00:00.000Z"
  },
  "PYMNTS::https://www.pymnts.com/?p=4414261": {
   "keep": true,
