@@ -7,7 +7,7 @@ const COLORS: Record<Company, string> = { Apple: "bg-[#8a8f98]", Dell: "bg-[#3b7
 const ALL = "all";
 
 const usd = (m: number) =>
-  Math.abs(m) >= 1000 ? `$${(m / 1000).toFixed(1)}B` : `$${Math.round(m).toLocaleString("en-US")}M`;
+  Math.abs(m) >= 1000 ? `$${(Math.round(m / 100) / 10).toFixed(1)}B` : `$${Math.round(m).toLocaleString("en-US")}M`;
 const pct = (n: number) => `${n.toFixed(1)}%`;
 const ratio = (a: number, b: number) => (b ? (a / b) * 100 : 0);
 
@@ -20,6 +20,17 @@ interface Rollup {
   netIncome: number;
   growth: number | null;
   lines: { name: string; level: string; group: string; revenue: number; operatingIncome: number | null }[];
+}
+
+/** Segments by revenue, each followed by its own product lines. */
+function nestLines(lines: Rollup["lines"]) {
+  const byRevenue = [...lines].sort((a, b) => b.revenue - a.revenue);
+  const products = byRevenue.filter((l) => l.level === "product");
+  const segments = byRevenue.filter((l) => l.level === "segment");
+  return segments.flatMap((s, i) => [
+    s,
+    ...(segments.findIndex((x) => x.group === s.group) === i ? products.filter((p) => p.group === s.group) : []),
+  ]);
 }
 
 function rollup(company: Company, periods: Period[]): Rollup | null {
@@ -46,7 +57,7 @@ function rollup(company: Company, periods: Period[]): Rollup | null {
     operatingIncome: sum((p) => p.totals.operatingIncome),
     netIncome: sum((p) => p.totals.netIncome),
     growth: hasPrior && prior ? ((revenue - prior) / prior) * 100 : null,
-    lines: [...map.values()].sort((a, b) => b.revenue - a.revenue),
+    lines: nestLines([...map.values()]),
   };
 }
 
@@ -181,6 +192,22 @@ export default function FinancialsDashboard({ periods }: { periods: Period[] }) 
           );
         })}
       </div>
+
+      <p className="mt-6 text-xs text-zinc-500">
+        Sources:{" "}
+        {present.flatMap((r) => r.periods).map((p, i) => (
+          <span key={p.id}>
+            {i > 0 && " · "}
+            {p.sourceUrl ? (
+              <a href={p.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline">
+                {p.company} FY{String(p.fiscalYear).slice(-2)} Q{p.fiscalQuarter} (ended {p.periodEnd})
+              </a>
+            ) : (
+              `${p.company} FY${String(p.fiscalYear).slice(-2)} Q${p.fiscalQuarter} (ended ${p.periodEnd})`
+            )}
+          </span>
+        ))}
+      </p>
     </div>
   );
 }

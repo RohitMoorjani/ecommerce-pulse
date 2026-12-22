@@ -19,6 +19,8 @@ export const PeriodSchema = z.object({
   company: z.enum(COMPANIES),
   accession: z.string(),
   filedAt: z.string(),
+  /** The earnings release the figures come from. */
+  sourceUrl: z.string().url().optional(),
   periodEnd: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
   fiscalYear: z.number().int(),
   fiscalQuarter: z.number().int().min(1).max(4),

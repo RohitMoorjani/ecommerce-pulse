@@ -1,1 +1,177 @@
-{ "updatedAt": null, "periods": [] }
+{
+ "updatedAt": "2026-12-22T16:18:04.329Z",
+ "periods": [
+  {
+   "id": "HP-0000047217-26-000054",
+   "company": "HP",
+   "accession": "0000047217-26-000054",
+   "filedAt": "2026-11-24",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000054/hp103126exhibit991q426.htm",
+   "periodEnd": "2026-10-31",
+   "fiscalYear": 2026,
+   "fiscalQuarter": 4,
+   "totals": {
+    "revenue": 16004,
+    "grossProfit": 2800,
+    "operatingIncome": 844,
+    "netIncome": 769
+   },
+   "prior": {
+    "revenue": 14639,
+    "netIncome": 795
+   },
+   "lines": [
+    {
+     "name": "Personal Systems",
+     "level": "segment",
+     "group": "pcsd",
+     "revenue": 11751,
+     "operatingIncome": 349
+    },
+    {
+     "name": "Commercial PCs",
+     "level": "product",
+     "group": "pcsd",
+     "revenue": 8601
+    },
+    {
+     "name": "Consumer PCs",
+     "level": "product",
+     "group": "pcsd",
+     "revenue": 3150
+    },
+    {
+     "name": "Printing",
+     "level": "segment",
+     "group": "other",
+     "revenue": 4252,
+     "operatingIncome": 837
+    }
+   ]
+  },
+  {
+   "id": "Dell-0001571996-26-000050",
+   "company": "Dell",
+   "accession": "0001571996-26-000050",
+   "filedAt": "2026-11-24",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
+   "periodEnd": "2026-10-30",
+   "fiscalYear": 2027,
+   "fiscalQuarter": 3,
+   "totals": {
+    "revenue": 54937,
+    "grossProfit": 11559,
+    "operatingIncome": 7442,
+    "netIncome": 5673
+   },
+   "prior": {
+    "revenue": 27005,
+    "netIncome": 1548
+   },
+   "lines": [
+    {
+     "name": "Infrastructure (ISG)",
+     "level": "segment",
+     "group": "isg",
+     "revenue": 41974,
+     "operatingIncome": 7118
+    },
+    {
+     "name": "AI-optimized servers",
+     "level": "product",
+     "group": "isg",
+     "revenue": 22031
+    },
+    {
+     "name": "Traditional servers & networking",
+     "level": "product",
+     "group": "isg",
+     "revenue": 15013
+    },
+    {
+     "name": "Storage",
+     "level": "product",
+     "group": "isg",
+     "revenue": 4930
+    },
+    {
+     "name": "Client Solutions (CSG)",
+     "level": "segment",
+     "group": "pcsd",
+     "revenue": 12886,
+     "operatingIncome": 704
+    },
+    {
+     "name": "Commercial PCs",
+     "level": "product",
+     "group": "pcsd",
+     "revenue": 11300
+    },
+    {
+     "name": "Consumer PCs",
+     "level": "product",
+     "group": "pcsd",
+     "revenue": 1586
+    },
+    {
+     "name": "Corporate and other",
+     "level": "segment",
+     "group": "other",
+     "revenue": 77
+    }
+   ]
+  },
+  {
+   "id": "Apple-0000320193-26-000024",
+   "company": "Apple",
+   "accession": "0000320193-26-000024",
+   "filedAt": "2026-11-02",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
+   "periodEnd": "2026-09-26",
+   "fiscalYear": 2026,
+   "fiscalQuarter": 4,
+   "totals": {
+    "revenue": 114477,
+    "grossProfit": 54820,
+    "operatingIncome": 35631,
+    "netIncome": 30711
+   },
+   "prior": {
+    "revenue": 102466,
+    "netIncome": 27466
+   },
+   "lines": [
+    {
+     "name": "iPhone",
+     "level": "segment",
+     "group": "other",
+     "revenue": 57583
+    },
+    {
+     "name": "Services",
+     "level": "segment",
+     "group": "other",
+     "revenue": 31573
+    },
+    {
+     "name": "Mac",
+     "level": "segment",
+     "group": "pcsd",
+     "revenue": 10792
+    },
+    {
+     "name": "Wearables, Home & Accessories",
+     "level": "segment",
+     "group": "other",
+     "revenue": 8300
+    },
+    {
+     "name": "iPad",
+     "level": "segment",
+     "group": "pcsd",
+     "revenue": 6229
+    }
+   ]
+  }
+ ]
+}
