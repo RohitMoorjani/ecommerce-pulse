@@ -125,28 +125,24 @@ export default function FinancialsDashboard({ periods }: { periods: Period[] }) 
   const present = rolls.filter((r): r is Rollup => r !== null);
   const maxRev = Math.max(...present.map((r) => r.revenue), 1);
 
-  const kpis: { label: string; value: (r: Rollup) => string }[] = [
-    { label: "Revenue", value: (r) => usd(r.revenue) },
-    { label: "Revenue growth (YoY)", value: (r) => (r.growth === null ? "n/a" : signed(r.growth)) },
-    { label: "Gross margin %", value: (r) => pct(ratio(r.grossProfit, r.revenue)) },
-    { label: "Operating margin %", value: (r) => pct(ratio(r.operatingIncome, r.revenue)) },
-    { label: "Net margin %", value: (r) => pct(ratio(r.netIncome, r.revenue)) },
-    { label: "Net income", value: (r) => usd(r.netIncome) },
-  ];
-
-  const statement: { label: string; value: (r: Rollup) => number | null; bold?: boolean }[] = [
+  const statement: { label: string; value: (r: Rollup) => number | null; bold?: boolean; margin?: string }[] = [
     { label: "Revenue", value: (r) => r.revenue, bold: true },
     { label: "Cost of revenue", value: (r) => r.revenue - r.grossProfit },
-    { label: "Gross profit", value: (r) => r.grossProfit, bold: true },
+    { label: "Gross profit", value: (r) => r.grossProfit, bold: true, margin: "gross margin" },
     { label: "Research and development", value: (r) => r.statement.researchDevelopment },
     { label: "Selling, general and admin", value: (r) => r.statement.sellingAdmin },
     { label: "Restructuring, amortization, other", value: (r) => r.statement.otherOperating },
-    { label: "Operating income", value: (r) => r.operatingIncome, bold: true },
+    { label: "Operating income", value: (r) => r.operatingIncome, bold: true, margin: "operating margin" },
     { label: "Interest and other, net", value: (r) => r.statement.interestOther },
     { label: "Income tax", value: (r) => r.statement.incomeTax },
-    { label: "Net income", value: (r) => r.netIncome, bold: true },
+    { label: "Net income", value: (r) => r.netIncome, bold: true, margin: "net margin" },
     { label: "Operating cash flow", value: (r) => r.statement.operatingCashFlow },
   ];
+
+  const noteFor = (row: (typeof statement)[number], r: Rollup, v: number) => {
+    if (row.label === "Revenue") return r.growth === null ? null : `${signed(r.growth)} YoY`;
+    return `${pct(ratio(v, r.revenue))} ${row.margin ?? "of revenue"}`;
+  };
 
   const linesOf = (r: Rollup | null, test: (l: Line) => boolean) => (r ? r.lines.filter(test) : []);
 
@@ -210,12 +206,73 @@ export default function FinancialsDashboard({ periods }: { periods: Period[] }) 
         ))}
       </div>
 
-      <h2 className="mt-8 text-lg font-bold">Side by side</h2>
-      <CompanyTable first="Metric">
-        {kpis.map((row) => (
-          <tr key={row.label} className="border-b border-zinc-100 last:border-0">
-            <td className="px-4 py-2 font-medium">{row.label}</td>
-            {rolls.map((r, i) => <Cell key={COMPANIES[i]} main={r ? row.value(r) : null} />)}
+      <h2 className="mt-8 text-lg font-bold">PCs: commercial vs consumer</h2>
+      <p className="text-xs text-zinc-500">
+        Dell is its Client Solutions Group and HP is Personal Systems, as each company reports them. Apple is Mac plus
+        iPad, and it does not split sales by customer type.
+      </p>
+      <CompanyTable first="PC revenue">
+        {(["commercial", "consumer"] as const).map((customer) => (
+          <tr key={customer} className="border-b border-zinc-100">
+            <td className="px-4 py-2 align-top font-semibold capitalize">{customer}</td>
+            {rolls.map((r, i) => {
+              const a = amount(linesOf(r, (l) => l.customer === customer));
+              const pc = amount(linesOf(r, (l) => l.business === "pc" && l.level === "segment"));
+              const share = a && pc ? ratio(a.revenue, pc.revenue) : 0;
+              return (
+                <td key={COMPANIES[i]} className="px-4 py-2 text-right align-top tabular-nums">
+                  {a ? (
+                    <>
+                      <div className="font-semibold">{usd(a.revenue)}</div>
+                      <div className="mt-1 h-1.5 rounded bg-zinc-100">
+                        <div className={`h-1.5 rounded ${COLORS[COMPANIES[i]]}`} style={{ width: `${share}%` }} />
+                      </div>
+                      <div className="mt-1 text-[11px] text-zinc-500">
+                        {pct(share)} of PCs{a.growth !== null && ` · ${signed(a.growth)} YoY`}
+                      </div>
+                    </>
+                  ) : (
+                    <span className="text-xs text-zinc-400">Not reported</span>
+                  )}
+                </td>
+              );
+            })}
+          </tr>
+        ))}
+        <tr>
+          <td className="px-4 py-2 align-top font-semibold">Total PC business</td>
+          {rolls.map((r, i) => {
+            const a = amount(linesOf(r, (l) => l.business === "pc" && l.level === "segment"));
+            return (
+              <Cell
+                key={COMPANIES[i]}
+                bold
+                main={a && usd(a.revenue)}
+                notes={a ? [
+                  a.growth === null ? null : `${signed(a.growth)} YoY`,
+                  a.operatingMargin === null ? null : `${pct(a.operatingMargin)} op. margin`,
+                ] : []}
+              />
+            );
+          })}
+        </tr>
+      </CompanyTable>
+
+      <h2 className="mt-8 text-lg font-bold">Income statement</h2>
+      <p className="text-xs text-zinc-500">
+        Whole company, GAAP. Apple and HP both said tariff refunds lifted this quarter: about 1 point of Apple&apos;s
+        gross margin and $0.15 of HP&apos;s earnings per share. Apple and HP operating cash flow are rounded figures.
+      </p>
+      <CompanyTable first="Line">
+        {statement.map((row) => (
+          <tr key={row.label} className={`border-b border-zinc-100 last:border-0 ${row.bold ? "bg-zinc-50" : ""}`}>
+            <td className={`px-4 py-2 align-top ${row.bold ? "font-semibold" : "text-zinc-700"}`}>{row.label}</td>
+            {rolls.map((r, i) => {
+              const v = r ? row.value(r) : null;
+              return (
+                <Cell key={COMPANIES[i]} bold={row.bold} main={v === null || v === 0 ? null : usd(v)} notes={r && v ? [noteFor(row, r, v)] : []} />
+              );
+            })}
           </tr>
         ))}
       </CompanyTable>
@@ -223,13 +280,14 @@ export default function FinancialsDashboard({ periods }: { periods: Period[] }) 
       <h2 className="mt-8 text-lg font-bold">Full business portfolio</h2>
       <p className="text-xs text-zinc-500">
         Each row is the same type of business across all three companies. A dash means the company does not report that
-        business. HP has no server business: it became a separate company, Hewlett Packard Enterprise, in 2015.
+        business. HP&apos;s former server business is now a separate company, Hewlett Packard Enterprise, since 2015. HP supplies
+        and commercial printing are rounded to the nearest $10M.
       </p>
       <CompanyTable first="Business">
         {BUSINESSES.map((b) => {
           const totals = rolls.map((r) => amount(linesOf(r, (l) => l.business === b.id && l.level === "segment")));
           if (totals.every((t) => t === null)) return null;
-          // Commercial and consumer PCs have their own table below.
+          // Commercial and consumer PCs have their own table above.
           const details = present.flatMap((r) => {
             const own = r.lines.filter((l) => l.business === b.id && !l.customer);
             const products = own.filter((l) => l.level === "product");
@@ -275,75 +333,6 @@ export default function FinancialsDashboard({ periods }: { periods: Period[] }) 
           <td className="px-4 py-2 font-bold">Total reported revenue</td>
           {rolls.map((r, i) => <Cell key={COMPANIES[i]} bold main={r && usd(r.revenue)} notes={["100%"]} />)}
         </tr>
-      </CompanyTable>
-
-      <h2 className="mt-8 text-lg font-bold">PCs: commercial vs consumer</h2>
-      <p className="text-xs text-zinc-500">
-        Shares are of each company&apos;s own PC revenue. Apple does not split Mac or iPad sales by customer type.
-      </p>
-      <CompanyTable first="PC revenue">
-        {(["commercial", "consumer"] as const).map((customer) => (
-          <tr key={customer} className="border-b border-zinc-100">
-            <td className="px-4 py-2 align-top font-semibold capitalize">{customer}</td>
-            {rolls.map((r, i) => {
-              const a = amount(linesOf(r, (l) => l.customer === customer));
-              const pc = amount(linesOf(r, (l) => l.business === "pc" && l.level === "segment"));
-              const share = a && pc ? ratio(a.revenue, pc.revenue) : 0;
-              return (
-                <td key={COMPANIES[i]} className="px-4 py-2 text-right align-top tabular-nums">
-                  {a ? (
-                    <>
-                      <div className="font-semibold">{usd(a.revenue)}</div>
-                      <div className="mt-1 h-1.5 rounded bg-zinc-100">
-                        <div className={`h-1.5 rounded ${COLORS[COMPANIES[i]]}`} style={{ width: `${share}%` }} />
-                      </div>
-                      <div className="mt-1 text-[11px] text-zinc-500">
-                        {pct(share)} of PCs{a.growth !== null && ` · ${signed(a.growth)} YoY`}
-                      </div>
-                    </>
-                  ) : (
-                    <span className="text-xs text-zinc-400">Not reported</span>
-                  )}
-                </td>
-              );
-            })}
-          </tr>
-        ))}
-        <tr>
-          <td className="px-4 py-2 align-top font-semibold">Total PCs and tablets</td>
-          {rolls.map((r, i) => {
-            const a = amount(linesOf(r, (l) => l.business === "pc" && l.level === "segment"));
-            return (
-              <Cell
-                key={COMPANIES[i]}
-                bold
-                main={a && usd(a.revenue)}
-                notes={a ? [
-                  a.growth === null ? null : `${signed(a.growth)} YoY`,
-                  a.operatingMargin === null ? null : `${pct(a.operatingMargin)} op. margin`,
-                ] : []}
-              />
-            );
-          })}
-        </tr>
-      </CompanyTable>
-
-      <h2 className="mt-8 text-lg font-bold">Income statement</h2>
-      <p className="text-xs text-zinc-500">
-        From revenue down to net income, with each line as a share of revenue. Some companies round quarterly operating cash flow.
-      </p>
-      <CompanyTable first="Line">
-        {statement.map((row) => (
-          <tr key={row.label} className={`border-b border-zinc-100 last:border-0 ${row.bold ? "bg-zinc-50" : ""}`}>
-            <td className={`px-4 py-2 align-top ${row.bold ? "font-semibold" : "text-zinc-700"}`}>{row.label}</td>
-            {rolls.map((r, i) => {
-              const v = r ? row.value(r) : null;
-              return (
-                <Cell key={COMPANIES[i]} bold={row.bold} main={v === null || v === 0 ? null : usd(v)} notes={r && v ? [pct(ratio(v, r.revenue))] : []} />
-              );
-            })}
-          </tr>
-        ))}
       </CompanyTable>
 
       <p className="mt-6 text-xs text-zinc-500">

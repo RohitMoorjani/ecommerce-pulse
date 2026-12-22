@@ -6,7 +6,7 @@ export type Company = (typeof COMPANIES)[number];
 
 /** Rows of the portfolio table, so the same business lines up across companies. */
 export const BUSINESSES = [
-  { id: "pc", label: "PCs and tablets" },
+  { id: "pc", label: "PC business" },
   { id: "infrastructure", label: "Servers and storage" },
   { id: "printing", label: "Printing" },
   { id: "phones", label: "Phones" },

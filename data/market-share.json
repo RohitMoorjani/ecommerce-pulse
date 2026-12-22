@@ -4,37 +4,140 @@
   "published": "2026-10-08",
   "totalUnits": 62.7,
   "totalGrowth": -20.1,
-  "source": { "label": "IDC preliminary Q3 2026, via Knowflowhub", "url": "https://www.knowflowhub.com/en/content/dataset/2026-10-08/idc-q3-2026-pc-shipments-data" },
   "rows": [
-   { "name": "Lenovo", "units": 14.9, "share": 23.8, "priorShare": 24.6, "growth": -22.6 },
-   { "name": "HP", "units": 10.3, "share": 16.5, "priorShare": 19.1, "growth": -30.9 },
-   { "name": "Dell", "units": 7.6, "share": 12.1, "priorShare": 12.9, "growth": -25.0 },
-   { "name": "Apple", "units": 5.9, "share": 9.5, "priorShare": 8.5, "growth": -11.3 },
-   { "name": "ASUS", "units": 5.5, "share": 8.7, "priorShare": 7.6, "growth": -8.6 },
-   { "name": "All others", "units": 18.4, "share": 29.4, "growth": -14.0 }
+   {
+    "name": "Lenovo",
+    "units": 14.9,
+    "share": 23.8,
+    "priorShare": 24.6,
+    "growth": -22.6
+   },
+   {
+    "name": "HP",
+    "units": 10.3,
+    "share": 16.5,
+    "priorShare": 19.1,
+    "growth": -30.9
+   },
+   {
+    "name": "Dell",
+    "units": 7.6,
+    "share": 12.1,
+    "priorShare": 12.9,
+    "growth": -25.0
+   },
+   {
+    "name": "Apple",
+    "units": 5.9,
+    "share": 9.5,
+    "priorShare": 8.5,
+    "growth": -11.3
+   },
+   {
+    "name": "ASUS",
+    "units": 5.5,
+    "share": 8.7,
+    "priorShare": 7.6,
+    "growth": -8.6
+   },
+   {
+    "name": "All others",
+    "units": 18.4,
+    "share": 29.4,
+    "growth": -14.0
+   }
+  ],
+  "sources": [
+   {
+    "label": "IDC preliminary data, Oct 8, 2026, via 9to5Mac",
+    "url": "https://9to5mac.com/2026/10/08/idc-mac-shipments-drop-11-in-q3-as-global-pc-market-slides-20/"
+   },
+   {
+    "label": "full table",
+    "url": "https://www.knowflowhub.com/en/content/dataset/2026-10-08/idc-q3-2026-pc-shipments-data"
+   }
   ]
  },
  "pcRevenue": {
   "period": "Quarters ended Sep–Oct 2026",
-  "source": { "label": "Company results; Lenovo Q2 FY2026/27", "url": "https://investor.lenovo.com/en/financial/results/press_2627_q2.pdf" },
   "rows": [
-   { "name": "Lenovo", "revenue": 17400, "growth": 15, "note": "Includes phones and tablets" },
-   { "name": "Dell", "revenue": 12886, "growth": 3.3, "note": "Client Solutions Group" },
-   { "name": "HP", "revenue": 11751, "growth": 13.5, "note": "Personal Systems" },
-   { "name": "Apple", "revenue": 10792, "growth": 23.7, "note": "Mac only, no iPad" }
-  ]
+   {
+    "name": "Dell",
+    "revenue": 12886,
+    "growth": 3.3,
+    "note": "Client Solutions Group"
+   },
+   {
+    "name": "HP",
+    "revenue": 11751,
+    "growth": 13.5,
+    "note": "Personal Systems"
+   },
+   {
+    "name": "Apple",
+    "revenue": 10792,
+    "growth": 23.7,
+    "note": "Mac only, no iPad"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Dell earnings release",
+    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm"
+   },
+   {
+    "label": "HP earnings release",
+    "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000054/hp103126exhibit991q426.htm"
+   },
+   {
+    "label": "Apple earnings release",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm"
+   }
+  ],
+  "footnote": "Lenovo is not ranked: it does not publish PC-only revenue. Its devices group also includes phones and tablets."
  },
  "serverRevenue": {
   "period": "Jul–Sep 2026",
   "totalRevenue": 227.6,
   "totalGrowth": 97.3,
-  "source": { "label": "IDC Q3 2026, via KAD", "url": "https://www.kad8.com/news/global-server-market-hits-227.6-billion-usd-in-q3-2026-idc-rankings/" },
   "rows": [
-   { "name": "Dell", "share": 14.0 },
-   { "name": "Supermicro", "share": 7.9 },
-   { "name": "Lenovo", "share": 5.1 },
-   { "name": "HPE", "share": 3.3, "note": "Split from HP in 2015" },
-   { "name": "Unbranded, direct from manufacturers", "share": 52.4 }
+   {
+    "name": "Dell",
+    "share": 14.0
+   },
+   {
+    "name": "Supermicro",
+    "share": 7.9
+   },
+   {
+    "name": "Lenovo",
+    "share": 5.1
+   },
+   {
+    "name": "HPE",
+    "share": 3.3,
+    "note": "Split from HP in 2015"
+   },
+   {
+    "name": "ODM Direct",
+    "share": 52.4,
+    "note": "Built to order, mostly for large cloud companies"
+   },
+   {
+    "name": "All others",
+    "share": 17.3,
+    "note": "Remainder"
+   }
+  ],
+  "sources": [
+   {
+    "label": "IDC, Dec 10, 2026, via Cloudnews",
+    "url": "https://cloudnews.tech/idc-server-market-q3-2026-record-227-billion/"
+   },
+   {
+    "label": "full table",
+    "url": "https://www.kad8.com/news/global-server-market-hits-227.6-billion-usd-in-q3-2026-idc-rankings/"
+   }
   ]
  }
 }

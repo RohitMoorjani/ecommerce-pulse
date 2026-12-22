@@ -20,10 +20,11 @@ interface CardProps {
   title: string;
   subtitle: string;
   rows: Row[];
-  source: { label: string; url: string };
+  sources: { label: string; url: string }[];
+  footnote?: string;
 }
 
-function Card({ title, subtitle, rows, source }: CardProps) {
+function Card({ title, subtitle, rows, sources, footnote }: CardProps) {
   return (
     <div className="rounded-xl border border-zinc-200 bg-white p-4">
       <h3 className="text-sm font-bold">{title}</h3>
@@ -42,11 +43,15 @@ function Card({ title, subtitle, rows, source }: CardProps) {
           </li>
         ))}
       </ol>
+      {footnote && <p className="mt-4 text-xs text-zinc-600">{footnote}</p>}
       <p className="mt-4 text-[11px] text-zinc-500">
         Source:{" "}
-        <a href={source.url} target="_blank" rel="noopener noreferrer" className="underline">
-          {source.label}
-        </a>
+        {sources.map((x, i) => (
+          <span key={x.url}>
+            {i > 0 && " · "}
+            <a href={x.url} target="_blank" rel="noopener noreferrer" className="underline">{x.label}</a>
+          </span>
+        ))}
       </p>
     </div>
   );
@@ -64,7 +69,7 @@ export default function MarketShare() {
       <p className="text-xs text-zinc-500">Latest quarter only; the period filter above does not change this section.</p>
       <div className="mt-3 grid gap-4 lg:grid-cols-3">
         <Card
-          title="PC market share by units"
+          title="PC market share by units (IDC)"
           subtitle={`${pcUnits.period}: ${pcUnits.totalUnits}M PCs shipped, ${signed(pcUnits.totalGrowth)} YoY. Excludes tablets.`}
           rows={pcUnits.rows.map((r) => ({
             name: r.name,
@@ -78,21 +83,22 @@ export default function MarketShare() {
               .filter(Boolean)
               .join(" · "),
           }))}
-          source={pcUnits.source}
+          sources={pcUnits.sources}
         />
         <Card
-          title="Reported PC revenue"
-          subtitle={`${pcRevenue.period}. Company figures, not market share: definitions differ.`}
+          title="PC revenue reported by each company"
+          subtitle={`${pcRevenue.period}. Compiled from earnings releases. Not IDC data and not market share.`}
           rows={pcRevenue.rows.map((r) => ({
             name: r.name,
             value: `$${(r.revenue / 1000).toFixed(1)}B`,
             width: (r.revenue / maxRevenue) * 100,
             note: `${r.note} · ${signed(r.growth)} YoY`,
           }))}
-          source={pcRevenue.source}
+          sources={pcRevenue.sources}
+          footnote={pcRevenue.footnote}
         />
         <Card
-          title="Server market share by revenue"
+          title="Server market share by revenue (IDC)"
           subtitle={`${serverRevenue.period}: $${serverRevenue.totalRevenue}B market, ${signed(serverRevenue.totalGrowth)} YoY.`}
           rows={serverRevenue.rows.map((r) => ({
             name: r.name,
@@ -100,7 +106,7 @@ export default function MarketShare() {
             width: (r.share / maxServer) * 100,
             note: r.note ?? "",
           }))}
-          source={serverRevenue.source}
+          sources={serverRevenue.sources}
         />
       </div>
     </section>

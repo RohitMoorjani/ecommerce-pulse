@@ -69,13 +69,13 @@
      "revenue": 2720
     },
     {
-     "name": "Commercial printers",
+     "name": "Commercial printing",
      "level": "product",
      "business": "printing",
      "revenue": 1230
     },
     {
-     "name": "Consumer printers",
+     "name": "Consumer printing",
      "level": "product",
      "business": "printing",
      "revenue": 306,
