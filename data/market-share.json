@@ -1,0 +1,40 @@
+{
+ "pcUnits": {
+  "period": "Jul–Sep 2026",
+  "published": "2026-10-08",
+  "totalUnits": 62.7,
+  "totalGrowth": -20.1,
+  "source": { "label": "IDC preliminary Q3 2026, via Knowflowhub", "url": "https://www.knowflowhub.com/en/content/dataset/2026-10-08/idc-q3-2026-pc-shipments-data" },
+  "rows": [
+   { "name": "Lenovo", "units": 14.9, "share": 23.8, "priorShare": 24.6, "growth": -22.6 },
+   { "name": "HP", "units": 10.3, "share": 16.5, "priorShare": 19.1, "growth": -30.9 },
+   { "name": "Dell", "units": 7.6, "share": 12.1, "priorShare": 12.9, "growth": -25.0 },
+   { "name": "Apple", "units": 5.9, "share": 9.5, "priorShare": 8.5, "growth": -11.3 },
+   { "name": "ASUS", "units": 5.5, "share": 8.7, "priorShare": 7.6, "growth": -8.6 },
+   { "name": "All others", "units": 18.4, "share": 29.4, "growth": -14.0 }
+  ]
+ },
+ "pcRevenue": {
+  "period": "Quarters ended Sep–Oct 2026",
+  "source": { "label": "Company results; Lenovo Q2 FY2026/27", "url": "https://investor.lenovo.com/en/financial/results/press_2627_q2.pdf" },
+  "rows": [
+   { "name": "Lenovo", "revenue": 17400, "growth": 15, "note": "Includes phones and tablets" },
+   { "name": "Dell", "revenue": 12886, "growth": 3.3, "note": "Client Solutions Group" },
+   { "name": "HP", "revenue": 11751, "growth": 13.5, "note": "Personal Systems" },
+   { "name": "Apple", "revenue": 10792, "growth": 23.7, "note": "Mac only, no iPad" }
+  ]
+ },
+ "serverRevenue": {
+  "period": "Jul–Sep 2026",
+  "totalRevenue": 227.6,
+  "totalGrowth": 97.3,
+  "source": { "label": "IDC Q3 2026, via KAD", "url": "https://www.kad8.com/news/global-server-market-hits-227.6-billion-usd-in-q3-2026-idc-rankings/" },
+  "rows": [
+   { "name": "Dell", "share": 14.0 },
+   { "name": "Supermicro", "share": 7.9 },
+   { "name": "Lenovo", "share": 5.1 },
+   { "name": "HPE", "share": 3.3, "note": "Split from HP in 2015" },
+   { "name": "Unbranded, direct from manufacturers", "share": 52.4 }
+  ]
+ }
+}

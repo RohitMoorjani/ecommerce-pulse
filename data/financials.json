@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T16:18:04.329Z",
+ "updatedAt": "2026-12-22T16:24:22.572Z",
  "periods": [
   {
    "id": "HP-0000047217-26-000054",
@@ -7,6 +7,7 @@
    "accession": "0000047217-26-000054",
    "filedAt": "2026-11-24",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000054/hp103126exhibit991q426.htm",
+   "periodStart": "2026-08-01",
    "periodEnd": "2026-10-31",
    "fiscalYear": 2026,
    "fiscalQuarter": 4,
@@ -16,6 +17,14 @@
     "operatingIncome": 844,
     "netIncome": 769
    },
+   "statement": {
+    "researchDevelopment": 384,
+    "sellingAdmin": 1446,
+    "otherOperating": 126,
+    "interestOther": -62,
+    "incomeTax": 13,
+    "operatingCashFlow": 900
+   },
    "prior": {
     "revenue": 14639,
     "netIncome": 795
@@ -24,28 +33,53 @@
     {
      "name": "Personal Systems",
      "level": "segment",
-     "group": "pcsd",
+     "business": "pc",
      "revenue": 11751,
+     "priorRevenue": 10353,
      "operatingIncome": 349
     },
     {
      "name": "Commercial PCs",
      "level": "product",
-     "group": "pcsd",
-     "revenue": 8601
+     "business": "pc",
+     "customer": "commercial",
+     "revenue": 8601,
+     "priorRevenue": 6971
     },
     {
      "name": "Consumer PCs",
      "level": "product",
-     "group": "pcsd",
-     "revenue": 3150
+     "business": "pc",
+     "customer": "consumer",
+     "revenue": 3150,
+     "priorRevenue": 3382
     },
     {
      "name": "Printing",
      "level": "segment",
-     "group": "other",
+     "business": "printing",
      "revenue": 4252,
+     "priorRevenue": 4285,
      "operatingIncome": 837
+    },
+    {
+     "name": "Supplies (ink & toner)",
+     "level": "product",
+     "business": "printing",
+     "revenue": 2720
+    },
+    {
+     "name": "Commercial printers",
+     "level": "product",
+     "business": "printing",
+     "revenue": 1230
+    },
+    {
+     "name": "Consumer printers",
+     "level": "product",
+     "business": "printing",
+     "revenue": 306,
+     "priorRevenue": 309
     }
    ]
   },
@@ -55,6 +89,7 @@
    "accession": "0001571996-26-000050",
    "filedAt": "2026-11-24",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
+   "periodStart": "2026-08-01",
    "periodEnd": "2026-10-30",
    "fiscalYear": 2027,
    "fiscalQuarter": 3,
@@ -64,60 +99,75 @@
     "operatingIncome": 7442,
     "netIncome": 5673
    },
+   "statement": {
+    "researchDevelopment": 973,
+    "sellingAdmin": 3144,
+    "otherOperating": 0,
+    "interestOther": -355,
+    "incomeTax": 1414,
+    "operatingCashFlow": 4459
+   },
    "prior": {
     "revenue": 27005,
     "netIncome": 1548
    },
    "lines": [
     {
-     "name": "Infrastructure (ISG)",
+     "name": "Client Solutions Group (CSG)",
      "level": "segment",
-     "group": "isg",
-     "revenue": 41974,
-     "operatingIncome": 7118
-    },
-    {
-     "name": "AI-optimized servers",
-     "level": "product",
-     "group": "isg",
-     "revenue": 22031
-    },
-    {
-     "name": "Traditional servers & networking",
-     "level": "product",
-     "group": "isg",
-     "revenue": 15013
-    },
-    {
-     "name": "Storage",
-     "level": "product",
-     "group": "isg",
-     "revenue": 4930
-    },
-    {
-     "name": "Client Solutions (CSG)",
-     "level": "segment",
-     "group": "pcsd",
+     "business": "pc",
      "revenue": 12886,
+     "priorRevenue": 12478,
      "operatingIncome": 704
     },
     {
      "name": "Commercial PCs",
      "level": "product",
-     "group": "pcsd",
-     "revenue": 11300
+     "business": "pc",
+     "customer": "commercial",
+     "revenue": 11300,
+     "priorRevenue": 10621
     },
     {
      "name": "Consumer PCs",
      "level": "product",
-     "group": "pcsd",
-     "revenue": 1586
+     "business": "pc",
+     "customer": "consumer",
+     "revenue": 1586,
+     "priorRevenue": 1857
+    },
+    {
+     "name": "Infrastructure Solutions Group (ISG)",
+     "level": "segment",
+     "business": "infrastructure",
+     "revenue": 41974,
+     "priorRevenue": 14107,
+     "operatingIncome": 7118
+    },
+    {
+     "name": "AI-optimized servers",
+     "level": "product",
+     "business": "infrastructure",
+     "revenue": 22031
+    },
+    {
+     "name": "Traditional servers & networking",
+     "level": "product",
+     "business": "infrastructure",
+     "revenue": 15013
+    },
+    {
+     "name": "Storage",
+     "level": "product",
+     "business": "infrastructure",
+     "revenue": 4930
     },
     {
      "name": "Corporate and other",
      "level": "segment",
-     "group": "other",
-     "revenue": 77
+     "business": "other",
+     "revenue": 77,
+     "priorRevenue": 420
     }
    ]
   },
@@ -127,6 +177,7 @@
    "accession": "0000320193-26-000024",
    "filedAt": "2026-11-02",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
+   "periodStart": "2026-06-28",
    "periodEnd": "2026-09-26",
    "fiscalYear": 2026,
    "fiscalQuarter": 4,
@@ -136,40 +187,53 @@
     "operatingIncome": 35631,
     "netIncome": 30711
    },
+   "statement": {
+    "researchDevelopment": 11730,
+    "sellingAdmin": 7459,
+    "otherOperating": 0,
+    "interestOther": 504,
+    "incomeTax": 5424,
+    "operatingCashFlow": 28000
+   },
    "prior": {
     "revenue": 102466,
     "netIncome": 27466
    },
    "lines": [
     {
-     "name": "iPhone",
-     "level": "segment",
-     "group": "other",
-     "revenue": 57583
-    },
-    {
-     "name": "Services",
-     "level": "segment",
-     "group": "other",
-     "revenue": 31573
-    },
-    {
      "name": "Mac",
      "level": "segment",
-     "group": "pcsd",
-     "revenue": 10792
-    },
-    {
-     "name": "Wearables, Home & Accessories",
-     "level": "segment",
-     "group": "other",
-     "revenue": 8300
+     "business": "pc",
+     "revenue": 10792,
+     "priorRevenue": 8726
     },
     {
      "name": "iPad",
      "level": "segment",
-     "group": "pcsd",
-     "revenue": 6229
+     "business": "pc",
+     "revenue": 6229,
+     "priorRevenue": 6952
+    },
+    {
+     "name": "iPhone",
+     "level": "segment",
+     "business": "phones",
+     "revenue": 57583,
+     "priorRevenue": 49025
+    },
+    {
+     "name": "Services",
+     "level": "segment",
+     "business": "services",
+     "revenue": 31573,
+     "priorRevenue": 28750
+    },
+    {
+     "name": "Wearables, Home & Accessories",
+     "level": "segment",
+     "business": "wearables",
+     "revenue": 8300,
+     "priorRevenue": 9013
     }
    ]
   }

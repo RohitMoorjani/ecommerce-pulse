@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import FinancialsDashboard from "@/components/FinancialsDashboard";
+import MarketShare from "@/components/MarketShare";
 import { financials } from "@/lib/financials";
 
 export const metadata: Metadata = {
@@ -30,6 +31,7 @@ export default function FinancialsPage() {
       </header>
       <main className="mx-auto w-full max-w-5xl px-4 pb-12">
         <FinancialsDashboard periods={financials.periods} />
+        <MarketShare />
       </main>
     </>
   );
