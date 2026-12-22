@@ -1,35 +1,42 @@
 {
- "updatedAt": "2026-12-22T12:51:13.640Z",
- "title": "Shopping agents are becoming a channel we must be ready to sell through",
- "summary": "Half of holiday shoppers planned to use AI (NRF); AI traffic to retail sites rose 91% on Cyber Monday (Adobe). Walmart, Newegg and Gap adapted sites for agents; Amazon let Instinct browse but keeps checkout on Alexa; Gemini added price monitoring.",
+ "updatedAt": "2026-12-22T21:50:53.688Z",
+ "title": "Shopping now starts with AI agents, and our store must be built for them",
+ "summary": "Adobe: AI traffic to retail sites up 91% on Cyber Monday ($15.6B). NRF: half of holiday shoppers plan AI use. Walmart, Newegg, Gap adapted sites for agents; Adobe launched a brand agent; Amazon let Instinct in, with Alexa checkout.",
  "points": [
   {
-   "headline": "Retailers are opening up to shopping agents, on their own terms",
-   "detail": "Walmart, Newegg and Gap adapted sites for AI agents; Gemini now monitors prices and calls merchants; Amazon lets Instinct browse but routes checkout via Alexa. Our store data must be agent-readable and purchasable.",
+   "headline": "Retailers are opening their sites to AI shopping agents",
+   "detail": "Walmart, Newegg and Gap adapted sites for agents, and Adobe launched a tool for brands. We should test whether agents can read and buy from our store and catalog.",
    "segment": "agentic",
    "storyIds": [
     "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364682",
-    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364746",
-    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364649",
+    "Reuters::CBMitAFBVV95cUxQUmdqcEdjZDFydE01aW9JeElDNFdtVnBtbldOc3huaEN2cWpnZHdjQWpoUUkwZjZxTjUtdWN1aGpMTFh6eExwUG5YQWMtMmFiYXVRZ3A4OXFQRjdpVEIyLU9GMVlNM1lYc00zeThlcXpWcjVoUXRhUzY1a0pUckZ3Z2VyZ2xHS0VhWjJ2M1dBR1IyQzV0UHVNQVhLR3NoWlc2WThDZkRYak8wYnBIQmY3OGVkLVk"
+   ]
+  },
+  {
+   "headline": "Amazon admits an outside agent, but keeps checkout in Alexa",
+   "detail": "Instinct can browse Amazon, but purchases run through Alexa for Shopping. Gatekeepers will control agent purchase flows, so our own store needs direct agent routes.",
+   "segment": "agentic",
+   "storyIds": [
+    "Retail Dive::https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/",
     "TechCrunch::https://techcrunch.com/?p=3201831"
    ]
   },
   {
-   "headline": "AI is now a material traffic source in peak shopping events",
-   "detail": "Half of holiday shoppers planned to use AI (NRF); AI traffic to retail sites jumped 91% on Cyber Monday, which hit a record $15.6B (Adobe). We should track and optimise AI-referred visits.",
+   "headline": "Record online peak, but tech unit demand stayed weak",
+   "detail": "Cyber Monday hit $15.6B with AI traffic up 91%, yet UK tech volumes fell to a low on Black Friday. We should lean on value and financing, not volume discounting.",
    "segment": "trends",
    "storyIds": [
-    "NRF::CBMifEFVX3lxTFBES1ViSjJobENsejBBZlRsQnpzY0s4TXhNbGhhUWFCSXhBazZIaWFtWHFieWhVbUYxS2diVlJodmFsenBHTUQ4cTNTUDVjVDBXVXRNWGYyUTVWdGZuS1hVZUU5V3ZqV0E3UU9KMEdtN2pxZHlNQURlb091Zlc",
-    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08"
+    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
+    "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s"
    ]
   },
   {
-   "headline": "PC demand is soft and high-end memory stays tight",
-   "detail": "Omdia sees China PC shipments down 9% in 3Q26 and 14% in 2027; Acer says high-end memory stays tight through 2027. Longsys launched removable LPDDR to cut memory costs. We should plan pricing and supply accordingly.",
+   "headline": "Memory stays tight and China PC demand is set to weaken",
+   "detail": "Acer sees high-end memory tight through 2027; Omdia sees China PC shipments down 9% in 3Q26 and 14% in 2027. We should plan pricing, premium supply and regional mix.",
    "segment": "pc",
    "storyIds": [
-    "Omdia::CBMi3AFBVV95cUxPVldkby1TSEQ5QU9Oa3g5WGd5bC0xMXltRmZvNUJTM1BrTEJrZ3hoemdFenVINzhzTWtnZFo0YmZxYVgwS3JZVUZZVm5QUHNEZUFaXzlobTJNMm5uOXlYS0FGeDhFQVBPUThKS0F5emNUSGd4TGNXWGgxVGxCTlZFbHdkMHdscmxsNndTd1NnTm1aQWxpZG0tZkl0VGIxVVFJSk0weHJSUW5wc3dTMHQtdUdoOHV6eXBwbTRscXd2Y19tU0ctZ21lQVduTThRTGVTOHAxRGxQYjdDY3JI",
-    "DigiTimes::https://www.digitimes.com/news/a20261216PD240/acer-jason-chen-2027-tca-high-end.html"
+    "DigiTimes::https://www.digitimes.com/news/a20261216PD240/acer-jason-chen-2027-tca-high-end.html",
+    "Omdia::CBMi3AFBVV95cUxPVldkby1TSEQ5QU9Oa3g5WGd5bC0xMXltRmZvNUJTM1BrTEJrZ3hoemdFenVINzhzTWtnZFo0YmZxYVgwS3JZVUZZVm5QUHNEZUFaXzlobTJNMm5uOXlYS0FGeDhFQVBPUThKS0F5emNUSGd4TGNXWGgxVGxCTlZFbHdkMHdscmxsNndTd1NnTm1aQWxpZG0tZkl0VGIxVVFJSk0weHJSUW5wc3dTMHQtdUdoOHV6eXBwbTRscXd2Y19tU0ctZ21lQVduTThRTGVTOHAxRGxQYjdDY3JI"
    ]
   }
  ]
