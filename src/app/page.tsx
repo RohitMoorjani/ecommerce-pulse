@@ -1,3 +1,4 @@
+import Link from "next/link";
 import NewsFeed from "@/components/NewsFeed";
 import { CATEGORIES, sources } from "@/config/sources";
 import { FALLBACK_SEGMENT, segments } from "@/config/segments";
@@ -25,6 +26,10 @@ export default async function Home() {
           <p className="mt-1 text-sm text-zinc-600">
             E-commerce and PC industry news from verified sources · news from the last 7 days, shopper research from the last 30
           </p>
+          <nav className="mt-3 flex gap-5 text-sm font-semibold">
+            <span className="border-b-2 border-zinc-900 pb-1">News</span>
+            <Link href="/financials/" className="text-zinc-500 hover:text-zinc-900">Financials</Link>
+          </nav>
         </div>
       </header>
 

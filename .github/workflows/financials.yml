@@ -1,0 +1,44 @@
+# Checks SEC EDGAR once a day for new Apple, Dell and HP earnings releases (their
+# fiscal calendars differ, so a daily check catches each one) and stores new
+# release text in data/financials-pending.json. The Claude Code routine then
+# extracts the figures into data/financials.json.
+# Add a repository secret SEC_CONTACT_EMAIL (SEC asks automated clients to identify themselves).
+name: Collect earnings releases
+
+on:
+  schedule:
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: financials
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run financials:fetch
+        env:
+          SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
+      - name: Commit pending releases
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add data/financials-pending.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Collect new earnings releases"
+            git pull --rebase origin main
+            git push origin main
+          fi

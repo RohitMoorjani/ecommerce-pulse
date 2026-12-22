@@ -10,7 +10,9 @@
     "review:pending": "tsx --tsconfig tsconfig.json scripts/pending.mts",
     "review:save": "tsx --tsconfig tsconfig.json scripts/save-reviews.mts",
     "brief:input": "tsx --tsconfig tsconfig.json scripts/brief-input.mts",
-    "brief:save": "tsx --tsconfig tsconfig.json scripts/save-brief.mts"
+    "brief:save": "tsx --tsconfig tsconfig.json scripts/save-brief.mts",
+    "financials:fetch": "tsx --tsconfig tsconfig.json scripts/fetch-financials.mts",
+    "financials:save": "tsx --tsconfig tsconfig.json scripts/save-financials.mts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.132.1",
