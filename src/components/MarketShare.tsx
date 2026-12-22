@@ -6,7 +6,7 @@ const COLORS: Record<string, string> = {
   HP: "bg-[#c4862f]",
   Lenovo: "bg-[#b5524a]",
 };
-const signed = (n: number, unit = "%") => `${n >= 0 ? "+" : ""}${n.toFixed(1)}${unit}`;
+const signed = (n: number) => `${n >= 0 ? "+" : ""}${n.toFixed(1)}%`;
 
 interface Row {
   name: string;
@@ -78,7 +78,7 @@ export default function MarketShare() {
             note: [
               `${r.units}M units`,
               `${signed(r.growth)} YoY`,
-              r.priorShare === undefined ? "" : `share ${signed(r.share - r.priorShare, " pts")}`,
+              r.priorShare === undefined ? "" : `share was ${r.priorShare.toFixed(1)}% a year ago`,
             ]
               .filter(Boolean)
               .join(" · "),
@@ -104,7 +104,7 @@ export default function MarketShare() {
             name: r.name,
             value: `${r.share.toFixed(1)}%`,
             width: (r.share / maxServer) * 100,
-            note: r.note ?? "",
+            note: `$${(r.revenue / 1000).toFixed(1)}B · ${signed(r.growth)} YoY · share was ${r.priorShare.toFixed(1)}% a year ago`,
           }))}
           sources={serverRevenue.sources}
         />

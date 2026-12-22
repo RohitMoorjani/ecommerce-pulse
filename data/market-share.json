@@ -103,30 +103,52 @@
   "rows": [
    {
     "name": "Dell",
-    "share": 14.0
+    "revenue": 31969.1,
+    "share": 14.0,
+    "priorShare": 8.1,
+    "growth": 243.7
    },
    {
     "name": "Supermicro",
-    "share": 7.9
+    "revenue": 18065.0,
+    "share": 7.9,
+    "priorShare": 3.9,
+    "growth": 301.6
    },
    {
     "name": "Lenovo",
-    "share": 5.1
+    "revenue": 11513.2,
+    "share": 5.1,
+    "priorShare": 3.5,
+    "growth": 187.5
    },
    {
-    "name": "HPE",
+    "name": "HPE (split from HP in 2015)",
+    "revenue": 7412.3,
     "share": 3.3,
-    "note": "Split from HP in 2015"
+    "priorShare": 2.9,
+    "growth": 118.1
    },
    {
-    "name": "ODM Direct",
+    "name": "IEIT Systems",
+    "revenue": 5102.4,
+    "share": 2.2,
+    "priorShare": 3.6,
+    "growth": 23.2
+   },
+   {
+    "name": "ODM Direct (built for cloud companies)",
+    "revenue": 119322.3,
     "share": 52.4,
-    "note": "Built to order, mostly for large cloud companies"
+    "priorShare": 60.5,
+    "growth": 71.0
    },
    {
-    "name": "All others",
-    "share": 17.3,
-    "note": "Remainder"
+    "name": "Rest of market",
+    "revenue": 34205.3,
+    "share": 15.0,
+    "priorShare": 17.5,
+    "growth": 68.9
    }
   ],
   "sources": [
