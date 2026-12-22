@@ -49,52 +49,18 @@
   ],
   "sources": [
    {
-    "label": "IDC preliminary data, Oct 8, 2026, via 9to5Mac",
-    "url": "https://9to5mac.com/2026/10/08/idc-mac-shipments-drop-11-in-q3-as-global-pc-market-slides-20/"
+    "label": "IDC Worldwide Quarterly Personal Computing Device Tracker, Oct 8, 2026 (preliminary)",
+    "url": "https://www.idc.com/eu/resource-center/press-releases/"
    },
    {
-    "label": "full table",
+    "label": "IDC table as published by Knowflowhub",
     "url": "https://www.knowflowhub.com/en/content/dataset/2026-10-08/idc-q3-2026-pc-shipments-data"
+   },
+   {
+    "label": "9to5Mac",
+    "url": "https://9to5mac.com/2026/10/08/idc-mac-shipments-drop-11-in-q3-as-global-pc-market-slides-20/"
    }
   ]
- },
- "pcRevenue": {
-  "period": "Quarters ended Sep–Oct 2026",
-  "rows": [
-   {
-    "name": "Dell",
-    "revenue": 12886,
-    "growth": 3.3,
-    "note": "Client Solutions Group"
-   },
-   {
-    "name": "HP",
-    "revenue": 11751,
-    "growth": 13.5,
-    "note": "Personal Systems"
-   },
-   {
-    "name": "Apple",
-    "revenue": 10792,
-    "growth": 23.7,
-    "note": "Mac only, no iPad"
-   }
-  ],
-  "sources": [
-   {
-    "label": "Dell earnings release",
-    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/exhibit991earnings8kq3fy27.htm"
-   },
-   {
-    "label": "HP earnings release",
-    "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000054/hp103126exhibit991q426.htm"
-   },
-   {
-    "label": "Apple earnings release",
-    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm"
-   }
-  ],
-  "footnote": "Lenovo is not ranked: it does not publish PC-only revenue. Its devices group also includes phones and tablets."
  },
  "serverRevenue": {
   "period": "Jul–Sep 2026",
@@ -153,13 +119,14 @@
   ],
   "sources": [
    {
-    "label": "IDC, Dec 10, 2026, via Cloudnews",
-    "url": "https://cloudnews.tech/idc-server-market-q3-2026-record-227-billion/"
+    "label": "IDC Worldwide Quarterly Server Tracker, Dec 10, 2026",
+    "url": "https://www.idc.com/resource-center/blog/press-release-type/tracker-press-release/"
    },
    {
-    "label": "full table",
-    "url": "https://www.kad8.com/news/global-server-market-hits-227.6-billion-usd-in-q3-2026-idc-rankings/"
+    "label": "IDC table as published by Cloudnews",
+    "url": "https://cloudnews.tech/idc-server-market-q3-2026-record-227-billion/"
    }
-  ]
+  ],
+  "published": "2026-12-10"
  }
 }

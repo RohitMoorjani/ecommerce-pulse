@@ -12,7 +12,8 @@
     "brief:input": "tsx --tsconfig tsconfig.json scripts/brief-input.mts",
     "brief:save": "tsx --tsconfig tsconfig.json scripts/save-brief.mts",
     "financials:fetch": "tsx --tsconfig tsconfig.json scripts/fetch-financials.mts",
-    "financials:save": "tsx --tsconfig tsconfig.json scripts/save-financials.mts"
+    "financials:save": "tsx --tsconfig tsconfig.json scripts/save-financials.mts",
+    "market:check": "tsx --tsconfig tsconfig.json scripts/check-market-share.mts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.132.1",

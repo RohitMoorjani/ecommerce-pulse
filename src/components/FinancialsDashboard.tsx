@@ -4,6 +4,8 @@ import { Fragment, useMemo, useState, type ReactNode } from "react";
 import { BUSINESSES, COMPANIES, calendarKey, endedLabel, type Company, type Period } from "@/lib/financials";
 
 const COLORS: Record<Company, string> = { Apple: "bg-[#8a8f98]", Dell: "bg-[#3b78b5]", HP: "bg-[#c4862f]" };
+/** A fiscal year is named after the calendar year it ends in. */
+const FISCAL_YEAR_END: Record<Company, string> = { Apple: "September", Dell: "January", HP: "October" };
 const ALL = "all";
 const STATEMENT_KEYS = [
   "researchDevelopment",
@@ -190,7 +192,8 @@ export default function FinancialsDashboard({ periods }: { periods: Period[] }) 
                     <li key={p.id}>
                       <span className="font-semibold text-zinc-800">
                         Fiscal {p.fiscalYear}, Q{p.fiscalQuarter}
-                      </span>
+                      </span>{" "}
+                      (fiscal year ends {FISCAL_YEAR_END[p.company]} {p.fiscalYear})
                       <br />
                       Covers {date(p.periodStart)} – {date(p.periodEnd)}
                       <br />
@@ -209,7 +212,7 @@ export default function FinancialsDashboard({ periods }: { periods: Period[] }) 
       <h2 className="mt-8 text-lg font-bold">PCs: commercial vs consumer</h2>
       <p className="text-xs text-zinc-500">
         Dell is its Client Solutions Group and HP is Personal Systems, as each company reports them. Apple is Mac plus
-        iPad, and it does not split sales by customer type.
+        iPad, so its total covers commercial and consumer together. Apple does not publish that split or a PC operating margin.
       </p>
       <CompanyTable first="PC revenue">
         {(["commercial", "consumer"] as const).map((customer) => (
@@ -250,7 +253,7 @@ export default function FinancialsDashboard({ periods }: { periods: Period[] }) 
                 main={a && usd(a.revenue)}
                 notes={a ? [
                   a.growth === null ? null : `${signed(a.growth)} YoY`,
-                  a.operatingMargin === null ? null : `${pct(a.operatingMargin)} op. margin`,
+                  a.operatingMargin === null ? "op. margin not reported" : `${pct(a.operatingMargin)} op. margin`,
                 ] : []}
               />
             );
@@ -309,7 +312,7 @@ export default function FinancialsDashboard({ periods }: { periods: Period[] }) 
                       notes={t && r ? [
                         `${pct(ratio(t.revenue, r.revenue))} of total`,
                         t.growth === null ? null : `${signed(t.growth)} YoY`,
-                        t.operatingMargin === null ? null : `${pct(t.operatingMargin)} op. margin`,
+                        t.operatingMargin === null ? (b.id === "pc" ? "op. margin not reported" : null) : `${pct(t.operatingMargin)} op. margin`,
                       ] : []}
                     />
                   );

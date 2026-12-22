@@ -1,4 +1,5 @@
 import data from "../../data/market-share.json";
+import { COMPANIES, endedLabel, financials } from "@/lib/financials";
 
 const COLORS: Record<string, string> = {
   Apple: "bg-[#8a8f98]",
@@ -57,11 +58,28 @@ function Card({ title, subtitle, rows, sources, footnote }: CardProps) {
   );
 }
 
+const PC_NOTES = { Apple: "Mac only, no iPad", Dell: "Client Solutions Group", HP: "Personal Systems" };
+
+/** Each company's PC revenue in its newest report, from data/financials.json. */
+function latestPcRevenue() {
+  return COMPANIES.flatMap((company) => {
+    const latest = financials.periods
+      .filter((p) => p.company === company)
+      .sort((a, b) => b.periodEnd.localeCompare(a.periodEnd))[0];
+    // IDC does not count tablets as PCs, so Apple is Mac only here.
+    const line = latest?.lines.find(
+      (l) => l.business === "pc" && l.level === "segment" && (company !== "Apple" || l.name === "Mac"),
+    );
+    return latest && line ? [{ company, latest, line }] : [];
+  }).sort((a, b) => b.line.revenue - a.line.revenue);
+}
+
 /** Latest worldwide market position. Independent of the period filter above it. */
 export default function MarketShare() {
-  const { pcUnits, pcRevenue, serverRevenue } = data;
+  const { pcUnits, serverRevenue } = data;
+  const pcRevenue = latestPcRevenue();
   const maxShare = Math.max(...pcUnits.rows.map((r) => r.share));
-  const maxRevenue = Math.max(...pcRevenue.rows.map((r) => r.revenue));
+  const maxRevenue = Math.max(...pcRevenue.map((r) => r.line.revenue), 1);
   const maxServer = Math.max(...serverRevenue.rows.map((r) => r.share));
   return (
     <section className="mt-10">
@@ -85,18 +103,27 @@ export default function MarketShare() {
           }))}
           sources={pcUnits.sources}
         />
-        <Card
-          title="PC revenue reported by each company"
-          subtitle={`${pcRevenue.period}. Compiled from earnings releases. Not IDC data and not market share.`}
-          rows={pcRevenue.rows.map((r) => ({
-            name: r.name,
-            value: `$${(r.revenue / 1000).toFixed(1)}B`,
-            width: (r.revenue / maxRevenue) * 100,
-            note: `${r.note} · ${signed(r.growth)} YoY`,
-          }))}
-          sources={pcRevenue.sources}
-          footnote={pcRevenue.footnote}
-        />
+        {pcRevenue.length > 0 && (
+          <Card
+            title="PC revenue reported by each company"
+            subtitle={`Quarters ended ${endedLabel(pcRevenue.map((r) => r.latest.periodEnd))}. Compiled from earnings releases. Not IDC data and not market share.`}
+            rows={pcRevenue.map(({ company, line }) => ({
+              name: company,
+              value: `$${(line.revenue / 1000).toFixed(1)}B`,
+              width: (line.revenue / maxRevenue) * 100,
+              note: [
+                PC_NOTES[company],
+                line.priorRevenue ? `${signed((line.revenue / line.priorRevenue - 1) * 100)} YoY` : "",
+              ]
+                .filter(Boolean)
+                .join(" · "),
+            }))}
+            sources={pcRevenue.flatMap(({ company, latest }) =>
+              latest.sourceUrl ? [{ label: `${company} earnings release`, url: latest.sourceUrl }] : [],
+            )}
+            footnote="IDC does not publish PC revenue share for free. Lenovo is not ranked: it does not publish PC-only revenue, and its devices group also includes phones and tablets."
+          />
+        )}
         <Card
           title="Server market share by revenue (IDC)"
           subtitle={`${serverRevenue.period}: $${serverRevenue.totalRevenue}B market, ${signed(serverRevenue.totalGrowth)} YoY.`}

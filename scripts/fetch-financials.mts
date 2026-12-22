@@ -6,6 +6,7 @@
  *
  *   npm run financials:fetch            # latest 3 releases per company
  *   npm run financials:fetch -- --latest=5
+ *   npm run financials:fetch -- --refetch   # also releases already loaded, to verify them
  */
 import { readFileSync, writeFileSync } from "node:fs";
 
@@ -45,7 +46,7 @@ function htmlToText(html: string) {
 const store = JSON.parse(readFileSync("data/financials.json", "utf8"));
 const pending = JSON.parse(readFileSync("data/financials-pending.json", "utf8"));
 const known = new Set<string>([
-  ...store.periods.map((p: { accession: string }) => p.accession),
+  ...(process.argv.includes("--refetch") ? [] : store.periods.map((p: { accession: string }) => p.accession)),
   ...pending.filings.map((f: { accession: string }) => f.accession),
 ]);
 
