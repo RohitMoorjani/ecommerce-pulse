@@ -7171,5 +7171,95 @@
  "NIQ::CBMingFBVV95cUxNOHQ4ZU5UeG45Vlgtb2pyVjJlWS1oNGZDYjhOTFJiQjJkbWptbUE5SjRLTjRpd2VZdkhiWVBtMFJOYy1uMnBkQ28xVUFjaHNydDVMV2FFUkVoa1VuS2pfXzMzZ1JHcy1ldlVFLTVod0JhdHNiOWJNVUVpb2VzbFZPSzJuRFl3cGJWTXdCdHVoblhYSlhDTER0dFpSMmM4QQ": {
   "keep": false,
   "publishedAt": "2026-12-10T11:41:10.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/industry/about-40-pc-of-indias-exports-may-be-exempted-from-us-additional-tariffs-53-pc-may-face-17-pc-duty-gtri/136946406": {
+  "keep": false,
+  "publishedAt": "2026-12-22T09:35:08.000Z"
+ },
+ "PYMNTS Data::CBMingFBVV95cUxQSXd5eGJiTC1JS3FfTm10UWRPOWFRTlEtTWZBeWhqMFAxT2NoeGZzZWRRRUd0RUI4M3htWGQ2Y21jWURHZTZTYnM2ZkpXOHVYOHV3Y3c0V01iZkMwU2hJcUdvanl0MEdlSk8tcktkU2JYZzR2d043U0ZNNGxTNXdCZmNEZ0NGeFhFNFpJOWszWDJaQWhvR2xGeFZCakZuQQ": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "45% of Gen Z cut card use because of clunky payment apps",
+  "short_headline": "45% of Gen Z cut card use over clunky apps",
+  "takeaway": "Payment friction pushes Gen Z away from cards; our store should check that checkout and wallet flows are smooth on mobile.",
+  "importance": 2,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-22T09:11:15.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261222VL226/sk-hynix-samsung-nand-equipment-plant.html": {
+  "keep": false,
+  "publishedAt": "2026-12-22T09:08:55.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261222VL224/longsys-electronics-lpddr-memory-module-pc.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Longsys launches removable LPDDR modules for laptops to cut PC memory costs",
+  "short_headline": "Longsys launches removable low-power laptop memory",
+  "takeaway": "Rising memory prices squeeze PC margins; removable LPDDR could change laptop pricing and upgrade options we offer online.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-22T08:48:25.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261222PD229/kinpo-ces-2027-automotive-odm-smart-cockpit.html": {
+  "keep": false,
+  "publishedAt": "2026-12-22T08:31:57.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/health-and-beauty/harleen-bhatti-appointed-ceo-of-conscious-chemist/136942912": {
+  "keep": false,
+  "publishedAt": "2026-12-22T07:17:04.000Z"
+ },
+ "Inc42::https://inc42.com/?p=586216": {
+  "keep": false,
+  "publishedAt": "2026-12-22T06:30:15.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176423": {
+  "keep": false,
+  "publishedAt": "2026-12-22T05:00:00.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=177324": {
+  "keep": false,
+  "publishedAt": "2026-12-22T05:00:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html": {
+  "keep": false,
+  "publishedAt": "2026-12-22T04:06:24.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261222VL208/samsung-smartwatch-testing-garmin-technology.html": {
+  "keep": false,
+  "publishedAt": "2026-12-22T03:44:06.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261222PD207/swancor-materials-production-2027-demand.html": {
+  "keep": false,
+  "publishedAt": "2026-12-22T03:31:49.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/indias-online-dining-market-to-reach-rs-17000-crore-in-2026-grows-twice-as-fast-as-food-delivery-redseer/136937639": {
+  "keep": false,
+  "publishedAt": "2026-12-22T03:22:43.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261222VL212/samsung-dram-expansion-production-capacity.html": {
+  "keep": false,
+  "publishedAt": "2026-12-22T03:05:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261222PD217/coplus-automotive-supplier-certification-revenue.html": {
+  "keep": false,
+  "publishedAt": "2026-12-22T02:57:29.000Z"
+ },
+ "PYMNTS Data::CBMiowFBVV95cUxOMTJDeTY0ekF4cGdRUVRDTnZuUXdaMUo3cXlnc3JodkYxQ3R6dUtRaGNJelRUUFE1eEFLOGg0VnJ2NjFRTTY1Vi1kZDJnd0lLbWp2cm96Y3BEWFF6VmN2RmZoYVVlNHY1YTMyQzRkTmtKbm0xeDlXbTZ1STNiRXMxNDFNU0VSWEMyQmhEcjNocW5Hbi14bU84RzRnOWVxWEtFem84": {
+  "keep": false,
+  "publishedAt": "2026-12-22T00:00:41.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/ferrero-brings-kinder-bueno-to-india-prices-packs-at-rs-130-and-rs-390/136917443": {
+  "keep": false,
+  "publishedAt": "2026-12-21T09:59:18.000Z"
+ },
+ "Capital One Shopping Research::CBMic0FVX3lxTE45UlFGSEVTVUJMWEZMYWVXeml4NWxlNkYwVUxqTk83Z2pya1E0SmltUzRqSTBkcjBNSl9XTUZod2tCVHRETU0wQ25kQWg0QkVweC1paGFraElnVW9xTERYZGpsaFhuMkJ0dkFKYnVvZk5ld1E": {
+  "keep": false,
+  "publishedAt": "2026-12-07T08:00:00.000Z"
+ },
+ "PYMNTS Data::CBMioAFBVV95cUxNanBtZFVTdHN3d2Ffek9ncEYxUDhDYWlVNVVjalhsVGNmR0loMF9zMjAtUzNYdXpKbU1FOFVZbTN2WjhJYTJsakdzSjlBTGhSX2JXVnpLYWxaS1JGejdQT0FNZkh3aHJSRS1JbXZGMzZIV3RwdjhnVVVRNVJxMS1kakNiNjViY19aVVhYOHptQ1UwT1dwaXVDV1JiZmJlWUJn": {
+  "keep": false,
+  "publishedAt": "2026-12-04T08:00:00.000Z"
  }
 }
