@@ -31,6 +31,8 @@ export const PeriodSchema = z.object({
   filedAt: z.string(),
   /** The earnings release the figures come from. */
   sourceUrl: z.string().url().optional(),
+  /** One-time items or rounding a reader should know about, in one sentence. */
+  note: z.string().optional(),
   /** First day of the fiscal quarter. */
   periodStart: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
   periodEnd: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
@@ -80,13 +82,12 @@ export const financials = parsed.success ? parsed.data : { updatedAt: null, peri
 
 /**
  * Companies have different fiscal calendars, so quarters are lined up by the
- * calendar quarter that most of the fiscal quarter falls in (the period end
- * moved back one month: Jan 31 -> Q4, Oct 31 -> Q3, Sep 27 -> Q3).
+ * calendar quarter they mostly fall in: the one containing the day 40 days
+ * before the period end (May 1 -> Q1, Oct 31 -> Q3, Jan 29 -> Q4).
  */
 export function calendarQuarter(periodEnd: string) {
   const d = new Date(`${periodEnd}T00:00:00Z`);
-  d.setUTCDate(1); // avoid day overflow (Oct 31 minus a month must be Sep, not Oct 1)
-  d.setUTCMonth(d.getUTCMonth() - 1);
+  d.setUTCDate(d.getUTCDate() - 40);
   return { year: d.getUTCFullYear(), q: Math.floor(d.getUTCMonth() / 3) + 1 };
 }
 export const calendarKey = (periodEnd: string) => {

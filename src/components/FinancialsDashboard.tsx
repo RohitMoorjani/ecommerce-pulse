@@ -263,8 +263,13 @@ export default function FinancialsDashboard({ periods }: { periods: Period[] }) 
 
       <h2 className="mt-8 text-lg font-bold">Income statement</h2>
       <p className="text-xs text-zinc-500">
-        Whole company, GAAP. Apple and HP both said tariff refunds lifted this quarter: about 1 point of Apple&apos;s
-        gross margin and $0.15 of HP&apos;s earnings per share. Apple and HP operating cash flow are rounded figures.
+        Whole company, GAAP.
+        {present.flatMap((r) => r.periods).filter((p) => p.note).map((p) => (
+          <Fragment key={p.id}>
+            {" "}
+            <span className="font-semibold">{p.company} Q{p.fiscalQuarter}:</span> {p.note}
+          </Fragment>
+        ))}
       </p>
       <CompanyTable first="Line">
         {statement.map((row) => (
@@ -283,8 +288,7 @@ export default function FinancialsDashboard({ periods }: { periods: Period[] }) 
       <h2 className="mt-8 text-lg font-bold">Full business portfolio</h2>
       <p className="text-xs text-zinc-500">
         Each row is the same type of business across all three companies. A dash means the company does not report that
-        business. HP&apos;s former server business is now a separate company, Hewlett Packard Enterprise, since 2015. HP supplies
-        and commercial printing are rounded to the nearest $10M.
+        business. HP&apos;s former server business is now a separate company, Hewlett Packard Enterprise, since 2015.
       </p>
       <CompanyTable first="Business">
         {BUSINESSES.map((b) => {

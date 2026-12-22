@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T16:24:22.572Z",
+ "updatedAt": "2026-12-22T16:44:50.686Z",
  "periods": [
   {
    "id": "HP-0000047217-26-000054",
@@ -7,6 +7,7 @@
    "accession": "0000047217-26-000054",
    "filedAt": "2026-11-24",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000054/hp103126exhibit991q426.htm",
+   "note": "Tariff refunds added $0.15 to earnings per share of $0.84.",
    "periodStart": "2026-08-01",
    "periodEnd": "2026-10-31",
    "fiscalYear": 2026,
@@ -23,7 +24,7 @@
     "otherOperating": 126,
     "interestOther": -62,
     "incomeTax": 13,
-    "operatingCashFlow": 900
+    "operatingCashFlow": 932
    },
    "prior": {
     "revenue": 14639,
@@ -66,13 +67,15 @@
      "name": "Supplies (ink & toner)",
      "level": "product",
      "business": "printing",
-     "revenue": 2720
+     "revenue": 2717,
+     "priorRevenue": 2767
     },
     {
      "name": "Commercial printing",
      "level": "product",
      "business": "printing",
-     "revenue": 1230
+     "revenue": 1229,
+     "priorRevenue": 1209
     },
     {
      "name": "Consumer printing",
@@ -148,19 +151,22 @@
      "name": "AI-optimized servers",
      "level": "product",
      "business": "infrastructure",
-     "revenue": 22031
+     "revenue": 22031,
+     "priorRevenue": 5641
     },
     {
      "name": "Traditional servers & networking",
      "level": "product",
      "business": "infrastructure",
-     "revenue": 15013
+     "revenue": 15013,
+     "priorRevenue": 4484
     },
     {
      "name": "Storage",
      "level": "product",
      "business": "infrastructure",
-     "revenue": 4930
+     "revenue": 4930,
+     "priorRevenue": 3982
     },
     {
      "name": "Corporate and other",
@@ -177,6 +183,7 @@
    "accession": "0000320193-26-000024",
    "filedAt": "2026-11-02",
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
+   "note": "Tariff refunds added about 1 point to gross margin.",
    "periodStart": "2026-06-28",
    "periodEnd": "2026-09-26",
    "fiscalYear": 2026,
@@ -193,7 +200,7 @@
     "otherOperating": 0,
     "interestOther": 504,
     "incomeTax": 5424,
-    "operatingCashFlow": 28000
+    "operatingCashFlow": 28101
    },
    "prior": {
     "revenue": 102466,
@@ -234,6 +241,491 @@
      "business": "wearables",
      "revenue": 8300,
      "priorRevenue": 9013
+    }
+   ]
+  },
+  {
+   "id": "Dell-0001571996-26-000039",
+   "company": "Dell",
+   "accession": "0001571996-26-000039",
+   "filedAt": "2026-09-01",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000039/exhibit991earnings8kq2fy27.htm",
+   "periodStart": "2026-05-02",
+   "periodEnd": "2026-07-31",
+   "fiscalYear": 2027,
+   "fiscalQuarter": 2,
+   "totals": {
+    "revenue": 46971,
+    "grossProfit": 9830,
+    "operatingIncome": 5385,
+    "netIncome": 4133
+   },
+   "statement": {
+    "researchDevelopment": 1109,
+    "sellingAdmin": 3336,
+    "otherOperating": 0,
+    "interestOther": -254,
+    "incomeTax": 998,
+    "operatingCashFlow": 2225
+   },
+   "prior": {
+    "revenue": 29776,
+    "netIncome": 1164
+   },
+   "lines": [
+    {
+     "name": "Client Solutions Group (CSG)",
+     "level": "segment",
+     "business": "pc",
+     "revenue": 15034,
+     "priorRevenue": 12503,
+     "operatingIncome": 1142
+    },
+    {
+     "name": "Commercial PCs",
+     "level": "product",
+     "business": "pc",
+     "customer": "commercial",
+     "revenue": 13192,
+     "priorRevenue": 10781
+    },
+    {
+     "name": "Consumer PCs",
+     "level": "product",
+     "business": "pc",
+     "customer": "consumer",
+     "revenue": 1842,
+     "priorRevenue": 1722
+    },
+    {
+     "name": "Infrastructure Solutions Group (ISG)",
+     "level": "segment",
+     "business": "infrastructure",
+     "revenue": 31782,
+     "priorRevenue": 16800,
+     "operatingIncome": 4781
+    },
+    {
+     "name": "AI-optimized servers",
+     "level": "product",
+     "business": "infrastructure",
+     "revenue": 16401,
+     "priorRevenue": 8208
+    },
+    {
+     "name": "Traditional servers & networking",
+     "level": "product",
+     "business": "infrastructure",
+     "revenue": 10531,
+     "priorRevenue": 4736
+    },
+    {
+     "name": "Storage",
+     "level": "product",
+     "business": "infrastructure",
+     "revenue": 4850,
+     "priorRevenue": 3856
+    },
+    {
+     "name": "Corporate and other",
+     "level": "segment",
+     "business": "other",
+     "revenue": 155,
+     "priorRevenue": 473
+    }
+   ]
+  },
+  {
+   "id": "HP-0000047217-26-000048",
+   "company": "HP",
+   "accession": "0000047217-26-000048",
+   "filedAt": "2026-08-26",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000048/hp73126exhibit991q326.htm",
+   "note": "Tariff refunds added $0.11 to earnings per share of $0.71.",
+   "periodStart": "2026-05-01",
+   "periodEnd": "2026-07-31",
+   "fiscalYear": 2026,
+   "fiscalQuarter": 3,
+   "totals": {
+    "revenue": 15677,
+    "grossProfit": 2945,
+    "operatingIncome": 892,
+    "netIncome": 661
+   },
+   "statement": {
+    "researchDevelopment": 389,
+    "sellingAdmin": 1537,
+    "otherOperating": 127,
+    "interestOther": -94,
+    "incomeTax": 137,
+    "operatingCashFlow": 1735
+   },
+   "prior": {
+    "revenue": 13932,
+    "netIncome": 763
+   },
+   "lines": [
+    {
+     "name": "Personal Systems",
+     "level": "segment",
+     "business": "pc",
+     "revenue": 11767,
+     "priorRevenue": 9931,
+     "operatingIncome": 537
+    },
+    {
+     "name": "Commercial PCs",
+     "level": "product",
+     "business": "pc",
+     "customer": "commercial",
+     "revenue": 8579,
+     "priorRevenue": 7036
+    },
+    {
+     "name": "Consumer PCs",
+     "level": "product",
+     "business": "pc",
+     "customer": "consumer",
+     "revenue": 3188,
+     "priorRevenue": 2895
+    },
+    {
+     "name": "Printing",
+     "level": "segment",
+     "business": "printing",
+     "revenue": 3912,
+     "priorRevenue": 4002,
+     "operatingIncome": 709
+    },
+    {
+     "name": "Supplies (ink & toner)",
+     "level": "product",
+     "business": "printing",
+     "revenue": 2536,
+     "priorRevenue": 2609
+    },
+    {
+     "name": "Commercial printing",
+     "level": "product",
+     "business": "printing",
+     "revenue": 1101,
+     "priorRevenue": 1113
+    },
+    {
+     "name": "Consumer printing",
+     "level": "product",
+     "business": "printing",
+     "revenue": 275,
+     "priorRevenue": 280
+    }
+   ]
+  },
+  {
+   "id": "Apple-0000320193-26-000018",
+   "company": "Apple",
+   "accession": "0000320193-26-000018",
+   "filedAt": "2026-07-30",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000018/a8-kex991q3202606272026.htm",
+   "note": "Tariff refunds added about 2 points to gross margin.",
+   "periodStart": "2026-03-29",
+   "periodEnd": "2026-06-27",
+   "fiscalYear": 2026,
+   "fiscalQuarter": 3,
+   "totals": {
+    "revenue": 109417,
+    "grossProfit": 54770,
+    "operatingIncome": 35695,
+    "netIncome": 29789
+   },
+   "statement": {
+    "researchDevelopment": 11729,
+    "sellingAdmin": 7346,
+    "otherOperating": 0,
+    "interestOther": 572,
+    "incomeTax": 6478,
+    "operatingCashFlow": 34369
+   },
+   "prior": {
+    "revenue": 94036,
+    "netIncome": 23434
+   },
+   "lines": [
+    {
+     "name": "Mac",
+     "level": "segment",
+     "business": "pc",
+     "revenue": 10352,
+     "priorRevenue": 8046
+    },
+    {
+     "name": "iPad",
+     "level": "segment",
+     "business": "pc",
+     "revenue": 6191,
+     "priorRevenue": 6581
+    },
+    {
+     "name": "iPhone",
+     "level": "segment",
+     "business": "phones",
+     "revenue": 54252,
+     "priorRevenue": 44582
+    },
+    {
+     "name": "Services",
+     "level": "segment",
+     "business": "services",
+     "revenue": 30739,
+     "priorRevenue": 27423
+    },
+    {
+     "name": "Wearables, Home & Accessories",
+     "level": "segment",
+     "business": "wearables",
+     "revenue": 7883,
+     "priorRevenue": 7404
+    }
+   ]
+  },
+  {
+   "id": "Dell-0001571996-26-000021",
+   "company": "Dell",
+   "accession": "0001571996-26-000021",
+   "filedAt": "2026-05-28",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000021/exhibit991earnings8kq1fy27.htm",
+   "periodStart": "2026-01-31",
+   "periodEnd": "2026-05-01",
+   "fiscalYear": 2027,
+   "fiscalQuarter": 1,
+   "totals": {
+    "revenue": 43842,
+    "grossProfit": 7782,
+    "operatingIncome": 3656,
+    "netIncome": 3438
+   },
+   "statement": {
+    "researchDevelopment": 983,
+    "sellingAdmin": 3143,
+    "otherOperating": 0,
+    "interestOther": 292,
+    "incomeTax": 510,
+    "operatingCashFlow": 4081
+   },
+   "prior": {
+    "revenue": 23378,
+    "netIncome": 965
+   },
+   "lines": [
+    {
+     "name": "Client Solutions Group (CSG)",
+     "level": "segment",
+     "business": "pc",
+     "revenue": 14609,
+     "priorRevenue": 12509,
+     "operatingIncome": 1170
+    },
+    {
+     "name": "Commercial PCs",
+     "level": "product",
+     "business": "pc",
+     "customer": "commercial",
+     "revenue": 13020,
+     "priorRevenue": 11046
+    },
+    {
+     "name": "Consumer PCs",
+     "level": "product",
+     "business": "pc",
+     "customer": "consumer",
+     "revenue": 1589,
+     "priorRevenue": 1463
+    },
+    {
+     "name": "Infrastructure Solutions Group (ISG)",
+     "level": "segment",
+     "business": "infrastructure",
+     "revenue": 29009,
+     "priorRevenue": 10317,
+     "operatingIncome": 3055
+    },
+    {
+     "name": "AI-optimized servers",
+     "level": "product",
+     "business": "infrastructure",
+     "revenue": 16132,
+     "priorRevenue": 1882
+    },
+    {
+     "name": "Traditional servers & networking",
+     "level": "product",
+     "business": "infrastructure",
+     "revenue": 8543,
+     "priorRevenue": 4439
+    },
+    {
+     "name": "Storage",
+     "level": "product",
+     "business": "infrastructure",
+     "revenue": 4334,
+     "priorRevenue": 3996
+    },
+    {
+     "name": "Corporate and other",
+     "level": "segment",
+     "business": "other",
+     "revenue": 224,
+     "priorRevenue": 552
+    }
+   ]
+  },
+  {
+   "id": "HP-0000047217-26-000027",
+   "company": "HP",
+   "accession": "0000047217-26-000027",
+   "filedAt": "2026-05-27",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000027/hp43026exhibit991q226.htm",
+   "periodStart": "2026-02-01",
+   "periodEnd": "2026-04-30",
+   "fiscalYear": 2026,
+   "fiscalQuarter": 2,
+   "totals": {
+    "revenue": 14408,
+    "grossProfit": 3016,
+    "operatingIncome": 612,
+    "netIncome": 450
+   },
+   "statement": {
+    "researchDevelopment": 432,
+    "sellingAdmin": 1514,
+    "otherOperating": 458,
+    "interestOther": -119,
+    "incomeTax": 43,
+    "operatingCashFlow": 926
+   },
+   "prior": {
+    "revenue": 13220,
+    "netIncome": 406
+   },
+   "lines": [
+    {
+     "name": "Personal Systems",
+     "level": "segment",
+     "business": "pc",
+     "revenue": 10213,
+     "priorRevenue": 9024,
+     "operatingIncome": 530
+    },
+    {
+     "name": "Commercial PCs",
+     "level": "product",
+     "business": "pc",
+     "customer": "commercial",
+     "revenue": 7743,
+     "priorRevenue": 6786
+    },
+    {
+     "name": "Consumer PCs",
+     "level": "product",
+     "business": "pc",
+     "customer": "consumer",
+     "revenue": 2470,
+     "priorRevenue": 2238
+    },
+    {
+     "name": "Printing",
+     "level": "segment",
+     "business": "printing",
+     "revenue": 4195,
+     "priorRevenue": 4197,
+     "operatingIncome": 767
+    },
+    {
+     "name": "Supplies (ink & toner)",
+     "level": "product",
+     "business": "printing",
+     "revenue": 2754,
+     "priorRevenue": 2728
+    },
+    {
+     "name": "Commercial printing",
+     "level": "product",
+     "business": "printing",
+     "revenue": 1168,
+     "priorRevenue": 1167
+    },
+    {
+     "name": "Consumer printing",
+     "level": "product",
+     "business": "printing",
+     "revenue": 273,
+     "priorRevenue": 302
+    }
+   ]
+  },
+  {
+   "id": "Apple-0000320193-26-000011",
+   "company": "Apple",
+   "accession": "0000320193-26-000011",
+   "filedAt": "2026-04-30",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000011/a8-kex991q2202603282026.htm",
+   "note": "Operating cash flow is rounded; Apple said over $28 billion.",
+   "periodStart": "2025-12-28",
+   "periodEnd": "2026-03-28",
+   "fiscalYear": 2026,
+   "fiscalQuarter": 2,
+   "totals": {
+    "revenue": 111184,
+    "grossProfit": 54781,
+    "operatingIncome": 35885,
+    "netIncome": 29578
+   },
+   "statement": {
+    "researchDevelopment": 11419,
+    "sellingAdmin": 7477,
+    "otherOperating": 0,
+    "interestOther": -52,
+    "incomeTax": 6255,
+    "operatingCashFlow": 28000
+   },
+   "prior": {
+    "revenue": 95359,
+    "netIncome": 24780
+   },
+   "lines": [
+    {
+     "name": "Mac",
+     "level": "segment",
+     "business": "pc",
+     "revenue": 8399,
+     "priorRevenue": 7949
+    },
+    {
+     "name": "iPad",
+     "level": "segment",
+     "business": "pc",
+     "revenue": 6914,
+     "priorRevenue": 6402
+    },
+    {
+     "name": "iPhone",
+     "level": "segment",
+     "business": "phones",
+     "revenue": 56994,
+     "priorRevenue": 46841
+    },
+    {
+     "name": "Services",
+     "level": "segment",
+     "business": "services",
+     "revenue": 30976,
+     "priorRevenue": 26645
+    },
+    {
+     "name": "Wearables, Home & Accessories",
+     "level": "segment",
+     "business": "wearables",
+     "revenue": 7901,
+     "priorRevenue": 7522
     }
    ]
   }
