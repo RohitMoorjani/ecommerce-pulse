@@ -1,51 +1,4 @@
 {
- "Modern Retail::https://www.modernretail.co/?p=175368": {
-  "keep": false,
-  "publishedAt": "2026-11-17T15:00:00.000Z"
- },
- "Dell Blog::https://www.dell.com/en-us/blog/dell-pro-essential-or-pro-3-which-fits-smbs-": {
-  "keep": false,
-  "publishedAt": "2026-11-17T15:00:00.000Z"
- },
- "TWICE::https://www.twice.com/?p=167161": {
-  "keep": false,
-  "publishedAt": "2026-11-17T14:01:41.000Z"
- },
- "TWICE::https://www.twice.com/?p=167130": {
-  "keep": false,
-  "publishedAt": "2026-11-17T14:01:02.000Z"
- },
- "TWICE::https://www.twice.com/?p=167110": {
-  "keep": false,
-  "publishedAt": "2026-11-17T14:00:27.000Z"
- },
- "Inc42::https://inc42.com/?p=580661": {
-  "keep": false,
-  "publishedAt": "2026-11-17T13:39:28.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76574": {
-  "keep": false,
-  "publishedAt": "2026-11-17T12:46:10.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/black-friday-2026-preview-ai-resale-stores/874163/": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "Holiday shoppers start deal-hunting early but still plan to shop on Black Friday itself",
-  "short_headline": "Shoppers start holiday deals early, still plan Black Friday",
-  "takeaway": "Our store should run deals across the whole season while keeping Black Friday itself as the main moment for offers.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-17T12:00:00.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76567": {
-  "keep": false,
-  "publishedAt": "2026-11-17T10:56:48.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/industry/what-the-next-decade-holds-for-organised-retail-premiumisation-and-consumer-demand-in-india/135921311": {
-  "keep": false,
-  "publishedAt": "2026-11-17T10:37:17.000Z"
- },
  "Inc42::https://inc42.com/?p=580708": {
   "keep": false,
   "publishedAt": "2026-11-17T22:13:15.000Z"
@@ -76,79 +29,6 @@
  "Modern Retail::https://www.modernretail.co/?p=175480": {
   "keep": false,
   "publishedAt": "2026-11-17T19:30:26.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/brands-welcome-ai-users-onto-sites-holiday-season/874725/": {
-  "keep": false,
-  "publishedAt": "2026-11-17T18:03:00.000Z"
- },
- "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364155": {
-  "keep": false,
-  "publishedAt": "2026-11-17T18:00:04.000Z"
- },
- "Retail TouchPoints::CBMixwFBVV95cUxOQjZUY2pzM0hQZk1TWlBjaHBlbUtxd3NVUWptaE9OOEhpZHB0NndvajYtS3VpWklITC1zTURHbE5UclVTN2R5NzZpVWxIX2w1aDRuaHhOUlZ6OHJiM2NvaVlvX08xNXZMZm9KSGF4R2p5RHltYzFKc0ZFelNFS3BmbWVUY2ltLTUwX0c4ZlUwWFRjck5Pa0hReXozbkxodk83dHNQZ2VaTkNwUHFjUzFXY0lyWXBfWjNlbEpoQkdoeVh3MWFrWGtF": {
-  "keep": false,
-  "publishedAt": "2026-11-17T17:44:57.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/nike-return-sales-growth-three-years-strategic-turnaround-plan-full-stride-ahead/874901/": {
-  "keep": false,
-  "publishedAt": "2026-11-17T17:36:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/home-depot-ceo-richard-mcphail-coo-cfo/874893/": {
-  "keep": false,
-  "publishedAt": "2026-11-17T17:28:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/targets-black-friday-sale-gift-card-giveaway/874891/": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "Target's Black Friday sale adds in-store gift card giveaway and early member access",
-  "short_headline": "Target adds gift cards, member early access",
-  "takeaway": "Target is courting budget-conscious shoppers with member perks; we should compare our own Black Friday value and loyalty offers.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-17T17:13:00.000Z"
- },
- "TechCrunch::https://techcrunch.com/?p=3189498": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Daydream launches AI agent that styles outfits, tracks sales and buys for you",
-  "short_headline": "Daydream AI agent shops and buys for you",
-  "takeaway": "Agents that remember preferences and complete purchases raise the bar; our store should be ready to be shopped by agents.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-17T16:32:55.000Z"
- },
- "Global Marketplaces::CBMiwwFBVV95cUxOQjJVbXRCSlhyNzhmcUliV2JTRWdPZDBrRDNxM0VGNHZzd2lSWjdocmNaZmtraU1Qa3NNV2JfNGpVU0R0cVhWM1Q4LUJORGlPc3l5ZTRrdnRsbEh5WXNCTDI1LTRhdDVHTDVyN1hzcFFYUmgtN1lMaTBwVHZRV2pUS0xxa0tsR1JTMWhPNUZwZVlRU1BmZjRVSlJGZktEcFlQeUZ0dUY1TWJQbGJwamRCalZtRGJYeHI4dEppNi0yMGhFbVk": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "JD.com shares fall as investors shrug off in-line Q3 results",
-  "short_headline": "JD.com shares fall after in-line Q3",
-  "takeaway": "Muted investor reaction suggests no big shift at JD.com; we keep watching its electronics channel.",
-  "importance": 2,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-17T16:05:35.000Z"
- },
- "Dell Press Releases::CBMihAJBVV95cUxOb0ZQWHcyMzhkSEQ5cUdxWE5XR2tzZ2ZKSTBZRFRwTEpuNXdENUU2VzB5SVVxZUdhM0JkcFpqN3I0NW9YWWlUMVhlN3ZMYkdFeldUWGptX3VkMnotbnd6OTlXdU9Nc0ZDRGJxY1htbnZqcXpDVEowWkNvY3FCejcxSm9NUkFjNzF2UFp5YXRPbGo0YmVCOWV5cmRyeGgwdGlPV24xekpYY3ZlTHpKNmdMdy0xVy12X0xhc0ZZQVRLeFg5UGFfVUVYTnVCM3lKVWNMdFhzbWhQMVY3QWpEcTktOGdXNUZtcGFjbEEwZzR3VTVYSWl3dUFMaHJmc29UUV9QeGh4Mw": {
-  "keep": false,
-  "publishedAt": "2026-11-17T14:00:00.000Z"
- },
- "Retail TouchPoints::CBMi-gFBVV95cUxNV0JkdzhxaVBLUDlXLUt5Z0s0WVF3c2dyUmhjZzhMOVZVeFdnWDdNeXJNckJpSVhjUVpQQjlMb3Y5WEoybV90SlltcUJaZnh1ZlBxU1VGaUU4OGphNGpuUHNPLXhEQ1QteUpGUm5KNWxUVHM2ejdzZjAzOS1UWEFLNEhoalBtcDFwZzBhaW5fOUNUWUtGRnowMVVqdWVzRUZpdVJfd2NMQWJ6akpUT3RBd3EzWkphc0szMm1KUUhFQ3hxbnBmTElRWVl5dkFDSGVFcXgwNlpXTmNNQ3BaeGQyUmJhNG4yUlN0d1VtRUM3clRIUWdtUkNIYUdR": {
-  "keep": false,
-  "publishedAt": "2026-11-17T12:04:18.000Z"
- },
- "Reuters::CBMirgFBVV95cUxOLUxlLVUxMklSVU9TdEJTVWFUelMyNjNxTXo2TklSaHdqSDFfeFpBREtzN0czTWxYeHpzdm8tQ0hoRGlXRzFzakNaaVNlcm02NEw5STRncUpuUTZPUWNhWWdGTlMzUV9Kek16VTRsM1FCYU9hWmpiUjc1V0tkbmI4NXQzallheU4welFkSjd4clhFMFUtRDNCZWlTR0xxRnNkVDdzVjAtWkdMYW5zTVE": {
-  "keep": false,
-  "publishedAt": "2026-11-17T11:28:03.000Z"
- },
- "Retail TouchPoints::CBMiwAFBVV95cUxNV0NSWC1wRldOdWp4RmJUM3ZMY1NwQnM4WVZvQ2pGeVFES0RPZVh0R2toS2NEbXpqTk5kV1BYc2hsOFpqZTVZZ19NTWFhRW82dEZKMHdOMHNSa2h6ZnIwYmtlcS1NX0ZYdl9OMHRzSmpJMlIyVlF3UUVhMHFwejNsQkhkQ041d2F4ZjVWN1c2YjZfeVBITjNPSWNpazh2S18xa1lEOXgyai1nTEdCLXVzNlA0VnNmMXBsYUNfTng0REU": {
-  "keep": false,
-  "publishedAt": "2026-11-17T11:04:14.000Z"
- },
- "NIQ::CBMizwFBVV95cUxPTnZ1TFZZMU1QMldwOHBkTFNBRGpZWk5KTFRjbnVjZDNIM1FsVHhDZ3VaUjhQZ2l5WVJxdlpwWDl6ZmZiYjcwVmRvUzl6SV9SX0k1WGx0SFhVQ3hJTGtGaVJpanBMM3lVU2Z3dmV0XzRvdUVXTm1GVHJ5YW4yVGhMNEcwSzRWa2dqeHZPcGZncFlPT0I0TmZjNHhnUkx1akg4VV9TV3lqV2h0V1JmS2VLM3h4dFZ6QlNvVG9qVnVTWkgtbTNsa1Itdjd2aEtCdWM": {
-  "keep": false,
-  "publishedAt": "2026-11-17T10:44:40.000Z"
  },
  "PYMNTS Data::CBMitAFBVV95cUxNU2JaWFVWN3BBbmp1UDZSZF9FUHh4eUpLNXlQemUtMkpuS3Y0alAzbTZpajhKeXJ3ekRla2ZRV3ltc0RaYTRxNVVwVFFUZnhqSFUwaXlfa3lhR3BGR0NjMnpvV1pNYmI0XzBBd3FqZEVfT3VzRmZhaEpzUE0yYlJvYVJMbkRKTW1HMFZuLUY2SWRfcTZDbldiRkpOVVJZVW52TjJJcnZOMmNMMnZPVkNTSHFmMVA": {
   "keep": false,
@@ -1032,10 +912,6 @@
  "Gartner::CBMiV0FVX3lxTE9tdzJ1aklSVVJzc3lQT05HMGY2d0VPQm5zRTZlcmVQcVVjY0RjZUN1NWVKWTVUUGxUcjVlNkRSNWRDLWVIY1JSSXNLVUo4RmVKQWt6Wmktbw": {
   "keep": false,
   "publishedAt": "2026-11-18T08:00:00.000Z"
- },
- "Reuters::CBMivwFBVV95cUxQMTZjMmJLMy1BbVp6U0ZCVzJxb3JwUU1NOGxnQ3BQSEoyTWNTekRPY21uZ25ISmFqMkNhdVJPYXk3LXRJaWMtNk1ZaVoxQzlWYWhWQjZqQ3BiOWFET2p1UVYwMGQtWVNYRG1vdGdTRy1qdHA2WF96YkhaNEJTWVJiV3BDcng3ZGM4T2RubnRGVlh3aThfU0ptSWVzVmk4VWFQdk9xUE9Ec1l0M2JFa18wcnBBeXRpMi1BeEFNcUROOA": {
-  "keep": false,
-  "publishedAt": "2026-11-17T16:33:43.000Z"
  },
  "Retail TouchPoints::CBMiakFVX3lxTE9TN3M1c1E3bXBZZ1BWSDlkQk0yOGFFUXp1Q05HSURDSjNHdW5HdXpnTWQ1WjlIV0xPV24zQVJybFFlbDVjbUlUREIzTG5sOHFqSDAxUTJwR0h6MVVZTEZrMk45cHAwUUJiOEE": {
   "keep": false,
