@@ -1,66 +1,138 @@
 [
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261222PD205/security-government-2027-policy.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-23T00:26:14.000Z",
-  "title": "Japan lifts five-year defense budget 1.5 times to JPY66 trillion, betting on AI and drones",
-  "snippet": "Japan's government approved revisions to three key security documents at an extraordinary Cabinet meeting on December 18, setting total defense spending for fiscal 2027–2031 (April 2027–March 2032) at about JPY66.3…"
+  "id": "InternetRetailing::https://internetretailing.net/?p=76815",
+  "source": "InternetRetailing",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-23T08:24:00.000Z",
+  "title": "GUEST COMMENT All tinsel, no tree: the digital experience failings costing UK brands customers and cash",
+  "snippet": "Rebecca Crook, CEO of MSQ DX UK, explores the perception gap between what digital leaders consider to be a good digital experience and what consumers actually want. The post GUEST COMMENT All tinsel, no tree: the…"
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261222PD216/demand-growth-2025-2026-production-capacity.html",
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261223VL216/samsung-hbm-2027-shipments-production.html",
   "source": "DigiTimes",
   "sourceType": "Tech Press",
-  "publishedAt": "2026-12-23T00:24:43.000Z",
-  "title": "NATO spending and drone warfare fuel demand for Taiwan's rugged computers",
-  "snippet": "Higher NATO spending targets and the extensive use of drones and other unmanned equipment in warfare are fueling demand for rugged computers, lifting revenue at Taiwan's MilDef Crete and driving the company into mass…"
+  "publishedAt": "2026-12-23T07:27:38.000Z",
+  "title": "Samsung targets HBM lead, foundry profit in 2027",
+  "snippet": "Samsung Electronics is targeting global leadership in high-bandwidth memory (HBM) shipments and a return to profitability at its foundry business in 2027, according to South Korean media, as semiconductor executives…"
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261222VL225/samsung-hbm-dram-operating-profit-2026.html",
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261223PD200/usa-hbm-fab-investment-equipment-policy.html",
   "source": "DigiTimes",
   "sourceType": "Tech Press",
-  "publishedAt": "2026-12-23T00:21:01.000Z",
-  "title": "Samsung's conventional DRAM profits set to dwarf HBM earnings",
-  "snippet": "Samsung Electronics is expected to earn KRW267 trillion (approx. US$200 billion) in operating profit from conventional DRAM in 2026, roughly ten times the KRW26.5 trillion projected for high-bandwidth memory (HBM), as…"
+  "publishedAt": "2026-12-23T06:35:29.000Z",
+  "title": "US HBM investment boom creates opportunities and dilemmas for South Korea",
+  "snippet": "US semiconductor policy is having a dual impact on South Korea's memory industry. Micron Technology and SK Hynix are accelerating the establishment of advanced high-bandwidth memory (HBM) packaging facilities in the US…"
  },
  {
-  "id": "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364788",
-  "source": "Digital Commerce 360",
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261223VL210/robot-e-commerce-business.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-23T06:20:00.000Z",
+  "title": "JD.com's Dreame rescue is a bet on the robot vacuum maker's global reach",
+  "snippet": "JD.com is throwing a financial lifeline to Dreame Technology, the Chinese robot vacuum maker whose overseas success has not spared it a crisis at home. The e-commerce group said on December 22 that it would inject…"
+ },
+ {
+  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/hocco-raises-rs-460-crore-from-sofina-to-expand-manufacturing-distribution-network/136972044",
+  "source": "ETRetail",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-23T06:19:25.000Z",
+  "title": "HOCCO raises Rs 460 crore from Sofina to expand manufacturing, distribution network",
+  "snippet": "HOCCO currently operates across 20 states, reaching consumers through more than 50,000 retail touchpoints and a network of over 400 exclusive distributors. Offline channels account for around 80 per cent of its…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261223VL212/cxmt-dram-chip-supply-equipment.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-23T05:20:21.000Z",
+  "title": "CXMT is spending its DRAM windfall on chip supply chain to last beyond current boom",
+  "snippet": "CXMT, China's largest DRAM maker, is using the memory boom to buy its way deeper into the country's chip supply chain. In December alone, it committed more than CNY3 billion (approx. US$450 million) to three companies…"
+ },
+ {
+  "id": "Modern Retail::https://www.modernretail.co/?p=177363",
+  "source": "Modern Retail",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-23T05:00:00.000Z",
+  "title": "The PR package problem: How brands are rethinking influencer product sampling",
+  "snippet": "Brands are becoming more thoughtful about their affiliate sampling strategy in an effort to reduce waste and increase posting rates."
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261223VL211/samsung-broadcom-packaging-tsmc-production.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-23T04:55:22.000Z",
+  "title": "Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging",
+  "snippet": "Samsung Electronics is reportedly working with Broadcom to develop panel-level packaging (PLP) for next-generation artificial intelligence (AI) chips. The collaboration could give the US chip designer another source of…"
+ },
+ {
+  "id": "Global Marketplaces::CBMiygFBVV95cUxPUWdwLTRsc3RpOUFtR0duamV6U2lBZ0FDUEpLLWY2SzBwaFRuRTVLVHJSUTdMX21lOE5kR1B0NmtjU2F3LV84MHZVRzVJS2c0WGpCSGIwYW9qXzNlMHVJVHI2NTdFdGo1QnY4Sy1WTDJ1WWlkZTAyMU56U0VIcXFIbWZwa0NreTZnTHlWRXdTdHdHbTU0UzJZLWRldlZNWmMwX1dBTWs0OWpQNEoycWR1RW5JMFlWUjkzNUZ6NlFwLXlsVkd1ck83NXBn",
+  "source": "Global Marketplaces",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-23T04:51:43.000Z",
+  "title": "China's JD.com to inject capital into struggling robot vacuum maker Dreame",
+  "snippet": ""
+ },
+ {
+  "id": "PYMNTS Data::CBMigwFBVV95cUxNRWE4MlF2Q19nQzM5bDh4WkFrbTAzR2FXYzhzYUQ3Q2lPbFZWM01TY3lKVks4Sm1mUkVic1BZS3h6UGJPZWFpMFotV3ZpeW00aktOakhuZ1k3SkwxbnprNVc3amZZR1NMTEV1eFdNSTJwelV0MncwSnV2UUptN2NFeTFaTQ",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-23T02:42:30.000Z",
+  "title": "Disconnected Tools Strain SMB Finance Teams",
+  "snippet": ""
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261222PD231/ipc-price-revenue-digitimes-2026.html?chid=12",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-23T02:27:57.000Z",
+  "title": "DIGITIMES Insight: Taiwanese IPC makers' 2026 revenue to surge 33.9% as raw material price hikes widen gross-margin gap",
+  "snippet": "DIGITIMES Intelligence observed that Taiwan's industrial PC (IPC) industry was set for a broad-based rebound in the second half of 2026. Driven by five major vertical applications—smart manufacturing and semiconductor…"
+ },
+ {
+  "id": "PYMNTS Data::CBMisAFBVV95cUxPQlNPVkRzM0FPQ1NYQVFwdGV4Y0JGcWxIX09sT3Q3TDRWXzgtOExBTEs3WnVrRlF0ZE02T1B6TFlHc1VHdkF6Z1RTem0tLVdXZkdJWmV2OVh4UnhmZ2c1U3hYblFrVTh3czE1Y1FjSDRKTVlMQ2tXdHpvVHE3QzktTnZDaXlVVmc0LVJOaWxMSnJFcFRCcVBLM18tV2o3OThfSzNLSmpxWS1EMi1OWU5jSw",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-23T02:02:35.000Z",
+  "title": "Fear of Credit Decline Stops 89 Million Shoppers Before Checkout",
+  "snippet": ""
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261223PD205/boe-apple-ipad-air-production-launch.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-23T01:41:40.000Z",
+  "title": "BOE's Gen 8.6 line drops out of iPad Air OLED supply race",
+  "snippet": "Apple plans to launch an OLED iPad Air in the first half of 2027, and BOE Technology Group is reportedly seeking panel supply orders through its Gen 6 B12 production line. BOE had planned to expand its supply footprint…"
+ },
+ {
+  "id": "Counterpoint Research::CBMihwFBVV95cUxPaF9nMkhFX1hxaW1lSEI2Rk5OLTFveEE0eldoZ1ZoU2xoeWhqbzc0QTFSMl9PRVliWmF3Z214TGt4TGd5MDd4ZzlDczZYSWZYWV9Nd2V5bVA2aE16MHpFcDBmZnFaNmNQbmF2Z1BKTUNfRWtYLWRIUkU4bFlKeHNJSmoydnFYRXM",
+  "source": "Counterpoint Research",
   "sourceType": "Analyst",
-  "publishedAt": "2026-12-22T23:51:34.000Z",
-  "title": "2026’s biggest stories in online retail",
-  "snippet": "As 2026 comes to a close, some of the biggest stories in online retail from the past year are likely to play major roles in the year ahead. And the most popular stories among Digital Commerce 360 readers tended to…"
- },
- {
-  "id": "Retail TouchPoints::CBMiyAFBVV95cUxOT0tXRnlubTB6RU9ocWZVeDAwMjM1eTFONzRRbEo3Y0JzZm1vN3ZSWlk0V2FJcWY5Uk1rdW9RWmstQjJyOXZSalVYVTV3bzVuMF8yZG92cG5pMmZDZ190c1VmcV9wWjJqeENlV3BkeUJVektWOUdjazFCNVgzYURVSTROMlRCaFdEMjBCa285LTZ1TU9TMzhvd29tZmRGUkNvTnAtZjBuTV9SaTZwR0w0TkNMS3lTb1VCbXZ0d2QyS3hwWG5hNGdDWg",
-  "source": "Retail TouchPoints",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-22T23:03:44.000Z",
-  "title": "Retail TouchPoints Predictions 2027: Wildfire Systems’ Tristan Barnum",
+  "publishedAt": "2026-12-23T00:41:52.000Z",
+  "title": "PC Market’s Great Reset: Why OLED Will Thrive as Global PC Shipments Contract in 2026 and 2027",
   "snippet": ""
  },
  {
-  "id": "Retail TouchPoints::CBMiwAFBVV95cUxNZmw2SEp1aVg3S3ZfNVlNWGdBb2c1SkFrUnIxVzE1YmZKN0xOUVplNXVsZ01XLWx3UXMzLWVRSDY1YU1OMFBtc0NEVXlPLUNMdWNoUzZwMHJKNDk3LXBIQmZzZVRrYlJrUUcteENPdUdxTzZJSmlfLTlqaENxX24ydjdMX1JPMGFsM2JvbHZyN2g0dDdyamJPZUxjZlY4TXg3d0MtMXA0OEhuZHZjeG5vd0MyTnptVG9yU1lBcTlsbVo",
-  "source": "Retail TouchPoints",
+  "id": "Global Marketplaces::CBMiyAFBVV95cUxQOW1RTkdULWRwTXl4YVdJemcwQkEtZ3BoS1NRcUR4RjZEZVVteDZudzJfamtTX0x2Y21VM3BmMS1keERTS2ZlbVlnN1NiY2VGbjVDcmRBWENxYVZCb2hvNTN1WTVZT2JSLThHempuNGIxdHdGbWxkTWptRXYwTE5icmdWcm1mcnBlSmxpS1R6bzdDRWVQSk5Xa3pGYjUxRlFXejAtcU15bTlxNktnN1RoWjRjNmpJS1dIZVJpSTFJYXdxaWNDUzAwOQ",
+  "source": "Global Marketplaces",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-22T20:03:21.000Z",
-  "title": "The Hidden Cost of Launching Too Many Private-Label Products",
+  "publishedAt": "2026-12-22T22:42:08.000Z",
+  "title": "US judge blocks New York City delivery driver protection law in win for Amazon, Uber",
   "snippet": ""
  },
  {
-  "id": "Gartner::CBMirgFBVV95cUxQYUt5NFQydXBDUTBCRmRYX25ndnNMbkZuWVJLTTd5RERpSGJ4Y051T0FleUx4Ykp6M0gyTVVOcENlWGxLY3NWQ2FCX09CQkpVOXlMaF9DSksxbVJ3QkRWbWRfNDU5a0VNcHkxRFFZLUtsZmFnWTJHcWVGRHh5dWkyQzk2cjBEcWFZWHhrZVdoSklmbzZyQmhGdlNvQlhCSEp1bjNEdHNGUkROYzlUd2c",
-  "source": "Gartner",
-  "sourceType": "Analyst",
-  "publishedAt": "2026-12-22T17:43:38.000Z",
-  "title": "How to Navigate the AI Governance Technologies Marketplace",
+  "id": "PYMNTS Data::CBMingFBVV95cUxPeG1aUlBzdUtTc01iaEowUzNfbTliM01rZzBjRWh4TEdLT3oyQXdEMHgwTEZKa1hMR0NQTEdoM2tydENYQ1VXT3ZOR3pIU0RCMDJidnk4anFiMFBNX29BeVBuSW5uUWl6bXV6QkkzRmdMSk4wbldvZkZ2VEp3MF9kRHU5Nm44V2dabDhUbnhfekt1bW9NcDVicVhHYWZOZw",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-21T20:52:24.000Z",
+  "title": "Amazon Sets Retail Spending Record as Growth Loses Steam",
   "snippet": ""
  },
  {
-  "id": "Reuters::CBMiywFBVV95cUxPVW5wVDJrbjViX2xvVEpFU2lQMUUyaE5IOHRFdTNLb0FTcnl1czFhTHU3V1cyMzJXbkV0cC15dHh0Q01FNFRtOXNrM2JPUUpkdTZqUWlkejZDeVhiUGJmNVU2NldfZG5XemVtdk5Wc0lVbGJLQ2g3N3gxNWdfQUE0YlN3dDZ5a2QxRWFibnF0M1pHR1hvSVRwbGtVR1dYeHJ6Um9YNTZtNzlRMDBSRGlRM2hSUFBqVnZBWTJ0WXFPeHpUcnZRQUlYMUFMQQ",
-  "source": "Reuters",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-21T20:32:41.000Z",
-  "title": "Merry but moderate: US consumers bring wellness mindset to holidays",
+  "id": "NIQ::CBMivAFBVV95cUxQNTFOTlhzeGtBdVExNjVOWmk3Q1dVcnZrdTdUN25FQldHeHI1T1lCcGZXTUR0R0c0aXgxUG0wUjB3akhaTjZxOUtiSlZUTnRnaWlkZVBOTU9nN29kbUt5cWpkNjJvX18zak1nQmpjNWFvTHAwSWpSVDNQY21RM1Q5ZDJGY2w5MzkwbTJiVDM0cWJ0TUxqenZUWi1ISmg4dExKN3BTWU9PdmhhTTZXVUxnaHYwY2hPdnhOd0czbQ",
+  "source": "NIQ",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-16T08:00:00.000Z",
+  "title": "Soft November leaves hospitality hoping for festive flurry of spending",
   "snippet": ""
  }
 ]
