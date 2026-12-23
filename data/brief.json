@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-23T03:50:35.421Z",
+ "updatedAt": "2026-12-23T12:51:02.782Z",
  "title": "Shopping now starts with AI agents, and our store must be built for them",
- "summary": "Adobe: AI traffic to retail sites up 91% on Cyber Monday ($15.6B). NRF: half of holiday shoppers plan AI use. Walmart, Newegg, Gap adapted sites for agents; Adobe launched a brand agent; Amazon let Instinct in, with Alexa checkout.",
+ "summary": "Adobe: AI traffic to retail sites up 91% on Cyber Monday ($15.6B). NRF: half of holiday shoppers plan AI use. Walmart, Newegg, Gap adapted sites for agents; Amazon let Instinct in. Counterpoint sees PC shipments contracting in 2026-27.",
  "points": [
   {
    "headline": "Retailers are opening their sites to AI shopping agents",
@@ -31,10 +31,11 @@
    ]
   },
   {
-   "headline": "Memory stays tight and China PC demand is set to weaken",
-   "detail": "Acer sees high-end memory tight through 2027; Samsung expects conventional DRAM profit ~10x HBM; Omdia sees China PC shipments -14% in 2027. Plan pricing, premium supply, regional mix.",
+   "headline": "PC shipments to shrink through 2027 as high-end memory stays tight",
+   "detail": "Counterpoint sees global PC shipments contracting in 2026-27; Omdia sees China down 9% in 3Q26; Acer says high-end memory stays tight. We should plan pricing and premium configs for a smaller market.",
    "segment": "pc",
    "storyIds": [
+    "Counterpoint Research::CBMihwFBVV95cUxPaF9nMkhFX1hxaW1lSEI2Rk5OLTFveEE0eldoZ1ZoU2xoeWhqbzc0QTFSMl9PRVliWmF3Z214TGt4TGd5MDd4ZzlDczZYSWZYWV9Nd2V5bVA2aE16MHpFcDBmZnFaNmNQbmF2Z1BKTUNfRWtYLWRIUkU4bFlKeHNJSmoydnFYRXM",
     "DigiTimes::https://www.digitimes.com/news/a20261216PD240/acer-jason-chen-2027-tca-high-end.html",
     "Omdia::CBMi3AFBVV95cUxPVldkby1TSEQ5QU9Oa3g5WGd5bC0xMXltRmZvNUJTM1BrTEJrZ3hoemdFenVINzhzTWtnZFo0YmZxYVgwS3JZVUZZVm5QUHNEZUFaXzlobTJNMm5uOXlYS0FGeDhFQVBPUThKS0F5emNUSGd4TGNXWGgxVGxCTlZFbHdkMHdscmxsNndTd1NnTm1aQWxpZG0tZkl0VGIxVVFJSk0weHJSUW5wc3dTMHQtdUdoOHV6eXBwbTRscXd2Y19tU0ctZ21lQVduTThRTGVTOHAxRGxQYjdDY3JI",
     "DigiTimes::https://www.digitimes.com/news/a20261222VL225/samsung-hbm-dram-operating-profit-2026.html"
