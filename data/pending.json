@@ -1,138 +1,154 @@
 [
  {
-  "id": "InternetRetailing::https://internetretailing.net/?p=76815",
-  "source": "InternetRetailing",
+  "id": "Retail TouchPoints::CBMiuAFBVV95cUxORHJlZXhMX1RwYl95THhVeWZLOFNSdDdrTDJzVUExT2N2SUlObTl6Y0FoRUN3dGpSa1hwT1IxakE3WEI1NFhXWTJsYjdHOFlqZWJMRTlXM0FVZzFPZzBXNm4xdmEyNXhOU0E2d3NId2Q1dFpHU2N0UlpxMmYyd0hJc2N3X2lTWmF5ZllHWmNVSUJ4REVzSDNlaldJUWZnOVI4aXNOZG5MLVZhdnNGcWdYWDVsNzhXLXho",
+  "source": "Retail TouchPoints",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-23T08:24:00.000Z",
-  "title": "GUEST COMMENT All tinsel, no tree: the digital experience failings costing UK brands customers and cash",
-  "snippet": "Rebecca Crook, CEO of MSQ DX UK, explores the perception gap between what digital leaders consider to be a good digital experience and what consumers actually want. The post GUEST COMMENT All tinsel, no tree: the…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261223VL216/samsung-hbm-2027-shipments-production.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-23T07:27:38.000Z",
-  "title": "Samsung targets HBM lead, foundry profit in 2027",
-  "snippet": "Samsung Electronics is targeting global leadership in high-bandwidth memory (HBM) shipments and a return to profitability at its foundry business in 2027, according to South Korean media, as semiconductor executives…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261223PD200/usa-hbm-fab-investment-equipment-policy.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-23T06:35:29.000Z",
-  "title": "US HBM investment boom creates opportunities and dilemmas for South Korea",
-  "snippet": "US semiconductor policy is having a dual impact on South Korea's memory industry. Micron Technology and SK Hynix are accelerating the establishment of advanced high-bandwidth memory (HBM) packaging facilities in the US…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261223VL210/robot-e-commerce-business.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-23T06:20:00.000Z",
-  "title": "JD.com's Dreame rescue is a bet on the robot vacuum maker's global reach",
-  "snippet": "JD.com is throwing a financial lifeline to Dreame Technology, the Chinese robot vacuum maker whose overseas success has not spared it a crisis at home. The e-commerce group said on December 22 that it would inject…"
- },
- {
-  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/hocco-raises-rs-460-crore-from-sofina-to-expand-manufacturing-distribution-network/136972044",
-  "source": "ETRetail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-23T06:19:25.000Z",
-  "title": "HOCCO raises Rs 460 crore from Sofina to expand manufacturing, distribution network",
-  "snippet": "HOCCO currently operates across 20 states, reaching consumers through more than 50,000 retail touchpoints and a network of over 400 exclusive distributors. Offline channels account for around 80 per cent of its…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261223VL212/cxmt-dram-chip-supply-equipment.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-23T05:20:21.000Z",
-  "title": "CXMT is spending its DRAM windfall on chip supply chain to last beyond current boom",
-  "snippet": "CXMT, China's largest DRAM maker, is using the memory boom to buy its way deeper into the country's chip supply chain. In December alone, it committed more than CNY3 billion (approx. US$450 million) to three companies…"
- },
- {
-  "id": "Modern Retail::https://www.modernretail.co/?p=177363",
-  "source": "Modern Retail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-23T05:00:00.000Z",
-  "title": "The PR package problem: How brands are rethinking influencer product sampling",
-  "snippet": "Brands are becoming more thoughtful about their affiliate sampling strategy in an effort to reduce waste and increase posting rates."
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261223VL211/samsung-broadcom-packaging-tsmc-production.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-23T04:55:22.000Z",
-  "title": "Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging",
-  "snippet": "Samsung Electronics is reportedly working with Broadcom to develop panel-level packaging (PLP) for next-generation artificial intelligence (AI) chips. The collaboration could give the US chip designer another source of…"
- },
- {
-  "id": "Global Marketplaces::CBMiygFBVV95cUxPUWdwLTRsc3RpOUFtR0duamV6U2lBZ0FDUEpLLWY2SzBwaFRuRTVLVHJSUTdMX21lOE5kR1B0NmtjU2F3LV84MHZVRzVJS2c0WGpCSGIwYW9qXzNlMHVJVHI2NTdFdGo1QnY4Sy1WTDJ1WWlkZTAyMU56U0VIcXFIbWZwa0NreTZnTHlWRXdTdHdHbTU0UzJZLWRldlZNWmMwX1dBTWs0OWpQNEoycWR1RW5JMFlWUjkzNUZ6NlFwLXlsVkd1ck83NXBn",
-  "source": "Global Marketplaces",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-23T04:51:43.000Z",
-  "title": "China's JD.com to inject capital into struggling robot vacuum maker Dreame",
+  "publishedAt": "2026-12-23T18:35:14.000Z",
+  "title": "Retail TouchPoints 2027 Predictions: Adaptiva’s David Sowder",
   "snippet": ""
  },
  {
-  "id": "PYMNTS Data::CBMigwFBVV95cUxNRWE4MlF2Q19nQzM5bDh4WkFrbTAzR2FXYzhzYUQ3Q2lPbFZWM01TY3lKVks4Sm1mUkVic1BZS3h6UGJPZWFpMFotV3ZpeW00aktOakhuZ1k3SkwxbnprNVc3amZZR1NMTEV1eFdNSTJwelV0MncwSnV2UUptN2NFeTFaTQ",
+  "id": "PYMNTS Data::CBMimwFBVV95cUxPR0l6TG1rSHllQlBBYms1Q2ZBOWUxbWRGd0FvaDNJb0N4SWRfalFQS0dDTnN3S2ZQRlkzbzB4ZG5lRVYwN3Nib3hDM0NQV2FGS1RuNEVLQVkwdlJibjlzZjhiRGdMRzJGS0VVOEJuQ0x5Q1VTSzc2M0FUQk9JaFVIbFVqbUx2Mks2TG10bW1KSGl6OGFKd2VKZFFYbw",
   "source": "PYMNTS Data",
   "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-23T02:42:30.000Z",
-  "title": "Disconnected Tools Strain SMB Finance Teams",
+  "publishedAt": "2026-12-23T17:08:58.000Z",
+  "title": "Small Business Credit Cards Have Room to Rethink Rewards",
   "snippet": ""
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261222PD231/ipc-price-revenue-digitimes-2026.html?chid=12",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-23T02:27:57.000Z",
-  "title": "DIGITIMES Insight: Taiwanese IPC makers' 2026 revenue to surge 33.9% as raw material price hikes widen gross-margin gap",
-  "snippet": "DIGITIMES Intelligence observed that Taiwan's industrial PC (IPC) industry was set for a broad-based rebound in the second half of 2026. Driven by five major vertical applications—smart manufacturing and semiconductor…"
+  "id": "Retail Dive::https://www.retaildive.com/news/jc-penney-falls-further-behind-q3-sales-plummet/886692/",
+  "source": "Retail Dive",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-23T17:02:00.000Z",
+  "title": "J.C. Penney falls further behind as Q3 sales plummet",
+  "snippet": "The department store said the holiday season started strong, though, with higher Black Friday sales compared to last year."
  },
  {
-  "id": "PYMNTS Data::CBMisAFBVV95cUxPQlNPVkRzM0FPQ1NYQVFwdGV4Y0JGcWxIX09sT3Q3TDRWXzgtOExBTEs3WnVrRlF0ZE02T1B6TFlHc1VHdkF6Z1RTem0tLVdXZkdJWmV2OVh4UnhmZ2c1U3hYblFrVTh3czE1Y1FjSDRKTVlMQ2tXdHpvVHE3QzktTnZDaXlVVmc0LVJOaWxMSnJFcFRCcVBLM18tV2o3OThfSzNLSmpxWS1EMi1OWU5jSw",
+  "id": "Retail TouchPoints::CBMimwFBVV95cUxPZ0VTUEhXcjV6LWhrZkZoTkVHM19yeGRWcDlkZkpxZkJYQXlwZHlVT2JpOVloRHVMMzVhV1JyXzBOQXNsc0hzZVhGU1ZVbjNVc2FzZl9zQ2xTNjJfMF9aeEtkN0RKMEFVTzdfTGt1Qkw3dzhZa1ZZekpmeHBTQzM2M0ZxZFRtNGdmWHl3MlJ0djg2R0VoYkU3VEVwNA",
+  "source": "Retail TouchPoints",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-23T17:01:48.000Z",
+  "title": "Visa Finds U.S. Holiday Spending Grew 5.0% in 2027",
+  "snippet": ""
+ },
+ {
+  "id": "Retail Dive::https://www.retaildive.com/news/bed-bath-beyond-neighborhood-intelligence-names-cfo/886713/",
+  "source": "Retail Dive",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-23T16:30:00.000Z",
+  "title": "Bed Bath & Beyond parent company names CFO",
+  "snippet": "Neighborhood Intelligence has hired Kenneth Walker, who comes with experience from Macy’s, Procter & Gamble and QVC Group."
+ },
+ {
+  "id": "Retail Dive::https://www.retaildive.com/news/retail-holiday-shoppers-christmas-outsized-role-spending/886413/",
+  "source": "Retail Dive",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-23T16:24:00.000Z",
+  "title": "Week of Christmas playing ‘outsized role’ this holiday season",
+  "snippet": "More than half of shoppers told Circana they wouldn’t finish shopping for the holidays until the month of December."
+ },
+ {
+  "id": "Inc42::https://inc42.com/?p=586517",
+  "source": "Inc42",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-23T16:08:24.000Z",
+  "title": "Why Less Could Be More For Indian Ecommerce In 2027",
+  "snippet": "Sometimes, the bigger a market gets, the narrower the opportunities. India’s ecommerce industry, which is projected to grow from $165…"
+ },
+ {
+  "id": "PYMNTS Data::CBMimwFBVV95cUxNS3VCYVd6ejdFUW5pSUxqazlwMVJ0UXdJeUE3bkZhSlduRTBiS1hMYTdZYlkwSjE2SkxZSGNtUDVLeWJjQ19qXzZScDNseVlLSVVSbVBkNm5ORE16b19mRmJBZ3VZWkNScllLWVktdy1pcjhYcDAydVVXLWJNazlVVHRUNEI4Q2RtY3ZlTVVzRGhTb3c0RWRwMnZ4QQ",
   "source": "PYMNTS Data",
   "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-23T02:02:35.000Z",
-  "title": "Fear of Credit Decline Stops 89 Million Shoppers Before Checkout",
+  "publishedAt": "2026-12-23T15:23:22.000Z",
+  "title": "Affirm CEO Says Job Losses Greater BNPL Threat Than Inflation",
   "snippet": ""
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261223PD205/boe-apple-ipad-air-production-launch.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-23T01:41:40.000Z",
-  "title": "BOE's Gen 8.6 line drops out of iPad Air OLED supply race",
-  "snippet": "Apple plans to launch an OLED iPad Air in the first half of 2027, and BOE Technology Group is reportedly seeking panel supply orders through its Gen 6 B12 production line. BOE had planned to expand its supply footprint…"
+  "id": "Retail TouchPoints::CBMiugFBVV95cUxQeGZ4SlhtbldWeWh0bzFKV0QzR0pXUTBpN1VXNkFtZmh0enl1bUx1ZFlLdTFTRzFPalR3SzRkcDJXU0RtZldxTEFZNGt4YnB5YUdjXzJqMk5BTGlsYlQ4Wm9DekNwQnotQXQyR0JGTDlOdS1ha0J5TkdELXdkYzVzSktyMDRPNk1qS2QxQkZMTHpxN3h4aHF5cHRVRGNjQTAtQ1VTQmU4SldfeGhKbnJySEdKcEZBQW10THc",
+  "source": "Retail TouchPoints",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-23T15:00:45.000Z",
+  "title": "Retail TouchPoints Predictions 2027: QSIC’s Steve Triplett",
+  "snippet": ""
  },
  {
-  "id": "Counterpoint Research::CBMihwFBVV95cUxPaF9nMkhFX1hxaW1lSEI2Rk5OLTFveEE0eldoZ1ZoU2xoeWhqbzc0QTFSMl9PRVliWmF3Z214TGt4TGd5MDd4ZzlDczZYSWZYWV9Nd2V5bVA2aE16MHpFcDBmZnFaNmNQbmF2Z1BKTUNfRWtYLWRIUkU4bFlKeHNJSmoydnFYRXM",
-  "source": "Counterpoint Research",
+  "id": "PYMNTS Data::CBMiywFBVV95cUxNSTJtaXMwa2c3QklhMlBTRUxqNzI0UFRxQWRBRXE5a0pXUmp6T1g4UEhaU3Rrcmc0VkdHc0hYNGtQSWNBYm03NERwb1hZSzdkQnk5dWFSZnlXc2daazdwbUNZRG5sRl9yMHFxWnJKbGJfX0ZRd2gtUVdxU1ZuZ1AyMVhuX2YtV200WEUyLUsxZV9jX0hiUHk0WkUtY2Q0NjJxenFlakU2U3h0VG4yNVpRd19WSlI0TDZkeC15ZDZmcnhkbjhHY09WRnlCbw",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-23T14:14:02.000Z",
+  "title": "Unexpected Expenses Reshape Holiday Spending Plans for Paycheck-to-Paycheck Consumers",
+  "snippet": ""
+ },
+ {
+  "id": "Retail TouchPoints::CBMi6AFBVV95cUxOc216MFp3OUNQWU1ELXpZdms0Sy1iQmM0akZybDZMdFlYX3JueGVtTmlTd1hvZzlRaGhiZ2xWMVZ4dDFYdUJlRXNtUjBXektpeUliX05OU04zaWgwTlV3amZuSG9xV2lxb0xkSDBVVWFnUy1SNXlKblZ4WWZraVJYcmF2dWtNY1JPT2d5SnduM0FMaE82a1hVVVhNUzViSmlFbmN1YnBJVV9scGw4LVhZZk9kd0VoX2tZclJMcW1KRlpBN0RMaXFqTnhxMGtCcC1pOWlRYzl3RjFkMklFMkstOWN5Vng3azFR",
+  "source": "Retail TouchPoints",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-23T14:06:32.000Z",
+  "title": "The Biggest Risk In Seasonal Retail Isn’t A Bad Forecast. It’s An Inflexible Inventory Plan",
+  "snippet": ""
+ },
+ {
+  "id": "TWICE::https://www.twice.com/?p=167683",
+  "source": "TWICE",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-23T14:01:32.000Z",
+  "title": "Litheli Previews New BluMax Outdoor Power Tools For CES 2027",
+  "snippet": "Includes a multifunctional hedge trimmer, cordless snow shovel and shared battery platform"
+ },
+ {
+  "id": "TWICE::https://www.twice.com/?p=167680",
+  "source": "TWICE",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-23T14:01:05.000Z",
+  "title": "GameSir Previews New Gaming Gear Ahead Of CES 2027",
+  "snippet": "The lineup will include new controllers, modular designs, racing peripherals, and the company's return to gaming keyboards"
+ },
+ {
+  "id": "TWICE::https://www.twice.com/?p=167636",
+  "source": "TWICE",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-23T14:00:11.000Z",
+  "title": "Is Beauty Tech The Next Big Opportunity For Consumer Electronics?",
+  "snippet": "With CES 2027 just weeks away, L’Oréal is preparing to showcase another development in skin assessment technology"
+ },
+ {
+  "id": "Retail Dive::https://www.retaildive.com/news/walmart-weds-creator-network-connect-to-turn-social-content-into-ads/886454/",
+  "source": "Retail Dive",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-23T14:00:00.000Z",
+  "title": "Walmart weds creator network, Connect to turn social content into ads",
+  "snippet": "Procter & Gamble is a pilot partner on Walmart Creator for Advertisers, an offering that tries to capitalize on a growing piece of the creator economy."
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261223PD237/king-yuan-testing-capex-hpc-taiwan-2027.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-23T09:11:59.000Z",
+  "title": "Taiwan chip tester KYEC cuts 2027 capex by over 20%, but spares its HPC expansion",
+  "snippet": "King Yuan Electronics Co. (KYEC) has approved a consolidated capital expenditure budget of NT$39.2 billion for 2027, down more than 20% from NT$50 billion in 2026. The Taiwan parent company will account for NT$31.5…"
+ },
+ {
+  "id": "PYMNTS Data::CBMiqAFBVV95cUxOWTlWSDgzVUR0bG0zYjJoTmI3SHFvc2hEWkxRQ29mUEozS1puZk14cWxtMVFjMWFOaUQ0bl9wR0VwdU42cllzQU5UOE5wcnlkR3hvMzNhRDZfc1VKNVZnVmRnODdiME1qcHR3bmFyX0E0X3l0aTlXWTI0NDJuTEVmM3I2dDhDdUw5QmpHLVh6VUdzRGJTX18wb05xSzNSa0JUaGZ1d2xfWGs",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-23T09:07:36.000Z",
+  "title": "90% of Growing Small Businesses Know Where Their Next Sale Starts",
+  "snippet": ""
+ },
+ {
+  "id": "IDC::CBMidEFVX3lxTE1xLUExalBJaXJJZlgtWUNtZ1NpZGxYdnNmN1pScU4tX090WW1sRGRJR3lYdlp2TkR4T3YtaWxlc0hvMXc3djRweTRhQ1o3XzNjMW1VQUtYVFdFRDJjcEgzTGVhUDhqd3c0NC1RekE5SUNjQUNJ",
+  "source": "IDC",
   "sourceType": "Analyst",
-  "publishedAt": "2026-12-23T00:41:52.000Z",
-  "title": "PC Market’s Great Reset: Why OLED Will Thrive as Global PC Shipments Contract in 2026 and 2027",
+  "publishedAt": "2026-12-23T06:54:54.000Z",
+  "title": "IDC 2027 Predictions for IT Services: Delivery, Pricing, and Metrics in the Agentic Era",
   "snippet": ""
  },
  {
-  "id": "Global Marketplaces::CBMiyAFBVV95cUxQOW1RTkdULWRwTXl4YVdJemcwQkEtZ3BoS1NRcUR4RjZEZVVteDZudzJfamtTX0x2Y21VM3BmMS1keERTS2ZlbVlnN1NiY2VGbjVDcmRBWENxYVZCb2hvNTN1WTVZT2JSLThHempuNGIxdHdGbWxkTWptRXYwTE5icmdWcm1mcnBlSmxpS1R6bzdDRWVQSk5Xa3pGYjUxRlFXejAtcU15bTlxNktnN1RoWjRjNmpJS1dIZVJpSTFJYXdxaWNDUzAwOQ",
+  "id": "Global Marketplaces::CBMivgFBVV95cUxNa2ZIeDlCcDBmak5xRERXSjBndVZwWF9GOVVYVXBpQnJSX1FORDhHZnRYTFFySmVLSHpUZmFlLXhnZUZwRktRbkUzTmk2bzRFWW9IWVNkdlpkUXl3SThYMlJvb0tqOFlNVWJBSXJuQmlVODlMcTFWY25lZmVHOUFNMjBBX0FYSWtsNE1oN0tSSWpsWTVFYVNzcUFLbWMyWG94YjJDUXdRLWUybmhSajE1S2NoUWRvMnFpUUJwNGZ3",
   "source": "Global Marketplaces",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-22T22:42:08.000Z",
-  "title": "US judge blocks New York City delivery driver protection law in win for Amazon, Uber",
-  "snippet": ""
- },
- {
-  "id": "PYMNTS Data::CBMingFBVV95cUxPeG1aUlBzdUtTc01iaEowUzNfbTliM01rZzBjRWh4TEdLT3oyQXdEMHgwTEZKa1hMR0NQTEdoM2tydENYQ1VXT3ZOR3pIU0RCMDJidnk4anFiMFBNX29BeVBuSW5uUWl6bXV6QkkzRmdMSk4wbldvZkZ2VEp3MF9kRHU5Nm44V2dabDhUbnhfekt1bW9NcDVicVhHYWZOZw",
-  "source": "PYMNTS Data",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-21T20:52:24.000Z",
-  "title": "Amazon Sets Retail Spending Record as Growth Loses Steam",
-  "snippet": ""
- },
- {
-  "id": "NIQ::CBMivAFBVV95cUxQNTFOTlhzeGtBdVExNjVOWmk3Q1dVcnZrdTdUN25FQldHeHI1T1lCcGZXTUR0R0c0aXgxUG0wUjB3akhaTjZxOUtiSlZUTnRnaWlkZVBOTU9nN29kbUt5cWpkNjJvX18zak1nQmpjNWFvTHAwSWpSVDNQY21RM1Q5ZDJGY2w5MzkwbTJiVDM0cWJ0TUxqenZUWi1ISmg4dExKN3BTWU9PdmhhTTZXVUxnaHYwY2hPdnhOd0czbQ",
-  "source": "NIQ",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-16T08:00:00.000Z",
-  "title": "Soft November leaves hospitality hoping for festive flurry of spending",
+  "publishedAt": "2026-12-21T12:02:52.000Z",
+  "title": "Poland tells state firms to boost cybersecurity spending amid growing threats",
   "snippet": ""
  }
 ]
