@@ -7238,5 +7238,44 @@
  "IDC::CBMigAFBVV95cUxQU1F1SDZja1RWS1YtYUJkczZBTlVEM1haaC1xRFdNTDNkcWN3YTlFNUlGVEQzSUR6Mk1zOWM1S3FFRlRyMlkwc2gzLXk3Y3d3cmJRcmVuNlhKc2hweG9WTlFxMjdjclNfVTBXbG5qanItRUZ3T3FfLXpaenBkQk05eg": {
   "keep": false,
   "publishedAt": "2026-12-22T05:51:45.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261222PD205/security-government-2027-policy.html": {
+  "keep": false,
+  "publishedAt": "2026-12-23T00:26:14.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261222PD216/demand-growth-2025-2026-production-capacity.html": {
+  "keep": false,
+  "publishedAt": "2026-12-23T00:24:43.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261222VL225/samsung-hbm-dram-operating-profit-2026.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Samsung expects conventional DRAM profit to be about 10x its HBM earnings in 2026",
+  "short_headline": "Samsung DRAM profit seen far above HBM in 2026",
+  "takeaway": "Strong conventional DRAM earnings signal memory prices staying high, so we should expect continued cost pressure on PC and server pricing.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-23T00:21:01.000Z"
+ },
+ "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364788": {
+  "keep": false,
+  "publishedAt": "2026-12-22T23:51:34.000Z"
+ },
+ "Retail TouchPoints::CBMiyAFBVV95cUxOT0tXRnlubTB6RU9ocWZVeDAwMjM1eTFONzRRbEo3Y0JzZm1vN3ZSWlk0V2FJcWY5Uk1rdW9RWmstQjJyOXZSalVYVTV3bzVuMF8yZG92cG5pMmZDZ190c1VmcV9wWjJqeENlV3BkeUJVektWOUdjazFCNVgzYURVSTROMlRCaFdEMjBCa285LTZ1TU9TMzhvd29tZmRGUkNvTnAtZjBuTV9SaTZwR0w0TkNMS3lTb1VCbXZ0d2QyS3hwWG5hNGdDWg": {
+  "keep": false,
+  "publishedAt": "2026-12-22T23:03:44.000Z"
+ },
+ "Retail TouchPoints::CBMiwAFBVV95cUxNZmw2SEp1aVg3S3ZfNVlNWGdBb2c1SkFrUnIxVzE1YmZKN0xOUVplNXVsZ01XLWx3UXMzLWVRSDY1YU1OMFBtc0NEVXlPLUNMdWNoUzZwMHJKNDk3LXBIQmZzZVRrYlJrUUcteENPdUdxTzZJSmlfLTlqaENxX24ydjdMX1JPMGFsM2JvbHZyN2g0dDdyamJPZUxjZlY4TXg3d0MtMXA0OEhuZHZjeG5vd0MyTnptVG9yU1lBcTlsbVo": {
+  "keep": false,
+  "publishedAt": "2026-12-22T20:03:21.000Z"
+ },
+ "Gartner::CBMirgFBVV95cUxQYUt5NFQydXBDUTBCRmRYX25ndnNMbkZuWVJLTTd5RERpSGJ4Y051T0FleUx4Ykp6M0gyTVVOcENlWGxLY3NWQ2FCX09CQkpVOXlMaF9DSksxbVJ3QkRWbWRfNDU5a0VNcHkxRFFZLUtsZmFnWTJHcWVGRHh5dWkyQzk2cjBEcWFZWHhrZVdoSklmbzZyQmhGdlNvQlhCSEp1bjNEdHNGUkROYzlUd2c": {
+  "keep": false,
+  "publishedAt": "2026-12-22T17:43:38.000Z"
+ },
+ "Reuters::CBMiywFBVV95cUxPVW5wVDJrbjViX2xvVEpFU2lQMUUyaE5IOHRFdTNLb0FTcnl1czFhTHU3V1cyMzJXbkV0cC15dHh0Q01FNFRtOXNrM2JPUUpkdTZqUWlkejZDeVhiUGJmNVU2NldfZG5XemVtdk5Wc0lVbGJLQ2g3N3gxNWdfQUE0YlN3dDZ5a2QxRWFibnF0M1pHR1hvSVRwbGtVR1dYeHJ6Um9YNTZtNzlRMDBSRGlRM2hSUFBqVnZBWTJ0WXFPeHpUcnZRQUlYMUFMQQ": {
+  "keep": false,
+  "publishedAt": "2026-12-21T20:32:41.000Z"
  }
 }

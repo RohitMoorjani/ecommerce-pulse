@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T21:50:53.688Z",
+ "updatedAt": "2026-12-23T03:50:35.421Z",
  "title": "Shopping now starts with AI agents, and our store must be built for them",
  "summary": "Adobe: AI traffic to retail sites up 91% on Cyber Monday ($15.6B). NRF: half of holiday shoppers plan AI use. Walmart, Newegg, Gap adapted sites for agents; Adobe launched a brand agent; Amazon let Instinct in, with Alexa checkout.",
  "points": [
@@ -32,11 +32,12 @@
   },
   {
    "headline": "Memory stays tight and China PC demand is set to weaken",
-   "detail": "Acer sees high-end memory tight through 2027; Omdia sees China PC shipments down 9% in 3Q26 and 14% in 2027. We should plan pricing, premium supply and regional mix.",
+   "detail": "Acer sees high-end memory tight through 2027; Samsung expects conventional DRAM profit ~10x HBM; Omdia sees China PC shipments -14% in 2027. Plan pricing, premium supply, regional mix.",
    "segment": "pc",
    "storyIds": [
     "DigiTimes::https://www.digitimes.com/news/a20261216PD240/acer-jason-chen-2027-tca-high-end.html",
-    "Omdia::CBMi3AFBVV95cUxPVldkby1TSEQ5QU9Oa3g5WGd5bC0xMXltRmZvNUJTM1BrTEJrZ3hoemdFenVINzhzTWtnZFo0YmZxYVgwS3JZVUZZVm5QUHNEZUFaXzlobTJNMm5uOXlYS0FGeDhFQVBPUThKS0F5emNUSGd4TGNXWGgxVGxCTlZFbHdkMHdscmxsNndTd1NnTm1aQWxpZG0tZkl0VGIxVVFJSk0weHJSUW5wc3dTMHQtdUdoOHV6eXBwbTRscXd2Y19tU0ctZ21lQVduTThRTGVTOHAxRGxQYjdDY3JI"
+    "Omdia::CBMi3AFBVV95cUxPVldkby1TSEQ5QU9Oa3g5WGd5bC0xMXltRmZvNUJTM1BrTEJrZ3hoemdFenVINzhzTWtnZFo0YmZxYVgwS3JZVUZZVm5QUHNEZUFaXzlobTJNMm5uOXlYS0FGeDhFQVBPUThKS0F5emNUSGd4TGNXWGgxVGxCTlZFbHdkMHdscmxsNndTd1NnTm1aQWxpZG0tZkl0VGIxVVFJSk0weHJSUW5wc3dTMHQtdUdoOHV6eXBwbTRscXd2Y19tU0ctZ21lQVduTThRTGVTOHAxRGxQYjdDY3JI",
+    "DigiTimes::https://www.digitimes.com/news/a20261222VL225/samsung-hbm-dram-operating-profit-2026.html"
    ]
   }
  ]
