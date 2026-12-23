@@ -1,35 +1,4 @@
 {
- "Inc42::https://inc42.com/?p=580708": {
-  "keep": false,
-  "publishedAt": "2026-11-17T22:13:15.000Z"
- },
- "PYMNTS Data::CBMisgFBVV95cUxQMXpFZXl5RVdtVVlmTnUxWEdFUXZ3OHBvX2lZOV9vZUNsbWdLWHgxV2RNdTBJeTBxTDhFbHF5eUtRNV8ycHF5QXVCSlVQR19iNEZORnE3M3owN2Y1dzJKMXNDN3lyZUttTEZrbjdHaWRWamMxdE5Ccm9zTlRUVHBLcy1pQ1huZk1XMVBDRHlUejZJTURZU0NCOWtLeUtLTzNlTDAzUG5uUVFmMkFFRktwRWdR": {
-  "keep": false,
-  "publishedAt": "2026-11-17T21:24:07.000Z"
- },
- "PYMNTS Data::CBMitwFBVV95cUxQZjY3QUpzNldQOWN4ZU9wTDR5Q2s3TDZIVFNicE02T25TemluXzFha21XZlpBNVVLRmFETkFUdGZqUDR1al9KNEZPVXN0cVE5R3RROUE3cGxBTlhKSG1zSlBwSWtrUHhrelh5N0VWTG5aVHk0dFhwYVpRWW9ILU9fVmZmd3dDMlJocms3Y0V4QW5RNmlWOHMyVGRoMHpwajRWeW9mQlhUcmVrWUdjcnk5anpHeGxQUnc": {
-  "keep": false,
-  "publishedAt": "2026-11-17T21:04:07.000Z"
- },
- "PYMNTS Data::CBMiggFBVV95cUxOM0l5c09TSHk5YmQwcDdnZDBMcGtSX19sMTRyLUNOeUhzM3U2UlFqYnloMTlLYmx6TGcwWEJ0TGFKVktPcVZrTnA3WEdsMklLYnJXRVJjOFNCaC1fT3dBbUtSTmktemN1akZPZThqQ1o0cTd2WTU5OHc2ckRIWThzWjJB": {
-  "keep": false,
-  "publishedAt": "2026-11-17T21:04:07.000Z"
- },
- "Retail TouchPoints::CBMiowFBVV95cUxONFdYcDBpMlBSc1Q5NE5vWmV4cUEyR2R6a0wxbk4xemZMUnBNc2p2bEhGc2FJdk01VUFxZTk0cTlaUUh5bEI1MDBxVGc2dURXZGtWVFZ6Vkc5TWNCaHlHTXNCWlk0OWNLcjI5aVBzdTR5N1dCUkhGUUdhSEwyUEsxVWNuenFHREthNGViaVM0UWw0UXlLWkEtMHViNDlfMzROWEI0": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "Visa: Americans are turning to AI for help with holiday shopping",
-  "short_headline": "Visa: shoppers turn to AI for holiday help",
-  "takeaway": "AI-assisted holiday research is mainstream; we should check how our products and offers surface in AI answers.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-17T20:04:52.000Z"
- },
- "Modern Retail::https://www.modernretail.co/?p=175480": {
-  "keep": false,
-  "publishedAt": "2026-11-17T19:30:26.000Z"
- },
  "PYMNTS Data::CBMitAFBVV95cUxNU2JaWFVWN3BBbmp1UDZSZF9FUHh4eUpLNXlQemUtMkpuS3Y0alAzbTZpajhKeXJ3ekRla2ZRV3ltc0RaYTRxNVVwVFFUZnhqSFUwaXlfa3lhR3BGR0NjMnpvV1pNYmI0XzBBd3FqZEVfT3VzRmZhaEpzUE0yYlJvYVJMbkRKTW1HMFZuLUY2SWRfcTZDbldiRkpOVVJZVW52TjJJcnZOMmNMMnZPVkNTSHFmMVA": {
   "keep": false,
   "publishedAt": "2026-11-18T09:04:07.000Z"
@@ -123,14 +92,6 @@
  "DigiTimes::https://www.digitimes.com/news/a20261117PD245/tlvr-asic-design-growth-ai-server.html": {
   "keep": false,
   "publishedAt": "2026-11-18T01:49:49.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261117PD235/bellwether-data-technology.html": {
-  "keep": false,
-  "publishedAt": "2026-11-18T00:34:58.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261117PD224/capacitor-ai-server-gpu-performance-transmission.html": {
-  "keep": false,
-  "publishedAt": "2026-11-18T00:18:45.000Z"
  },
  "Retail TouchPoints::CBMirwFBVV95cUxQUkE0clFrQkE1Z0dtSkd2UGtIR3BubTFFRmFfTmFTUDE3aVptWEZXRlFOMzJsRmcyUnJRTFpqRDEtbXZVLVZuTGNVR3Y3c2lTSE5iNWNyc1A0Q09sNmdrcFAyd2V2MW5sbXVKd0JDa3piZXdUVjI3eEU3Sk9kejlwc3lPWVdUckVQRW1CX1pZbVh1QlZhMDBSZlB5TmIxN0VoRzdrQVNhdkx1eHo0Y2Vr": {
   "keep": false,
