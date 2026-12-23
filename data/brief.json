@@ -1,20 +1,21 @@
 {
- "updatedAt": "2026-12-23T12:51:02.782Z",
- "title": "Shopping now starts with AI agents, and our store must be built for them",
- "summary": "Adobe: AI traffic to retail sites up 91% on Cyber Monday ($15.6B). NRF: half of holiday shoppers plan AI use. Walmart, Newegg, Gap adapted sites for agents; Amazon let Instinct in. Counterpoint sees PC shipments contracting in 2026-27.",
+ "updatedAt": "2026-12-23T21:50:41.756Z",
+ "title": "Shoppers and agents now start online, so our store must serve both",
+ "summary": "Cyber Monday hit a record $15.6B with AI traffic to retail sites up 91% (Adobe). Amazon let the Instinct agent browse but routes checkout via Alexa; Walmart, Newegg and Gap adapted sites for agents. Omdia sees China PC shipments down 9%.",
  "points": [
   {
-   "headline": "Retailers are opening their sites to AI shopping agents",
-   "detail": "Walmart, Newegg and Gap adapted sites for agents, and Adobe launched a tool for brands. We should test whether agents can read and buy from our store and catalog.",
+   "headline": "AI agents are becoming a real traffic and checkout channel",
+   "detail": "AI traffic to retail sites rose 91% on Cyber Monday, and Walmart, Newegg and Gap are adapting for agents. We should make our store readable and purchasable by agents.",
    "segment": "agentic",
    "storyIds": [
     "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364682",
-    "Reuters::CBMitAFBVV95cUxQUmdqcEdjZDFydE01aW9JeElDNFdtVnBtbldOc3huaEN2cWpnZHdjQWpoUUkwZjZxTjUtdWN1aGpMTFh6eExwUG5YQWMtMmFiYXVRZ3A4OXFQRjdpVEIyLU9GMVlNM1lYc00zeThlcXpWcjVoUXRhUzY1a0pUckZ3Z2VyZ2xHS0VhWjJ2M1dBR1IyQzV0UHVNQVhLR3NoWlc2WThDZkRYak8wYnBIQmY3OGVkLVk"
+    "Retail Dive::https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
+    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08"
    ]
   },
   {
-   "headline": "Amazon admits an outside agent, but keeps checkout in Alexa",
-   "detail": "Instinct can browse Amazon, but purchases run through Alexa for Shopping. Gatekeepers will control agent purchase flows, so our own store needs direct agent routes.",
+   "headline": "Amazon lets outside agents browse but keeps checkout with Alexa",
+   "detail": "The Instinct agent can browse Amazon, but purchases must run through Alexa for Shopping. Agent-led sales there stay under Amazon control; we should plan our listings accordingly.",
    "segment": "agentic",
    "storyIds": [
     "Retail Dive::https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/",
@@ -22,23 +23,21 @@
    ]
   },
   {
-   "headline": "Record online peak, but tech unit demand stayed weak",
-   "detail": "Cyber Monday hit $15.6B with AI traffic up 91%, yet UK tech volumes fell to a low on Black Friday. We should lean on value and financing, not volume discounting.",
+   "headline": "Peak online demand is record-high, but UK tech volumes were weak",
+   "detail": "Cyber Monday reached $15.6B, up 9.5%, with electronics in demand, yet UK tech volumes hit lows on Black Friday. We should favour value and financing over deep discounts.",
    "segment": "trends",
    "storyIds": [
-    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
+    "Retail Dive::https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
     "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s"
    ]
   },
   {
-   "headline": "PC shipments to shrink through 2027 as high-end memory stays tight",
-   "detail": "Counterpoint sees global PC shipments contracting in 2026-27; Omdia sees China down 9% in 3Q26; Acer says high-end memory stays tight. We should plan pricing and premium configs for a smaller market.",
+   "headline": "PC shipments are set to shrink, raising competition for each sale",
+   "detail": "Omdia sees China PC shipments down 9% in 3Q26 and 14% in 2027; Counterpoint expects global contraction in 2026 and 2027. We should plan regional demand and premium mix.",
    "segment": "pc",
    "storyIds": [
-    "Counterpoint Research::CBMihwFBVV95cUxPaF9nMkhFX1hxaW1lSEI2Rk5OLTFveEE0eldoZ1ZoU2xoeWhqbzc0QTFSMl9PRVliWmF3Z214TGt4TGd5MDd4ZzlDczZYSWZYWV9Nd2V5bVA2aE16MHpFcDBmZnFaNmNQbmF2Z1BKTUNfRWtYLWRIUkU4bFlKeHNJSmoydnFYRXM",
-    "DigiTimes::https://www.digitimes.com/news/a20261216PD240/acer-jason-chen-2027-tca-high-end.html",
     "Omdia::CBMi3AFBVV95cUxPVldkby1TSEQ5QU9Oa3g5WGd5bC0xMXltRmZvNUJTM1BrTEJrZ3hoemdFenVINzhzTWtnZFo0YmZxYVgwS3JZVUZZVm5QUHNEZUFaXzlobTJNMm5uOXlYS0FGeDhFQVBPUThKS0F5emNUSGd4TGNXWGgxVGxCTlZFbHdkMHdscmxsNndTd1NnTm1aQWxpZG0tZkl0VGIxVVFJSk0weHJSUW5wc3dTMHQtdUdoOHV6eXBwbTRscXd2Y19tU0ctZ21lQVduTThRTGVTOHAxRGxQYjdDY3JI",
-    "DigiTimes::https://www.digitimes.com/news/a20261222VL225/samsung-hbm-dram-operating-profit-2026.html"
+    "Counterpoint Research::CBMihwFBVV95cUxPaF9nMkhFX1hxaW1lSEI2Rk5OLTFveEE0eldoZ1ZoU2xoeWhqbzc0QTFSMl9PRVliWmF3Z214TGt4TGd5MDd4ZzlDczZYSWZYWV9Nd2V5bVA2aE16MHpFcDBmZnFaNmNQbmF2Z1BKTUNfRWtYLWRIUkU4bFlKeHNJSmoydnFYRXM"
    ]
   }
  ]
