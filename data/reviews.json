@@ -1,100 +1,4 @@
 {
- "DigiTimes::https://www.digitimes.com/news/a20261119VL203/stmicroelectronics-mcu-automotive-revenue-2028.html": {
-  "keep": false,
-  "publishedAt": "2026-11-19T01:31:16.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261119PD228/testing-taiwan-ase-plant-subsidiary.html": {
-  "keep": false,
-  "publishedAt": "2026-11-19T08:20:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261119PD216/msi-edge-ai-pc-revenue-demand.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "MSI targets over 10% non-PC revenue as memory costs and export controls hit PCs",
-  "short_headline": "MSI aims for 10%+ non-PC revenue amid memory costs",
-  "takeaway": "Memory-cost pressure is pushing PC makers to diversify; we should expect tighter PC pricing and mix shifts.",
-  "importance": 3,
-  "content_type": "analysis",
-  "competitors": [],
-  "publishedAt": "2026-11-19T07:00:08.000Z"
- },
- "Reuters::CBMisAFBVV95cUxPakF2dUtyWGhnNzlUeGQ4cWxIb3hGSjFWWU5Qb05STXdtelBYV1ppOE1nX05nbDdvbmk0ekNNYmJnODFHYndqVXRlX2dkWW9ucldzdFBCdTVIcW01WjhaR08tVjFrMHhxZnFCR0taQV9pY2pnMFh2X0RVX2ItZENzcjB2TVJ2RXZBNXdfRDNTOVQ2Z2FFSmM1cGhQVTNad1FneE9PRHNNTUp4ZHpBZVd4Zw": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Lenovo revenue jumps 48% on AI-related sales, beating estimates",
-  "short_headline": "Lenovo revenue up 48% on AI-related sales",
-  "takeaway": "A top PC rival is growing fast on AI demand; we should watch how that shapes its pricing and channel push.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-19T05:47:00.000Z"
- },
- "Modern Retail::https://www.modernretail.co/?p=175595": {
-  "keep": false,
-  "publishedAt": "2026-11-19T05:00:00.000Z"
- },
- "Modern Retail::https://www.modernretail.co/?p=175624": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "OpenAI, Google, Amazon and Walmart bet on agent-led holiday shopping",
-  "short_headline": "Big platforms bet on agent-led holiday shopping",
-  "takeaway": "Agent-led holiday shopping is being tested at scale; we should check how our store appears to shopper agents.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-19T05:00:00.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76591": {
-  "keep": false,
-  "publishedAt": "2026-11-19T05:00:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261119PD218/communications-everlight-2027-growth-packaging.html": {
-  "keep": false,
-  "publishedAt": "2026-11-19T04:40:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261119PD200/samsung-ic-design-2027-12-inch-wafer.html": {
-  "keep": false,
-  "publishedAt": "2026-11-19T04:18:20.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261119VL217/google-hbm-broadcom-mediatek-2027.html": {
-  "keep": false,
-  "publishedAt": "2026-11-19T04:01:06.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261118PD256/automotive-nand-dram-capacity-flash.html": {
-  "keep": false,
-  "publishedAt": "2026-11-19T03:31:22.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261118PD236/probe-card-capacity-samsung-2030-plant.html": {
-  "keep": false,
-  "publishedAt": "2026-11-19T03:06:26.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261118PD255/openai-chatgpt-2026-data.html": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "ChatGPT Wallet lets Pro subscribers buy from merchants through its Dots agent",
-  "short_headline": "ChatGPT Wallet adds agent checkout for Pro users",
-  "takeaway": "Agent checkout inside ChatGPT is live; we should ensure our catalog and checkout work for agent-driven purchases.",
-  "importance": 4,
-  "content_type": "analysis",
-  "competitors": [],
-  "publishedAt": "2026-11-19T02:48:34.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/toys-kids-and-baby/firstcry-expects-mid-to-high-teens-growth-in-h2-fy27-eyes-50-store-additions-qwik-expansion/135975824": {
-  "keep": false,
-  "publishedAt": "2026-11-19T02:43:29.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261118PD260/phison-hpc-pcie-performance-data.html": {
-  "keep": false,
-  "publishedAt": "2026-11-19T02:36:28.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/going-from-market-intelligence-to-market-imagination-may-hold-the-key-to-fmcg-growth-in-india/135975603": {
-  "keep": false,
-  "publishedAt": "2026-11-19T02:30:59.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261119PD214/automakers-chips-2027-capacity-price.html": {
-  "keep": false,
-  "publishedAt": "2026-11-19T02:12:32.000Z"
- },
  "Retail TouchPoints::CBMivAFBVV95cUxQblFXdTlWQlg1Z3hId3V1cTZyRkRSc0NaX19tS282MC1MdE5aMkdmTzRiaUhtWGNXamlMbWJUbXh6Y0RIUHUzUEtFLXJzam1ZR2N6WG01c09ZWUJJSGZ5RjhZcVVsTmRWQ24xMHA0UmJPVGlZQVp2VnptOU40aF8ydTBkajh5djVrUGIyakpCbFpWZXBTcFRlN2Y4MU5ob01zTHNlX05IS21MUkRPT0FSRXppeFVBYzR0U29TNA": {
   "keep": false,
   "publishedAt": "2026-11-19T20:01:20.000Z"
@@ -297,10 +201,6 @@
   "content_type": "analysis",
   "competitors": [],
   "publishedAt": "2026-11-19T21:18:38.000Z"
- },
- "PYMNTS Data::CBMiwwFBVV95cUxNRlplVW1oNnhwX1B2WFc3VjRMeUI0RGJweGIySXR0RGpwdmxFZHFGQWlEZERzd3BNQ2R6Y0pwRVZqQVdrM3FhSTVIai1FM3pDNTBoSkE0MXJ3NzJRek9SN3lHa1FJS3VjcGwxb0djT2xsQzdfYlZvWHEtT2VZUUN1d3ZEQWhkX1IxU2UxUTVGN0VJYjQ0bmthemxEVmF4OUYxdFp2N1h5S21hR3V1aXNlenA5TF9HOWlnN3VmeVR5TUcwUDg": {
-  "keep": false,
-  "publishedAt": "2026-11-19T09:03:47.000Z"
  },
  "DigiTimes::https://www.digitimes.com/news/a20261120VL220/taiwan-nvidia-tsmc-design-ai-server.html": {
   "keep": false,
@@ -616,17 +516,9 @@
   "competitors": [],
   "publishedAt": "2026-11-21T13:53:04.000Z"
  },
- "Reuters::CBMi0wFBVV95cUxQTl9SMXVYalFha1V6ZW9BWWRQTUl5TDE3cUlRcjVFTVdSM3VmNUFxbFhkUWlleTFyaG5KUl9ObFE5dkM1NXk1UkNMZHFVRTNHLXVxdF9DRTN0NUdENEtVbUthWTNHVWkwQk1uZUFIWkp4Z21EVkZmdmRLd1FNUHpMSEIxNzY3b29fTWtsMTduYXJveEhPZmVBdjBPWXFPSXg0bjc0bUU5ZWQyck1QZTltSUdPdE5sLTk1cGZacjY0QVRjTWVTdFctMHYtX3NUdnFHVGIw": {
-  "keep": false,
-  "publishedAt": "2026-11-19T05:41:43.000Z"
- },
  "Retail TouchPoints::CBMiakFVX3lxTFBiR1hSbFdFbzc3ZVZZUnNkUUZfbmtyMlZqelBNVWdNby1CcThTWHNvVzVKVGdYazRsanUxVWZ5MEdRYjMwTWdvbjZrN0I5cUUxUWw2MmJHclVCbkhIMTZGRW9ZZlRMaU1PbGc": {
   "keep": false,
   "publishedAt": "2026-11-20T22:52:39.000Z"
- },
- "Retail TouchPoints::CBMiZkFVX3lxTFBmNHBkUGZNRTVCU0h5Z1Vuc1d2bmZ3OHdra0lWbFZpSnFfX0lhNU5wZ0lFSm02UkJhSmp2WGFHcXRCS0Z3dFlPS1FxRHdZYmVVUG1NaWlOVnpvY1Rzc0VFT3FyRWJiUQ": {
-  "keep": false,
-  "publishedAt": "2026-11-19T08:00:00.000Z"
  },
  "DigiTimes::https://www.digitimes.com/news/a20261120PD243/phison-data-center-2027-launch-commercial.html": {
   "keep": false,
@@ -651,10 +543,6 @@
  "DigiTimes::https://www.digitimes.com/news/a20261120PD206/semco-revenue-samsung-2026-sales.html": {
   "keep": false,
   "publishedAt": "2026-11-22T23:45:56.000Z"
- },
- "Retail TouchPoints::CBMiZkFVX3lxTE5PWHhlc09UWVFZYXVtVUJQTTZIbDZHYThaaS1PZk1tVFliU3JpNG51THlTeGwwS2tXNVJzeWJMQnFMb0RtNkU3ei1YS0VhZ3gyVzJ3ZUUwVGpudFNNWTZXb2NJN25aUQ": {
-  "keep": false,
-  "publishedAt": "2026-11-19T08:00:00.000Z"
  },
  "InternetRetailing::https://internetretailing.net/?p=76613": {
   "keep": true,
