@@ -7048,5 +7048,70 @@
  "DigiTimes::https://www.digitimes.com/news/a20261224VL204/fab-chairman-tata-group-2028-chips.html": {
   "keep": false,
   "publishedAt": "2026-12-24T01:30:32.000Z"
+ },
+ "Inc42::https://inc42.com/?p=586711": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "India's IT ministry flags liability gaps for AI agents that initiate payments",
+  "short_headline": "India eyes rules for AI agents making payments",
+  "takeaway": "Agent checkout rules could shape how we let shopper agents pay in India; we should track liability and data-sharing terms.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-24T15:28:40.000Z"
+ },
+ "Gartner::CBMiV0FVX3lxTFBaYTJ0aG1ydDBYVnRUd0JZT1EtRDN1V2Foc2RIN2o5dFk4alZFZlNVN1ZGQW40Unhsdno1cnpEQXU1U1VEc2xSUGVjTXRwaDhzRVYwUmpxZw": {
+  "keep": false,
+  "publishedAt": "2026-12-24T15:08:42.000Z"
+ },
+ "PYMNTS Data::CBMirwFBVV95cUxOM1RMeWllZkRGTEVWZDc1dFU2eGJrYldNUTdaXzhsUnNoVXRESzVsemNIR25ZS3l3cXFLek1BdklUa2I4UDVxeGI4bXpvLS1TSzVBZmhjV2ZWdWRCc0owMVZra0FHa0dFdnRETHN3NG9jQ2Q3QW5QdE9Qd2dJZjdCRVBQREdBZDlfT1lIWlBFdGdET3hTRWVUN0hoZ1AxQ2xYdVN1b0kyb2UtRHNzSnNn": {
+  "keep": false,
+  "publishedAt": "2026-12-24T14:15:09.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167689": {
+  "keep": false,
+  "publishedAt": "2026-12-24T14:01:49.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167686": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Microsoft and TITAN extend Windows 11 haptic feedback to more mice and PC accessories",
+  "short_headline": "Windows 11 haptics expand to more PC accessories",
+  "takeaway": "Haptic-ready accessories could become an attach-sale feature on our store's Windows PC pages.",
+  "importance": 2,
+  "content_type": "announcement",
+  "competitors": [],
+  "publishedAt": "2026-12-24T14:01:12.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167660": {
+  "keep": false,
+  "publishedAt": "2026-12-24T14:00:23.000Z"
+ },
+ "Inc42::https://inc42.com/?p=586669": {
+  "keep": false,
+  "publishedAt": "2026-12-24T13:33:06.000Z"
+ },
+ "Retail TouchPoints::CBMizAFBVV95cUxPZTVVcTFLNHJNSXdKQnJoLXF0RktiSDlmNGFQcThWUUJSQzYzenhGMTltMUsyb1hubExNdW43Y3hySmZlaV9wMHF0ek9GTVRjX3NUSldodVR0cm1Sc3JmQjRJdlMzVW1xb1haRlJGbVQ5N3E4MC1DaWIwX2FYaDl4NG9zbkFCeTZMVUpNVmgxTG96Nm90OTMySlBsd3dSRTZ2enU2YVhnTlhnSlMtM3Z4QTBQQXRmUUhKVkdaLVl0VWdLTGhKTDVFbENtcE0": {
+  "keep": false,
+  "publishedAt": "2026-12-24T12:02:50.000Z"
+ },
+ "PYMNTS Data::CBMipwFBVV95cUxQZG9JTVFmZ1c1X0RUdER4MXg1NW43Tk85RkpWUHVJWVdaRFVkMzNYemc2YzJycWIzVGI1MnZHOXFUeDBHUEVuVjJpNF9VUXpCWG4zMC1FcW53b0FwTlJIbVR2QTZ1amVheWpweHlmMHEwMzFER0Fjc2tJNHlyaWN6VHQxb3dma3NTdjRzTkFMY2ZJbkNYNFhfcDVWMmVORFEwSWlZQ2p2OA": {
+  "keep": false,
+  "publishedAt": "2026-12-24T09:03:27.000Z"
+ },
+ "Reuters::CBMiyAFBVV95cUxQOW1RTkdULWRwTXl4YVdJemcwQkEtZ3BoS1NRcUR4RjZEZVVteDZudzJfamtTX0x2Y21VM3BmMS1keERTS2ZlbVlnN1NiY2VGbjVDcmRBWENxYVZCb2hvNTN1WTVZT2JSLThHempuNGIxdHdGbWxkTWptRXYwTE5icmdWcm1mcnBlSmxpS1R6bzdDRWVQSk5Xa3pGYjUxRlFXejAtcU15bTlxNktnN1RoWjRjNmpJS1dIZVJpSTFJYXdxaWNDUzAwOQ": {
+  "keep": false,
+  "publishedAt": "2026-12-22T22:42:08.000Z"
+ },
+ "PYMNTS Data::CBMi3AFBVV95cUxNSmlUXzBSVGFlR1pOWkRySG5HT25JeWdtaUhiQklQZ0Y3OWpJaXNRWHNQNm1WN2UyX3VQUnUxZUJRc2ZURGcyTXphc1ZuWlNEN1l5TlBybVhTVFREckhzNTdXZGtEaXBlYW9TX2dkSFF4X0NEUHVuSlY3OC1HcFRLeDB3Y0NyaXM3cWo5ay15V3NhdmNpR085NnRPVTBYRTBibk83Zk9LRVNZSFJXc2pYV3Q5ZDllTWJxRkx0cFAtU01ZV1NzZEZQX3pGdGwxNzNKdkh2d1BMNk95b2V4": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "121 million consumers would tell AI shopping agents to switch stores or skip a purchase over BNPL",
+  "short_headline": "Shoppers would steer AI agents by BNPL options",
+  "takeaway": "Agents may drop stores lacking financing; we should make our instalment options readable to shopper agents.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-24T15:06:51.000Z"
  }
 }
