@@ -7143,5 +7143,87 @@
  "Retail TouchPoints::CBMipAFBVV95cUxNdVFpaC1JemtVN2luZDZ1Um5QTUh4NUgxSjZLS3FQc0xuRkpGTVpPOWRsY3l5RWNzY0F6Ri1CeDdIaGJCTTZxUXo2eGVCQkh6b1NabGFQMHFUN1lQV2xGUDRtcGZQc3BmR0pMbkZpQXpMRWEwOUMwb3RNTndPR0d6YWo5T0NQOTFtQzhheVRXTG5TZGxPWVhjZk5qN2lIWWhwbnIwVA": {
   "keep": false,
   "publishedAt": "2026-12-23T20:00:38.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261224PD224/2026-demand-growth-market-revenue.html": {
+  "keep": false,
+  "publishedAt": "2026-12-24T08:35:00.000Z"
+ },
+ "InternetRetailing::https://internetretailing.net/?p=76812": {
+  "keep": false,
+  "publishedAt": "2026-12-24T08:12:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261224VL223/samsung-2027-1.4nm-tsmc-production.html": {
+  "keep": false,
+  "publishedAt": "2026-12-24T07:30:01.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261224PD221/accton-supply-chain-shipments-aws-taiwan.html": {
+  "keep": false,
+  "publishedAt": "2026-12-24T06:45:40.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261223PD224/materials-2027-wah-hong-pcb-2026.html": {
+  "keep": false,
+  "publishedAt": "2026-12-24T06:20:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261224PD218/mcu-2027-price-growth-demand.html": {
+  "keep": false,
+  "publishedAt": "2026-12-24T05:46:53.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=177195": {
+  "keep": false,
+  "publishedAt": "2026-12-24T05:00:00.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=177519": {
+  "keep": false,
+  "publishedAt": "2026-12-24T05:00:00.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=177622": {
+  "keep": false,
+  "publishedAt": "2026-12-24T05:00:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261224VL214/boe-apple-ipad-air-production-supplier.html": {
+  "keep": false,
+  "publishedAt": "2026-12-24T04:27:23.000Z"
+ },
+ "TrendForce::CBMi2gFBVV95cUxPZ0pNcGVPS1RjLTZRcnpPdEdVMHEycF80YVF6VUhWSVBjRmRpOEVNbWU0aTdLaWdCQk5PenAxT2lwVDVWNUNkVWRJUl9HVl9qd2NxWkhxZUV5UmtLQXFDUXgtSnd4N2U4S0pVM0ItZ1g1M205ZUZDSnhHZUJpcXRZSWM3THg5cjNaT0cyaHNjU2l1dDl6YndicVJfV0x0ZHlhRnRJTVp4TWFQMncwR1hwU0V6UnpYNHF6Wms0MnItMmxFQU9GNENCV1VFUHp2M3lxeGlRNkREX09EUQ": {
+  "keep": false,
+  "publishedAt": "2026-12-24T03:58:21.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261224VL211/samsung-sk-hynix-2028-demand-technology.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Samsung and SK Hynix extend some memory supply deals from five to seven years",
+  "short_headline": "Memory supply deals stretch to seven years",
+  "takeaway": "Long AI contracts lock up memory supply, so we should expect PC memory costs and pricing pressure to persist into 2027.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-24T03:45:51.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261224VL202/pc-2027-government-shipments-2026.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "India keeps laptop and server import permits through 2027 as US trade deal nears",
+  "short_headline": "India extends laptop import permits to 2027",
+  "takeaway": "Suppliers still need Indian approval to ship laptops and servers, so we should plan for licensing lead times if we sell there.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-24T03:35:08.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/food-services/food-industry-body-ifba-seeks-regulatory-clarity-on-no-palm-oil-claims/137001643": {
+  "keep": false,
+  "publishedAt": "2026-12-24T03:23:36.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/apparel-fashion/accessories/fastrack-taps-siddhant-chaturvedi-for-latest-collection-blends-music-and-fashion-in-new-campaign/137001380": {
+  "keep": false,
+  "publishedAt": "2026-12-24T03:12:41.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261224PD210/foxconn-subsidiary-nvidia-automation-robot.html": {
+  "keep": false,
+  "publishedAt": "2026-12-24T01:42:46.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261224VL204/fab-chairman-tata-group-2028-chips.html": {
+  "keep": false,
+  "publishedAt": "2026-12-24T01:30:32.000Z"
  }
 }
