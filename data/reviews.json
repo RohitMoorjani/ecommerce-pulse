@@ -3,83 +3,6 @@
   "keep": false,
   "publishedAt": "2026-11-19T20:01:20.000Z"
  },
- "Retail Dive::https://www.retaildive.com/news/mall-of-america-debuts-ai-concierge-mallie/875089/": {
-  "keep": false,
-  "publishedAt": "2026-11-19T17:33:00.000Z"
- },
- "Retail TouchPoints::CBMisAFBVV95cUxQejNFdGtnWEF1TkhmTmpMNm41SmpCTTVhNUlpQjhSYjZtRVRRamVnYjFBeFlHdHYzMVZic1ZRSkZwZ2VJdEtIc0xDUzBQV2U1dzZ3SzJadVpUQ2o0V2xZdHZxMW0wOGN3UE1sb3JaUURiSDVpRndWUXZmTTc5TVNOVV9sQ2RTWEtpZk9fNXhTZENyYUQ4dk84SjlCcG84TVZrSmZEY2tQOGxYWVlRVzVBag": {
-  "keep": false,
-  "publishedAt": "2026-11-19T17:01:50.000Z"
- },
- "Retail TouchPoints::CBMisAFBVV95cUxQdG1WYUxxVHlyLWVlRmV3OVBobnpyWjdHZllJdFZrRjdvSTNnc2FfaGU3S2l0SEJHYk0wTUlBV3duM2Mtb25HX0dQQWVhS29Tc0tnWVdQRGhGa0pOYVJheEd1M3VySU02aFRKVFNhakgzZF9OYnlzMTFpZmpiRDdkb2lpUlV5MlJUQlBMRzZBOUVxMVJBaHNHeXVaZ3ZrYS1nRmJQcnpBUGZsSXk3ZFZpUg": {
-  "keep": false,
-  "publishedAt": "2026-11-19T17:01:49.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/the-backroom-podcast-department-stores-holiday-season/875199/": {
-  "keep": false,
-  "publishedAt": "2026-11-19T16:56:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/bath-body-works-turnaround-q3-consumer-first-formula/875168/": {
-  "keep": false,
-  "publishedAt": "2026-11-19T16:51:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/tractor-supply-uber-same-day-delivery/874748/": {
-  "keep": false,
-  "publishedAt": "2026-11-19T15:55:00.000Z"
- },
- "CRN::https://www.crn.com/news/ai/2026/anthropic-ipo-caps-a-breakout-year-for-its-claude-partner-network": {
-  "keep": false,
-  "publishedAt": "2026-11-19T15:40:00.000Z"
- },
- "NIQ::CBMiuwFBVV95cUxPMmRrVVU3VWFzQXNoVENESFNvcjFmUE8yd2lEWkhLbC03bUVOWVBOR3pEcXg0d3FPWWxyQXh2clU5U3VxenBldFRMWHh1aXNvWWpES0E4dmd3MnFQQzluLWYzdXJpZzRqRmo2dnNPRDdwbU9rNXZfVmpOTldEckRHYURWalZIX0dibkpGWHdQamZDS3NvQzE2VTA4SlhzSFFBZEVHaVFTMXZkUklsS1RTSzhNRTdaTDdVWXFZ": {
-  "keep": false,
-  "publishedAt": "2026-11-19T15:10:07.000Z"
- },
- "TWICE::https://www.twice.com/?p=167150": {
-  "keep": false,
-  "publishedAt": "2026-11-19T14:01:10.000Z"
- },
- "TWICE::https://www.twice.com/?p=167153": {
-  "keep": false,
-  "publishedAt": "2026-11-19T14:00:46.000Z"
- },
- "CRN::https://www.crn.com/news/data-center/2026/dell-s-denise-millard-on-huge-win-for-partners-with-launch-of-automated-deal-registration-dynamic-pricing": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Dell launches automated deal registration and dynamic pricing for channel partners",
-  "short_headline": "Dell automates partner deals and pricing",
-  "takeaway": "Dell is making partner selling faster and more price-flexible; we should check our own channel pricing agility.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [
-   "Dell"
-  ],
-  "publishedAt": "2026-11-19T14:00:00.000Z"
- },
- "Reuters::CBMiyAFBVV95cUxOWDJfS2RxQlRiZmpGR0xZQmVpdkZqdVR0bzdyRTVFZUctUnFsWUN6cXZlZ2hlSmpVUW0wUnpwOHUtMjBzZGtzVjhhRW13M09vUTJIRG00QXFiMGxMNW1wbDRuZzFlZDUtTldXWlpLWExPajd5Rzc1OWpDN01PVzBPd1BWVG1taWtUamc0Zzh5b1djTFY1cER0SnNsU0NXZ242YmhKUGVRU2JWelVsN3FYT3k1VjlheFlHY2YyNGp2Z2RwbjNJTDF6bQ": {
-  "keep": false,
-  "publishedAt": "2026-11-19T13:52:22.000Z"
- },
- "Global Marketplaces::CBMitAFBVV95cUxOUVlDMFN1aGI1Y2JyeWxMX1Y4V1BOQlBHU3d6Y3YxYWNCbkFXRzhPMDc5TndhWWkyZzRmamRJX21zMnVjVmR1Ynd5TTEwWUpmNzNLbVdHbVBHQkpsVWJwN1d0d1R3bW5fSE8zUVdEWW9KWFBWZWNsckdFWHZRTnpOVTdQMjhtY3FIdGpqRTJuYW15SW1ET3QzVzJVYmctTjFLMzJPdy00MmZpMDRNc0xYNkxkbU8": {
-  "keep": false,
-  "publishedAt": "2026-11-19T13:50:24.000Z"
- },
- "Counterpoint Research::CBMiqAFBVV95cUxOV2pGMHBaSjhmWjVIV0k5VTlmUnNmeTF1aC1sdUlOLXZwNFVGdWxGR2FRRXJuYjNpOUQ0TFVlZ1RPVXhmc2NkZXNRdzdxNFVtU0V4eUFmdEw4Mm53R3NsTkNCT0hOdGlFcVc4WFBuRHVCUkY3UFpYejBWT0dOa01SUFJpMnk0SnhzbXN1UzExZ2hjZnhRMDczamtsSkVYLUMxdGJLM0E2Wnc": {
-  "keep": false,
-  "publishedAt": "2026-11-19T12:28:36.000Z"
- },
- "Retail TouchPoints::CBMizwFBVV95cUxQeFpsMWI3VWJyNGV4S2I0b3lWa253d084YjVKTEdEX2xBeGJWQnRETW14TkRlVTJhd1hvOGpCMWxSYk9qQjhIa2dqUkVRTUVXVDhIeFBCdk5UQ05GbF9VWVdURGo4b0hlaDhOTjZwU05jYmJUTm9aUU1NNUpERE9TODZMcVQtTjFOR3U2dlliSzl5emFndE9Qc3NtUEkzVVpGTVVyQ3pXSHJFM0FNdU1KR0JtRzFpSm5rVWR3ZmQ2bkwxeGFnOHNMVXEzOUZZVWc": {
-  "keep": false,
-  "publishedAt": "2026-11-19T12:18:31.000Z"
- },
- "Retail TouchPoints::CBMixAFBVV95cUxNdjRRSDVUM0UwNU80UXZLZnRudTVsaFNwM05YcXZROEk3cUNPWG02SjlYZmVpWEFBN2pkczMxSnhfdVZNSDVMUWpsbUVUMGJFbkd2QjdJTlN1clVIZ0M3OE9rdjQ5S1NENk1YenpLZnVLX2ZaTDBOTzhxMkR5UHhtQkNrM2FJTEt4ZG14TzZobWVmOHdZOXh3QmRnSzRrLUlXYmZLb0NoZVVyQWZwRTlFUmJuTWFVUTU0T2NzTFIyV1pVQ3JX": {
-  "keep": false,
-  "publishedAt": "2026-11-19T12:02:39.000Z"
- },
- "Retail TouchPoints::CBMixgFBVV95cUxOX2hVQjFmSGMzdVZCUi03SGtQSUdKRFV5eHN0ZldnTG5aRVZrUXNmanlSdjlLUUdubU5LODlFcHpRNkNsRjJ1RVJCTE9TMFQzZGgyNWs0ZXpaajRaQkZKRFlmdWpqVlBaY3pJY1o1dGZGMFZ5UndXUlgzdy1zZ01VakVHbXR5Xy1aWEZpUWxxWndVN3QxSnhhZlZzWktiTFo4eGlQY0lZc3E1T280M3hFaFllQjdKMFVqZFlhSmJ5OEk4S192Y1E": {
-  "keep": false,
-  "publishedAt": "2026-11-19T11:10:05.000Z"
- },
  "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364169": {
   "keep": true,
   "segment": "trends",
@@ -90,83 +13,6 @@
   "content_type": "data",
   "competitors": [],
   "publishedAt": "2026-11-19T19:59:50.000Z"
- },
- "Reuters::CBMitwFBVV95cUxPNkFtMjlFYVZtVmJXQWlvMGtSdGNFZm5xd3JHSlJPaGR4ektBbEZUdWltOGhnbGpPTmNRblVaRFFnSU5KTWxZREdqVmpwTGREOTF0ajFtWkVMcURwY19tX1FkWndWOFlkMVYxTm85N2tjbno0TTNhWDV3VmRqSnJLSWdtUnRFOWxNYWFlWmRxelI2VjhPNkxxaWhIQ1JtYzJaZ0dQNmlxREd4dDY3S0o5N28zbkk0NXM": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "Amazon warns NYC delivery bill could add up to $5 per order",
-  "short_headline": "Amazon: NYC bill could add $5 per order",
-  "takeaway": "Delivery cost rules could raise prices on marketplace orders in New York; watch effects on our sales there.",
-  "importance": 2,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-19T18:43:01.000Z"
- },
- "Circana::CBMixgFBVV95cUxOVFdtbW9kRlFwM2JlTGZqbmo5TWdyQXVSX24yaHNFUF8tRmZBWG90amt2dm1STVZWa2NZSEdnVmxXbmd4Vkc5dW1CVHpaTURIdUlrZGxoZC12VFZ3SEZaR0VldS1TWU9FaTJETnVpWm9tNGdMOUpJak81cHBBZk9yV1ZxTW1oWFBRZHNaU3lZM2RlRDQwQWY0eHZBZ196LTh5YUNIMzRJcmRNMTROdEZrZTR6SVNoZEZ4ZnJ5UGdYdW10ZW1hd3c": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "Circana: holiday tech shoppers who skipped back-to-school may be key buyers",
-  "short_headline": "Circana: skipped back-to-school, buy now",
-  "takeaway": "Tech buyers who held off in back-to-school are a holiday target; we could aim offers at them.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-19T18:35:10.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/instagram-creators-add-amazon-affiliate-links-reels-posts/874889/": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "Instagram lets creators add Amazon affiliate links to Reels and posts, no cut",
-  "short_headline": "Instagram adds Amazon affiliate links",
-  "takeaway": "Creator-driven Amazon traffic grows; we should consider affiliate and creator programs for our products there.",
-  "importance": 3,
-  "content_type": "announcement",
-  "competitors": [],
-  "publishedAt": "2026-11-19T16:35:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/walmart-ecommerce-boom-fulfillment-speed-q3-earnings/875166/": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "Walmart U.S. e-commerce grows 23% in Q3 as fulfillment speed sets it apart",
-  "short_headline": "Walmart U.S. e-commerce up 23% on speed",
-  "takeaway": "Delivery speed is driving share at a key electronics channel; our marketplace delivery promises need to match.",
-  "importance": 4,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-19T15:54:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/target-ai-shopping-assistant-drives-sales-q3/875106/": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Target’s Ask Target AI assistant shows early sales lift in beta",
-  "short_headline": "Target AI assistant lifts sales",
-  "takeaway": "A major retailer reports AI assistant results; we should test comparable guided shopping in our store.",
-  "importance": 4,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-19T14:16:00.000Z"
- },
- "TWICE::https://www.twice.com/?p=167167": {
-  "keep": true,
-  "segment": "plays",
-  "headline": "Study: partial returnless refunds can cut return costs and boost repeat purchases",
-  "short_headline": "Returnless refunds may lift repeat buying",
-  "takeaway": "Returnless partial refunds could lower our return costs on low-value accessories; worth testing.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-19T14:01:23.000Z"
- },
- "NRF::CBMirwFBVV95cUxPU0hkTHR6ZUFsNFVfdTJ1Ui1xbE9qR1VBMGlsYXRKdENmM240dHA3LVJkMllaNzFEZTRGYXJtLXNPRlluMzV0YmNjdGlXalJtMXBJbzFtMy1KY2JqRXpzZFVDQVVnT3Q0SGVIaGYtRHJEazlCMWlJNDNvalYzRUthRFlFR2NQWmhDdXh5emdXR0F3QmllZGUwLW9KMUROdF9hR3dTRC05S0lMbExsaWk4": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "NRF expects 183 million consumers to shop over Thanksgiving weekend",
-  "short_headline": "NRF: 183M to shop Thanksgiving weekend",
-  "takeaway": "Peak holiday traffic is forecast to be large; our store and fulfillment should be ready for the Black Friday surge.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-19T11:42:42.000Z"
  },
  "DigiTimes::https://www.digitimes.com/news/a20261119PD230/management-price-ic-2027-cost.html": {
   "keep": false,
@@ -314,10 +160,6 @@
   "keep": false,
   "publishedAt": "2026-11-19T18:53:43.000Z"
  },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/industry/indias-retail-sales-rise-8-pc-in-september-2026-as-festive-demand-builds-report/135987861": {
-  "keep": false,
-  "publishedAt": "2026-11-19T11:01:23.000Z"
- },
  "PYMNTS::https://www.pymnts.com/?p=4414261": {
   "keep": true,
   "segment": "agentic",
@@ -435,17 +277,6 @@
  "ETRetail::https://retail.economictimes.indiatimes.com/news/apparel-fashion/accessories/titans-helios-luxe-targets-40-50-stores-in-3-years-eyes-deeper-play-in-rs-13000-crore-accessible-luxury-watch-market/136023389": {
   "keep": false,
   "publishedAt": "2026-11-20T11:01:26.000Z"
- },
- "Reuters::CBMiqwFBVV95cUxPVnhGUG1nbm9rVTg5SFJ0MllZSEhYNG9LNEZ3TE1Ncm0yYVkyYXUtQ0lyVFh4QVFoTk1sR1dsOThpXzhkYmx5bFRrM2V3ZC1BYklpdllzU0xiT1JpT2xLNGJtcXhhQVJhUGpVQ3gydnN2WEpmNGFIOXFUczRfNTNLQk1rMVU0QjRGeVM4VF9nbG9wWnBwb280WFdUQU1Ud0NGbzBsZnRvLVhaaTg": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "Walmart nudges up annual forecasts ahead of crucial holiday season",
-  "short_headline": "Walmart raises annual forecasts before holidays",
-  "takeaway": "Walmart’s upbeat outlook signals strong holiday demand on a key channel for our products.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-19T13:22:23.000Z"
  },
  "Retail TouchPoints::CBMixgFBVV95cUxOc3c0SVhlNnF2ZmlRaUwxYnVWSnRid1haSE82ZjFvNHJYSVBUUFNYYzVKMTZ3NHdIa01KNEEwV3RYYjdrNlVuWnY5SUllR1RVb0VnRS1iRVNBV2hxMGY4dXl1Ym9nazAwaFBla1JhZXZKMk9Pdkd5WmF6dXNjSXRHZ2NxaU1CNXRPd1RJc1NoZW15RWZnQnlpOVV5Vm1FM1FCSjAxblh1T2N3T0tqbW01Y2x0Ti1KN1M0U0xndDVvX3g3eVRYcnc": {
   "keep": false,
@@ -773,10 +604,6 @@
  "IDC::CBMiYkFVX3lxTE5KSGlabTVoRjVzSjN5WEZWYXVHSjI0cnhIZWR5cVUxQWFPUkdFTVpwVlpPd3h5elUzcHdoNTNvQXlrTlVWQjQ0eVRTakdORnBqQkpOOEVUT09yekRzcGJlR0hB": {
   "keep": false,
   "publishedAt": "2026-11-21T08:21:44.000Z"
- },
- "Reuters::CBMitAFBVV95cUxOUVlDMFN1aGI1Y2JyeWxMX1Y4V1BOQlBHU3d6Y3YxYWNCbkFXRzhPMDc5TndhWWkyZzRmamRJX21zMnVjVmR1Ynd5TTEwWUpmNzNLbVdHbVBHQkpsVWJwN1d0d1R3bW5fSE8zUVdEWW9KWFBWZWNsckdFWHZRTnpOVTdQMjhtY3FIdGpqRTJuYW15SW1ET3QzVzJVYmctTjFLMzJPdy00MmZpMDRNc0xYNkxkbU8": {
-  "keep": false,
-  "publishedAt": "2026-11-19T18:41:00.000Z"
  },
  "Retail TouchPoints::CBMi0wFBVV95cUxQcUtWVU5leGdySm4yVS1KN19LNGZhNDRDbjJVLVlGX1hPVEhhQ3RHdldKZjlOcDg3anVHdlpTR3lWU0RZd3lncFQzcWtLT0VqVjdrZkpMbmhSNnV0RXFYUmFOOWR4NGdlVXdGZWdzTXVwMW9ZcHhyWkd2ell5ellvd0I3VVhNSWo1Mk5aQS15LS1MOS1pc0x1UEhab003d0RzMVFMdy1NVkJmWTJVbXZ6YWVsR1Nic2NXU2hEVWV4WnhqdTQtMXZZY1dYMmREVHBNV1hV": {
   "keep": false,
@@ -1285,10 +1112,6 @@
  "Counterpoint Research::CBMiekFVX3lxTE5PbXQ4NW9DTXgyU0dfc1kzMmYwZnpaYXJrTnpyUFJtWHZ0dDcwbWhpREtVSG82Y2YxaUdBbld3VTZVWDlpN29Ea21JTGF2WWdLeDJiN2dfaXJkTzVPWmJLaVh6N2RxRW5hbFNzYUVsamRvblVDdWlWUURn": {
   "keep": false,
   "publishedAt": "2026-11-23T08:00:00.000Z"
- },
- "Global Marketplaces::CBMiyAFBVV95cUxOWDJfS2RxQlRiZmpGR0xZQmVpdkZqdVR0bzdyRTVFZUctUnFsWUN6cXZlZ2hlSmpVUW0wUnpwOHUtMjBzZGtzVjhhRW13M09vUTJIRG00QXFiMGxMNW1wbDRuZzFlZDUtTldXWlpLWExPajd5Rzc1OWpDN01PVzBPd1BWVG1taWtUamc0Zzh5b1djTFY1cER0SnNsU0NXZ242YmhKUGVRU2JWelVsN3FYT3k1VjlheFlHY2YyNGp2Z2RwbjNJTDF6bQ": {
-  "keep": false,
-  "publishedAt": "2026-11-19T13:52:22.000Z"
  },
  "Inc42::https://inc42.com/?p=582164": {
   "keep": true,
