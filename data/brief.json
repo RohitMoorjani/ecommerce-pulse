@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-23T21:50:41.756Z",
+ "updatedAt": "2026-12-24T03:50:33.962Z",
  "title": "Shoppers and agents now start online, so our store must serve both",
- "summary": "Cyber Monday hit a record $15.6B with AI traffic to retail sites up 91% (Adobe). Amazon let the Instinct agent browse but routes checkout via Alexa; Walmart, Newegg and Gap adapted sites for agents. Omdia sees China PC shipments down 9%.",
+ "summary": "Cyber Monday hit a record $15.6B with AI traffic to retail sites up 91% (Adobe). Amazon let the Instinct agent browse but routes checkout via Alexa. Omdia sees China PC shipments down 9%; Clevo cites PCB and GPU shortages.",
  "points": [
   {
    "headline": "AI agents are becoming a real traffic and checkout channel",
@@ -32,12 +32,13 @@
    ]
   },
   {
-   "headline": "PC shipments are set to shrink, raising competition for each sale",
-   "detail": "Omdia sees China PC shipments down 9% in 3Q26 and 14% in 2027; Counterpoint expects global contraction in 2026 and 2027. We should plan regional demand and premium mix.",
+   "headline": "PC shipments are set to shrink while component supply stays tight",
+   "detail": "Omdia sees China PC shipments down 9% in 3Q26; Counterpoint expects global contraction in 2026-27. Clevo flags PCB and GPU shortages. We should plan regional demand and premium mix.",
    "segment": "pc",
    "storyIds": [
     "Omdia::CBMi3AFBVV95cUxPVldkby1TSEQ5QU9Oa3g5WGd5bC0xMXltRmZvNUJTM1BrTEJrZ3hoemdFenVINzhzTWtnZFo0YmZxYVgwS3JZVUZZVm5QUHNEZUFaXzlobTJNMm5uOXlYS0FGeDhFQVBPUThKS0F5emNUSGd4TGNXWGgxVGxCTlZFbHdkMHdscmxsNndTd1NnTm1aQWxpZG0tZkl0VGIxVVFJSk0weHJSUW5wc3dTMHQtdUdoOHV6eXBwbTRscXd2Y19tU0ctZ21lQVduTThRTGVTOHAxRGxQYjdDY3JI",
-    "Counterpoint Research::CBMihwFBVV95cUxPaF9nMkhFX1hxaW1lSEI2Rk5OLTFveEE0eldoZ1ZoU2xoeWhqbzc0QTFSMl9PRVliWmF3Z214TGt4TGd5MDd4ZzlDczZYSWZYWV9Nd2V5bVA2aE16MHpFcDBmZnFaNmNQbmF2Z1BKTUNfRWtYLWRIUkU4bFlKeHNJSmoydnFYRXM"
+    "Counterpoint Research::CBMihwFBVV95cUxPaF9nMkhFX1hxaW1lSEI2Rk5OLTFveEE0eldoZ1ZoU2xoeWhqbzc0QTFSMl9PRVliWmF3Z214TGt4TGd5MDd4ZzlDczZYSWZYWV9Nd2V5bVA2aE16MHpFcDBmZnFaNmNQbmF2Z1BKTUNfRWtYLWRIUkU4bFlKeHNJSmoydnFYRXM",
+    "DigiTimes::https://www.digitimes.com/news/a20261223PD240/clevo-2027-growth-pcb-revenue.html"
    ]
   }
  ]

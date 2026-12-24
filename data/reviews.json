@@ -7201,5 +7201,59 @@
  "Global Marketplaces::CBMivgFBVV95cUxNa2ZIeDlCcDBmak5xRERXSjBndVZwWF9GOVVYVXBpQnJSX1FORDhHZnRYTFFySmVLSHpUZmFlLXhnZUZwRktRbkUzTmk2bzRFWW9IWVNkdlpkUXl3SThYMlJvb0tqOFlNVWJBSXJuQmlVODlMcTFWY25lZmVHOUFNMjBBX0FYSWtsNE1oN0tSSWpsWTVFYVNzcUFLbWMyWG94YjJDUXdRLWUybmhSajE1S2NoUWRvMnFpUUJwNGZ3": {
   "keep": false,
   "publishedAt": "2026-12-21T12:02:52.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261224VL203/samsung-expansion-exports-manufacturing-asia.html": {
+  "keep": false,
+  "publishedAt": "2026-12-24T01:22:56.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261223VL218/samsung-cooling-data-center-lg-lg-electronics.html": {
+  "keep": false,
+  "publishedAt": "2026-12-24T01:18:47.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261223VL219/expansion-production-2027-manufacturing-sk-hynix.html": {
+  "keep": false,
+  "publishedAt": "2026-12-24T01:16:48.000Z"
+ },
+ "Counterpoint Research::CBMipgFBVV95cUxQMWdyazhybVdIV2k5SlFOZFY0a1JDTHpYVmhqbWpYNUw5bG5BaTVMLVdtdGVKbU9halpHQ0l6NzJPRzFaMXY5TkdMSGVGOVRjd0FtcmF6MVJ3WUItbHo2eGgzMlBTTE53WV80d2pseVBnSlZxdC1sdGE2SF96TVNCWkU5S1VWZWRjQmdDRkZjSlR4QXZjZjFGcWNiX2lSN1M5ZjNpQzNR": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Counterpoint previews PC and display trends and expectations for CES 2027",
+  "short_headline": "Counterpoint previews PC and display trends for CES 2027",
+  "takeaway": "We should compare these CES 2027 expectations with our own PC and display launch and pricing plans.",
+  "importance": 2,
+  "content_type": "analysis",
+  "competitors": [],
+  "publishedAt": "2026-12-24T00:45:42.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261223PD240/clevo-2027-growth-pcb-revenue.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Clevo targets higher notebook shipments and prices in 2027 as AI PC demand rises",
+  "short_headline": "Clevo targets higher 2027 notebook shipments, prices",
+  "takeaway": "PCB and GPU shortages could cap supply, so we should expect tighter availability and firmer notebook pricing in 2027.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-24T00:34:46.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261223PD238/samsung-exynos-ap-cpu-performance.html": {
+  "keep": false,
+  "publishedAt": "2026-12-23T23:58:53.000Z"
+ },
+ "Retail TouchPoints::CBMiwgFBVV95cUxNNDVYbjlUdEdJVnYwMzNFQUJ1Tm9hTm1hRXJHNDNMbXh6UEZnTy1MREhJajIzend6UGlfVkZrdmRnMThneTN0ZWxYV1RtX245ekdLbkRDdm5FTnY2ckRJeEFrZWdocUt5Y3lFYW1hY2FUaWxUa2FtNmsxY0pTRTZteWZkbUo5Mk9YWnQwUTB0VmIwRnA0cHZlT0F4R25FdktWREpxRVdnR09jeXRMS0hhVkczZ19QQjBaalplZEJ3X1IyZw": {
+  "keep": false,
+  "publishedAt": "2026-12-23T21:06:27.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=177645": {
+  "keep": false,
+  "publishedAt": "2026-12-23T21:05:30.000Z"
+ },
+ "PYMNTS Data::CBMirwFBVV95cUxOelZuWmZwRXRSTUFmenQ5YUxob3kyXzE5d1FxTGhhbjJmdUJGQVhYX0R2Unl4UU9LVUNuTHFScnRrU1c0b205UkdWT2lqM2VweThHMUxOaVRUQmhqTFdCa0Jla2tJaERrLUg1QXRsemEtekZ6Smd0dzhWaUlhNFdGWjM1Sm1UOWhKTkFRLU95d2EzQjFGMVVqQURWdUtiWmhDVVZzNjBwYkJsZnczeFFZ": {
+  "keep": false,
+  "publishedAt": "2026-12-23T20:38:25.000Z"
+ },
+ "Retail TouchPoints::CBMipAFBVV95cUxNdVFpaC1JemtVN2luZDZ1Um5QTUh4NUgxSjZLS3FQc0xuRkpGTVpPOWRsY3l5RWNzY0F6Ri1CeDdIaGJCTTZxUXo2eGVCQkh6b1NabGFQMHFUN1lQV2xGUDRtcGZQc3BmR0pMbkZpQXpMRWEwOUMwb3RNTndPR0d6YWo5T0NQOTFtQzhheVRXTG5TZGxPWVhjZk5qN2lIWWhwbnIwVA": {
+  "keep": false,
+  "publishedAt": "2026-12-23T20:00:38.000Z"
  }
 }
