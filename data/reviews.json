@@ -7036,5 +7036,32 @@
   "content_type": "data",
   "competitors": [],
   "publishedAt": "2026-12-24T15:06:51.000Z"
+ },
+ "Retail TouchPoints::CBMiV0FVX3lxTE9MM21Xc2NhSWdtYU5jdUVtaDQwVmJmd1RUQ3hWb0EwVzZieTBYbEZsVk9zaDRXejlHMU4xdDJjT3YyUV9MV1hyamwxakZ6RmxYd1pIaFEzUQ": {
+  "keep": false,
+  "publishedAt": "2026-12-24T21:21:58.000Z"
+ },
+ "PYMNTS::https://www.pymnts.com/?p=4497816": {
+  "keep": false,
+  "publishedAt": "2026-12-24T21:10:21.000Z"
+ },
+ "IDC::CBMigAFBVV95cUxPbTlHTkN0dTFEeUVfSHhvVHJmMC1Xd09YOUM3YmJKcDlxaF8tQ0Z1dVBadmlBOVpYeUpiSDMweWxNVVhqWTl0dXBFSUQzZTZQV3o1NGRsY1hsOTVJaVJtUzhQMy1LZFM3aUlHcFhfQ0J6MzBMSGVxQU5WUXRuM2pyYw": {
+  "keep": false,
+  "publishedAt": "2026-12-24T03:40:26.000Z"
+ },
+ "PYMNTS Data::CBMinwFBVV95cUxQNG5IcE1oVS1nRnZNZEtrVFZuTmZrSGhubXFQdXVNbEViVGFia2Foc1lscGd5ZFBGYlJ1ZDVMR0Q1ZXltMFc5OFVTQ0NVQms0OThPeENrZWtveEVNMnRmRWVaMXVUczg4U3lycG5ZTnFZcFNNZ3ZoU0ZRaUk0eU93RG10eGRIRWM1anJsSDNpa2FsRWlVOVlGTXhhNVBEWlk": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Mastercard: electronics spending is powering holiday sales",
+  "short_headline": "Electronics spending drives holiday sales",
+  "takeaway": "Electronics are leading holiday demand, so we should keep PC and accessory offers and stock strong through the late-season push.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-23T14:07:47.000Z"
+ },
+ "Reuters::CBMi2gFBVV95cUxQR1NjaTFZUG9BRy1qUWpmaG5zdm5MZ0VfMlBRbVF2a3YySUdLckE0WTRTLWF2RHZvdWowMVNlX3pqSjJWWFVSS09lSFFSSGlJUXBMVU9IZ1ptbWxpVU1vdDJfZTdfLTdaRlRkLUpHbXE5Y09XcVMyNzJDVGMwT2ZUTmNCZUQ0VERnaDBROTR3XzZNUWRNM0ZDRVo3dy1GSWpYMVpkd2MwRm5hTE44elBGdnVvWnJIR0hBRW9HbFBXT240Qy1lOUVCb1JvWFVwMjdpMXF0THhPMFE0dw": {
+  "keep": false,
+  "publishedAt": "2026-12-22T15:38:17.000Z"
  }
 }

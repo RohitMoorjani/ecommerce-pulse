@@ -1,42 +1,40 @@
 {
- "updatedAt": "2026-12-24T18:51:05.767Z",
- "title": "Win the AI agent's pick: make our store easy for shopper agents to buy from",
- "summary": "Cyber Monday hit a record $15.6B with AI traffic to retail sites up 91% (Adobe). Amazon let Instinct browse but routes checkout via Alexa; Google extended UCP checkout to YouTube ads. Omdia sees China PC shipments down 9%; NIQ saw UK tech volumes at a low.",
+ "updatedAt": "2026-12-25T03:50:57.333Z",
+ "title": "AI now shapes how people shop, so our store must be agent-ready",
+ "summary": "Cyber Monday hit a record $15.6B with AI traffic to retail sites up 91% (Adobe). Amazon let the Instinct agent browse its catalogue but requires checkout via Alexa. Counterpoint sees PC shipments shrinking in 2026-27; Omdia: China -9% in 3Q26.",
  "points": [
   {
-   "headline": "AI agents are becoming a real traffic and checkout channel",
-   "detail": "AI traffic to retail sites rose 91% on Cyber Monday (Adobe); Google extended UCP checkout. We should make our listings, pricing and checkout readable to shopper agents.",
-   "segment": "agentic",
+   "headline": "AI-referred traffic is material at peak events",
+   "detail": "Adobe: Cyber Monday reached a record $15.6B online, with AI traffic to retail sites up 91%. We should track AI referrals and make our store content readable to AI assistants.",
+   "segment": "trends",
    "storyIds": [
     "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
-    "Retail TouchPoints::CBMixgFBVV95cUxON1ZqcUNkUXhGMEhVaE9yQzM2UmpEWjZCaUoxVmYwbk9HNG1NODRscXpfVmpKNW1hb1BwbjJZVmJHNzR6bFNnREdHRG9qNGgtNmE5cHRWaEpFWHZXd2s5TVhVbUM4Mno3aEpvSUh4WmVlRXFaWHNnNmxpeHNGdExfUzQya1RrMHU1YlhrejNmVU9KMm5KMURFZXRCSVlkc012MmJEbHo1SG5iS184dFBPakt0eU4yX1lOS1VCWmQzQ2RCVlN0NEE"
+    "Retail Dive::https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/"
    ]
   },
   {
-   "headline": "Amazon lets outside agents browse but keeps checkout under its control",
-   "detail": "The Instinct agent can browse Amazon, but purchases must run through Alexa for Shopping. Gatekeepers may shape agent-led sales, so we should keep our own direct agent checkout path.",
+   "headline": "Amazon lets outside agents in, but keeps checkout under Alexa",
+   "detail": "Amazon opened its catalogue to the Instinct agent, yet purchases must run through Alexa for Shopping. We should plan how our listings appear to agents and who controls checkout.",
    "segment": "agentic",
    "storyIds": [
-    "TechCrunch::https://techcrunch.com/?p=3201831",
+    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364746",
     "Retail Dive::https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/"
    ]
   },
   {
-   "headline": "Financing now influences which stores agents recommend",
-   "detail": "121 million consumers would tell AI agents to switch stores or skip a purchase over BNPL, and India's IT ministry flagged liability gaps for agent payments. We should make financing visible to agents.",
-   "segment": "agentic",
+   "headline": "PC market is contracting, so every sale is harder to win",
+   "detail": "Counterpoint expects global PC shipments to contract in 2026 and 2027; Omdia sees China down 9% in 3Q26. We should weigh premium configurations and regional channel mix.",
+   "segment": "pc",
    "storyIds": [
-    "PYMNTS Data::CBMi3AFBVV95cUxNSmlUXzBSVGFlR1pOWkRySG5HT25JeWdtaUhiQklQZ0Y3OWpJaXNRWHNQNm1WN2UyX3VQUnUxZUJRc2ZURGcyTXphc1ZuWlNEN1l5TlBybVhTVFREckhzNTdXZGtEaXBlYW9TX2dkSFF4X0NEUHVuSlY3OC1HcFRLeDB3Y0NyaXM3cWo5ay15V3NhdmNpR085NnRPVTBYRTBibk83Zk9LRVNZSFJXc2pYV3Q5ZDllTWJxRkx0cFAtU01ZV1NzZEZQX3pGdGwxNzNKdkh2d1BMNk95b2V4",
-    "Inc42::https://inc42.com/?p=586711"
+    "Counterpoint Research::CBMihwFBVV95cUxPaF9nMkhFX1hxaW1lSEI2Rk5OLTFveEE0eldoZ1ZoU2xoeWhqbzc0QTFSMl9PRVliWmF3Z214TGt4TGd5MDd4ZzlDczZYSWZYWV9Nd2V5bVA2aE16MHpFcDBmZnFaNmNQbmF2Z1BKTUNfRWtYLWRIUkU4bFlKeHNJSmoydnFYRXM",
+    "Omdia::CBMi3AFBVV95cUxPVldkby1TSEQ5QU9Oa3g5WGd5bC0xMXltRmZvNUJTM1BrTEJrZ3hoemdFenVINzhzTWtnZFo0YmZxYVgwS3JZVUZZVm5QUHNEZUFaXzlobTJNMm5uOXlYS0FGeDhFQVBPUThKS0F5emNUSGd4TGNXWGgxVGxCTlZFbHdkMHdscmxsNndTd1NnTm1aQWxpZG0tZkl0VGIxVVFJSk0weHJSUW5wc3dTMHQtdUdoOHV6eXBwbTRscXd2Y19tU0ctZ21lQVduTThRTGVTOHAxRGxQYjdDY3JI"
    ]
   },
   {
-   "headline": "PC demand is softening, so each sale needs a stronger value case",
-   "detail": "Omdia sees China PC shipments down 9% in 3Q26 and Counterpoint expects global contraction in 2026-27; NIQ saw UK tech volumes at a low. We should lean on value and financing offers.",
-   "segment": "pc",
+   "headline": "Tech demand is strong online but uneven by market",
+   "detail": "NIQ: UK tech and durables volumes fell to their lowest over Black Friday, while US online spend rose 11% (Reuters). We should lean on value and financing, not volume discounting.",
+   "segment": "trends",
    "storyIds": [
-    "Omdia::CBMi3AFBVV95cUxPVldkby1TSEQ5QU9Oa3g5WGd5bC0xMXltRmZvNUJTM1BrTEJrZ3hoemdFenVINzhzTWtnZFo0YmZxYVgwS3JZVUZZVm5QUHNEZUFaXzlobTJNMm5uOXlYS0FGeDhFQVBPUThKS0F5emNUSGd4TGNXWGgxVGxCTlZFbHdkMHdscmxsNndTd1NnTm1aQWxpZG0tZkl0VGIxVVFJSk0weHJSUW5wc3dTMHQtdUdoOHV6eXBwbTRscXd2Y19tU0ctZ21lQVduTThRTGVTOHAxRGxQYjdDY3JI",
-    "Counterpoint Research::CBMihwFBVV95cUxPaF9nMkhFX1hxaW1lSEI2Rk5OLTFveEE0eldoZ1ZoU2xoeWhqbzc0QTFSMl9PRVliWmF3Z214TGt4TGd5MDd4ZzlDczZYSWZYWV9Nd2V5bVA2aE16MHpFcDBmZnFaNmNQbmF2Z1BKTUNfRWtYLWRIUkU4bFlKeHNJSmoydnFYRXM",
     "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s"
    ]
   }
