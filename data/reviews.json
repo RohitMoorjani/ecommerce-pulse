@@ -1,53 +1,4 @@
 {
- "Retail TouchPoints::CBMivAFBVV95cUxQblFXdTlWQlg1Z3hId3V1cTZyRkRSc0NaX19tS282MC1MdE5aMkdmTzRiaUhtWGNXamlMbWJUbXh6Y0RIUHUzUEtFLXJzam1ZR2N6WG01c09ZWUJJSGZ5RjhZcVVsTmRWQ24xMHA0UmJPVGlZQVp2VnptOU40aF8ydTBkajh5djVrUGIyakpCbFpWZXBTcFRlN2Y4MU5ob01zTHNlX05IS21MUkRPT0FSRXppeFVBYzR0U29TNA": {
-  "keep": false,
-  "publishedAt": "2026-11-19T20:01:20.000Z"
- },
- "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364169": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "2026 holiday forecasts point to online sales growth similar to 2025",
-  "short_headline": "2026 holiday e-commerce growth tracks 2025",
-  "takeaway": "Steady growth means share gains must come from conversion and experience, not a rising tide.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-19T19:59:50.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261119PD230/management-price-ic-2027-cost.html": {
-  "keep": false,
-  "publishedAt": "2026-11-19T23:45:33.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261119VL223/samsung-austin-plant-spacex-business.html": {
-  "keep": false,
-  "publishedAt": "2026-11-19T23:44:02.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261119PD226/samsung-investment-growth-demand-expansion.html": {
-  "keep": false,
-  "publishedAt": "2026-11-19T23:43:25.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261119PD207/samsung-2026-business-mobile-price.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Samsung memory costs for phones jump 263% as device prices rise 13%",
-  "short_headline": "Samsung memory costs up 263%, phone prices up 13%",
-  "takeaway": "AI server demand is squeezing device memory supply; we should expect similar cost pressure on PC and tablet pricing and plan promotions accordingly.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-19T23:39:42.000Z"
- },
- "PYMNTS Data::CBMiwgFBVV95cUxNb040UjZ6b1BCRWp1TkU0QXI0Z0hmemZNRW13M2RjNjEzb0FWNjR4YUQ1ek9UNFBITjBsaGJNSF9pejJkX1FfV3I1R0YxZDVHZWFYY0VBNFRQSzh3ajRSU0tUQW5RUnhFdlNGTVQtS21JaEZyc1NZTjFVRzY2RlZuY1hkYmw4UW9lOHZJenVWNXR1SlI3ekk2aUlzdG03emRuSkRVOHZzX1BBaFFMSUp3TTNoWGtnV2pjSHpsRXJneFZDZw": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Panel debates who pays when AI shopping agents exceed consumers’ instructions",
-  "short_headline": "Who pays when AI agents overstep consumer orders",
-  "takeaway": "Liability for agent-made purchases is unresolved; we should watch refund and dispute rules before enabling agent checkout in our store.",
-  "importance": 2,
-  "content_type": "analysis",
-  "competitors": [],
-  "publishedAt": "2026-11-19T21:18:38.000Z"
- },
  "DigiTimes::https://www.digitimes.com/news/a20261120VL220/taiwan-nvidia-tsmc-design-ai-server.html": {
   "keep": false,
   "publishedAt": "2026-11-20T09:18:25.000Z"
@@ -143,22 +94,6 @@
  "DigiTimes::https://www.digitimes.com/news/a20261120PD204/samsung-memory-module-efficiency-data-bandwidth.html": {
   "keep": false,
   "publishedAt": "2026-11-20T02:13:51.000Z"
- },
- "Reuters::CBMixgFBVV95cUxPaTd1eVE5S2xQcjlEOVRmZXJvSW5tYWZoRkplVkRESkRkRXNDQWl6bTB6czdOanJsWGNDV05nc3c4Mk5aVGZLaHRHa1NjSFUwWlFsUGVHYVBXT1htSTRwS3IweEJYQ0FNQlZqYkhrZUhNeXJpOUhBVjBXVG1iY1hnRGg0b1BWbmNESTZPcTZtd3dFUGZIeElZXzg5V21YLU5oMGNXZURoNTY4ZnJMZGZoZmR2QVhEYlBZMEcwSWJMaXVYdHBNTVE": {
-  "keep": false,
-  "publishedAt": "2026-11-19T23:21:40.000Z"
- },
- "Reuters::CBMivwFBVV95cUxNYU5ObTBXcWZTQ195ZXNJRDVMbjVsZm9OenNaMnpqYUJ2eld5TE5reTBrZ3lwN3NHNEZyR2N5TlJlSHU5NE5DdTVSM3EySFBMSGZRNHVMcGk5RmgxeVY5UlFfRk82MzRQMG1BX3FXRGdGd0FBMTJzdFduMFpDdEpmLXI5ZFMzY3cyNGZFbHhBQ2hEWkEzNERnd1hKVGpTVW1OZDU2Zm9STTYtYnpsc0xyOHoxWm95enZPTEd3bUpaWQ": {
-  "keep": false,
-  "publishedAt": "2026-11-19T23:00:29.000Z"
- },
- "Retail TouchPoints::CBMixgFBVV95cUxPQ09NcU0zcldORHpZQzRLYlVXanFXNkJrcHp5QnFLaTNaZjd6NnZjNkNPSHNrdzAwcHlVb0dfa1BtT3hDS3Bacnd5b28tMVlNdTJVM1ZCOUttanhfN29EMTBPWk9fNzhrLWZvbl93OHZSaTdwS1hjcVB1M0NSLTI4RWFvYWtMTFZvckh2a2Fhb3hlUDUyWjFzQnd3NENtdkZqLXRBQXFpaC1YdTlKLWc1Q3k2bmRKbk5DemFmZkh1T00weld6dWc": {
-  "keep": false,
-  "publishedAt": "2026-11-19T22:03:27.000Z"
- },
- "Reuters::CBMiqwFBVV95cUxOZ2xQTy03dlU5bzBXZEhoMTh3S0FVLW1xSVZxbktMcVJsSW9RRENvVUx2TU9IU2FEWWlnU1QwNk5JaVR3SUwyd2pSYl9UUTNBdXRXSVFScXRZOW5vcS1SX2tPRWhVOEZ1cmFHS2tfS3VsU0ZrbG5sYkw2SW9fR1NMRTJiblgwb3lEcFk2YjJMY0c0TFhVMk1CaFBIa2tVeVlYQ21vbVZJM3VqOVE": {
-  "keep": false,
-  "publishedAt": "2026-11-19T18:53:43.000Z"
  },
  "PYMNTS::https://www.pymnts.com/?p=4414261": {
   "keep": true,
@@ -300,10 +235,6 @@
  "TrendForce::CBMizAFBVV95cUxPYW5Sc0JHVkE2NmQ3VVZGcTZVdTBNZVBwY2Mwd3RkczZ3dXF1Ny1ZcW5RWEFzNG1ISEhZUXlKRlMxanJxblJGSU1pX1VZbEJqS193QzE1ZUg2bXhYcjdoVHJxQzVBZXNocnV6QjJvVUQza0stOVhSS25qT2pSRFJ3cDNuSE0yMW9reTFBVkJMeWNTSXkzU205SUNTU3dSbHYxbmhhUGEteUFiRzZRUkJCUDR3UXEycmszOGtzSDhBMTEybEJkVDNFZDAydWU": {
   "keep": false,
   "publishedAt": "2026-11-20T03:00:46.000Z"
- },
- "Retail TouchPoints::CBMiakFVX3lxTE9kNDdBYzhsd21manp4dm9KQTVzYUFUYVVnWmlodDNORExaRU1sbXREdVg2MGl2ZmNLZERGdmN0LUdVNUlPNmdoRkVWMFZJdzlPYnYyVVc1TDV3SUNGeGcyZXk4RHA0ekJnZHc": {
-  "keep": false,
-  "publishedAt": "2026-11-19T23:17:52.000Z"
  },
  "IDC::CBMigAFBVV95cUxOTXhXS2Q3Z0F0SW9kSldkUXRtRjZ4V1ZwRlpEZWNzWDRRQU5fNFc5bzVqY1JsWEJ4YlBfRzNENjlDeXBoMmE2THVEdzFHMHRqTDFZMkhIZWpIMzRjRkJaZ2xTVGlLLW1OTFAxUk5TOTQ1YkFCTU5Pa2FnWENNNmpobg": {
   "keep": false,
@@ -834,14 +765,6 @@
  "IDC::CBMidEFVX3lxTFBTNG4xVnFHR2J5QmoxNk01SXlKYjNGMl92enlxbU4ybml4M2tueTM0YjN6UmtNWHlUeUVMYndoRjlWdXB5M1pBWGVraHZLTzQ5M2N4enJVal9ZaVBJUnhEWVlnSGZQYjhWYmRvZ3J5S3JrZE1u": {
   "keep": false,
   "publishedAt": "2026-11-22T03:11:00.000Z"
- },
- "IDC::CBMiZEFVX3lxTE1wQ1pYaGxmUEZtNmZRRTJobDFmaTYzOFlVSU00VjQzR2E2djZ0UTFYOGpwRzhmMjlma0NmZ1llVC1naDJiWWZNanZ0WThJT084RG5YU3ZuREtZdlVnTWV6LUs2NkY": {
-  "keep": false,
-  "publishedAt": "2026-11-20T00:24:34.000Z"
- },
- "Global Marketplaces::CBMixgFBVV95cUxPaTd1eVE5S2xQcjlEOVRmZXJvSW5tYWZoRkplVkRESkRkRXNDQWl6bTB6czdOanJsWGNDV05nc3c4Mk5aVGZLaHRHa1NjSFUwWlFsUGVHYVBXT1htSTRwS3IweEJYQ0FNQlZqYkhrZUhNeXJpOUhBVjBXVG1iY1hnRGg0b1BWbmNESTZPcTZtd3dFUGZIeElZXzg5V21YLU5oMGNXZURoNTY4ZnJMZGZoZmR2QVhEYlBZMEcwSWJMaXVYdHBNTVE": {
-  "keep": false,
-  "publishedAt": "2026-11-19T23:21:40.000Z"
  },
  "Inc42::https://inc42.com/?p=582034": {
   "keep": true,

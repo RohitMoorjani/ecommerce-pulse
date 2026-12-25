@@ -1,90 +1,42 @@
 [
  {
-  "id": "Inc42::https://inc42.com/?p=586711",
-  "source": "Inc42",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-24T15:28:40.000Z",
-  "title": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
-  "snippet": "The Ministry of Electronics and Information Technology (MeitY) has flagged potential liability gaps around AI agents that can initiate payments,…"
- },
- {
-  "id": "Gartner::CBMiV0FVX3lxTFBaYTJ0aG1ydDBYVnRUd0JZT1EtRDN1V2Foc2RIN2o5dFk4alZFZlNVN1ZGQW40Unhsdno1cnpEQXU1U1VEc2xSUGVjTXRwaDhzRVYwUmpxZw",
-  "source": "Gartner",
-  "sourceType": "Analyst",
-  "publishedAt": "2026-12-24T15:08:42.000Z",
-  "title": "Forecast: Enterprise IT Spending by Vertical Industry Market, Worldwide, 2024-2030, 4Q26",
-  "snippet": ""
- },
- {
-  "id": "PYMNTS Data::CBMi3AFBVV95cUxNSmlUXzBSVGFlR1pOWkRySG5HT25JeWdtaUhiQklQZ0Y3OWpJaXNRWHNQNm1WN2UyX3VQUnUxZUJRc2ZURGcyTXphc1ZuWlNEN1l5TlBybVhTVFREckhzNTdXZGtEaXBlYW9TX2dkSFF4X0NEUHVuSlY3OC1HcFRLeDB3Y0NyaXM3cWo5ay15V3NhdmNpR085NnRPVTBYRTBibk83Zk9LRVNZSFJXc2pYV3Q5ZDllTWJxRkx0cFAtU01ZV1NzZEZQX3pGdGwxNzNKdkh2d1BMNk95b2V4",
-  "source": "PYMNTS Data",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-24T15:06:51.000Z",
-  "title": "121 Million Consumers Would Tell AI Shopping Agents to Switch Stores or Skip a Purchase Over BNPL",
-  "snippet": ""
- },
- {
-  "id": "PYMNTS Data::CBMirwFBVV95cUxOM1RMeWllZkRGTEVWZDc1dFU2eGJrYldNUTdaXzhsUnNoVXRESzVsemNIR25ZS3l3cXFLek1BdklUa2I4UDVxeGI4bXpvLS1TSzVBZmhjV2ZWdWRCc0owMVZra0FHa0dFdnRETHN3NG9jQ2Q3QW5QdE9Qd2dJZjdCRVBQREdBZDlfT1lIWlBFdGdET3hTRWVUN0hoZ1AxQ2xYdVN1b0kyb2UtRHNzSnNn",
-  "source": "PYMNTS Data",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-24T14:15:09.000Z",
-  "title": "Financially Comfortable Consumers Also Finance Everyday Expenses",
-  "snippet": ""
- },
- {
-  "id": "TWICE::https://www.twice.com/?p=167689",
-  "source": "TWICE",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-24T14:01:49.000Z",
-  "title": "wan AIChef To Preview AI-Powered Cooking Appliance At CES 2027",
-  "snippet": "The ultra countertop appliance uses computer vision and thermal imaging to monitor and adjust cooking without manual settings"
- },
- {
-  "id": "TWICE::https://www.twice.com/?p=167686",
-  "source": "TWICE",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-24T14:01:12.000Z",
-  "title": "Microsoft, TITAN Bring Haptics To More PC Accessories",
-  "snippet": "Partnership will expand Windows 11 tactile feedback to compatible mice and other input devices"
- },
- {
-  "id": "TWICE::https://www.twice.com/?p=167660",
-  "source": "TWICE",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-24T14:00:23.000Z",
-  "title": "The Next Television Revolution May Not Be About Pixels",
-  "snippet": "The future of television isn't about seeing more pixels. It's about seeing more of the world"
- },
- {
-  "id": "Inc42::https://inc42.com/?p=586669",
-  "source": "Inc42",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-24T13:33:06.000Z",
-  "title": "IT Ministry Seeks Interoperability Between WhatsApp, Other Messaging Platforms",
-  "snippet": "The Ministry of Electronics and Information Technology (MeitY) has proposed requiring online communication platforms, including WhatsApp and other messaging services,…"
- },
- {
-  "id": "Retail TouchPoints::CBMizAFBVV95cUxPZTVVcTFLNHJNSXdKQnJoLXF0RktiSDlmNGFQcThWUUJSQzYzenhGMTltMUsyb1hubExNdW43Y3hySmZlaV9wMHF0ek9GTVRjX3NUSldodVR0cm1Sc3JmQjRJdlMzVW1xb1haRlJGbVQ5N3E4MC1DaWIwX2FYaDl4NG9zbkFCeTZMVUpNVmgxTG96Nm90OTMySlBsd3dSRTZ2enU2YVhnTlhnSlMtM3Z4QTBQQXRmUUhKVkdaLVl0VWdLTGhKTDVFbENtcE0",
+  "id": "Retail TouchPoints::CBMiV0FVX3lxTE9MM21Xc2NhSWdtYU5jdUVtaDQwVmJmd1RUQ3hWb0EwVzZieTBYbEZsVk9zaDRXejlHMU4xdDJjT3YyUV9MV1hyamwxakZ6RmxYd1pIaFEzUQ",
   "source": "Retail TouchPoints",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-24T12:02:50.000Z",
-  "title": "The Returns You Prevent During Peak Start with Decisions You Make Now",
+  "publishedAt": "2026-12-24T21:21:58.000Z",
+  "title": "Retail News & Insights",
   "snippet": ""
  },
  {
-  "id": "PYMNTS Data::CBMipwFBVV95cUxQZG9JTVFmZ1c1X0RUdER4MXg1NW43Tk85RkpWUHVJWVdaRFVkMzNYemc2YzJycWIzVGI1MnZHOXFUeDBHUEVuVjJpNF9VUXpCWG4zMC1FcW53b0FwTlJIbVR2QTZ1amVheWpweHlmMHEwMzFER0Fjc2tJNHlyaWN6VHQxb3dma3NTdjRzTkFMY2ZJbkNYNFhfcDVWMmVORFEwSWlZQ2p2OA",
+  "id": "PYMNTS::https://www.pymnts.com/?p=4497816",
+  "source": "PYMNTS",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-24T21:10:21.000Z",
+  "title": "AI Tools Power Surge in Fake eCommerce Sites",
+  "snippet": "Artificial intelligence tools have enabled a surge in fake websites used by scammers to steal shoppers’ credit card numbers and other personal information, The Wall Street Journal reported Wednesday (Dec. 23). Outlining…"
+ },
+ {
+  "id": "IDC::CBMigAFBVV95cUxPbTlHTkN0dTFEeUVfSHhvVHJmMC1Xd09YOUM3YmJKcDlxaF8tQ0Z1dVBadmlBOVpYeUpiSDMweWxNVVhqWTl0dXBFSUQzZTZQV3o1NGRsY1hsOTVJaVJtUzhQMy1LZFM3aUlHcFhfQ0J6MzBMSGVxQU5WUXRuM2pyYw",
+  "source": "IDC",
+  "sourceType": "Analyst",
+  "publishedAt": "2026-12-24T03:40:26.000Z",
+  "title": "Market Share: Worldwide Artificial Intelligence Infrastructure Shares, 2025 — Hyperscalers Anchor AI Infrastructure Spending, and ODM Direct Takes the Lead",
+  "snippet": ""
+ },
+ {
+  "id": "PYMNTS Data::CBMinwFBVV95cUxQNG5IcE1oVS1nRnZNZEtrVFZuTmZrSGhubXFQdXVNbEViVGFia2Foc1lscGd5ZFBGYlJ1ZDVMR0Q1ZXltMFc5OFVTQ0NVQms0OThPeENrZWtveEVNMnRmRWVaMXVUczg4U3lycG5ZTnFZcFNNZ3ZoU0ZRaUk0eU93RG10eGRIRWM1anJsSDNpa2FsRWlVOVlGTXhhNVBEWlk",
   "source": "PYMNTS Data",
   "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-24T09:03:27.000Z",
-  "title": "3 Small Businesses Share What It Takes to Survive Their Busiest Season",
+  "publishedAt": "2026-12-23T14:07:47.000Z",
+  "title": "Mastercard Says Electronics Spending Powers Holiday Sales",
   "snippet": ""
  },
  {
-  "id": "Reuters::CBMiyAFBVV95cUxQOW1RTkdULWRwTXl4YVdJemcwQkEtZ3BoS1NRcUR4RjZEZVVteDZudzJfamtTX0x2Y21VM3BmMS1keERTS2ZlbVlnN1NiY2VGbjVDcmRBWENxYVZCb2hvNTN1WTVZT2JSLThHempuNGIxdHdGbWxkTWptRXYwTE5icmdWcm1mcnBlSmxpS1R6bzdDRWVQSk5Xa3pGYjUxRlFXejAtcU15bTlxNktnN1RoWjRjNmpJS1dIZVJpSTFJYXdxaWNDUzAwOQ",
+  "id": "Reuters::CBMi2gFBVV95cUxQR1NjaTFZUG9BRy1qUWpmaG5zdm5MZ0VfMlBRbVF2a3YySUdLckE0WTRTLWF2RHZvdWowMVNlX3pqSjJWWFVSS09lSFFSSGlJUXBMVU9IZ1ptbWxpVU1vdDJfZTdfLTdaRlRkLUpHbXE5Y09XcVMyNzJDVGMwT2ZUTmNCZUQ0VERnaDBROTR3XzZNUWRNM0ZDRVo3dy1GSWpYMVpkd2MwRm5hTE44elBGdnVvWnJIR0hBRW9HbFBXT240Qy1lOUVCb1JvWFVwMjdpMXF0THhPMFE0dw",
   "source": "Reuters",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-22T22:42:08.000Z",
-  "title": "US judge blocks New York City delivery driver protection law in win for Amazon, Uber",
+  "publishedAt": "2026-12-22T15:38:17.000Z",
+  "title": "Ukraine expecting new delivery of air defence munitions after Zelenskiy, Trump call",
   "snippet": ""
  }
 ]
