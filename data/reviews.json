@@ -6963,5 +6963,51 @@
  "Reuters::CBMi2gFBVV95cUxQR1NjaTFZUG9BRy1qUWpmaG5zdm5MZ0VfMlBRbVF2a3YySUdLckE0WTRTLWF2RHZvdWowMVNlX3pqSjJWWFVSS09lSFFSSGlJUXBMVU9IZ1ptbWxpVU1vdDJfZTdfLTdaRlRkLUpHbXE5Y09XcVMyNzJDVGMwT2ZUTmNCZUQ0VERnaDBROTR3XzZNUWRNM0ZDRVo3dy1GSWpYMVpkd2MwRm5hTE44elBGdnVvWnJIR0hBRW9HbFBXT240Qy1lOUVCb1JvWFVwMjdpMXF0THhPMFE0dw": {
   "keep": false,
   "publishedAt": "2026-12-22T15:38:17.000Z"
+ },
+ "Inc42::https://inc42.com/?p=586776": {
+  "keep": false,
+  "publishedAt": "2026-12-25T06:32:01.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/wearable-devices-move-beyond-step-counts-with-push-into-womens-health/137031716": {
+  "keep": false,
+  "publishedAt": "2026-12-25T03:26:30.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261224VL224/2026-market-2025-shipments-samsung.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Memory prices are five to six times their Q3 2025 level, squeezing phone makers and buyers",
+  "short_headline": "Memory costs 5-6x higher squeeze device makers",
+  "takeaway": "Memory-driven cost pressure likely reaches PC pricing too, so we should plan pricing and promotions around component costs.",
+  "importance": 3,
+  "content_type": "analysis",
+  "competitors": [],
+  "publishedAt": "2026-12-25T02:55:37.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html": {
+  "keep": false,
+  "publishedAt": "2026-12-25T02:55:19.000Z"
+ },
+ "Global Marketplaces::CBMib0FVX3lxTE4ycU9YdnJqVG83UjJxdU42WkNTVWRIQlc5R1lrMUx6UlBoYXdtdzlNMHgxbVZsTkhMWjdnckFZRlFoT1hoUDhzd2x4UENpalVGczQxb3ZhaTRyUmFGbFlDSTg5Q1JUU1gycTJtZ0xISQ": {
+  "keep": false,
+  "publishedAt": "2026-12-24T16:39:02.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261221VL218/2026-2020-inflation-launch-price.html": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Entry-level phone launch prices up 44% since 2020 while flagships rose only 4%",
+  "short_headline": "Budget buyers absorbed most hardware inflation",
+  "takeaway": "Budget buyers bear the steepest price rises, so we should watch trade-down and price sensitivity in our entry-level lines.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-24T16:35:00.000Z"
+ },
+ "IDC::CBMiZEFVX3lxTE9LWnBubklZNUtibXdRV2M3M0d5YmdNaEM3NkpMMkU5Q3FTV0N6N0VSZDRmWXhnXzE5b2IwN2hOTTBydmF0QndDVWhoWWtvSVZqOTRyakpGbklBSTM4Wmg2WUxYZlM": {
+  "keep": false,
+  "publishedAt": "2026-12-23T03:06:26.000Z"
+ },
+ "IDC::CBMiYkFVX3lxTE1DQmNSWG5zSTNFeGw4V3RBRGRrU1EyMWNNWHpVX0pGTHRxMkJMalg2NUo1LWtnYlFTTXBjWExPRWN4eWZkd1I3LXJNbDRMUFJRN1RvZ1hFT2dibkgzaUp0SHpR": {
+  "keep": false,
+  "publishedAt": "2026-12-22T05:51:45.000Z"
  }
 }

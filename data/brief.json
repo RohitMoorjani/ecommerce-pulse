@@ -1,41 +1,44 @@
 {
- "updatedAt": "2026-12-25T03:50:57.333Z",
- "title": "AI now shapes how people shop, so our store must be agent-ready",
- "summary": "Cyber Monday hit a record $15.6B with AI traffic to retail sites up 91% (Adobe). Amazon let the Instinct agent browse its catalogue but requires checkout via Alexa. Counterpoint sees PC shipments shrinking in 2026-27; Omdia: China -9% in 3Q26.",
+ "updatedAt": "2026-12-25T12:50:55.816Z",
+ "title": "AI agents and component costs will decide how we win online in 2027",
+ "summary": "Amazon let the Instinct agent browse its catalogue but kept checkout in Alexa; Stripe lets agents take a cut. Counterpoint sees PC shipments shrinking in 2026-27; memory costs are 5-6x Q3 2025; Cyber Monday hit $15.6B (Adobe).",
  "points": [
   {
-   "headline": "AI-referred traffic is material at peak events",
-   "detail": "Adobe: Cyber Monday reached a record $15.6B online, with AI traffic to retail sites up 91%. We should track AI referrals and make our store content readable to AI assistants.",
-   "segment": "trends",
-   "storyIds": [
-    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
-    "Retail Dive::https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/"
-   ]
-  },
-  {
-   "headline": "Amazon lets outside agents in, but keeps checkout under Alexa",
-   "detail": "Amazon opened its catalogue to the Instinct agent, yet purchases must run through Alexa for Shopping. We should plan how our listings appear to agents and who controls checkout.",
+   "headline": "Amazon lets outside AI agents browse but keeps checkout under its control",
+   "detail": "Instinct can browse Amazon, but purchases must run via Alexa for Shopping; Stripe now lets agents take a cut of sales. We should plan how our listings and checkout appear to shopper agents.",
    "segment": "agentic",
    "storyIds": [
-    "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364746",
-    "Retail Dive::https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/"
+    "Retail Dive::https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/",
+    "TechCrunch::https://techcrunch.com/?p=3201831",
+    "PYMNTS Data::CBMirAFBVV95cUxQLTMxMzF3VzJFU0VZVXJlMGRzRml5OVc3aDk0ZW5yNzZDYWNPNVZxTlNqNnQtYWs1Zmd4Uzh1ekZsdkZGaFBlcXJTc1B5M0FtblRRS1V3UTVkSUpZZ0U3YnluZ01kVVFFRUZZQnJWUFpDRFZqTVppZkl6Y1hweS0ybkZkM0J0ejRiSXF6STRXMzFaNm9vWHhGZDdfMmt0YjVIRHEtSzNWTExkZEkw"
    ]
   },
   {
-   "headline": "PC market is contracting, so every sale is harder to win",
-   "detail": "Counterpoint expects global PC shipments to contract in 2026 and 2027; Omdia sees China down 9% in 3Q26. We should weigh premium configurations and regional channel mix.",
+   "headline": "PC demand is contracting while memory costs rise, squeezing pricing",
+   "detail": "Counterpoint expects global PC shipments to fall in 2026 and 2027; Omdia sees China down 9% in 3Q26. Memory prices are 5-6x their Q3 2025 level. We should plan pricing and mix around component costs.",
    "segment": "pc",
    "storyIds": [
     "Counterpoint Research::CBMihwFBVV95cUxPaF9nMkhFX1hxaW1lSEI2Rk5OLTFveEE0eldoZ1ZoU2xoeWhqbzc0QTFSMl9PRVliWmF3Z214TGt4TGd5MDd4ZzlDczZYSWZYWV9Nd2V5bVA2aE16MHpFcDBmZnFaNmNQbmF2Z1BKTUNfRWtYLWRIUkU4bFlKeHNJSmoydnFYRXM",
-    "Omdia::CBMi3AFBVV95cUxPVldkby1TSEQ5QU9Oa3g5WGd5bC0xMXltRmZvNUJTM1BrTEJrZ3hoemdFenVINzhzTWtnZFo0YmZxYVgwS3JZVUZZVm5QUHNEZUFaXzlobTJNMm5uOXlYS0FGeDhFQVBPUThKS0F5emNUSGd4TGNXWGgxVGxCTlZFbHdkMHdscmxsNndTd1NnTm1aQWxpZG0tZkl0VGIxVVFJSk0weHJSUW5wc3dTMHQtdUdoOHV6eXBwbTRscXd2Y19tU0ctZ21lQVduTThRTGVTOHAxRGxQYjdDY3JI"
+    "Omdia::CBMi3AFBVV95cUxPVldkby1TSEQ5QU9Oa3g5WGd5bC0xMXltRmZvNUJTM1BrTEJrZ3hoemdFenVINzhzTWtnZFo0YmZxYVgwS3JZVUZZVm5QUHNEZUFaXzlobTJNMm5uOXlYS0FGeDhFQVBPUThKS0F5emNUSGd4TGNXWGgxVGxCTlZFbHdkMHdscmxsNndTd1NnTm1aQWxpZG0tZkl0VGIxVVFJSk0weHJSUW5wc3dTMHQtdUdoOHV6eXBwbTRscXd2Y19tU0ctZ21lQVduTThRTGVTOHAxRGxQYjdDY3JI",
+    "DigiTimes::https://www.digitimes.com/news/a20261224VL224/2026-market-2025-shipments-samsung.html"
    ]
   },
   {
-   "headline": "Tech demand is strong online but uneven by market",
-   "detail": "NIQ: UK tech and durables volumes fell to their lowest over Black Friday, while US online spend rose 11% (Reuters). We should lean on value and financing, not volume discounting.",
+   "headline": "Record Cyber Monday online sales came with sharply higher AI-driven traffic",
+   "detail": "Adobe counted $15.6B on Cyber Monday with AI traffic to retail sites up 91%, while NIQ saw UK tech volumes at their lowest. We should track AI referrals and lean on value offers.",
    "segment": "trends",
    "storyIds": [
+    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
     "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s"
+   ]
+  },
+  {
+   "headline": "Budget pressure shapes buying: entry-level prices up most, financing matters",
+   "detail": "Entry-level phone launch prices rose 44% since 2020 versus 4% for flagships, and PYMNTS finds BNPL users value financing on par with card rewards. We should review financing options and entry-level pricing.",
+   "segment": "trends",
+   "storyIds": [
+    "DigiTimes::https://www.digitimes.com/news/a20261221VL218/2026-2020-inflation-launch-price.html",
+    "PYMNTS Data::CBMiiwFBVV95cUxPd2ZScnd3YmNJUGstODFtSTRXa0RtYzZLQTQ5TXh2OFF3REc1N3l2M1RraFdjb1Bmd0lEQnh5R0E5a0tSNHRSVlFUOWN5ckpSZ1BaVmI1Q3dxNl9obkNMZUtncWVyYVVMcW5NNnRleTRLSnpTMHF1SHZkTllRRld0cG1kaVpVNUdxSS1R"
    ]
   }
  ]
