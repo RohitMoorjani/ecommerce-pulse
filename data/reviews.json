@@ -1,100 +1,4 @@
 {
- "DigiTimes::https://www.digitimes.com/news/a20261120VL220/taiwan-nvidia-tsmc-design-ai-server.html": {
-  "keep": false,
-  "publishedAt": "2026-11-20T09:18:25.000Z"
- },
- "PYMNTS Data::CBMisgFBVV95cUxQVDBjVmxPaHo4bGhBZ3A0aUNseG1Qa0lHOFBTM2ZGUDlOeVItT1pGVXZ1NWRRRTlpZzJFeUdHWGlMbFp5RFdTQUhJRmd0am12dTB3cmhJc1Q0VjJTRTB0dmdWSE5uaW5LREFtY0RIU0xrcmpuM2NPNmJfVEE1TWk5dUo5c3hEYXo1bUF3S1hIRC12YVB6Wms3YmVsaWxSbW1ob21iSzZPV2hPNlZzLXVBcmtR": {
-  "keep": false,
-  "publishedAt": "2026-11-20T09:06:17.000Z"
- },
- "PYMNTS Data::CBMijwFBVV95cUxQNTRYQVluVDZjMzJnTmxhXzFWSVhiWVlpd0FGNmp3QzExMFFvdm4xanlxb1V0TG4yTXBwUDlQYzdjcjBjMzM4djgxM3JCN2pHbVgtNDBBVVZjQ2dYc2RGVTI0ZnQyXzFiNDg3RnVweGxrTmJUdk1QN254TVc3c296S08zdFRoR3NTN3JSYkFuUQ": {
-  "keep": false,
-  "publishedAt": "2026-11-20T09:04:08.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/change-in-flipkarts-festive-sales-timing-drags-walmarts-q3-topline-growth-down-by-100-basis-points/136019306": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "Flipkart's shifted Big Billion Days timing cuts Walmart's Q3 growth by 100 basis points",
-  "short_headline": "Flipkart sale timing dents Walmart Q3 growth",
-  "takeaway": "Festive sale timing at Flipkart moves sales between quarters; we should align our India promotions with its event calendar.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-20T08:26:43.000Z"
- },
- "Inc42::https://inc42.com/?p=581403": {
-  "keep": false,
-  "publishedAt": "2026-11-20T07:16:55.000Z"
- },
- "Inc42::https://inc42.com/?p=581397": {
-  "keep": false,
-  "publishedAt": "2026-11-20T07:06:34.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261118PD234/revenue-pc-investment-eps-growth.html": {
-  "keep": false,
-  "publishedAt": "2026-11-20T06:33:02.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261120PD235/pcb-demand-electronics-manufacturing.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Global PCB shortage deepens as AI demand strains supply; relief not seen before mid-2028",
-  "short_headline": "PCB shortage deepens, relief not before 2028",
-  "takeaway": "Component shortages could delay devices and lift costs; we should plan inventory and pricing for tighter supply on electronics.",
-  "importance": 4,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-20T05:59:35.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76598": {
-  "keep": false,
-  "publishedAt": "2026-11-20T05:50:00.000Z"
- },
- "Modern Retail::https://www.modernretail.co/?p=175596": {
-  "keep": false,
-  "publishedAt": "2026-11-20T05:00:00.000Z"
- },
- "Modern Retail::https://www.modernretail.co/?p=175635": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "Walmart's Walmart+ and Sam's Club Plus bundle appeals to higher-income shoppers",
-  "short_headline": "Walmart membership bundle lures high-income shoppers",
-  "takeaway": "Membership bundles are reaching affluent shoppers; we could test loyalty perks that raise value for premium PC buyers.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-20T05:00:00.000Z"
- },
- "Inc42::https://inc42.com/?p=581391": {
-  "keep": false,
-  "publishedAt": "2026-11-20T04:43:19.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261120VL206/nvidia-microsoft-azure-rubin-windows.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Nvidia and Microsoft widen AI options from Azure cloud to Windows PCs",
-  "short_headline": "Nvidia, Microsoft extend AI from cloud to Windows PCs",
-  "takeaway": "AI capabilities on Windows PCs shape what we can feature in AI PC lines and how we message them online.",
-  "importance": 3,
-  "content_type": "announcement",
-  "competitors": [],
-  "publishedAt": "2026-11-20T03:48:32.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261120PD208/samsung-sk-hynix-government-military-relocation.html": {
-  "keep": false,
-  "publishedAt": "2026-11-20T03:45:00.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/nobrokers-home-services-business-serves-2-lakh-customers-a-month-as-festive-transactions-rise-30-pc/136010922": {
-  "keep": false,
-  "publishedAt": "2026-11-20T02:59:27.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261120VL202/samsung-business-hbm-development-dram.html": {
-  "keep": false,
-  "publishedAt": "2026-11-20T02:51:13.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261120PD204/samsung-memory-module-efficiency-data-bandwidth.html": {
-  "keep": false,
-  "publishedAt": "2026-11-20T02:13:51.000Z"
- },
  "PYMNTS::https://www.pymnts.com/?p=4414261": {
   "keep": true,
   "segment": "agentic",
@@ -231,10 +135,6 @@
  "Reuters::CBMijAFBVV95cUxPRXh3QTRTZW1RR1lQZXg1bHE2clBpUnkxNjljMjF0M0FXSWZSLVg3T3ZiQmxRYnI4THNORmJJZzU1TG9hbml1b1FvZFF6MGhjdUlNRmF2OXI3UDl2cURHVFJNV0JsNkd4aU54ZHBaQzEyZHcwTWxWOTNjbm1INXVQWTkzNWdvWEluejNfaA": {
   "keep": false,
   "publishedAt": "2026-11-20T11:26:42.000Z"
- },
- "TrendForce::CBMizAFBVV95cUxPYW5Sc0JHVkE2NmQ3VVZGcTZVdTBNZVBwY2Mwd3RkczZ3dXF1Ny1ZcW5RWEFzNG1ISEhZUXlKRlMxanJxblJGSU1pX1VZbEJqS193QzE1ZUg2bXhYcjdoVHJxQzVBZXNocnV6QjJvVUQza0stOVhSS25qT2pSRFJ3cDNuSE0yMW9reTFBVkJMeWNTSXkzU205SUNTU3dSbHYxbmhhUGEteUFiRzZRUkJCUDR3UXEycmszOGtzSDhBMTEybEJkVDNFZDAydWU": {
-  "keep": false,
-  "publishedAt": "2026-11-20T03:00:46.000Z"
  },
  "IDC::CBMigAFBVV95cUxOTXhXS2Q3Z0F0SW9kSldkUXRtRjZ4V1ZwRlpEZWNzWDRRQU5fNFc5bzVqY1JsWEJ4YlBfRzNENjlDeXBoMmE2THVEdzFHMHRqTDFZMkhIZWpIMzRjRkJaZ2xTVGlLLW1OTFAxUk5TOTQ1YkFCTU5Pa2FnWENNNmpobg": {
   "keep": false,

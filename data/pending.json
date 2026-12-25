@@ -1,42 +1,66 @@
 [
  {
-  "id": "Retail TouchPoints::CBMiV0FVX3lxTE9MM21Xc2NhSWdtYU5jdUVtaDQwVmJmd1RUQ3hWb0EwVzZieTBYbEZsVk9zaDRXejlHMU4xdDJjT3YyUV9MV1hyamwxakZ6RmxYd1pIaFEzUQ",
-  "source": "Retail TouchPoints",
+  "id": "Inc42::https://inc42.com/?p=586776",
+  "source": "Inc42",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-25T06:32:01.000Z",
+  "title": "What’s Cooking For Indian Food Delivery In 2027?",
+  "snippet": "The business of convenience becomes tricky when profitability comes at the cost of affordability. This is the dilemma facing India’s…"
+ },
+ {
+  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/wearable-devices-move-beyond-step-counts-with-push-into-womens-health/137031716",
+  "source": "ETRetail",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-24T21:21:58.000Z",
-  "title": "Retail News & Insights",
+  "publishedAt": "2026-12-25T03:26:30.000Z",
+  "title": "Wearable devices move beyond step counts with push into women's health",
+  "snippet": "In a survey of 2,138 US consumers conducted by eMarketer in January, 26.4% of women said they used wearables, compared with 23.9% of men."
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261224VL224/2026-market-2025-shipments-samsung.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-25T02:55:37.000Z",
+  "title": "2026 review: How memory crunch is reshaping the phone market",
+  "snippet": "Rising memory prices are squeezing smartphone makers and consumers at once. Memory prices in 2026 are five to six times their level at the end of the third quarter of 2025, according to DIGITIMES senior analyst Luke…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-25T02:55:19.000Z",
+  "title": "TSMC widens foundry lead as AI boom lifts rivals",
+  "snippet": "Taiwan Semiconductor Manufacturing Company (TSMC) widened its lead over rivals in the third quarter of 2026, with revenue growing nearly twice as fast as that of other pure-play foundries as spending on artificial…"
+ },
+ {
+  "id": "Global Marketplaces::CBMib0FVX3lxTE4ycU9YdnJqVG83UjJxdU42WkNTVWRIQlc5R1lrMUx6UlBoYXdtdzlNMHgxbVZsTkhMWjdnckFZRlFoT1hoUDhzd2x4UENpalVGczQxb3ZhaTRyUmFGbFlDSTg5Q1JUU1gycTJtZ0xISQ",
+  "source": "Global Marketplaces",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-24T16:39:02.000Z",
+  "title": "Ceconomy AG (CECG.SG) | Stock Price & Latest News",
   "snippet": ""
  },
  {
-  "id": "PYMNTS::https://www.pymnts.com/?p=4497816",
-  "source": "PYMNTS",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-24T21:10:21.000Z",
-  "title": "AI Tools Power Surge in Fake eCommerce Sites",
-  "snippet": "Artificial intelligence tools have enabled a surge in fake websites used by scammers to steal shoppers’ credit card numbers and other personal information, The Wall Street Journal reported Wednesday (Dec. 23). Outlining…"
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261221VL218/2026-2020-inflation-launch-price.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-24T16:35:00.000Z",
+  "title": "2026 review: Who has been paying for inflation in consumer hardware?",
+  "snippet": "Since 2020, US consumer prices have risen 28%. Budget phone buyers more than absorbed that: entry-level launch prices rose 44%. Flagship buyers paid only 4% more and in real terms got cheaper phones. Over the same…"
  },
  {
-  "id": "IDC::CBMigAFBVV95cUxPbTlHTkN0dTFEeUVfSHhvVHJmMC1Xd09YOUM3YmJKcDlxaF8tQ0Z1dVBadmlBOVpYeUpiSDMweWxNVVhqWTl0dXBFSUQzZTZQV3o1NGRsY1hsOTVJaVJtUzhQMy1LZFM3aUlHcFhfQ0J6MzBMSGVxQU5WUXRuM2pyYw",
+  "id": "IDC::CBMiZEFVX3lxTE9LWnBubklZNUtibXdRV2M3M0d5YmdNaEM3NkpMMkU5Q3FTV0N6N0VSZDRmWXhnXzE5b2IwN2hOTTBydmF0QndDVWhoWWtvSVZqOTRyakpGbklBSTM4Wmg2WUxYZlM",
   "source": "IDC",
   "sourceType": "Analyst",
-  "publishedAt": "2026-12-24T03:40:26.000Z",
-  "title": "Market Share: Worldwide Artificial Intelligence Infrastructure Shares, 2025 — Hyperscalers Anchor AI Infrastructure Spending, and ODM Direct Takes the Lead",
+  "publishedAt": "2026-12-23T03:06:26.000Z",
+  "title": "Telecommunications in Worldwide SMBs — Key Priorities and Demand Evolution, 2026",
   "snippet": ""
  },
  {
-  "id": "PYMNTS Data::CBMinwFBVV95cUxQNG5IcE1oVS1nRnZNZEtrVFZuTmZrSGhubXFQdXVNbEViVGFia2Foc1lscGd5ZFBGYlJ1ZDVMR0Q1ZXltMFc5OFVTQ0NVQms0OThPeENrZWtveEVNMnRmRWVaMXVUczg4U3lycG5ZTnFZcFNNZ3ZoU0ZRaUk0eU93RG10eGRIRWM1anJsSDNpa2FsRWlVOVlGTXhhNVBEWlk",
-  "source": "PYMNTS Data",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-23T14:07:47.000Z",
-  "title": "Mastercard Says Electronics Spending Powers Holiday Sales",
-  "snippet": ""
- },
- {
-  "id": "Reuters::CBMi2gFBVV95cUxQR1NjaTFZUG9BRy1qUWpmaG5zdm5MZ0VfMlBRbVF2a3YySUdLckE0WTRTLWF2RHZvdWowMVNlX3pqSjJWWFVSS09lSFFSSGlJUXBMVU9IZ1ptbWxpVU1vdDJfZTdfLTdaRlRkLUpHbXE5Y09XcVMyNzJDVGMwT2ZUTmNCZUQ0VERnaDBROTR3XzZNUWRNM0ZDRVo3dy1GSWpYMVpkd2MwRm5hTE44elBGdnVvWnJIR0hBRW9HbFBXT240Qy1lOUVCb1JvWFVwMjdpMXF0THhPMFE0dw",
-  "source": "Reuters",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-22T15:38:17.000Z",
-  "title": "Ukraine expecting new delivery of air defence munitions after Zelenskiy, Trump call",
+  "id": "IDC::CBMiYkFVX3lxTE1DQmNSWG5zSTNFeGw4V3RBRGRrU1EyMWNNWHpVX0pGTHRxMkJMalg2NUo1LWtnYlFTTXBjWExPRWN4eWZkd1I3LXJNbDRMUFJRN1RvZ1hFT2dibkgzaUp0SHpR",
+  "source": "IDC",
+  "sourceType": "Analyst",
+  "publishedAt": "2026-12-22T05:51:45.000Z",
+  "title": "IDC Survey: The Manufacturing Technology Agenda in the SMB Segment — How Small, Medium, and Midmarket Businesses Are Prioritizing AI, Automation, Infrastructure, and Security",
   "snippet": ""
  }
 ]
