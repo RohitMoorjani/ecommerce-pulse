@@ -1,30 +1,4 @@
 {
- "PYMNTS::https://www.pymnts.com/?p=4414261": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Klarna becomes first non-card payment option in Adyen’s agentic commerce suite",
-  "short_headline": "Klarna joins Adyen’s agentic commerce suite",
-  "takeaway": "Agent checkout is widening beyond cards to BNPL; we should check our store’s financing options work in agent-led purchases.",
-  "importance": 4,
-  "content_type": "announcement",
-  "competitors": [],
-  "publishedAt": "2026-11-20T20:11:08.000Z"
- },
- "Retail TouchPoints::CBMixgFBVV95cUxOc3c0SVhlNnF2ZmlRaUwxYnVWSnRid1haSE82ZjFvNHJYSVBUUFNYYzVKMTZ3NHdIa01KNEEwV3RYYjdrNlVuWnY5SUllR1RVb0VnRS1iRVNBV2hxMGY4dXl1Ym9nazAwaFBla1JhZXZKMk9Pdkd5WmF6dXNjSXRHZ2NxaU1CNXRPd1RJc1NoZW15RWZnQnlpOVV5Vm1FM1FCSjAxblh1T2N3T0tqbW01Y2x0Ti1KN1M0U0xndDVvX3g3eVRYcnc": {
-  "keep": false,
-  "publishedAt": "2026-11-20T20:22:57.000Z"
- },
- "PYMNTS Data::CBMivgFBVV95cUxPZnhpRG9tenBKM2JvbFpNbEs5M1kzRVdfeVFkdndzV0liNzVWcmh3N0J3eGxhVWZVUjVqUFhUbUNMZjItMXp5dzNEVWRpdVpNNzB4LTJyczJGazdIUWxvT0ZWMnRkcktBcXZUdHJkQjJidlBMcTFSN0V5VTdqVjhoVlY4c1M3djZaV3F5OWVubHNlRmoxWXluT3BnTExfM0N4YzVxajZzQlpDSHFBcG1qTmtaV1EzdU9GeVhZUktn": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Adyen taps Klarna to offer agentic commerce payment options beyond cards",
-  "short_headline": "Adyen adds Klarna for agentic payments",
-  "takeaway": "Agent-led checkout is gaining non-card payment rails; we should check our store can offer BNPL options to shopping agents.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-20T20:21:27.000Z"
- },
  "IDC::CBMigAFBVV95cUxOTXhXS2Q3Z0F0SW9kSldkUXRtRjZ4V1ZwRlpEZWNzWDRRQU5fNFc5bzVqY1JsWEJ4YlBfRzNENjlDeXBoMmE2THVEdzFHMHRqTDFZMkhIZWpIMzRjRkJaZ2xTVGlLLW1OTFAxUk5TOTQ1YkFCTU5Pa2FnWENNNmpobg": {
   "keep": false,
   "publishedAt": "2026-11-21T08:21:44.000Z"
@@ -66,10 +40,6 @@
   "content_type": "news",
   "competitors": [],
   "publishedAt": "2026-11-21T13:53:04.000Z"
- },
- "Retail TouchPoints::CBMiakFVX3lxTFBiR1hSbFdFbzc3ZVZZUnNkUUZfbmtyMlZqelBNVWdNby1CcThTWHNvVzVKVGdYazRsanUxVWZ5MEdRYjMwTWdvbjZrN0I5cUUxUWw2MmJHclVCbkhIMTZGRW9ZZlRMaU1PbGc": {
-  "keep": false,
-  "publishedAt": "2026-11-20T22:52:39.000Z"
  },
  "DigiTimes::https://www.digitimes.com/news/a20261120PD243/phison-data-center-2027-launch-commercial.html": {
   "keep": false,
