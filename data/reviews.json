@@ -6872,5 +6872,24 @@
  "Global Marketplaces::CBMivAFBVV95cUxOS0ZPbnVVUnFtQVdkZDFlTFJrcGQ5Q1ZrSjRETG1wVTlBWjJmQTVVS2tEU2hnMVozZnVyZzEyczlSY2xtY0J5a0VNTmRxcGlZZjJTYzBBNjlMWml2UUc0elBqVl8td1gyUEFrMGtRZDZJX0I2YTBuY3FSSm45YVlJVUU4OGFSak9PYklYaTItZXlPNTh5NWVWd2JJLV95dDhfZS1kaS15WlpJeWp2LXBuVmJKcmlhODJMSHcxZw": {
   "keep": false,
   "publishedAt": "2026-12-25T11:03:43.000Z"
+ },
+ "PYMNTS Data::CBMiswFBVV95cUxOd2Y2eUhXcmJFU1J0QmJNWkl0NGpUQ2pQZkxDODk3c2xMOWtJZVZadVl0MlJPVHRMV1Zad0tqeHM5OUdtVGxaT3pHZXktV25LR1VnblNqS3prSVlFOW8wMEpTWkk2TUd5S2xLb2N0VWxTa1pjN0ZxWnRwa2prc3Z2TnN0LW4xd0p5eGxLeWVXT3dLb1BUYzRkakxFYnotYVQzd2dMcWJFX2g1ckt6VFFBaDh6UQ": {
+  "keep": false,
+  "publishedAt": "2026-12-24T21:53:28.000Z"
+ },
+ "PYMNTS Data::CBMinwFBVV95cUxOVVYtX0NVSzJXMlhnXy04dTZ2dHJ5LXEwRHJPVVFNdTdYX3c4YnZBNGpiRjlUNVFoQ2UxYXQ3MTltWEtVdTVlWHMzdXcxSUNXMGg5aWtLTXRBNVdadHRoWlhHX2VWM2Z4eHJWY2FqWjdZTjYyRWlUQm92MS1QXzQ0VnRoZ1FMQTJWazNCakpqRTB4X0FhT0xLZGFYVVV0RmM": {
+  "keep": false,
+  "publishedAt": "2026-12-24T09:08:28.000Z"
+ },
+ "PYMNTS Data::CBMioAFBVV95cUxNRHNOcTFxbWJsVTJnckNraDk3QnY3YkdiRWt2SFp2RmFoOXVDd2JHVmhGX0VDMDdjOGZxdF9IVjBrMzVJcTlULVRRXzBic3BYc2t6SjV3QXlLLXNGeng0a0pIZ3ctTGw2YU1ESGphd3hyUUpCU3pabU9jMWV5b3p2YmdhbzQ5N1lxRWEyeW9VX21QaWhvd3hORVNFSTZSaVc5": {
+  "keep": true,
+  "segment": "plays",
+  "headline": "Shopify gives merchants AI agents to build their own custom software",
+  "short_headline": "Shopify gives merchants AI agents for custom software",
+  "takeaway": "Merchant-side AI tooling on a major commerce platform is worth watching for what it lets sellers customize in their own stores.",
+  "importance": 2,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-22T20:57:25.000Z"
  }
 }
