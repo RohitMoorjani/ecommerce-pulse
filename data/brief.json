@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-25T12:50:55.816Z",
+ "updatedAt": "2026-12-26T12:50:48.161Z",
  "title": "AI agents and component costs will decide how we win online in 2027",
- "summary": "Amazon let the Instinct agent browse its catalogue but kept checkout in Alexa; Stripe lets agents take a cut. Counterpoint sees PC shipments shrinking in 2026-27; memory costs are 5-6x Q3 2025; Cyber Monday hit $15.6B (Adobe).",
+ "summary": "Amazon let the Instinct agent browse its catalogue but kept checkout in Alexa; phones are 28% of Flipkart AI Mode order value. Counterpoint sees PC shipments shrinking in 2026-27; Cyber Monday hit $15.6B (Adobe).",
  "points": [
   {
-   "headline": "Amazon lets outside AI agents browse but keeps checkout under its control",
-   "detail": "Instinct can browse Amazon, but purchases must run via Alexa for Shopping; Stripe now lets agents take a cut of sales. We should plan how our listings and checkout appear to shopper agents.",
+   "headline": "Agents are taking real orders, and Amazon keeps checkout under its control",
+   "detail": "Instinct can browse Amazon but purchases run via Alexa; phones are 28% of Flipkart AI Mode order value. We should plan how our listings and specs appear to shopper agents.",
    "segment": "agentic",
    "storyIds": [
     "Retail Dive::https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/",
     "TechCrunch::https://techcrunch.com/?p=3201831",
-    "PYMNTS Data::CBMirAFBVV95cUxQLTMxMzF3VzJFU0VZVXJlMGRzRml5OVc3aDk0ZW5yNzZDYWNPNVZxTlNqNnQtYWs1Zmd4Uzh1ekZsdkZGaFBlcXJTc1B5M0FtblRRS1V3UTVkSUpZZ0U3YnluZ01kVVFFRUZZQnJWUFpDRFZqTVppZkl6Y1hweS0ybkZkM0J0ejRiSXF6STRXMzFaNm9vWHhGZDdfMmt0YjVIRHEtSzNWTExkZEkw"
+    "ETRetail::https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/mobiles/phones-take-28-per-cent-of-flipkarts-ai-order-value/137053273"
    ]
   },
   {

@@ -6860,5 +6860,28 @@
   "content_type": "news",
   "competitors": [],
   "publishedAt": "2026-12-22T20:57:25.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html": {
+  "keep": false,
+  "publishedAt": "2026-12-26T05:15:26.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261224PD226/samsung-sk-hynix-asia-capacity-high-end.html": {
+  "keep": false,
+  "publishedAt": "2026-12-26T05:15:06.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/mobiles/phones-take-28-per-cent-of-flipkarts-ai-order-value/137053273": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Phones make up 28% of order value through Flipkart's AI Mode in 2026",
+  "short_headline": "Phones are 28% of Flipkart AI Mode orders",
+  "takeaway": "Electronics already lead AI-assisted purchases on a major marketplace, so we should make our listings and specs readable to AI shopping assistants.",
+  "importance": 4,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-26T04:13:13.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/industry/indias-retail-sector-is-chasing-10-pc-growth-in-2027-but-shoppers-may-have-other-plans/137052874": {
+  "keep": false,
+  "publishedAt": "2026-12-26T03:48:16.000Z"
  }
 }
