@@ -1,19 +1,4 @@
 {
- "Inc42::https://inc42.com/?p=581660": {
-  "keep": false,
-  "publishedAt": "2026-11-21T16:15:56.000Z"
- },
- "Inc42::https://inc42.com/?p=581628": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Bewakoof cofounder launches Save8, an AI shopping assistant that compares prices",
-  "short_headline": "Save8 launches as AI price-comparison assistant",
-  "takeaway": "Price-comparison AI assistants could divert shoppers before they reach our store; we should check how our prices and listings appear in them.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-21T13:53:04.000Z"
- },
  "DigiTimes::https://www.digitimes.com/news/a20261120PD243/phison-data-center-2027-launch-commercial.html": {
   "keep": false,
   "publishedAt": "2026-11-22T23:48:57.000Z"
