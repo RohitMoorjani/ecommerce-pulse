@@ -1,10 +1,26 @@
 [
  {
-  "id": "PYMNTS Data::CBMiogFBVV95cUxORFRIMzJWakQyUXRmNmJZSVloWW82NG92ZlUxdWNrTUZWSDZBTC1vbVJIaURub3pqSWZJWmtrRi1ZZU5DSFVncjlnS0dMeEIzQVpTX3RlNFJrVUYwMndYdXV4d1VMYUV2VGNsakNTSnEyQWh2TzNaNXFYMks0eUVIN0cyNGd4eEJ5X1dPRy1tMUNqVFlMNHZuMFUxclN2VGVLWWc",
-  "source": "PYMNTS Data",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-22T09:02:34.000Z",
-  "title": "AI Puts Payment Options on the Shopping Shortlist",
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261224VL228/samsung-csot-tcl-galaxy-2027.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-27T03:13:26.000Z",
+  "title": "Samsung reportedly cuts OLED orders from China's TCL CSOT",
+  "snippet": "Samsung Electronics has sharply reduced orders for smartphone organic light-emitting diode (OLED) panels from China's TCL CSOT, a move that could leave Samsung Display accounting for up to 90% of Galaxy A5 series panel…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261224PD229/investigation-2026.html?chid=10",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-27T03:12:39.000Z",
+  "title": "Singapore to charge Megaspeed over alleged criminal proceeds transfers",
+  "snippet": "Singapore will formally charge Megaspeed on December 28 in a new investigation into the alleged conversion, transfer, or removal of criminal proceeds from the country. The case involves two offenses under the…"
+ },
+ {
+  "id": "Global Marketplaces::CBMib0FVX3lxTE5qbGtvVC1sQ3NBQnM4T1RCcFRNWnF3VnpPRThTQktVcmxoZDZVMk1pdmYzU05rUVVCYTAxcTlWTHZaX0phaVV2ZjZwQ3hJYjZzcUhBY3J0a2lTMWRwSHRPUE1PZkRMcHF4QlJ1aGVHOA",
+  "source": "Global Marketplaces",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-25T01:24:50.000Z",
+  "title": "Ceconomy AG (CECG.HA) | Stock Price & Latest News",
   "snippet": ""
  }
 ]
