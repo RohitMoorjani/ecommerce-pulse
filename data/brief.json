@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-27T15:50:56.980Z",
+ "updatedAt": "2026-12-28T12:50:55.740Z",
  "title": "Agent-led discovery and costlier components force us to rethink our store",
- "summary": "Amazon let Instinct browse its catalogue but kept checkout in Alexa; phones are 28% of Flipkart AI Mode order value. Counterpoint sees PC shipments shrinking in 2026-27; Cyber Monday hit $15.6B, AI traffic +91% (Adobe).",
+ "summary": "Amazon let Instinct browse its catalogue but kept checkout in Alexa; phones are 28% of Flipkart AI Mode order value. PC shipments to shrink in 2026-27 (Counterpoint), ASUS/Acer/MSI inventories +140% YoY; Cyber Monday $15.6B (Adobe).",
  "points": [
   {
    "headline": "Agents are taking real orders, and Amazon keeps checkout under its control",
@@ -14,13 +14,13 @@
    ]
   },
   {
-   "headline": "PC demand is contracting while memory costs rise, squeezing pricing",
-   "detail": "Counterpoint expects global PC shipments to fall in 2026 and 2027; Omdia sees China down 9% in 3Q26. Memory prices are 5-6x their Q3 2025 level. We should plan pricing and mix around component costs.",
+   "headline": "PC demand is weak while inventories swell and memory costs stay high",
+   "detail": "Counterpoint expects PC shipments to fall in 2026-27; ASUS, Acer, MSI inventories are up ~140% YoY. Memory hikes are easing but costs remain high. We should expect promo pressure and plan pricing and mix.",
    "segment": "pc",
    "storyIds": [
     "Counterpoint Research::CBMihwFBVV95cUxPaF9nMkhFX1hxaW1lSEI2Rk5OLTFveEE0eldoZ1ZoU2xoeWhqbzc0QTFSMl9PRVliWmF3Z214TGt4TGd5MDd4ZzlDczZYSWZYWV9Nd2V5bVA2aE16MHpFcDBmZnFaNmNQbmF2Z1BKTUNfRWtYLWRIUkU4bFlKeHNJSmoydnFYRXM",
-    "Omdia::CBMi3AFBVV95cUxPVldkby1TSEQ5QU9Oa3g5WGd5bC0xMXltRmZvNUJTM1BrTEJrZ3hoemdFenVINzhzTWtnZFo0YmZxYVgwS3JZVUZZVm5QUHNEZUFaXzlobTJNMm5uOXlYS0FGeDhFQVBPUThKS0F5emNUSGd4TGNXWGgxVGxCTlZFbHdkMHdscmxsNndTd1NnTm1aQWxpZG0tZkl0VGIxVVFJSk0weHJSUW5wc3dTMHQtdUdoOHV6eXBwbTRscXd2Y19tU0ctZ21lQVduTThRTGVTOHAxRGxQYjdDY3JI",
-    "DigiTimes::https://www.digitimes.com/news/a20261224VL224/2026-market-2025-shipments-samsung.html"
+    "TrendForce::CBMizwFBVV95cUxOUE1ydldZSHU0emM4cmdubVVEOWNZSVlTWk9OZ2w0ZlFtWjVxcml0dnNGdVhyMzJYWF9TRk1pWkNoTUVETk9PbVZSTjk4YnpLYWFhVHhXUHkxNVJFUlNDbGt0UEhwTEJnbXdoOGZyT01BcFdtbzEwYWdpZDJVdEpMTS1fX2FKaVA1TVVYTW5ORXdQQXFxV3VDcHF5WEcwaElwa09lYUVIN05jbWtaWmN6aUJXVWRySEFrb1FVZEk3WVRWR1ZTSnF5Z0lGZldZNUE",
+    "DigiTimes::https://www.digitimes.com/news/a20261224PD232/price-2026-cost-albatron-training.html"
    ]
   },
   {
