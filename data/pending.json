@@ -1,18 +1,34 @@
 [
  {
-  "id": "Morning Consult::CBMi3AJBVV95cUxPQ2J4Sng5SlVMNVJ1RkpSdklETHlMUWFELVk5bjF1bXpXeThldHk5Tmc1Rlk5S3JrNjZKSFFKdTBuR0t3T3ZfQ2U0VFpyUXJuOWpHbFZLMzNqd1A0elhObEI1NFpSVjE3UXZLQThFNWVmelB4aVpPQXpFNkJ4MFhFT0NINXlmelNyWjFDbGJ3QVZkRTBWdG9kZ0RHS0l2U1FMQ2NDNk11bTN1VVRRNFdwaERVYS1qV1ptWHdkQjRxekJhenFmLW9NNkFycVhYVnctNVZOeEgyWUgzSXFzTEIxMFVqWGJHM1dsNkFydWF3UUJPY2pDT3hVN2RLcUxlbDU5cGhpUjVWaE5HSGQxbUpxZHVXeHllcUJYYXd4TUZIeGJ2ZkV3eTNYeFdDYTJfTmFaZTVDd1UxZVc1Slo5cXlla01LNDdiZXpyQ3h0NUkxZGpZR2o5UGRxdE9hR1c",
-  "source": "Morning Consult",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-27T16:22:27.000Z",
-  "title": "Our Best Intel: Gen Z and Beauty",
-  "snippet": ""
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261227VL200/electronics-investment-demand-localization-manufacturing.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-28T00:57:55.000Z",
+  "title": "India roundup: India's electronics ambitions face demand, investment and policy constraints",
+  "snippet": "India is advancing semiconductor localization, electronics manufacturing and quantum hardware development, but uncertain demand, import restrictions, investment caution and supply chain limitations could slow the pace…"
  },
  {
-  "id": "Reuters::CBMirwFBVV95cUxPTkxWY0NoRERBWTNEMUtzVVRWZjZJTXVQMUJaZDdyR1psYWZLdGJobUV4T1o0NURUelk1Q3Q0dkYwTFo3SXZYMWU4UFV3NDE5SXptLVRrWFA2TkNWZHBXZnhyT2FIZVh3QXR1Rk1hWUtnU29DTFlKNjM4Vml4SUVGcVRIUGp5cGpBV3dydGdvWlpSdW9NM0pXUjdxWXZ1cGZjRHhtdTZRV19CQUtZWGQ4",
-  "source": "Reuters",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-27T11:50:09.000Z",
-  "title": "Iran prioritises military spending as war squeezes finances",
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261224VL210/2026-deepseek-price.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-27T23:41:58.000Z",
+  "title": "2026 review: Chinese open AI models win in usage but US labs still win in spending",
+  "snippet": "Chinese open-weight models led by DeepSeek became a mainstream alternative to US frontier systems in 2026, taking a growing share of AI workloads at a fraction of the price. They have not yet taken most of the money…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261223VL223/tsmc-2026-packaging-2nm-ai-chip.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-27T16:05:00.000Z",
+  "title": "2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply",
+  "snippet": "TSMC is ending 2026 with a record share of contract chipmaking and more demand than it can meet. Samsung Electronics has turned a landmark Tesla order into a broader 2nm pipeline, while Intel has found its clearest…"
+ },
+ {
+  "id": "Counterpoint Research::CBMihwFBVV95cUxPWFFlZEJOWTRiZmU0X09XTkE5VXI5dnhlLUVsLUNfczJnTnk2dlhSdm1KbnhvOVBtV3pYMVIwc2lnajlITXRnTi00SE1kMG9uQVlfQkVNeHNRZVc4bGRxdjI3T05xUXAxbjlmVVhpcGpXeGFRXzlHTHFkM2lkM1c2SFhYbHFDbkk",
+  "source": "Counterpoint Research",
+  "sourceType": "Analyst",
+  "publishedAt": "2026-12-23T01:18:21.000Z",
+  "title": "PC Market’s Great Reset: Why OLED Will Thrive as Global PC Shipments Contract in 2026 and 2027",
   "snippet": ""
  }
 ]

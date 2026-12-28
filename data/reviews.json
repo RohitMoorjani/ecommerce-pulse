@@ -1,28 +1,4 @@
 {
- "DigiTimes::https://www.digitimes.com/news/a20261120PD243/phison-data-center-2027-launch-commercial.html": {
-  "keep": false,
-  "publishedAt": "2026-11-22T23:48:57.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261120PD240/gseo-3m-optical-lens-capex-revenue-growth-2027.html": {
-  "keep": false,
-  "publishedAt": "2026-11-22T23:47:44.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261120PD233/nvidia-jensen-huang-president-google-component.html": {
-  "keep": false,
-  "publishedAt": "2026-11-22T23:47:01.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261120PD214/usb-weltrend-revenue-growth-pc.html": {
-  "keep": false,
-  "publishedAt": "2026-11-22T23:46:36.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261120PD210/samsung-personnel-development-2026-business.html": {
-  "keep": false,
-  "publishedAt": "2026-11-22T23:46:13.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261120PD206/semco-revenue-samsung-2026-sales.html": {
-  "keep": false,
-  "publishedAt": "2026-11-22T23:45:56.000Z"
- },
  "InternetRetailing::https://internetretailing.net/?p=76613": {
   "keep": true,
   "segment": "trends",
