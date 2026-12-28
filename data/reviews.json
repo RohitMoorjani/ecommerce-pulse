@@ -1,19 +1,4 @@
 {
- "InternetRetailing::https://internetretailing.net/?p=76613": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "More than a third of UK small businesses are opting out of Black Friday",
-  "short_headline": "A third of UK small firms skip Black Friday",
-  "takeaway": "Fewer small sellers joining Black Friday may shift where deal-hunting shoppers look; worth watching for our UK promotions.",
-  "importance": 2,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-23T12:18:11.000Z"
- },
- "Retail TouchPoints::CBMi8wFBVV95cUxPN1hBOC1Ccl85ckVUUnpXOUJtNXBjTF9LRVV3b0luak00Q1JhUFJFemkzdWJNZ3JrTXRYNTFuUVBMY0ZfU2lzeXJNOG1XVUVEaXdaZ2o0WmJ6VGd0dDJDeVd0MEZZRzVibXIweTVUcllzdDJVMmN4ZVF1b2lmUHdzNkdnSzNxX2s5RDZZckFGYy1SSFRramxBeDdqaW5NN0NONEJHN1R1SFc0MmtrdG83SnNLcGZSNmVlQXB3cTR5WEZXaFBrVHN0R01tQm40MTRUeVh6UW5yc2ZlOEtaQ3Y1RE1VTlRnMlJIM0g3LVdFY2FQYmM": {
-  "keep": false,
-  "publishedAt": "2026-11-23T12:02:44.000Z"
- },
  "DigiTimes::https://www.digitimes.com/news/a20261123PD228/pmic-gpu-management-nvidia-taiwan.html": {
   "keep": false,
   "publishedAt": "2026-11-24T01:04:38.000Z"
@@ -36,124 +21,6 @@
  "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364264": {
   "keep": false,
   "publishedAt": "2026-11-23T23:55:05.000Z"
- },
- "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364279": {
-  "keep": false,
-  "publishedAt": "2026-11-23T21:00:05.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/black-friday-cyber-monday-shopping-projected-to-slip/875473/": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "NRF projects Black Friday and Cyber Monday shopping to slip as early deals pull demand forward",
-  "short_headline": "NRF: Black Friday, Cyber Monday shopping to slip",
-  "takeaway": "Early-start sales are pulling demand forward, so we should check how much of our holiday volume is already captured.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-23T20:39:00.000Z"
- },
- "PYMNTS Data::CBMitwFBVV95cUxQZFFjR2NyN1JHczZHeUNfdUZuU1c0V3RjemtNWWNyZnpmS1hheFpYWTFmcUk4MDlEaE5RVUg4Z0RDdkRWQU9WRlFodzdYYTBZVlZjUU93R2prZ3VlY2MyTUYteGwyUkd1M3VMdzYtWWJBX29XcVZxeVdYbnRxVEttSWZ0aXh1SVJ0YVg2aEhXeGJ1U3F4UXBXUkhfMHV6NFdtWDRNOXRwMEVTMjRvNmNmT2swOUxwREE": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "EU targets AI shopping agents in its digital consumer rules overhaul",
-  "short_headline": "EU targets AI shopping agents in consumer overhaul",
-  "takeaway": "New EU rules could shape how shopper agents buy from our store, so we should track requirements for agent-led checkout.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-23T20:30:39.000Z"
- },
- "Retail TouchPoints::CBMitgFBVV95cUxNdFRPY0NnbFJ5VDFidWVVQThDUXZRQWlLNVRrMU9DSnFrQlZzY3Z3QmU4UHh0a2N4amFjdnA0VnJOWl8wMTdRRFd6MFhfTTJkc2RNLVR1QURWUFNSNWhiMkxZekdZbXlfRmI5VlhMZjVuQ2t4Qk9iSkNYQ2k2RUhQanhmZmVqalo2aTBBV0FXSlR2QnlndkxRS3FnR2g3WE5oc3c4cG9xTDZoaVdRM1MwWU56WWMzZw": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Zepic launches agentic conversational storefront for consumer brands",
-  "short_headline": "Zepic launches agentic conversational storefront",
-  "takeaway": "Conversational storefronts are becoming a packaged product, which we could test for guided PC buying on our store.",
-  "importance": 2,
-  "content_type": "announcement",
-  "competitors": [],
-  "publishedAt": "2026-11-23T20:00:50.000Z"
- },
- "PYMNTS Data::CBMitgFBVV95cUxQUEN4WnhqdWgzckdDZUNtcHVXUUUxWDJNVnNaVG85b0tqMGJfTzNtYzBvNkVUa1cwcDRyZ2l0NTNzYThxYzBMa3NnX01IalpZMkNvSERBaFpHSHhGZEd2MGFzeThLbGE4ZS00MkRzOXh6bWlBMndTZlJJRkY0WjdNVHNFWUl2S3c3clI5RFMxX1JpT2F3SzNCRi1BLW01UnVXay1tRnYzT051U0xhWU1hd1NNUW84Zw": {
-  "keep": false,
-  "publishedAt": "2026-11-23T19:01:30.000Z"
- },
- "PYMNTS Data::CBMijAFBVV95cUxNalJXVDlOWGxwaXRIX1NBemt0WTZKVktYSXMwYmo4OEJwdTZjVTl1eUZTMFBiMWVUcUlISEF3cVFnc01OQjZOVklsWnVzV1ZlNmVkVTFFYkp6RERlaDgtZkZ3Mnp6N0RpMnY3cWFQX1JVeFRpQVJxQ2tzZEZvN0VVYjZFdVdyaTJLTEJPWA": {
-  "keep": true,
-  "segment": "plays",
-  "headline": "Visa Acceptance Platform adds Klarna’s buy now, pay later offering",
-  "short_headline": "Visa Acceptance Platform adds Klarna BNPL",
-  "takeaway": "BNPL is becoming easier for merchants to switch on at checkout, which could help us with higher-priced PCs.",
-  "importance": 2,
-  "content_type": "announcement",
-  "competitors": [],
-  "publishedAt": "2026-11-23T18:06:30.000Z"
- },
- "Retail TouchPoints::CBMisgFBVV95cUxNYjQwQmxIUm5ka2V0dnNmRXRzcGVPTGxnOUpNN3pvaUJ4N1U3NnlfaF8wa1gzUUFIZzRlLW5UT3ZiVXdWa1BXU0JDXzZvMEVhTmJLSS1GTXdJcW1BWm5KR0Z0VVBQSlNxZ1VQOHN4bE9JLW5rMXFaemVSaEpGRURjc2NDbG9UU1JfWU9nNDVVblRCUEF5cUw3TjktODNtTGZTWUVvdVMtWG1hUmxDZDZWMUln": {
-  "keep": false,
-  "publishedAt": "2026-11-23T17:28:08.000Z"
- },
- "Modern Retail::https://www.modernretail.co/?p=175831": {
-  "keep": false,
-  "publishedAt": "2026-11-23T17:05:05.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/dollar-general-battles-states-ftc-pricing-practices/875454/": {
-  "keep": false,
-  "publishedAt": "2026-11-23T16:42:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/amazon-enlists-customers-in-fight-against-nyc-delivery-protection-act/875451/": {
-  "keep": false,
-  "publishedAt": "2026-11-23T16:33:00.000Z"
- },
- "NRF::CBMifEFVX3lxTFBES1ViSjJobENsejBBZlRsQnpzY0s4TXhNbGhhUWFCSXhBazZIaWFtWHFieWhVbUYxS2diVlJodmFsenBHTUQ4cTNTUDVjVDBXVXRNWGYyUTVWdGZuS1hVZUU5V3ZqV0E3UU9KMEdtN2pxZHlNQURlb091Zlc": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "Half of holiday shoppers plan to use AI this season, NRF finds",
-  "short_headline": "Half of holiday shoppers plan to use AI, NRF says",
-  "takeaway": "AI-assisted holiday research is going mainstream, so our product pages and feeds need to be readable by AI assistants.",
-  "importance": 4,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-23T16:06:50.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/backcountry-acquires-christy-sports-ski-retailer/875323/": {
-  "keep": false,
-  "publishedAt": "2026-11-23T15:44:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/davids-bridal-tests-dress-rental-something-borrowed/875262/": {
-  "keep": false,
-  "publishedAt": "2026-11-23T15:37:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/home-depot-logistics-pro-business/875396/": {
-  "keep": false,
-  "publishedAt": "2026-11-23T15:03:00.000Z"
- },
- "TWICE::https://www.twice.com/?p=167281": {
-  "keep": false,
-  "publishedAt": "2026-11-23T14:01:39.000Z"
- },
- "TWICE::https://www.twice.com/?p=167284": {
-  "keep": false,
-  "publishedAt": "2026-11-23T14:01:23.000Z"
- },
- "TWICE::https://www.twice.com/?p=167183": {
-  "keep": false,
-  "publishedAt": "2026-11-23T14:00:00.000Z"
- },
- "Circana::CBMiqgFBVV95cUxQZ3ktd1gzbWpUQWszakZMN0pjN1p1N2RYU0hmVWRZR05xMG9qZ2JHa0xfakF2el8tUEhidlQwWXl0YWx2amxBeThFNmNSYTV6YzBGRUJucndRQ2lQUG0zMTh1TjFib1R1RWZCVWd5MHNOR0k5VE50VWVQVzlyUFozdUdndzdQbTBvQ19iLUZac3dQbUJvNllYLWoxT0FlSHFoY05CZVR5eHpUUQ": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "Consumers are extending the holiday season rather than replacing Black Friday, Circana says",
-  "short_headline": "Shoppers extend the season, not replace Black Friday",
-  "takeaway": "Promotions should run across a longer window rather than concentrate on a single Black Friday weekend for our store.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-23T13:56:46.000Z"
- },
- "Reuters::CBMivwFBVV95cUxPalEtTjcxRkpZeXFjX1k3Zkd2YXV6RE5IMGtGblV4ZzM0cURnSXdFcVFHcG9vRVBXaUdsRllSQnU5LWVCNW9MU3k3VDFUSjFBQXJkd3FvZjZMSll5MUtVX1F1RUc4SGpVR2c0X01oeXRXaGJmWUc4MXVMWFR4cUMwSWpNNGFyQ0xxaldmakNfR1BIaXV1X1NLZkNDNGtrZmx6WlpMcUJ3UjF0bVhZSFZlWDlUSFV0OVYxcS1NbTVKYw": {
-  "keep": false,
-  "publishedAt": "2026-11-23T11:39:49.000Z"
  },
  "Retail TouchPoints::CBMi0wFBVV95cUxQcUtWVU5leGdySm4yVS1KN19LNGZhNDRDbjJVLVlGX1hPVEhhQ3RHdldKZjlOcDg3anVHdlpTR3lWU0RZd3lncFQzcWtLT0VqVjdrZkpMbmhSNnV0RXFYUmFOOWR4NGdlVXdGZWdzTXVwMW9ZcHhyWkd2ell5ellvd0I3VVhNSWo1Mk5aQS15LS1MOS1pc0x1UEhab003d0RzMVFMdy1NVkJmWTJVbXZ6YWVsR1Nic2NXU2hEVWV4WnhqdTQtMXZZY1dYMmREVHBNV1hV": {
   "keep": false,
@@ -233,10 +100,6 @@
  "DigiTimes::https://www.digitimes.com/news/a20261123PD233/packaging-winbond-talent-design-management.html": {
   "keep": false,
   "publishedAt": "2026-11-24T01:03:56.000Z"
- },
- "Global Marketplaces::CBMivwFBVV95cUxPalEtTjcxRkpZeXFjX1k3Zkd2YXV6RE5IMGtGblV4ZzM0cURnSXdFcVFHcG9vRVBXaUdsRllSQnU5LWVCNW9MU3k3VDFUSjFBQXJkd3FvZjZMSll5MUtVX1F1RUc4SGpVR2c0X01oeXRXaGJmWUc4MXVMWFR4cUMwSWpNNGFyQ0xxaldmakNfR1BIaXV1X1NLZkNDNGtrZmx6WlpMcUJ3UjF0bVhZSFZlWDlUSFV0OVYxcS1NbTVKYw": {
-  "keep": false,
-  "publishedAt": "2026-11-23T11:39:49.000Z"
  },
  "PYMNTS Data::CBMitgFBVV95cUxOOTEzSTlSS0dwWXl2dW1qOUN4eUhpcU5QbEV3c1A3aUlKRzJJcWpQX2ZJc3N6Z0xBZHZyOUdhODhpTkZKNjUtRVdNRnJOME5EU2V6VlRHdlIxUGR3NktHVWItZklQaExBZWkyMTVVVHdHdDY2U0xMcTQyNkNNQms4OEJfc2xEVFczaW1vcHlsUTdCUmR5S0oyVkQxZTdiekZUcDR4bThvb2R4NmwzYWJkdm1HOU1jQQ": {
   "keep": false,
@@ -365,17 +228,6 @@
  "Reuters::CBMipAFBVV95cUxQUzNGZmp6V1RRNWhKUTVTR1VNczNhYUN3dzJIWmRrQkRnclFGY0Z0X2hfZzN0aUtNd2Z1TG4ybUl6LXo2U1EwMElJMVBMd2tiWFZZVXFmV0ozQ3hyeE9tV2dZSzcyelJlMWVBcDA5ZHRuMlRjTVVDcGJzSHdxZndvNUp0VUJLSEdseTVrR0RrcFRQUXl0dzFrVVFHYWE1UF9wcjFKQw": {
   "keep": false,
   "publishedAt": "2026-11-24T08:22:32.000Z"
- },
- "PYMNTS Data::CBMirgFBVV95cUxPNlRRY0hMWWVpT1pxNFBzVmV0Q0QxWXNDQjZDVlI2dHhJUnczQ3VNcDlhSDI3Z1NQRGVtOEZoWGxDV0pKcVd3YVNIa3ozSEFHOWQtN2JYQmxuOTJJVG5yd29zTzlGQlFjNW10bGRrRFVOMzROZ3g0S19TSWtQY3RBUjJ4STZnYjB2OTZsTHg4el9YMktpMVU3VG04MVpLdXN3QTluTUJYR2J1SXlteVE": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "PayPal sets virtual card rules for agentic commerce",
-  "short_headline": "PayPal sets virtual card rules for AI agents",
-  "takeaway": "Payment rails for agent-led purchases are taking shape; we should confirm our checkout can accept agent-initiated payments.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-23T20:41:31.000Z"
  },
  "Inc42::https://inc42.com/?p=582034": {
   "keep": true,
@@ -631,17 +483,6 @@
   "content_type": "news",
   "competitors": [],
   "publishedAt": "2026-11-24T16:36:48.000Z"
- },
- "Reuters::CBMitwFBVV95cUxPNUpTeVhUUzRqZ3VZdkdCdHZwSGFES25HVkdyR2dMUUNoeDFfNU5JRWRyNXNibWxUY2wxcW1CWGVkLUxhZWFmVk5lalhDOTZtN1hIU1N0LTBGaVFMSEw4NUZZQW9KNWx6SGMxeFJhSUNzZlg5SndQUGhNX3pFbHNWQmZaekNodEstdlh1V3ROYThvc1k5TVpjRkxRZE9nRUl6ek1uNjIxRWtWOENtbWlKYlNsNWt6U28": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "Even affluent shoppers are embracing buy now, pay later, Block data shows",
-  "short_headline": "Affluent shoppers embrace buy now, pay later",
-  "takeaway": "BNPL use is reaching higher-income buyers, so we should keep instalment options prominent for PCs.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-23T14:03:01.000Z"
  },
  "Inc42::https://inc42.com/?p=582164": {
   "keep": true,
