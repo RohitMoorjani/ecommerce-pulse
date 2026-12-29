@@ -1,27 +1,4 @@
 {
- "DigiTimes::https://www.digitimes.com/news/a20261123PD228/pmic-gpu-management-nvidia-taiwan.html": {
-  "keep": false,
-  "publishedAt": "2026-11-24T01:04:38.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261123PD235/acer-stan-shih-net-zero-development-industrial.html": {
-  "keep": false,
-  "publishedAt": "2026-11-24T01:03:24.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261123VL215/notebooks-europe-shipments-sales-revenue-growth.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "European notebook revenue up 16% in September as pricier models offset lower units",
-  "short_headline": "European notebook revenue up 16% on higher prices",
-  "takeaway": "Memory costs are lifting PC prices in Europe; we should watch how price rises affect our store’s European demand and mix.",
-  "importance": 4,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-24T01:01:32.000Z"
- },
- "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364264": {
-  "keep": false,
-  "publishedAt": "2026-11-23T23:55:05.000Z"
- },
  "Retail TouchPoints::CBMi0wFBVV95cUxQcUtWVU5leGdySm4yVS1KN19LNGZhNDRDbjJVLVlGX1hPVEhhQ3RHdldKZjlOcDg3anVHdlpTR3lWU0RZd3lncFQzcWtLT0VqVjdrZkpMbmhSNnV0RXFYUmFOOWR4NGdlVXdGZWdzTXVwMW9ZcHhyWkd2ell5ellvd0I3VVhNSWo1Mk5aQS15LS1MOS1pc0x1UEhab003d0RzMVFMdy1NVkJmWTJVbXZ6YWVsR1Nic2NXU2hEVWV4WnhqdTQtMXZZY1dYMmREVHBNV1hV": {
   "keep": false,
   "publishedAt": "2026-11-24T12:03:37.000Z"
@@ -52,54 +29,6 @@
  "Gartner::CBMi4wFBVV95cUxNYjRLVHo1Ym5HcFBUWXo3dGRSdmRBUU9DQTgtTm5YX2V3aFV4aC0tRmlDRlNGSjZTbHJrSG9XWnh2M0ZfWk9DQ1MwZmhZaGo2MHAzYi1rYUNRenVfRWhaeWkyY3ZwdHpuMG0wSlhaQWpZdTktbU4zdVB5TDdJcVRRU0VadmxvUW1iMnFqVHdta1ZPc2o4Zmk4SzgyaTVkSUljcWFzUEZNTVVMbjB3RkwyYzlWX1JyWVQ0WDQyQWhVYjJvdVk4ZjlYcXlBMkhkd2JDZEFaeFkxLXBhRGdPUWhObnVZbw": {
   "keep": false,
   "publishedAt": "2026-11-24T08:33:39.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261124VL221/huawei-harmonyos-operating-system-apple-2026.html": {
-  "keep": false,
-  "publishedAt": "2026-11-24T07:07:11.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/entertainment/nexus-select-trust-acquires-kolkatas-diamond-plaza-mall-for-rs-355-crore/136121149": {
-  "keep": false,
-  "publishedAt": "2026-11-24T06:00:17.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261124VL207/apple-investment-packaging-manufacturing-industrial.html": {
-  "keep": false,
-  "publishedAt": "2026-11-24T05:49:30.000Z"
- },
- "Inc42::https://inc42.com/?p=581864": {
-  "keep": false,
-  "publishedAt": "2026-11-24T05:30:45.000Z"
- },
- "Modern Retail::https://www.modernretail.co/?p=175830": {
-  "keep": false,
-  "publishedAt": "2026-11-24T05:00:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261124VL216/micron-hbm-investment-taiwan-production.html": {
-  "keep": false,
-  "publishedAt": "2026-11-24T04:22:45.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261123PD238/nvidia-pmic-growth-high-end-2026.html": {
-  "keep": false,
-  "publishedAt": "2026-11-24T03:58:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261124PD203/ipc-industrial-pc-investment-market.html": {
-  "keep": false,
-  "publishedAt": "2026-11-24T03:45:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261124VL212/samsung-hbm-development-business-sales.html": {
-  "keep": false,
-  "publishedAt": "2026-11-24T03:15:02.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261124VL209/samsung-nand-capacity-production-capacity-2027.html": {
-  "keep": false,
-  "publishedAt": "2026-11-24T02:55:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261124PD204/spacex-nvidia-financing-chips-vehicle.html": {
-  "keep": false,
-  "publishedAt": "2026-11-24T02:35:43.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261123PD233/packaging-winbond-talent-design-management.html": {
-  "keep": false,
-  "publishedAt": "2026-11-24T01:03:56.000Z"
  },
  "PYMNTS Data::CBMitgFBVV95cUxOOTEzSTlSS0dwWXl2dW1qOUN4eUhpcU5QbEV3c1A3aUlKRzJJcWpQX2ZJc3N6Z0xBZHZyOUdhODhpTkZKNjUtRVdNRnJOME5EU2V6VlRHdlIxUGR3NktHVWItZklQaExBZWkyMTVVVHdHdDY2U0xMcTQyNkNNQms4OEJfc2xEVFczaW1vcHlsUTdCUmR5S0oyVkQxZTdiekZUcDR4bThvb2R4NmwzYWJkdm1HOU1jQQ": {
   "keep": false,

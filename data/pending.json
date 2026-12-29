@@ -1,106 +1,170 @@
 [
  {
-  "id": "Retail TouchPoints::CBMizwFBVV95cUxQTlVYTVlxRi1FUWYxZnlDNkNFNkJOQ2pOYXIzZEFfYXZvenBKLUg2Y25rTmZVYnlXQTdYdDk4ZWJVeDJTdW5JTGxjR3JJZEU1WmRaUWVsZGdXOUxhWkR6T0FMOHlHd2FfNmdIS3ZQZm9CMzFneW9FLUpGWnRNRk5tNEFsbWE0TUFlY1Q2QkMyTHJGUk9Va3RsQUxxYl9nV09OSTNXeDctVFRuTXJkbUhpa3lkY2JnMzUyWUhRTkJMcFlPTzNnVnpGWmJ3U1RsQXc",
-  "source": "Retail TouchPoints",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-28T20:04:14.000Z",
-  "title": "Zipline Expands Zippy AI Assistant to Connect Frontline Workers With Enterprise Systems",
-  "snippet": ""
- },
- {
-  "id": "Retail TouchPoints::CBMiowFBVV95cUxOT3ZJa0VQZ0pEU0ROSFBTUWwzaDd5WURCY1BmTWNGZ0daQ2NtWlJOeWhYVnNTT0JFbG9vVndnR1dFLVJQbkVhRHZIUXBBVTBOaVFZZk8wOW1PTjFtR1p1S2FyODdwa1Ixd0pOb1E4T0M2c0RIdTBMb244cmRtcVNRcmlETlpoejJmdzJFM212SEx4ZEN0dk9GdksyLU9tQnFsYTJN",
-  "source": "Retail TouchPoints",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-28T18:34:10.000Z",
-  "title": "Retail TouchPoints Predictions 2027: QualityAI’s Garry Heon",
-  "snippet": ""
- },
- {
-  "id": "PYMNTS Data::CBMiswFBVV95cUxQZzF5X1lfalkxMElEREdLYmpxZVQ4ekpyNVZ2QlIxZGxPYXA1WHV2Y2lzQWFaV0F5Z0pDclczdV9lRXc1SWd0cnRkTXctbXUwX2p2aWE5cl9fWHgtN1hxb2tsT21wQ0cycXl2UDVaMlJfb0UyREJyMW1oNWpEaDFDMmRQeFExYVZDTEdTZFZTSDZiUllka3NrY19iMTlBR0ZRYjNfaTdKX2Z4ZExwNUxVbzQ5MA",
-  "source": "PYMNTS Data",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-28T18:04:39.000Z",
-  "title": "When Consumers Can’t Afford Every Bill, AI Helps Decide Who Gets Paid",
-  "snippet": ""
- },
- {
-  "id": "Retail TouchPoints::CBMiugFBVV95cUxQVFlqb2R6d1ZZeWxzR1V3ZEhRR000ZjgtNEE4dGZlNGpBNFh3cDBNZTlkV01rNlM4Z09rVU9IX2RhUFdyNlpmMW8xXzU5SlJEQnEwVXhYUXA1LUllN04yZFNPcE5TYWxfbEdPaVFoaXByNGxLYVBpNVFuT2IzMWhucW1TYnB4SkIwLThudHB2d1pSNjlud3F5andLbTcySUdRMWh3dDJXYXBPamxPZXlENk5BQ3EyQ1o3S3c",
-  "source": "Retail TouchPoints",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-28T17:03:10.000Z",
-  "title": "Gen Z Shoppers Favor Quality Over Brand Names, First Insight Study Finds",
-  "snippet": ""
- },
- {
-  "id": "Circana::CBMivwFBVV95cUxNMmgyalRUczRtUDBKTE1QVkV6MF8yaTRvRnM5eEFrS2tLTXhPVnBDak1wSW1acG9iOEVxOTlwZGJ0SHFtcTVUWmRpa0lCb1I4VThmYWFTcGwzUHgyd2NtYzVKaWdrU1RfSUwwNWJkS3NvenNocU94eGpXMGFfYUxBRFhjSVRPY195NVpXVmFDanNIaUhzaFZSd3hyd25sam9nRzV4U21NaTJNbFhUaTA0SGg0NkRNeGhuenRPV2hIRQ",
-  "source": "Circana",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-28T15:44:05.000Z",
-  "title": "China Consumer Sentiment Study: As Spending Cools, Are Consumers More Willing to Pay for Health?",
-  "snippet": ""
- },
- {
-  "id": "Retail TouchPoints::CBMiuAFBVV95cUxNYS1GU1I0TDBlMC1UdHNMNDdpc1h0Y1RHdWtWOURlTkdVQnRudVpkUVA1Qk5IdkFMdE9lYnlTM1V2eTN6aU95SVhJaUhCYXNwdTNSWUYxUUYxcTc5MVprT0ZGQ2k0WDJRaGV3eTNTMUZNYklyWS1qdXZuYUZWODhoMDB4dmQ1b0RVT0NuWl8yWEIzcUdIVHJTdTE3Tks1VXR2SG5RZGwtMVlWd1YtQUtrNGZ6YmgwME1X",
-  "source": "Retail TouchPoints",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-28T15:04:57.000Z",
-  "title": "Retail TouchPoints.com Predictions 2027: GGWP’s George Ng",
-  "snippet": ""
- },
- {
-  "id": "Inc42::https://inc42.com/?p=586384",
+  "id": "Inc42::https://inc42.com/?p=587081",
   "source": "Inc42",
   "sourceType": "Tech Press",
-  "publishedAt": "2026-12-28T14:18:34.000Z",
-  "title": "[Update] MeitY Flags Meta’s Automated Takedowns, Seeks Corrective Action",
-  "snippet": "Update | December 28, 20:00 IST The Ministry of Electronics and Information Technology (MeitY) has reportedly raised concerns with Meta…"
+  "publishedAt": "2026-12-29T05:30:29.000Z",
+  "title": "Ecommerce’s New Middleman Problem",
+  "snippet": "An online shopper who wants a kurta under ₹2,000 can now ask an AI assistant to shortlist options suitable for…"
  },
  {
-  "id": "TWICE::https://www.twice.com/?p=167667",
-  "source": "TWICE",
+  "id": "Modern Retail::https://www.modernretail.co/?p=176867",
+  "source": "Modern Retail",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-28T14:01:42.000Z",
-  "title": "Sony Adds Three Ultra-Large Displays To BRAVIA Pro Lineup",
-  "snippet": "New 115-inch RGB LED and 98-inch Mini LED models target corporate, education, retail, and commercial installations"
+  "publishedAt": "2026-12-29T05:00:00.000Z",
+  "title": "Consumers hate AI ads. What if they can’t tell?",
+  "snippet": "A slate of fashion tech startups have fully adopted AI artistry, and they’ve shown that their images can fire on all cylinders."
  },
  {
-  "id": "TWICE::https://www.twice.com/?p=167670",
-  "source": "TWICE",
+  "id": "Modern Retail::https://www.modernretail.co/?p=176926",
+  "source": "Modern Retail",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-28T14:01:20.000Z",
-  "title": "Gaggenau Extends Control Ring Design To 400 Series Cooktops",
-  "snippet": "The stainless steel interface brings tactile controls and flexible installation options to the luxury appliance lineup"
+  "publishedAt": "2026-12-29T05:00:00.000Z",
+  "title": "2026 was the year junk food got less junky",
+  "snippet": "Better-for-you snacks and treats moved from niche retail to chains like Target and Walmart in 2026, as shoppers sought cleaner, lower-sugar options."
  },
  {
-  "id": "TWICE::https://www.twice.com/?p=167654",
-  "source": "TWICE",
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261228PD213/hbm-sk-hynix-samsung-demand-dram.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-29T03:55:00.000Z",
+  "title": "HBM boom may become a trap: Samsung, SK Hynix urged to explore memory foundries",
+  "snippet": "AI continues to drive demand for HBM, but South Korea's memory industry may struggle to sustain its long-term competitiveness if it relies solely on its existing mass-production advantages. A new study by the Chey…"
+ },
+ {
+  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/entertainment/from-popcorn-to-a-rs-100-fb-bill-for-every-rs-100-ticket-spend-cinepolis-big-india-ambition/137126611",
+  "source": "ETRetail",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-28T14:00:21.000Z",
-  "title": "In 2027, Homeowners Will Judge Security By What Happens After The Alert",
-  "snippet": "A security company should act, not just alert"
+  "publishedAt": "2026-12-29T03:34:15.000Z",
+  "title": "From popcorn to a Rs 100 F&B bill for every Rs 100 ticket spend: Cinepolis' big India ambition",
+  "snippet": "Cinépolis India aims to double food and beverage spending per moviegoer over the long term. Food and beverage currently generate about 35 per cent of revenue, with growth driven by spending and footfalls. Partnerships…"
  },
  {
-  "id": "Reuters::CBMiugFBVV95cUxQcldFVzFQSnVhWVBDYnV6ZUcxclMwbDhrb1ZGUTdBMzB3R1Y2OWdCa1U0R0JVT1JZVF9LZ1U5YVJxSDh6ZlVfUUV5S1RtUUcyQmt4TGcwNm16elVCclBxTUJIdl9kemdCMEVGTGduLVZMOWpFaHl5MDVxNEl2QWJTdU1wX1V5akIyX2h5RVhiYWplcWw4RWhzNFMyTGIwUXBFVDEyamNmd3ZlVGVudVY4eGxDNnJLMG1MWWc",
-  "source": "Reuters",
+  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/food-services/one-generation-many-appetites-understanding-what-young-india-wants-from-food/137126565",
+  "source": "ETRetail",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-28T13:17:07.000Z",
-  "title": "As AI raises cyber risks for financial firms, what does it mean for consumers?",
-  "snippet": ""
+  "publishedAt": "2026-12-29T03:22:38.000Z",
+  "title": "One generation, many appetites: Understanding what young India wants from food",
+  "snippet": "What stands out is that consumers are not necessarily abandoning familiar preferences. Taste, affordability and trust continue to matter. What has changed is the number of factors influencing their decisions and the…"
  },
  {
-  "id": "Retail TouchPoints::CBMiqAFBVV95cUxNdE5ud1VyREF6ZFJ3S0dHalRKMWxQaExTLVI1azR0ZFFiOGpyT3o2bjJEQk5FSkhiVGMxM3BxUm1ZYjI0WGFNcjhpc3pIbzRBQU13M3hLMDJ6OXJrWVJmd0VSMUFHelJhcEJjQ3hNdkJ2NDRHNksySkw3TUNqX1pSVTBCd0ZNbXFiNFR3OVdzZEVoS3YwV19ocW56ZU9NUVBJZjJYSmRDb2w",
+  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/industry/2026-the-celebrity-side-hustle-gets-serious/137126457",
+  "source": "ETRetail",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-29T03:15:19.000Z",
+  "title": "2026: The celebrity side hustle gets serious",
+  "snippet": "From skincare and fashion to food, beverages and wellness, celebrities are no longer content with putting their names on products. They want a stake in the businesses behind them. But as more stars turn entrepreneurs…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261229VL206/sk-hynix-dram-2027-chips-hbm.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-29T02:58:52.000Z",
+  "title": "SK Hynix eyes 2027 prototype for DRAM stacked on AI chips",
+  "snippet": "SK Hynix is reportedly targeting 2027 for a prototype that stacks dynamic random-access memory (DRAM) directly on artificial intelligence (AI) processors, stepping up competition with Samsung Electronics and Micron…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261229VL211/samsung-sensor-sony-production-mobile.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-29T02:57:27.000Z",
+  "title": "Samsung takes on Sony with new 200MP image sensor",
+  "snippet": "Samsung Electronics has begun mass production of its largest mobile image sensor by optical format, stepping up competition with Sony for orders from Chinese smartphone makers seeking to differentiate their flagship…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261229VL202/xiaomi-india-home-appliance-ems-production-2027.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-29T02:14:30.000Z",
+  "title": "Xiaomi seeks several Indian manufacturers for 2027 home appliance push",
+  "snippet": "Xiaomi's plan to sell large home appliances in India now hinges on finding local factories that can build them. The Chinese company is talking to several Indian manufacturers about producing its Mijia appliances and…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261228PD217/microled-boe-samsung-display-technology.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-29T00:19:48.000Z",
+  "title": "Samsung reportedly set to outsource microLED glass, boosting BOE's supply share",
+  "snippet": "Once seen as the ultimate display technology, microLED is facing pressure as the consumer TV market lacks products capable of driving volume. Supply-chain sources said Samsung Electronics is concentrating operating…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261228PD219/iphone-duo-apple-foldable-demand-production.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-29T00:19:09.000Z",
+  "title": "iPhone Duo moves past mass-production teething problems, but faces a test of long-term demand after early-adopter rush",
+  "snippet": "Apple's first foldable phone, the iPhone Duo, has been on sale for about two months. Recent reports point to smaller orders and production line adjustments. Supply chain sources, however, say yields have improved, some…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261228PD232/delta-electronics-expansion-production-2027-data.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-29T00:18:27.000Z",
+  "title": "Delta Electronics Thailand wins approval for US$400 million expansion",
+  "snippet": "Thailand's Board of Investment (BOI) announced on December 28 that it had approved Delta Electronics Thailand's expansion project worth more than THB13.6 billion (US$398.7 million). The new capacity, located in the…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261228PD222/ipc-growth-2027-revenue-expansion.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-29T00:17:42.000Z",
+  "title": "Taiwanese IPC makers eye continued growth in 2027 on semiconductors, defense and physical AI",
+  "snippet": "Driven by physical AI and semiconductor capacity expansion, Taiwanese industrial PC (IPC) makers are broadly expected to see stronger performance in 2026, with total revenue forecast by DIGITIMES to exceed NT$400…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261228VL224/hbm-nvidia-2027-demand-samsung.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-29T00:16:56.000Z",
+  "title": "Nvidia's share of HBM demand set to fall below 50% in 2027",
+  "snippet": "Nvidia's share of global high-bandwidth memory (HBM) demand is forecast to fall below 50% in 2027 as rival artificial intelligence (AI) chip developers expand purchases, creating an opportunity for Samsung Electronics…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261228PD234/taiwan-cybersecurity-supply-chain-esmt-innodisk.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-28T23:59:49.000Z",
+  "title": "Taiwan memory firms Winbond, ESMT, Innodisk report cyber incidents",
+  "snippet": "Three companies in Taiwan's memory supply chain have disclosed cybersecurity incidents within a week, with one confirming a data leak and another reporting unauthorized access to employee information. Winbond…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261229PD204/samsung-gaming-monitor-msi-asus.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-28T23:35:55.000Z",
+  "title": "Samsung to launch 1,100Hz Odyssey G6 gaming monitor in Taiwan in January",
+  "snippet": "Samsung Electronics said on December 28 that it will launch a new 27-inch Odyssey G6 gaming monitor in Taiwan in January 2027. The company describes the model as the world's first 27-inch gaming monitor to support a…"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261229PD206/data-taiwan-nstc-electricity-development.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-28T23:34:26.000Z",
+  "title": "Taiwan seeks microgrid and power research to support AI data centers",
+  "snippet": "Taiwan's National Science and Technology Council (NSTC) is asking researchers to develop microgrid, power conversion and energy storage technologies as AI data centers drive up electricity demand and more operators look…"
+ },
+ {
+  "id": "Retail TouchPoints::CBMiuAFBVV95cUxPNVc3dGw4M3VFUG5zem4zVnAtVUsteThReDZxWFlsNGpDQUZaYm1ibjdUZFJiUjBRcWxjNzlkdUNCZEMtQjJFUGtiSTZGT0EzR2tjWjRlbm1WemdmU2VrakdPamxUdEozZ0d2emFRUmJmUW9sQ1BOOWlVTEVuWGtVWENyek02SGEtZVJuRFBWNFpMQmI2a0ROMjc4RmdjcXJ1eWhHVk83NG5PUE45VGxXMVdsRDR3c2hw",
   "source": "Retail TouchPoints",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-28T12:42:13.000Z",
-  "title": "The Ad Worked. The Platform Never Found Out.",
+  "publishedAt": "2026-12-28T23:04:06.000Z",
+  "title": "Retail TouchPoints Predictions 2027: Zoomd’s Omri Argaman",
   "snippet": ""
  },
  {
-  "id": "PYMNTS Data::CBMitgFBVV95cUxQNGdzS3NfMl9rOUxmLUdoQTdaWTg2NkpZS3Y3c2trX1ZMVnZtdUIzUzZ5ZGplQ0k3ZmRIX0thejlsejVmRTlfVWlueGpobUtGY2F3MGEwMElwNE9UWEUwbWk1NzVmQTZDd0RpWmFtTW56eTJyWG5XVjl4bEcwS0d4UFQ5OC1uN19Pd2tzOWxuZm15ZHg1dS04SE40ZnA0SFE1TU5MVXhXcFBuY2VtOUdzNXRwX1E4Zw",
-  "source": "PYMNTS Data",
+  "id": "IDC::CBMidEFVX3lxTE5aR2RENHlyUDdhb0w2S2t6NHB0UG44aDVQNk1ZT3JqS2ctdjlYT1VydlYxR1pCVG9lY01LX2hjd0JDUjRoN3R1WU1ON0w1c1VNSElWSVRTaXM2ZmRtSWpsaEtlTFJwN2lmN2V6akhpNjlvYk5w",
+  "source": "IDC",
+  "sourceType": "Analyst",
+  "publishedAt": "2026-12-25T04:56:20.000Z",
+  "title": "Market Share: Worldwide Artificial Intelligence Infrastructure Shares, 2025 — Hyperscalers Anchor AI Infrastructure Spending,",
+  "snippet": ""
+ },
+ {
+  "id": "Capital One Shopping Research::CBMicEFVX3lxTE9NUXppN0dlSUUxdFk5eHN2clB3RzdVeVNZa2xpc0tRYjRsVGZqbFpteEJEaDMyMUliNGltb19seEVncFBZTWhHeV9nem1WaV96RzNxOHFEaHlIbHFya0lURndFaWp4dS1XN3RzRjJDUjQ",
+  "source": "Capital One Shopping Research",
   "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-28T00:39:40.000Z",
-  "title": "Amazon Mulls Access to Meta and OpenAI Shopping Agents",
+  "publishedAt": "2026-12-17T08:00:00.000Z",
+  "title": "AI Shopping Statistics (2026 Report): Consumer Adoption",
   "snippet": ""
  }
 ]
