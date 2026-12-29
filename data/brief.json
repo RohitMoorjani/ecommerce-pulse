@@ -1,16 +1,17 @@
 {
- "updatedAt": "2026-12-28T12:50:55.740Z",
+ "updatedAt": "2026-12-29T00:50:33.741Z",
  "title": "Agent-led discovery and costlier components force us to rethink our store",
- "summary": "Amazon let Instinct browse its catalogue but kept checkout in Alexa; phones are 28% of Flipkart AI Mode order value. PC shipments to shrink in 2026-27 (Counterpoint), ASUS/Acer/MSI inventories +140% YoY; Cyber Monday $15.6B (Adobe).",
+ "summary": "Amazon let Instinct browse but kept checkout in Alexa and is weighing Meta, OpenAI agents; phones are 28% of Flipkart AI Mode order value. PC shipments to shrink 2026-27 (Counterpoint); Cyber Monday $15.6B (Adobe).",
  "points": [
   {
-   "headline": "Agents are taking real orders, and Amazon keeps checkout under its control",
-   "detail": "Instinct can browse Amazon but purchases run via Alexa; phones are 28% of Flipkart AI Mode order value. We should plan how our listings and specs appear to shopper agents.",
+   "headline": "Agents are taking real orders, and Amazon is deciding which ones get in",
+   "detail": "Amazon let Instinct browse but keeps checkout in Alexa, and is weighing Meta and OpenAI agents; phones are 28% of Flipkart AI Mode order value. We should prepare listings and specs for shopper agents.",
    "segment": "agentic",
    "storyIds": [
     "Retail Dive::https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/",
     "TechCrunch::https://techcrunch.com/?p=3201831",
-    "ETRetail::https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/mobiles/phones-take-28-per-cent-of-flipkarts-ai-order-value/137053273"
+    "ETRetail::https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/mobiles/phones-take-28-per-cent-of-flipkarts-ai-order-value/137053273",
+    "PYMNTS Data::CBMitgFBVV95cUxQNGdzS3NfMl9rOUxmLUdoQTdaWTg2NkpZS3Y3c2trX1ZMVnZtdUIzUzZ5ZGplQ0k3ZmRIX0thejlsejVmRTlfVWlueGpobUtGY2F3MGEwMElwNE9UWEUwbWk1NzVmQTZDd0RpWmFtTW56eTJyWG5XVjl4bEcwS0d4UFQ5OC1uN19Pd2tzOWxuZm15ZHg1dS04SE40ZnA0SFE1TU5MVXhXcFBuY2VtOUdzNXRwX1E4Zw"
    ]
   },
   {
