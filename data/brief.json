@@ -1,32 +1,21 @@
 {
- "updatedAt": "2026-12-29T00:50:33.741Z",
- "title": "Agent-led discovery and costlier components force us to rethink our store",
- "summary": "Amazon let Instinct browse but kept checkout in Alexa and is weighing Meta, OpenAI agents; phones are 28% of Flipkart AI Mode order value. PC shipments to shrink 2026-27 (Counterpoint); Cyber Monday $15.6B (Adobe).",
+ "updatedAt": "2026-12-29T09:50:58.204Z",
+ "title": "Shoppers start with AI, and our store must be agent-ready and priced to win",
+ "summary": "AI traffic to retail sites rose 91% on Cyber Monday (Adobe); phones are 28% of Flipkart AI Mode order value; Amazon partnered with Instinct. PC shipments to shrink through 2027 (Counterpoint).",
  "points": [
   {
-   "headline": "Agents are taking real orders, and Amazon is deciding which ones get in",
-   "detail": "Amazon let Instinct browse but keeps checkout in Alexa, and is weighing Meta and OpenAI agents; phones are 28% of Flipkart AI Mode order value. We should prepare listings and specs for shopper agents.",
+   "headline": "AI agents are becoming shopping gatekeepers, with electronics leading",
+   "detail": "Phones are 28% of order value in Flipkart AI Mode; Amazon partnered with Instinct (checkout via Alexa) and weighs opening to Meta and OpenAI agents. We should make listings and specs agent-readable.",
    "segment": "agentic",
    "storyIds": [
-    "Retail Dive::https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/",
-    "TechCrunch::https://techcrunch.com/?p=3201831",
     "ETRetail::https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/mobiles/phones-take-28-per-cent-of-flipkarts-ai-order-value/137053273",
+    "Retail Dive::https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/",
     "PYMNTS Data::CBMitgFBVV95cUxQNGdzS3NfMl9rOUxmLUdoQTdaWTg2NkpZS3Y3c2trX1ZMVnZtdUIzUzZ5ZGplQ0k3ZmRIX0thejlsejVmRTlfVWlueGpobUtGY2F3MGEwMElwNE9UWEUwbWk1NzVmQTZDd0RpWmFtTW56eTJyWG5XVjl4bEcwS0d4UFQ5OC1uN19Pd2tzOWxuZm15ZHg1dS04SE40ZnA0SFE1TU5MVXhXcFBuY2VtOUdzNXRwX1E4Zw"
    ]
   },
   {
-   "headline": "PC demand is weak while inventories swell and memory costs stay high",
-   "detail": "Counterpoint expects PC shipments to fall in 2026-27; ASUS, Acer, MSI inventories are up ~140% YoY. Memory hikes are easing but costs remain high. We should expect promo pressure and plan pricing and mix.",
-   "segment": "pc",
-   "storyIds": [
-    "Counterpoint Research::CBMihwFBVV95cUxPaF9nMkhFX1hxaW1lSEI2Rk5OLTFveEE0eldoZ1ZoU2xoeWhqbzc0QTFSMl9PRVliWmF3Z214TGt4TGd5MDd4ZzlDczZYSWZYWV9Nd2V5bVA2aE16MHpFcDBmZnFaNmNQbmF2Z1BKTUNfRWtYLWRIUkU4bFlKeHNJSmoydnFYRXM",
-    "TrendForce::CBMizwFBVV95cUxOUE1ydldZSHU0emM4cmdubVVEOWNZSVlTWk9OZ2w0ZlFtWjVxcml0dnNGdVhyMzJYWF9TRk1pWkNoTUVETk9PbVZSTjk4YnpLYWFhVHhXUHkxNVJFUlNDbGt0UEhwTEJnbXdoOGZyT01BcFdtbzEwYWdpZDJVdEpMTS1fX2FKaVA1TVVYTW5ORXdQQXFxV3VDcHF5WEcwaElwa09lYUVIN05jbWtaWmN6aUJXVWRySEFrb1FVZEk3WVRWR1ZTSnF5Z0lGZldZNUE",
-    "DigiTimes::https://www.digitimes.com/news/a20261224PD232/price-2026-cost-albatron-training.html"
-   ]
-  },
-  {
-   "headline": "Record Cyber Monday online sales came with sharply higher AI-driven traffic",
-   "detail": "Adobe counted $15.6B on Cyber Monday with AI traffic to retail sites up 91%, while NIQ saw UK tech volumes at their lowest. We should track AI referrals and lean on value offers.",
+   "headline": "Peak-season demand is online and AI-assisted, but tech volumes are soft",
+   "detail": "Cyber Monday hit a record $15.6B with AI traffic to retail sites up 91% (Adobe), while UK tech volumes fell to a low on Black Friday (NIQ). We should favour value and financing over volume discounting.",
    "segment": "trends",
    "storyIds": [
     "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
@@ -34,12 +23,12 @@
    ]
   },
   {
-   "headline": "Budget pressure shapes buying: entry-level prices up most, financing matters",
-   "detail": "Entry-level phone launch prices rose 44% since 2020 versus 4% for flagships, and PYMNTS finds BNPL users value financing on par with card rewards. We should review financing options and entry-level pricing.",
-   "segment": "trends",
+   "headline": "A shrinking PC market and rival stock build-up point to discount pressure",
+   "detail": "Counterpoint expects PC shipments to contract in 2026 and 2027; ASUS, Acer and MSI inventories are up about 140% YoY (TrendForce). We should watch competitor pricing and manage our own stock.",
+   "segment": "pc",
    "storyIds": [
-    "DigiTimes::https://www.digitimes.com/news/a20261221VL218/2026-2020-inflation-launch-price.html",
-    "PYMNTS Data::CBMiiwFBVV95cUxPd2ZScnd3YmNJUGstODFtSTRXa0RtYzZLQTQ5TXh2OFF3REc1N3l2M1RraFdjb1Bmd0lEQnh5R0E5a0tSNHRSVlFUOWN5ckpSZ1BaVmI1Q3dxNl9obkNMZUtncWVyYVVMcW5NNnRleTRLSnpTMHF1SHZkTllRRld0cG1kaVpVNUdxSS1R"
+    "Counterpoint Research::CBMihwFBVV95cUxPaF9nMkhFX1hxaW1lSEI2Rk5OLTFveEE0eldoZ1ZoU2xoeWhqbzc0QTFSMl9PRVliWmF3Z214TGt4TGd5MDd4ZzlDczZYSWZYWV9Nd2V5bVA2aE16MHpFcDBmZnFaNmNQbmF2Z1BKTUNfRWtYLWRIUkU4bFlKeHNJSmoydnFYRXM",
+    "TrendForce::CBMizwFBVV95cUxOUE1ydldZSHU0emM4cmdubVVEOWNZSVlTWk9OZ2w0ZlFtWjVxcml0dnNGdVhyMzJYWF9TRk1pWkNoTUVETk9PbVZSTjk4YnpLYWFhVHhXUHkxNVJFUlNDbGt0UEhwTEJnbXdoOGZyT01BcFdtbzEwYWdpZDJVdEpMTS1fX2FKaVA1TVVYTW5ORXdQQXFxV3VDcHF5WEcwaElwa09lYUVIN05jbWtaWmN6aUJXVWRySEFrb1FVZEk3WVRWR1ZTSnF5Z0lGZldZNUE"
    ]
   }
  ]
