@@ -1,170 +1,122 @@
 [
  {
-  "id": "Inc42::https://inc42.com/?p=587081",
-  "source": "Inc42",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-29T05:30:29.000Z",
-  "title": "Ecommerce’s New Middleman Problem",
-  "snippet": "An online shopper who wants a kurta under ₹2,000 can now ask an AI assistant to shortlist options suitable for…"
- },
- {
-  "id": "Modern Retail::https://www.modernretail.co/?p=176867",
-  "source": "Modern Retail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-29T05:00:00.000Z",
-  "title": "Consumers hate AI ads. What if they can’t tell?",
-  "snippet": "A slate of fashion tech startups have fully adopted AI artistry, and they’ve shown that their images can fire on all cylinders."
- },
- {
-  "id": "Modern Retail::https://www.modernretail.co/?p=176926",
-  "source": "Modern Retail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-29T05:00:00.000Z",
-  "title": "2026 was the year junk food got less junky",
-  "snippet": "Better-for-you snacks and treats moved from niche retail to chains like Target and Walmart in 2026, as shoppers sought cleaner, lower-sugar options."
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261228PD213/hbm-sk-hynix-samsung-demand-dram.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-29T03:55:00.000Z",
-  "title": "HBM boom may become a trap: Samsung, SK Hynix urged to explore memory foundries",
-  "snippet": "AI continues to drive demand for HBM, but South Korea's memory industry may struggle to sustain its long-term competitiveness if it relies solely on its existing mass-production advantages. A new study by the Chey…"
- },
- {
-  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/entertainment/from-popcorn-to-a-rs-100-fb-bill-for-every-rs-100-ticket-spend-cinepolis-big-india-ambition/137126611",
-  "source": "ETRetail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-29T03:34:15.000Z",
-  "title": "From popcorn to a Rs 100 F&B bill for every Rs 100 ticket spend: Cinepolis' big India ambition",
-  "snippet": "Cinépolis India aims to double food and beverage spending per moviegoer over the long term. Food and beverage currently generate about 35 per cent of revenue, with growth driven by spending and footfalls. Partnerships…"
- },
- {
-  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/food-entertainment/food-services/one-generation-many-appetites-understanding-what-young-india-wants-from-food/137126565",
-  "source": "ETRetail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-29T03:22:38.000Z",
-  "title": "One generation, many appetites: Understanding what young India wants from food",
-  "snippet": "What stands out is that consumers are not necessarily abandoning familiar preferences. Taste, affordability and trust continue to matter. What has changed is the number of factors influencing their decisions and the…"
- },
- {
-  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/industry/2026-the-celebrity-side-hustle-gets-serious/137126457",
-  "source": "ETRetail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-29T03:15:19.000Z",
-  "title": "2026: The celebrity side hustle gets serious",
-  "snippet": "From skincare and fashion to food, beverages and wellness, celebrities are no longer content with putting their names on products. They want a stake in the businesses behind them. But as more stars turn entrepreneurs…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261229VL206/sk-hynix-dram-2027-chips-hbm.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-29T02:58:52.000Z",
-  "title": "SK Hynix eyes 2027 prototype for DRAM stacked on AI chips",
-  "snippet": "SK Hynix is reportedly targeting 2027 for a prototype that stacks dynamic random-access memory (DRAM) directly on artificial intelligence (AI) processors, stepping up competition with Samsung Electronics and Micron…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261229VL211/samsung-sensor-sony-production-mobile.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-29T02:57:27.000Z",
-  "title": "Samsung takes on Sony with new 200MP image sensor",
-  "snippet": "Samsung Electronics has begun mass production of its largest mobile image sensor by optical format, stepping up competition with Sony for orders from Chinese smartphone makers seeking to differentiate their flagship…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261229VL202/xiaomi-india-home-appliance-ems-production-2027.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-29T02:14:30.000Z",
-  "title": "Xiaomi seeks several Indian manufacturers for 2027 home appliance push",
-  "snippet": "Xiaomi's plan to sell large home appliances in India now hinges on finding local factories that can build them. The Chinese company is talking to several Indian manufacturers about producing its Mijia appliances and…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261228PD217/microled-boe-samsung-display-technology.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-29T00:19:48.000Z",
-  "title": "Samsung reportedly set to outsource microLED glass, boosting BOE's supply share",
-  "snippet": "Once seen as the ultimate display technology, microLED is facing pressure as the consumer TV market lacks products capable of driving volume. Supply-chain sources said Samsung Electronics is concentrating operating…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261228PD219/iphone-duo-apple-foldable-demand-production.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-29T00:19:09.000Z",
-  "title": "iPhone Duo moves past mass-production teething problems, but faces a test of long-term demand after early-adopter rush",
-  "snippet": "Apple's first foldable phone, the iPhone Duo, has been on sale for about two months. Recent reports point to smaller orders and production line adjustments. Supply chain sources, however, say yields have improved, some…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261228PD232/delta-electronics-expansion-production-2027-data.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-29T00:18:27.000Z",
-  "title": "Delta Electronics Thailand wins approval for US$400 million expansion",
-  "snippet": "Thailand's Board of Investment (BOI) announced on December 28 that it had approved Delta Electronics Thailand's expansion project worth more than THB13.6 billion (US$398.7 million). The new capacity, located in the…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261228PD222/ipc-growth-2027-revenue-expansion.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-29T00:17:42.000Z",
-  "title": "Taiwanese IPC makers eye continued growth in 2027 on semiconductors, defense and physical AI",
-  "snippet": "Driven by physical AI and semiconductor capacity expansion, Taiwanese industrial PC (IPC) makers are broadly expected to see stronger performance in 2026, with total revenue forecast by DIGITIMES to exceed NT$400…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261228VL224/hbm-nvidia-2027-demand-samsung.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-29T00:16:56.000Z",
-  "title": "Nvidia's share of HBM demand set to fall below 50% in 2027",
-  "snippet": "Nvidia's share of global high-bandwidth memory (HBM) demand is forecast to fall below 50% in 2027 as rival artificial intelligence (AI) chip developers expand purchases, creating an opportunity for Samsung Electronics…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261228PD234/taiwan-cybersecurity-supply-chain-esmt-innodisk.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-28T23:59:49.000Z",
-  "title": "Taiwan memory firms Winbond, ESMT, Innodisk report cyber incidents",
-  "snippet": "Three companies in Taiwan's memory supply chain have disclosed cybersecurity incidents within a week, with one confirming a data leak and another reporting unauthorized access to employee information. Winbond…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261229PD204/samsung-gaming-monitor-msi-asus.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-28T23:35:55.000Z",
-  "title": "Samsung to launch 1,100Hz Odyssey G6 gaming monitor in Taiwan in January",
-  "snippet": "Samsung Electronics said on December 28 that it will launch a new 27-inch Odyssey G6 gaming monitor in Taiwan in January 2027. The company describes the model as the world's first 27-inch gaming monitor to support a…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261229PD206/data-taiwan-nstc-electricity-development.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-28T23:34:26.000Z",
-  "title": "Taiwan seeks microgrid and power research to support AI data centers",
-  "snippet": "Taiwan's National Science and Technology Council (NSTC) is asking researchers to develop microgrid, power conversion and energy storage technologies as AI data centers drive up electricity demand and more operators look…"
- },
- {
-  "id": "Retail TouchPoints::CBMiuAFBVV95cUxPNVc3dGw4M3VFUG5zem4zVnAtVUsteThReDZxWFlsNGpDQUZaYm1ibjdUZFJiUjBRcWxjNzlkdUNCZEMtQjJFUGtiSTZGT0EzR2tjWjRlbm1WemdmU2VrakdPamxUdEozZ0d2emFRUmJmUW9sQ1BOOWlVTEVuWGtVWENyek02SGEtZVJuRFBWNFpMQmI2a0ROMjc4RmdjcXJ1eWhHVk83NG5PUE45VGxXMVdsRDR3c2hw",
+  "id": "Retail TouchPoints::CBMi1AFBVV95cUxPcmdBNmkxb2dFSUpnaXpMb2ZXck85SWtWUDRGQXJCRE9GaGUzYW9iUTBaY1dpMkRrRUFZTFRGMHl3ZGxKNWdTR29DTGhPZWx2V1FDeTJpSUF2amxCN0stMmVxV0o4YkhNdWU0MWtScDJMMHB3WTJCWWgwRVN5dlhWUGVEaWJWeW9hbzdrWnJ6WmRKYUJ1WWlJOEhsQkJvRk55WDI4MHpDSkVGRjMxTWtRMUc3U3I1WHZsRjRZMVhqbjRydTlOS3FnandQOTltZzJxeFNsXw",
   "source": "Retail TouchPoints",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-28T23:04:06.000Z",
-  "title": "Retail TouchPoints Predictions 2027: Zoomd’s Omri Argaman",
+  "publishedAt": "2026-12-29T17:02:10.000Z",
+  "title": "Answer Engines Repeat Your Product Facts. Give Them a Source Worth Repeating",
   "snippet": ""
  },
  {
-  "id": "IDC::CBMidEFVX3lxTE5aR2RENHlyUDdhb0w2S2t6NHB0UG44aDVQNk1ZT3JqS2ctdjlYT1VydlYxR1pCVG9lY01LX2hjd0JDUjRoN3R1WU1ON0w1c1VNSElWSVRTaXM2ZmRtSWpsaEtlTFJwN2lmN2V6akhpNjlvYk5w",
-  "source": "IDC",
-  "sourceType": "Analyst",
-  "publishedAt": "2026-12-25T04:56:20.000Z",
-  "title": "Market Share: Worldwide Artificial Intelligence Infrastructure Shares, 2025 — Hyperscalers Anchor AI Infrastructure Spending,",
+  "id": "PYMNTS::https://www.pymnts.com/?p=4502970",
+  "source": "PYMNTS",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-29T15:53:29.000Z",
+  "title": "Shopify Shares Jump 45% in a Month as Merchants Win AI Shopping Agent Sales",
+  "snippet": "Shopify shares rose 45% since late November and hit record highs during December, driven in part by the company’s success in connecting its merchants with artificial intelligence shopping agents, Bloomberg reported…"
+ },
+ {
+  "id": "Retail TouchPoints::CBMiuwFBVV95cUxPOTl1QVhNQnhjeWVSTkQ1VjZFMS1fRTB5RmJKX2tjeUdmeE1qVUZYSHFhV0xfQ3Q2WnU0dVJTLWtUTHRqd0xIZ0N0bEh2MG81d2FjZ19DZ0ZUWjRXQUR2aU1uVGQtQ0pWUzljNEw4Mk5IQjRabGNTYU02Z2xtRGxoLTJlaGNlck4xcnhoRlI5dDYyU3BnNVRxc2toenpzQzA3THJvOUVuUkhjNnVjWVpFX2pZLXY5MzcyWjQ4",
+  "source": "Retail TouchPoints",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-29T15:01:57.000Z",
+  "title": "Retail TouchPoints Predictions 2027: BigCommerce’s Travis Hess",
   "snippet": ""
  },
  {
-  "id": "Capital One Shopping Research::CBMicEFVX3lxTE9NUXppN0dlSUUxdFk5eHN2clB3RzdVeVNZa2xpc0tRYjRsVGZqbFpteEJEaDMyMUliNGltb19seEVncFBZTWhHeV9nem1WaV96RzNxOHFEaHlIbHFya0lURndFaWp4dS1XN3RzRjJDUjQ",
-  "source": "Capital One Shopping Research",
+  "id": "CRN::https://www.crn.com/news/components-peripherals/2026/the-10-biggest-intel-news-stories-of-2026",
+  "source": "CRN",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-29T15:00:00.000Z",
+  "title": "The 10 Biggest Intel News Stories Of 2026",
+  "snippet": "CRN rounds up the 10 biggest Intel news stories of 2026, including its worst day in stock trading since the 1970s, the memory shortage hurting PC revenue, Intel Foundry customer wins and a 15-year data center growth…"
+ },
+ {
+  "id": "Reuters::CBMiswFBVV95cUxNNFRRUXhKR1VtNEJYTml3aWQ5aS1Vb2xMcmFUWVdzV3h3blhSZmIyOVFLX3R6TGVQRXFFS1FCRU51MENCVjdBZTFaby1wNDk5MTVhU242OWg1NGd5OHpHNzNsUEtkOXZMQjAzNHRLQk5RdFhZQVZKaWlxRWlaWlIwRTNsMWZ4dGxXa2RrZDA3TUMzRzhTV2IwemlITDJ4VTJDY1Fva3VRRGJocEFMQjhqdXRrVQ",
+  "source": "Reuters",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-29T14:35:37.000Z",
+  "title": "Russians trim fir-tree spending ahead of New Year as inflation bites",
+  "snippet": ""
+ },
+ {
+  "id": "TWICE::https://www.twice.com/?p=167731",
+  "source": "TWICE",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-29T14:01:54.000Z",
+  "title": "Audeze Technology Drives New PlayStation Headsets",
+  "snippet": "The Pulse and Pulse Edge wireless models feature custom 75mm planar magnetic drivers developed for gaming"
+ },
+ {
+  "id": "TWICE::https://www.twice.com/?p=167726",
+  "source": "TWICE",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-29T14:01:28.000Z",
+  "title": "CAPXSNOB Introduces 5-in-1 Coffee Maker",
+  "snippet": "Magician2 supports five brewing formats with automatic system recognition and customizable settings"
+ },
+ {
+  "id": "TWICE::https://www.twice.com/?p=167645",
+  "source": "TWICE",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-29T14:00:45.000Z",
+  "title": "From Cardboard To Megawatts: Inside Abt’s Sustainability Journey",
+  "snippet": "“The goal was to have no garbage. That was always the goal”"
+ },
+ {
+  "id": "Retail TouchPoints::CBMi1gFBVV95cUxQZ3hQc2FNcGVnUGhxWC1hQksxZllrMEQ0T19GWjVFdldhX09ZZndFYmNGVUNYMHVEblFuQlBjNEJMaG5pU1E1OFZlUlFKMnVtMDliMFZSUGk2MXFvT19sRHBmWnJwODdzM0lGcm9BSi11bFp3cURhdGlVQzNVSEZXa2NudXBYekFoU1NqZFpydlMydUg5aDRkTXhfYWZ1bXY2X1FpQkNVQ0pDZjRXT0lCTl83OTVmV3k3amRRY0MxUEVBNkpVdmhjSHJtS2pNNUlqeTlfMnJR",
+  "source": "Retail TouchPoints",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-29T12:01:59.000Z",
+  "title": "Retailers Expect 18.6% of Holiday Sales to Be Returned, NRF and ReturnPro Report Preview Finds",
+  "snippet": ""
+ },
+ {
+  "id": "PYMNTS Data::CBMimgFBVV95cUxQQk81ZDBBOEt0dnJ1V2dDQUdsWm0yZ3I2QjFaZ1c3U1Q3ZXlSNXZzLXN6RUtTenVWb01CUHFzS0VTZ1hrZExaY3FoS1FOYk0xd0FXMEMxNDhpN1BjeHd0Q3FUWDdZODByXzhBczRsVmhTbHFnd1BkZkpueEN3dHpKY3dkTFo1VVVQek5xWmNCN25EcTR6LXU3dl9n",
+  "source": "PYMNTS Data",
   "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-17T08:00:00.000Z",
-  "title": "AI Shopping Statistics (2026 Report): Consumer Adoption",
+  "publishedAt": "2026-12-29T09:04:44.000Z",
+  "title": "Nine Ways to Pay Could Be a Small Business Survival Strategy",
+  "snippet": ""
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261229VL223/ems-revenue-growth-outlook-manufacturing.html?chid=10",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-29T07:46:00.000Z",
+  "title": "Cyient DLM profit warning hits Indian EMS stocks as material shortages slow output",
+  "snippet": "Material shortages have forced Cyient DLM to cut its full-year outlook, pulling down shares of some Indian electronics manufacturing services (EMS) companies and dividing brokers over whether the problem extends beyond…"
+ },
+ {
+  "id": "PYMNTS Data::CBMitwFBVV95cUxQLU93UWo2WFVfSXZpTXc4RnpRQU9wcTU3ZnJCcGdZbEJpSHRCNThVb3F5Q1MtaTR3LXQwaGFHbkxJR2hNRklmeTlZbTlMeXNaWEtXMnJueVZOZ1U2QXkxUUMycUt0WmtZZ3FxZWVuYUNhMDBmRUs0dVpidFcxbUhpZ0Y4Y18tUTY2dnMxRnJzUFVNa2RHdjE4UjdIWTR6VHJjWWd1dVRYd2dGc0k1a2UwOWdQbl9JTXc",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-28T21:54:42.000Z",
+  "title": "Amazon and Walmart Compete to Decide What Shoppers Buy Next",
+  "snippet": ""
+ },
+ {
+  "id": "PYMNTS Data::CBMisgFBVV95cUxQRG9sd01xcW8teTNBX0hvaUVYLWRSRkRFOXYwTTdDbjl2di1Nbjd5T1BTQVdXYThLQUNUS2QtZzJWYkhjbXRWMkRLbTFFeVdVWm1YZmtwck1vd2g5d1FBMFZRWTJ3SGNFLTBaTnFTVTdpWXFIcEVZeG04Zk9YTDFKbVRTQW9OVGlUdjNSa1lvZ2Q4RnB3T2xPUWY4OUUtY3B3OFZQQU1XMFE3Z1N6V1BoVVh3",
+  "source": "PYMNTS Data",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-28T09:04:40.000Z",
+  "title": "Apple Pay Leads Google Pay in Stores as Google Gains Ground Online",
+  "snippet": ""
+ },
+ {
+  "id": "McKinsey::CBMixgFBVV95cUxPSG9vWFE0N3VLSUlZMGZ4dUV2SThSSWxKMWE4S3ZLZG5ETVp3ejBoQ1lzWjNzdjVhYmduMnhVaUZIb0hWMi1qVVN0bUhxRkVxQVpES01VNHk5MTFVc3k1Y1M0LUVJOHp5WVk4Sk5Ic3IzRmwtbGNKQjlSVlFwYXFLNlZlMTBLU2RGRGdQRTBPTjFSdFVLZEpybm9odENtZnhzOHFkVVhPeXhGcmgtOGU3N3NVOGo1cEFMRkJwcmwxc05zR25uQ2c",
+  "source": "McKinsey",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-28T00:00:00.000Z",
+  "title": "Five ecommerce trends in 2027: How agentic AI will reshape the way we shop",
+  "snippet": ""
+ },
+ {
+  "id": "NIQ::CBMi4wFBVV95cUxPbjJsNTB0b3dFT29pdzRlRHdQaTBzVDd4WGFUTTMzNFcyN09iWFhKZzhLakNBb2xqOTM1czZqc1lud1U2cWZsS01ZQ1ZLd3EtZkJIZnhZSUFtc3loTmtaeVprSDlXY2QtbTRWc3dUYzNkbWFsU2hnM2RET2NoMlRWZ2txcEhUM0l6M0ZjLWlDYktLRVRjM0pQQU9fc0lqS251eDdqODhGcGhYcEV3TXktU1lpSjVuMjNWVGFEdjFwLXB1aUFOaFZpd1FyUWI4djF2QTljZ1dpOGprV0d6emtDZmxJTQ",
+  "source": "NIQ",
+  "sourceType": "Consumer Research",
+  "publishedAt": "2026-12-09T08:00:00.000Z",
+  "title": "Black Friday remains important, but November is becoming increasingly critical for Belgian retailers",
   "snippet": ""
  }
 ]

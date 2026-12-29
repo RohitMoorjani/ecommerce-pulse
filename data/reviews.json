@@ -1,35 +1,4 @@
 {
- "Retail TouchPoints::CBMi0wFBVV95cUxQcUtWVU5leGdySm4yVS1KN19LNGZhNDRDbjJVLVlGX1hPVEhhQ3RHdldKZjlOcDg3anVHdlpTR3lWU0RZd3lncFQzcWtLT0VqVjdrZkpMbmhSNnV0RXFYUmFOOWR4NGdlVXdGZWdzTXVwMW9ZcHhyWkd2ell5ellvd0I3VVhNSWo1Mk5aQS15LS1MOS1pc0x1UEhab003d0RzMVFMdy1NVkJmWTJVbXZ6YWVsR1Nic2NXU2hEVWV4WnhqdTQtMXZZY1dYMmREVHBNV1hV": {
-  "keep": false,
-  "publishedAt": "2026-11-24T12:03:37.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/macys-hundredth-thanksgiving-day-parade-history/875134/": {
-  "keep": false,
-  "publishedAt": "2026-11-24T12:00:00.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76616": {
-  "keep": false,
-  "publishedAt": "2026-11-24T11:21:37.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261124VL220/samsung-capacity-demand-data-center-2027.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Samsung memory capacity for 2027-2029 reportedly largely sold under contract",
-  "short_headline": "Samsung memory for 2027-29 largely contracted",
-  "takeaway": "Locked-up memory supply could keep component costs high; we should plan PC pricing and inventory around sustained memory pressure.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-24T09:25:00.000Z"
- },
- "PYMNTS Data::CBMiygFBVV95cUxPZHZQTnRkQ1I3Z2wzazY4Nk5CUm9QdnlHcUw1dzd0bU9RTnJyYWhfOFVjTjBhS2hReDV4NjVxM2cxaVVEa3dub1QyTzg5aWt4aXVwNEZaV3ZJYWtDY2pHbUppYnFxaTlVZmI1NGFNUzdoODlWamJVSjVKVWZWcHdLMXIxY1dpSTV5cEtuMlc4cWx1dXpEd3ZkRms4VXo0NTctakZVVFdVMVo5RER5alZoM3lXWC04b1dEczhrV3BseFVUbnFMSmtpRnJ3": {
-  "keep": false,
-  "publishedAt": "2026-11-24T09:04:41.000Z"
- },
- "Gartner::CBMi4wFBVV95cUxNYjRLVHo1Ym5HcFBUWXo3dGRSdmRBUU9DQTgtTm5YX2V3aFV4aC0tRmlDRlNGSjZTbHJrSG9XWnh2M0ZfWk9DQ1MwZmhZaGo2MHAzYi1rYUNRenVfRWhaeWkyY3ZwdHpuMG0wSlhaQWpZdTktbU4zdVB5TDdJcVRRU0VadmxvUW1iMnFqVHdta1ZPc2o4Zmk4SzgyaTVkSUljcWFzUEZNTVVMbjB3RkwyYzlWX1JyWVQ0WDQyQWhVYjJvdVk4ZjlYcXlBMkhkd2JDZEFaeFkxLXBhRGdPUWhObnVZbw": {
-  "keep": false,
-  "publishedAt": "2026-11-24T08:33:39.000Z"
- },
  "PYMNTS Data::CBMitgFBVV95cUxOOTEzSTlSS0dwWXl2dW1qOUN4eUhpcU5QbEV3c1A3aUlKRzJJcWpQX2ZJc3N6Z0xBZHZyOUdhODhpTkZKNjUtRVdNRnJOME5EU2V6VlRHdlIxUGR3NktHVWItZklQaExBZWkyMTVVVHdHdDY2U0xMcTQyNkNNQms4OEJfc2xEVFczaW1vcHlsUTdCUmR5S0oyVkQxZTdiekZUcDR4bThvb2R4NmwzYWJkdm1HOU1jQQ": {
   "keep": false,
   "publishedAt": "2026-11-24T23:12:39.000Z"
@@ -75,88 +44,6 @@
  "Digital Commerce 360::https://www.digitalcommerce360.com/?p=1364299": {
   "keep": false,
   "publishedAt": "2026-11-24T17:24:09.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/kohls-turns-corner-q3-sephora-falls/875593/": {
-  "keep": false,
-  "publishedAt": "2026-11-24T17:12:00.000Z"
- },
- "PYMNTS Data::CBMinwFBVV95cUxPY0F0TTdCN1NWeV9POVFvYll0ZXpoUkZWT0taYndwQXFzTzI3WkVGM3lRRTI0X2xQelREQ1BZUXhZdFlrWEI0SmR6WlV1UnhMaE5pRF9RUHpmQm0xbVdRVmxONXhQWXNSSVpDMlc3ZnJ0Nm9mX2lwUHFRdTZSemtaNnhiQXlYcjl4RXdzbjZrSVdCangxd1hWRG4wcHJaNTg": {
-  "keep": false,
-  "publishedAt": "2026-11-24T16:36:48.000Z"
- },
- "CRN::https://www.crn.com/news/computing/2026/20-cool-gadget-gift-ideas-for-techies-2026-holiday-gift-guide": {
-  "keep": false,
-  "publishedAt": "2026-11-24T16:35:00.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/dollar-tree-q3-holiday-shoppers-buy-closer-to-need/875619/": {
-  "keep": false,
-  "publishedAt": "2026-11-24T16:26:00.000Z"
- },
- "Inc42::https://inc42.com/?p=581987": {
-  "keep": false,
-  "publishedAt": "2026-11-24T16:17:09.000Z"
- },
- "Global Marketplaces::CBMiwwFBVV95cUxNVzZmeVdiRUZ4MjM1VElpODlKNWRuLXYtWjEtYlFzQWROV1dBRFF1VmpxOWVCeVRsY2Mwb0F2bWpyNksxNlVzcmFGTE5UdXU1dzFyUURoU1ducjBYUmtFZVpsdTEzM216NlVNZ0xxdmxtcEVfRy1pSFdvVWxtWnJKLWd3aGYzMVY4VHprVU9MX1JqUzF1a0VMUWRkNW0tbW15ZmZTTjZoUDJrdGZoUkFfSGRxcGhMbHJReG1fMkNkcmNvazQ": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "Best Buy leans on AI-driven gadget update cycle to lift annual targets before holidays",
-  "short_headline": "Best Buy lifts targets on AI gadget upgrade cycle",
-  "takeaway": "A key electronics retailer is betting on AI-driven upgrades this holiday season; we should align our promotions and AI PC messaging there.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-24T16:14:58.000Z"
- },
- "PYMNTS Data::CBMipwFBVV95cUxQaWpHUkZxRUtjVEJodXJnd0xPWHJPVlVvWWs2MnZpT0l3SDRBSnNhLXFFbHZtRXgxZ2ZvYXJ4WWgxMEpLcXk2bDkyRU9STXRmRjBFS1NwZ2I3NkdXa0Rta2k0WXRNV003Zm9JTnNEeENPNEFBLW1WNHUxb0dDRUdyWHBBRFB6bTIwdEptbV9IaE9iTG1QM0NLUkVmaWZfTHpfVUdwQUk4NA": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "84% of Americans plan to shop in brick-and-mortar stores this Black Friday",
-  "short_headline": "84% of Americans plan in-store Black Friday shopping",
-  "takeaway": "Stores remain central to holiday buying; we should make sure our retail partners’ in-store offers and our online deals stay aligned.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-24T16:09:33.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/black-friday-retailers-tech-outages-ai/875541/": {
-  "keep": false,
-  "publishedAt": "2026-11-24T15:23:00.000Z"
- },
- "Reuters::CBMipAFBVV95cUxQRzh1aTVFYlpJNW53akl0dTZtUEF6WGtkOTdKN2kzWEpKRktCYktOVTM5YkljRUxFZUkxYmlFQTJ4c2xpM3E4NWlYUVNVbXBEWEFHMjFjdTJrTzlkekF5Zl9ONlJWUTZxbVBTd2x4UTdVUVZnR0VQQ3VzR1hCV3EzOEtlODIwRTZiSmZFd2tpZDJHYWJDLVhfck9mMXRPd2lXX1BSZA": {
-  "keep": false,
-  "publishedAt": "2026-11-24T15:22:54.000Z"
- },
- "Modern Retail::https://www.modernretail.co/?p=175743": {
-  "keep": false,
-  "publishedAt": "2026-11-24T15:00:00.000Z"
- },
- "Dell Blog::https://www.dell.com/en-us/blog/why-your-laptop-s-audio-matters-more-than-you-think": {
-  "keep": false,
-  "publishedAt": "2026-11-24T15:00:00.000Z"
- },
- "TWICE::https://www.twice.com/?p=167275": {
-  "keep": false,
-  "publishedAt": "2026-11-24T14:01:45.000Z"
- },
- "TWICE::https://www.twice.com/?p=167311": {
-  "keep": false,
-  "publishedAt": "2026-11-24T14:01:03.000Z"
- },
- "TWICE::https://www.twice.com/?p=167173": {
-  "keep": false,
-  "publishedAt": "2026-11-24T14:00:39.000Z"
- },
- "Dell Blog::https://www.dell.com/en-us/blog/how-cyberattackers-target-small-businesses-and-how-to-stop-them": {
-  "keep": false,
-  "publishedAt": "2026-11-24T14:00:00.000Z"
- },
- "Reuters::CBMivgFBVV95cUxNQ25sNHZjclNNMU5UMTlEenRWYTBtZkpwNllhVVFxMzhwaTVBb0V6SzVZNHp1RlJKa0MteXFzUkFWenM5SlhjLTd5UGdOSEZvaW96ZG01NEk5QkwxZ25NQ0hQRU9HX0VNbGR1RXNYaDhEcTFWeFlXMUstVml4Q1RBMURfdy1kTFFLN1piWjRPTHFqN2x4eW9GZVc4d3llbXBDc2Q1TVdQZ2o4SUNqMklJZzJ1anJnYnEwdFVMUTNn": {
-  "keep": false,
-  "publishedAt": "2026-11-24T12:30:21.000Z"
- },
- "Reuters::CBMipAFBVV95cUxQUzNGZmp6V1RRNWhKUTVTR1VNczNhYUN3dzJIWmRrQkRnclFGY0Z0X2hfZzN0aUtNd2Z1TG4ybUl6LXo2U1EwMElJMVBMd2tiWFZZVXFmV0ozQ3hyeE9tV2dZSzcyelJlMWVBcDA5ZHRuMlRjTVVDcGJzSHdxZndvNUp0VUJLSEdseTVrR0RrcFRQUXl0dzFrVVFHYWE1UF9wcjFKQw": {
-  "keep": false,
-  "publishedAt": "2026-11-24T08:22:32.000Z"
  },
  "Inc42::https://inc42.com/?p=582034": {
   "keep": true,
@@ -401,17 +288,6 @@
   "content_type": "news",
   "competitors": [],
   "publishedAt": "2026-11-24T19:36:48.000Z"
- },
- "PYMNTS Data::CBMipwFBVV95cUxOc01RbFBWb21fbE5YQlExSVpsRDJ3TWh2am1FaVZmWVAyVlFRaEgwUk1ITFp5Y1MwNWEwelBpR1MxX3AyYllNWklDZGV0cG1PTzg2c1RjZGF2UjlUNDhBZTlfTG85bzViZ2ZHN19UZjRzM2lhcUg5eTJnZy1CbEpGdWRjNWRVR0x5UzhnYTNuaXRQVTNyMFJ1NzI2dmw3QzNnZ3pJa2M3QQ": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "Best Buy: AI glasses and health rings lift Q3 comparable sales",
-  "short_headline": "Best Buy comps lifted by AI glasses and rings",
-  "takeaway": "New wearable categories are driving a key electronics retailer; we should weigh adjacent accessories.",
-  "importance": 4,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-24T16:36:48.000Z"
  },
  "Inc42::https://inc42.com/?p=582164": {
   "keep": true,
@@ -2398,10 +2274,6 @@
  "DigiTimes::https://www.digitimes.com/news/a20261207VL202/nvidia-shipments-ai-server-compal-taiwan.html": {
   "keep": false,
   "publishedAt": "2026-12-07T00:47:20.000Z"
- },
- "NIQ::CBMitAFBVV95cUxNN0oySDNBbnZGaFNuWEg0cjQ4VXU2VVE2Rm5xclV4TmdaOTRSdGMyUl9hbUhYTVZMRTN0UlRQN0lualZyQ2d0cUxhZzc4TXhYTEJsTnNvTDQzWXMxVVEyYzNEZWZZU29UYXpWZk83TVhWMEdCREJsN09fRXh5SzJWdnVUT0U2YkM5UFg4MWhZXzVSbjFfV2p4dFFjS0Z4U054TUR3clVkdGMxM0dPZHFFZFpjU0Q": {
-  "keep": false,
-  "publishedAt": "2026-11-24T13:26:54.000Z"
  },
  "PYMNTS Data::CBMipAFBVV95cUxQb2ZqblpnVjNFb0h0eFNQaG0zYk1QWVN2ZzUyNkF6aW53Nk00Rm9zSk5Kd1hZakVSSUpuMEtpaTRubm54WFdzTGNSRGRXVHA4UDdsQlk3VXFRUXREcEJRRjd1UXZKeU5sdk1EZkRmRXJpM3N3Y1V5WXJYb1YzLWpwaFBoQS03WFB3TXlmeTNJQ25JSW82NTVlSl9OSFdPZU93N0FreQ": {
   "keep": false,
