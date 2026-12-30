@@ -1,138 +1,58 @@
 [
  {
-  "id": "Modern Retail::https://www.modernretail.co/?p=176093",
-  "source": "Modern Retail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-30T05:00:00.000Z",
-  "title": "How TikTok Shop earned its credibility in 2026",
-  "snippet": "A few years ago, convincing a brand to go on TikTok Shop would have been a hard sell. Now, everyone's on it."
- },
- {
-  "id": "Modern Retail::https://www.modernretail.co/?p=177667",
-  "source": "Modern Retail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-30T05:00:00.000Z",
-  "title": "Retail leaders on the smartest investment their company made in 2026",
-  "snippet": "In 2026, retail founders and leaders proved that the smartest investments are not always the flashiest; they are the most intentional."
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261230VL207/samsung-nand-sk-hynix-2027-expansion.html",
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261230PD222/celxpert-2026-shipments-taiwan-revenue.html",
   "source": "DigiTimes",
   "sourceType": "Tech Press",
-  "publishedAt": "2026-12-30T03:26:09.000Z",
-  "title": "Samsung, SK Hynix favor NAND upgrades over expansion in 2027",
-  "snippet": "Samsung Electronics and SK Hynix plan to focus their NAND flash investment in 2027 on upgrading existing production lines rather than substantially expanding wafer capacity, seeking higher profits from storage products…"
+  "publishedAt": "2026-12-30T15:28:00.000Z",
+  "title": "Notebooks built Taiwan battery maker Celxpert, but its comeback rides on drones and AI servers",
+  "snippet": "A sharp fall in notebook shipments in the second half of 2026, with little momentum in sight, is driving component suppliers to look elsewhere for growth. Among them is Celxpert, a Taiwanese battery module maker with 28…"
  },
  {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261229VL215/investment-expansion-ev-battery-2026-manufacturing.html?chid=10",
-  "source": "DigiTimes",
+  "id": "Inc42::https://inc42.com/?p=587432",
+  "source": "Inc42",
   "sourceType": "Tech Press",
-  "publishedAt": "2026-12-30T03:25:00.000Z",
-  "title": "SK On puts EV battery expansion on hold as energy storage reshapes investment priorities",
-  "snippet": "A growing contradiction is emerging between global battery supply and demand, as established manufacturers adopt increasingly cautious capital spending strategies despite continued growth in overall battery demand."
+  "publishedAt": "2026-12-30T15:08:00.000Z",
+  "title": "Can India Make AI Companies Answer For Their Systems’ Mistakes?",
+  "snippet": "An AI assistant that gets an order’s delivery status wrong may inconvenience a customer. One that processes a refund incorrectly…"
  },
  {
-  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/myntras-ai-tools-drive-20-pc-higher-orders-and-30-pc-more-new-customers-for-sellers/137156838",
-  "source": "ETRetail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-30T03:06:26.000Z",
-  "title": "Myntra's AI tools drive 20 pc higher orders and 30 pc more new customers for sellers",
-  "snippet": "Myntra’s Seller Growth Hub uses data to advise sellers on products, pricing, inventory, advertising and fulfilment. About 12,000 sellers have adopted it, reporting more orders and customers after following…"
- },
- {
-  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/ccpa-fines-rapido-zepto-others-rs-41-lakh-over-dark-patterns/137156700",
-  "source": "ETRetail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-30T02:54:01.000Z",
-  "title": "CCPA fines Rapido, Zepto, others Rs 41 lakh over dark patterns",
-  "snippet": "The Central Consumer Protection Authority (CCPA) has imposed penalties totalling Rs 41 lakh on companies including Zepto, Rapido, Ola and PharmEasy for deceptive online practices that allegedly manipulated consumers…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261230VL204/market-2027-price-beijing.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-30T02:20:00.000Z",
-  "title": "China pulls the subsidy safety net from shrinking smartphone market",
-  "snippet": "China will stop funding smartphone subsidies at the national level in 2027, ending two years of support for a market that is already shrinking fast. The new trade-in programme, published on December 29, also drops…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261229PD219/software-samsung-talent-development-certification.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-30T02:19:51.000Z",
-  "title": "Samsung reportedly reshapes software talent evaluation around AI",
-  "snippet": "The rapid proliferation of generative artificial intelligence (GenAI) in software development has led companies to reconsider how they evaluate their software engineers, with Samsung Electronics reportedly scrapping an…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261230VL200/display-dixon-hkc-production-plant.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-30T01:08:44.000Z",
-  "title": "Dixon to run notebook display line without HKC as India stays reliant on imported panels",
-  "snippet": "Dixon Technologies will enter notebook display production without Chinese panel maker HKC as a shareholder, taking sole responsibility for a component central to its plan to lift thin laptop margins. Full ownership does…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261229PD210/exports-2027-market-investment-2026.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-30T01:00:39.000Z",
-  "title": "South Korea's chip exports seen rising 30% in 2027 on AI boom",
-  "snippet": "South Korea's semiconductor exports are forecast to rise 29.9% to US$669 billion in 2027 as global investment in artificial intelligence (AI) data centers drives demand for high-bandwidth memory (HBM) and server memory…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261229VL213/samsung-plant-equipment-sk-hynix-2025.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-30T00:59:22.000Z",
-  "title": "Samsung orders chip tools for China plant as US license deadline looms",
-  "snippet": "Samsung Electronics has ordered semiconductor test equipment for its NAND flash plant in Xi'an, China, days before annual US export licenses covering the Chinese plants of Samsung and rival SK Hynix are due to expire."
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261222VL219/samsung-micron-sk-hynix-2026-dram.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-30T00:56:58.000Z",
-  "title": "2026 review: AI boom drives multiyear memory deals for Samsung, SK Hynix and Micron",
-  "snippet": "Samsung Electronics, SK Hynix and Micron Technology expanded multiyear memory supply agreements in 2026 as major technology companies committed billions of dollars to secure supplies years in advance. The deals are…"
- },
- {
-  "id": "DigiTimes::https://www.digitimes.com/news/a20261230PD213/2027-2028-electronics-market-price.html",
-  "source": "DigiTimes",
-  "sourceType": "Tech Press",
-  "publishedAt": "2026-12-30T00:50:32.000Z",
-  "title": "Memory prices may turn in 2027, but consumer electronics unlikely to benefit until 2028",
-  "snippet": "After a full year of soaring memory prices, the market's view of 2027 is starting to shift. Chipmakers say supply chain players and research firms have been revising down their 2027 memory price forecasts. Prices for…"
- },
- {
-  "id": "ETRetail::https://retail.economictimes.indiatimes.com/news/apparel-fashion/shoppers-stop-records-73-pc-premium-brand-contribution-to-department-store-sales-in-q2-fy27/137136265",
-  "source": "ETRetail",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-29T10:17:00.000Z",
-  "title": "Shoppers Stop records 73 pc premium brand contribution to department store sales in Q2 FY27",
-  "snippet": "Beauty remained a key category, with the company selling more than 46 lakh beauty products and delivering over 4 lakh makeovers during the period. It also sold over 6 lakh bags and accessories, 5.9 lakh watches and…"
- },
- {
-  "id": "PYMNTS Data::CBMitwFBVV95cUxNZzBnWFdzeVFjMGVhUDJRU2loT2VWX2l4NWFVVjZDTjlHVjFNTW5jdHk2UjRHM2VCUFo4NjlmSE82RXpRR3lmODk3V2h6dmVDeVFKTmE3X3Rwc1J1Y21tRTZFTExEeWZEcmVBc0xBRVNDU0pHUUJHd012enpCNElXODZNTGRpd01FVXRSbGV6ZWcyQzlRVC1nMWVhdVZpc0E5cjdVN2l6WE5ROWkxQWNmNUJBYWtyMXc",
+  "id": "PYMNTS Data::CBMijAFBVV95cUxNME9taFdiTkxXbHRTZ3IxMDJqcS1EYktOeC1hYml0VkxJdFhyS0NZcVpfMGZEc0NhS2xVUFd0RHoyUlhJZUE4cjhiMmdYRFVIM1hCWE9iMVk3bVRPdmlodEhVcE55bngtc1ZNZ1ppY2UycE9GU3V3Y3U1bDg0RXFlc0pGd1Z4R1pzaElZZQ",
   "source": "PYMNTS Data",
   "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-28T18:54:42.000Z",
-  "title": "Thales Executive Says Banks Will Lead Spending on Quantum-Safe Encryption",
+  "publishedAt": "2026-12-30T14:14:50.000Z",
+  "title": "Credit Constraints Push Shoppers Toward BNPL First",
   "snippet": ""
  },
  {
-  "id": "Retail TouchPoints::CBMiaEFVX3lxTE1DUm1QUEtNeWU1V2RMVExid3RmNG5rdjJOcmNNUnhobWtvWXNSblItaFdmT25WU2kwUnQ5SHlXUmZncDNRN2tvTHhCVkNVWVlSY2p5WEd4VFFLOGp2VHZ0M0dKOTJZckFC",
-  "source": "Retail TouchPoints",
+  "id": "TWICE::https://www.twice.com/?p=167750",
+  "source": "TWICE",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-28T08:00:00.000Z",
-  "title": "Latest In: content moderation",
-  "snippet": ""
+  "publishedAt": "2026-12-30T14:01:44.000Z",
+  "title": "SWFT Targets Retail Expansion With Affordable E-Mobility Lineup At CES 2027",
+  "snippet": "SWFT is heading to CES for the first time in January with an expanded portfolio of electric bikes and scooters, looking to grow its retail presence in North America and establish new international distribution…"
  },
  {
-  "id": "Retail TouchPoints::CBMiVEFVX3lxTE4wcURQVWxwRXZaV1dOX0Rpc3FrNWxaMHlnRGJ2azllcTRfZEF4Vi1LS3E4czhfUXZtem9JRFdhbWxKeU8xb2RzaERjQnlINzl5U1g5cQ",
-  "source": "Retail TouchPoints",
+  "id": "TWICE::https://www.twice.com/?p=167734",
+  "source": "TWICE",
   "sourceType": "Trade Press",
-  "publishedAt": "2026-12-23T08:00:00.000Z",
-  "title": "Latest In: gum",
-  "snippet": ""
+  "publishedAt": "2026-12-30T14:01:08.000Z",
+  "title": "Qoogin To Show Smart Bird-Finding Binoculars At CES 2027",
+  "snippet": "Lumifero combines AI bird identification, acoustic detection, 18x optical zoom and full-color night vision"
+ },
+ {
+  "id": "TWICE::https://www.twice.com/?p=167720",
+  "source": "TWICE",
+  "sourceType": "Trade Press",
+  "publishedAt": "2026-12-30T14:00:06.000Z",
+  "title": "Your Smart Home Device Should Know When You’re Talking To It",
+  "snippet": "Retailers have a stake in this too"
+ },
+ {
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261230PD225/ces-tta-taiwan-supply-chain-2027.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2026-12-30T08:15:00.000Z",
+  "title": "Taiwan taps 137 supply chain firms to help 70 startups land global orders at CES 2027",
+  "snippet": "Taiwan Tech Arena (TTA), established by the National Science and Technology Council (NSTC), will lead 70 Taiwanese startups and 137 domestic supply chain companies to CES 2027, marking the government's 10th delegation…"
  }
 ]
