@@ -6706,5 +6706,108 @@
  "Retail TouchPoints::CBMipwFBVV95cUxPaWdMMW1XRFF0NEQ5Q1NoT3E0ZmpIMkFNY2ZjRVpES0prQ0hzdHV5dm5jNHoydldtWUNvNVNVQVVqMUM3OHRfTVdLZ1NpYXY3eFF4Q2hiNEhvZjBBNmpHNzZxY1UzSmdXTHdyXzNJOUF4NmlHR1U4Y3Q4dEQ4eUZGcVRoNEdzMGZuT05wcV9RM25lNFlkazRERzR6dWExVGMyY2Jla1lyaw": {
   "keep": false,
   "publishedAt": "2026-12-29T18:33:43.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176093": {
+  "keep": true,
+  "segment": "marketplaces",
+  "headline": "TikTok Shop gains brand credibility as most brands now sell on it in 2026",
+  "short_headline": "TikTok Shop now has broad brand adoption",
+  "takeaway": "If brands now treat TikTok Shop as standard, we should check whether our PC and accessory lines need a presence there.",
+  "importance": 3,
+  "content_type": "analysis",
+  "competitors": [],
+  "publishedAt": "2026-12-30T05:00:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261230VL207/samsung-nand-sk-hynix-2027-expansion.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Samsung and SK Hynix to upgrade NAND lines in 2027 rather than add wafer capacity",
+  "short_headline": "NAND makers favor upgrades over new capacity",
+  "takeaway": "Limited new NAND capacity could keep storage costs firm, so we should plan SSD and laptop pricing with that in mind.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-30T03:26:09.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261222VL219/samsung-micron-sk-hynix-2026-dram.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Samsung, SK Hynix and Micron expand multiyear memory supply deals as AI demand grows",
+  "short_headline": "Memory makers lock in multiyear supply deals",
+  "takeaway": "Big buyers locking in memory years ahead may squeeze supply and pricing for PC makers, so we should secure our own supply early.",
+  "importance": 3,
+  "content_type": "analysis",
+  "competitors": [],
+  "publishedAt": "2026-12-30T00:56:58.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261230PD213/2027-2028-electronics-market-price.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Memory prices may turn in 2027, but consumer electronics unlikely to benefit until 2028",
+  "short_headline": "Memory price relief for devices not before 2028",
+  "takeaway": "We should not plan 2027 PC pricing and promotions around falling memory costs; relief reaches consumer devices later.",
+  "importance": 4,
+  "content_type": "analysis",
+  "competitors": [],
+  "publishedAt": "2026-12-30T00:50:32.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/myntras-ai-tools-drive-20-pc-higher-orders-and-30-pc-more-new-customers-for-sellers/137156838": {
+  "keep": true,
+  "segment": "plays",
+  "headline": "Myntra's AI seller hub advises on pricing and stock; sellers report 20% more orders",
+  "short_headline": "Myntra AI hub lifts seller orders by 20%",
+  "takeaway": "An AI advisor for sellers is a model we could test for our brand storefronts on marketplaces.",
+  "importance": 2,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-30T03:06:26.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=177667": {
+  "keep": false,
+  "publishedAt": "2026-12-30T05:00:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261229VL215/investment-expansion-ev-battery-2026-manufacturing.html?chid=10": {
+  "keep": false,
+  "publishedAt": "2026-12-30T03:25:00.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/ccpa-fines-rapido-zepto-others-rs-41-lakh-over-dark-patterns/137156700": {
+  "keep": false,
+  "publishedAt": "2026-12-30T02:54:01.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261230VL204/market-2027-price-beijing.html": {
+  "keep": false,
+  "publishedAt": "2026-12-30T02:20:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261229PD219/software-samsung-talent-development-certification.html": {
+  "keep": false,
+  "publishedAt": "2026-12-30T02:19:51.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261230VL200/display-dixon-hkc-production-plant.html": {
+  "keep": false,
+  "publishedAt": "2026-12-30T01:08:44.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261229PD210/exports-2027-market-investment-2026.html": {
+  "keep": false,
+  "publishedAt": "2026-12-30T01:00:39.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261229VL213/samsung-plant-equipment-sk-hynix-2025.html": {
+  "keep": false,
+  "publishedAt": "2026-12-30T00:59:22.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/apparel-fashion/shoppers-stop-records-73-pc-premium-brand-contribution-to-department-store-sales-in-q2-fy27/137136265": {
+  "keep": false,
+  "publishedAt": "2026-12-29T10:17:00.000Z"
+ },
+ "PYMNTS Data::CBMitwFBVV95cUxNZzBnWFdzeVFjMGVhUDJRU2loT2VWX2l4NWFVVjZDTjlHVjFNTW5jdHk2UjRHM2VCUFo4NjlmSE82RXpRR3lmODk3V2h6dmVDeVFKTmE3X3Rwc1J1Y21tRTZFTExEeWZEcmVBc0xBRVNDU0pHUUJHd012enpCNElXODZNTGRpd01FVXRSbGV6ZWcyQzlRVC1nMWVhdVZpc0E5cjdVN2l6WE5ROWkxQWNmNUJBYWtyMXc": {
+  "keep": false,
+  "publishedAt": "2026-12-28T18:54:42.000Z"
+ },
+ "Retail TouchPoints::CBMiaEFVX3lxTE1DUm1QUEtNeWU1V2RMVExid3RmNG5rdjJOcmNNUnhobWtvWXNSblItaFdmT25WU2kwUnQ5SHlXUmZncDNRN2tvTHhCVkNVWVlSY2p5WEd4VFFLOGp2VHZ0M0dKOTJZckFC": {
+  "keep": false,
+  "publishedAt": "2026-12-28T08:00:00.000Z"
+ },
+ "Retail TouchPoints::CBMiVEFVX3lxTE4wcURQVWxwRXZaV1dOX0Rpc3FrNWxaMHlnRGJ2azllcTRfZEF4Vi1LS3E4czhfUXZtem9JRFdhbWxKeU8xb2RzaERjQnlINzl5U1g5cQ": {
+  "keep": false,
+  "publishedAt": "2026-12-23T08:00:00.000Z"
  }
 }
