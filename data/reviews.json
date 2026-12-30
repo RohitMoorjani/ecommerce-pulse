@@ -6677,5 +6677,47 @@
  "Retail TouchPoints::CBMiVEFVX3lxTE4wcURQVWxwRXZaV1dOX0Rpc3FrNWxaMHlnRGJ2azllcTRfZEF4Vi1LS3E4czhfUXZtem9JRFdhbWxKeU8xb2RzaERjQnlINzl5U1g5cQ": {
   "keep": false,
   "publishedAt": "2026-12-23T08:00:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261230PD222/celxpert-2026-shipments-taiwan-revenue.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Notebook shipments fall sharply in H2 2026 with little momentum, DigiTimes reports",
+  "short_headline": "Notebook shipments drop sharply in H2 2026",
+  "takeaway": "Weak notebook demand pushes suppliers to other markets; we should plan for soft volumes and heavier promotion in notebooks.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2026-12-30T15:28:00.000Z"
+ },
+ "Inc42::https://inc42.com/?p=587432": {
+  "keep": false,
+  "publishedAt": "2026-12-30T15:08:00.000Z"
+ },
+ "PYMNTS Data::CBMijAFBVV95cUxNME9taFdiTkxXbHRTZ3IxMDJqcS1EYktOeC1hYml0VkxJdFhyS0NZcVpfMGZEc0NhS2xVUFd0RHoyUlhJZUE4cjhiMmdYRFVIM1hCWE9iMVk3bVRPdmlodEhVcE55bngtc1ZNZ1ppY2UycE9GU3V3Y3U1bDg0RXFlc0pGd1Z4R1pzaElZZQ": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Credit constraints push shoppers toward buy now, pay later as a first choice",
+  "short_headline": "Credit limits push shoppers to BNPL first",
+  "takeaway": "Shoppers under credit pressure favour BNPL; we should check that our store offers prominent instalment options on higher-priced PCs.",
+  "importance": 2,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2026-12-30T14:14:50.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167750": {
+  "keep": false,
+  "publishedAt": "2026-12-30T14:01:44.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167734": {
+  "keep": false,
+  "publishedAt": "2026-12-30T14:01:08.000Z"
+ },
+ "TWICE::https://www.twice.com/?p=167720": {
+  "keep": false,
+  "publishedAt": "2026-12-30T14:00:06.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261230PD225/ces-tta-taiwan-supply-chain-2027.html": {
+  "keep": false,
+  "publishedAt": "2026-12-30T08:15:00.000Z"
  }
 }
