@@ -1,65 +1,4 @@
 {
- "McKinsey::CBMilgFBVV95cUxPZFFtU0dhZkw0YUxhMW81dDJ4T2g3VFA1bDNiT3JhMHc4QTJqcjlMSkdya1lPQk5lRHpKdEJHREI5X01fN2FTSERULXNxb0Q5TmxJSkN3eUkzNDdoS3dvaTVsMkt5am9QWkFRNWUzcno1cGxPaUtTQ1F0M1Zpbnd0QThDOUJpbmFJRkZVekRtUF9iR2RpYXc": {
-  "keep": false,
-  "publishedAt": "2026-11-26T13:40:26.000Z"
- },
- "Counterpoint Research::CBMiuwFBVV95cUxQX1Nwc09vQm5XQjgtaGYzdUM0V1dqTGhsX0FvR2FXVmJiVWdLSUNmSU9FSnExOXdBQlVyZzFHdkg0RFE4NXBNVV83dHhqWXRkdHB3dGZoYWUxZDl6VnBzZ08yR2lvMFRTVXVMTGh0dmgyZ21iMGJFQkxlQ1U3c2JuUHlEOFRjVWJMWDBib0s4a3ZMQ0Y3YlVJMG00WGZJeHl0X1ptaFRfVEFPLU1PeWJkLUNvamxfTFlHa1Qw": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "US smartphone shipments fell 9% in Q3 as memory costs squeeze Android makers",
-  "short_headline": "US smartphone shipments fall 9% on memory costs",
-  "takeaway": "Memory-cost pressure is hitting device volumes and mix; we should expect the same squeeze on our PC pricing and promotions.",
-  "importance": 2,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-26T13:30:54.000Z"
- },
- "Inc42::https://inc42.com/?p=582264": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "IndiaMART settles dispute with OpenAI over exclusion of its website",
-  "short_headline": "IndiaMART settles OpenAI dispute over site exclusion",
-  "takeaway": "Merchants are contesting how AI platforms surface their sites; we should check that our store is visible in AI search and discovery.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-26T13:18:55.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76649": {
-  "keep": false,
-  "publishedAt": "2026-11-26T11:56:03.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261126PD230/taiwan-dram-demand-capacity-business.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "DRAM contract prices stay high as AI demand keeps supply tight",
-  "short_headline": "DRAM contract prices stay high on AI demand",
-  "takeaway": "Sustained memory costs will keep pressure on PC and server pricing; we should plan promotions and margins around it.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-26T10:35:08.000Z"
- },
- "InternetRetailing::https://internetretailing.net/?p=76641": {
-  "keep": false,
-  "publishedAt": "2026-11-26T10:31:15.000Z"
- },
- "PYMNTS Data::CBMiqAFBVV95cUxPYnFWdGh2RGRlYjV0OXZsLVYzeGtKNllUME92eEt3VzFLQjNmRmhReS1kSHhxVjAyWHUxbkt6QnJpX2ZOQkU4R3NySU1LQW1HYzBOOVNkV2lWUTExTE1jbzRNMk1uMEtRZ0JkelZQWDhwTWVpQjdGcUdqQ0tCbmpNZThzRnF3UDVOd25xQWtEU1NYQmtGei0tNDZGbFZQcUVxZUFHajd3bzY": {
-  "keep": false,
-  "publishedAt": "2026-11-26T09:07:11.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261126VL223/fc-bga-equipment-substrate-capacity-demand-production.html": {
-  "keep": false,
-  "publishedAt": "2026-11-26T08:12:06.000Z"
- },
- "Inc42::https://inc42.com/?p=582209": {
-  "keep": false,
-  "publishedAt": "2026-11-26T07:30:16.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/apparel-fashion/jewellery/giva-raises-rs-90-crore-from-blacksoil-to-fund-retail-expansion/136182001": {
-  "keep": false,
-  "publishedAt": "2026-11-26T06:58:28.000Z"
- },
  "Global Marketplaces::CBMivAFBVV95cUxNXzUyQUp1enhRcjVIdWlBejd2XzFsdXVwaFF1SUswaVBuTzBKMkE2cU5GdnVSX2tiMjVIYnQzLXFKN3E2UWZ0bVZkX3dvdjEzaHRQRUdsM1pBOF9vaG0wYWVKZ2JNam5zWXZmT25QcVhPcWIwcDQ5cEx2U3QyQW1LcE43UEpGQVhpMF94bjVid21hYm9YbEZ0UnhBTnhPdlBJRFpzbFhsbWxBNndmeGNjcHptNXhJMnlQNk94TQ": {
   "keep": true,
   "segment": "trends",
@@ -139,10 +78,6 @@
   "keep": false,
   "publishedAt": "2026-11-27T02:23:43.000Z"
  },
- "NIQ::CBMivAFBVV95cUxPQmRCYVlpM0xVRmYyN1REaTRjMW1KUFkyQnA5anl2VGx2TDVPeVFKX1A2TEctOXZkVEZXWWMxVENPRTVmTmxOU1hVaHcxejlJNjhjRF80S1g3YlRFSFNwLUZra0pZMmdkRFFiSEFuMXVmNGZHNWZuTmhxWTZVb09PR0FLSXJZOHBJdmMtdVcyek1pOGttYXhodDltSmNhY0RIajRZenBlNVZSdGdIaHpKOUhaVVB1OVVNaUNQQg": {
-  "keep": false,
-  "publishedAt": "2026-11-26T08:00:00.000Z"
- },
  "Retail TouchPoints::CBMi0AFBVV95cUxOckR3VnduN1dLTFpNX19TQ0k3VTJzeU1TNWZYbWl5bjF0MC0zbXpPNjNkMmV0bHQ1cFdhMFRvMXVWTDl5SXh1bWU2RHpqcnIxUHcwRm1VSVFHQXcyQzBQUW53OF9qUHdwcGNRdEI1NWRvdktSbWd1T2VkTEFzdmQxU1ljdk1ncUZIWEVPdUhWM0Y3VjkxN2o2bHFocVF3a1hCRGFXbFQyV1VIbVlIVnpyWVJHMmJscmd4OFNNWTVVd2dTbEItLWtVMW55YmU5UXZs": {
   "keep": true,
   "segment": "trends",
@@ -186,17 +121,6 @@
   "content_type": "news",
   "competitors": [],
   "publishedAt": "2026-11-27T02:46:23.000Z"
- },
- "PYMNTS Data::CBMizAFBVV95cUxQNWU2QnA0ZTFFaVFkMWdVcGc2YkVhQ0M2X1Nudzd5WGx6NDZSSlBRTHZsSTdGTFktZ1lnMC1Fb25TaEhFSF9QNnJHOVo4MWxscU5oNWQtaHVmaS0ycUJuMXNUanpNd0lpSWUtajUzX3ZISnBNekJfYVM2MXU4angyRkRaVEVIZUV4RVhhd3UwQXNBaXdOZjNZT0x6Q0RqZlpTT3VIVzd1V1pxa0dvTFRYOHVuS1lZclZqY216ZnotLWVua2xVNEd0aUZ5WWk": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "78% of firms with multiple payment capabilities see improved conversion",
-  "short_headline": "Multiple payment options lift conversion for 78%",
-  "takeaway": "Broader payment options correlate with better conversion; we should review wallet and financing coverage at checkout.",
-  "importance": 2,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-26T09:02:11.000Z"
  },
  "PYMNTS Data::CBMiuwFBVV95cUxNTWo2aFBxcVpGYWJzTEJSR0F0bG5keTlOVXJTRFU1TnQxV2RRb1dNd1MycFRjRXNnZTlhdFZOMTIweDlMcV9MTW5Pc09LRjN1MUJMMzQzWFZ3d1ZOT1gyM3hncGMwdVNEY0FBTHJVQVVCb3I1V1hNYUxwNUk4SEhsWWRQOUlPdi1yU1JMZHIzNG1rZTBDYlpmWjdhb1NmV3VEcjY5eDZmRTlfdGowazRnQV9BYjcxVnV6OUQw": {
   "keep": false,
@@ -346,10 +270,6 @@
  "Reuters::CBMiwgFBVV95cUxNNEU2RDNjV3B0QmlySF9BaGFYTWZhSV9KWW1LVlVZZUdVdjNVd05rQTNJaXdJT3F3LXFZR0JEQks4RGFkNVNKLUZVS2JqMHJSX3UwSWw5U3QzMFo0d0RmaVJVazVCdDdxZHM2Q1hvVzhXcGU4MlQ3VDVqanZNSU1INkdmalhtdDhMUHMtRmRPSDFCVzBFU1phalk0UFpDcXk0c1o2cENrYmJFNWgtdE5Ec3ZpRjhMOW5Ldk1Jelc5V1U5UQ": {
   "keep": false,
   "publishedAt": "2026-11-28T15:12:34.000Z"
- },
- "Gartner::CBMiV0FVX3lxTE5Dc1RRWFNuRTlfZlIxYXQ3ek1tMnFPcl9vMnRhOC1neUpLY0NuREtJUU85SXZvOWtDNlVCSTBNMGpEM0hKWWw4emNhcmswYlp2ZUQtcUJ5TQ": {
-  "keep": false,
-  "publishedAt": "2026-11-26T08:00:00.000Z"
  },
  "PYMNTS Data::CBMilgFBVV95cUxNT0VRcTl0UkxqUWtsRE1KTUJyRG45dlZlc1RyQjI0V05pNVZuZDRlcVc2MURxbWtwUEhBdExMaHlYUW5Ga25FYTgwUHY5Q3cycVBZUUVwZnJtOHQ4c2hOMkMwVWdfZzN0eTR5X2hWUVFFY1VhNG1HemhTUkpFamtpcDhhTGJTR0EtLVZ6U2VqWDJxYWR1Rnc": {
   "keep": true,
