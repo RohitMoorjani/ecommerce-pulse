@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-30T18:51:02.684Z",
- "title": "AI agents are becoming a sales channel, so our store must be agent-ready",
- "summary": "Cyber Monday hit $15.6B with AI traffic to retail sites up 91% (Adobe). Phones are 28% of Flipkart AI Mode order value; Amazon weighs opening to Meta and OpenAI agents; Shopify merchants are winning agent sales.",
+ "updatedAt": "2026-12-31T00:51:09.249Z",
+ "title": "AI agents now drive electronics sales, so our store must sell to them",
+ "summary": "Flipkart: phones are 28% of AI Mode order value; Amazon weighs opening to Meta and OpenAI agents; Shopify +45% on agent sales. Cyber Monday hit $15.6B (Adobe); memory relief seen 2028.",
  "points": [
   {
-   "headline": "AI shopping agents are already closing sales",
-   "detail": "Flipkart AI Mode drives phone orders, Shopify merchants win agent sales and Amazon weighs admitting Meta and OpenAI agents. We should make product data and checkout readable by agents.",
+   "headline": "AI shopping agents are already closing electronics sales",
+   "detail": "Phones are 28% of Flipkart AI Mode order value, Shopify merchants win agent sales and Amazon weighs admitting Meta and OpenAI agents. We should make our listings and specs agent-readable.",
    "segment": "agentic",
    "storyIds": [
     "ETRetail::https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/mobiles/phones-take-28-per-cent-of-flipkarts-ai-order-value/137053273",
@@ -14,28 +14,21 @@
    ]
   },
   {
-   "headline": "Peak demand was record, but AI-led discovery is rising",
-   "detail": "Cyber Monday reached $15.6B online with AI traffic to retail sites up 91% (Adobe). We should measure AI-referred visits to our store and optimise for them.",
+   "headline": "Peak demand is strong online, but UK tech volumes were weak",
+   "detail": "Cyber Monday reached a record $15.6B with AI traffic to retail sites up 91% (Adobe), while UK Tech & Durables volumes fell to their lowest over Black Friday (NIQ). Favour value and financing over volume discounts.",
    "segment": "trends",
    "storyIds": [
-    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08"
+    "Adobe Digital Insights::CBMicEFVX3lxTE1QZ21fRms2V0VVenpTVXlCYnRTY1N5RFFJVGk2T2RHZHViQVh3TFVXZF91V1NyU2QzUWMtQjlqSW1uVmY5dDc3bzZPdzBhdzZmZFo2aW1qWl9LckVLV1lIQTlTbUhlanJ4eHBRam1za08",
+    "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s"
    ]
   },
   {
-   "headline": "UK tech volumes weak while rival PC inventories swell",
-   "detail": "UK Tech & Durables volumes fell to their lowest over Black Friday (NIQ); ASUS, Acer and MSI inventories are up about 140% YoY (TrendForce). Expect promotional pressure; favour value and financing offers.",
+   "headline": "Memory costs and rival inventory shape 2027 PC pricing",
+   "detail": "Memory prices may turn in 2027 but consumer devices benefit only in 2028, while ASUS, Acer and MSI inventories are up about 140% YoY. Plan pricing without cost relief and watch rival discounting.",
    "segment": "pc",
    "storyIds": [
-    "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s",
+    "DigiTimes::https://www.digitimes.com/news/a20261230PD213/2027-2028-electronics-market-price.html",
     "TrendForce::CBMizwFBVV95cUxOUE1ydldZSHU0emM4cmdubVVEOWNZSVlTWk9OZ2w0ZlFtWjVxcml0dnNGdVhyMzJYWF9TRk1pWkNoTUVETk9PbVZSTjk4YnpLYWFhVHhXUHkxNVJFUlNDbGt0UEhwTEJnbXdoOGZyT01BcFdtbzEwYWdpZDJVdEpMTS1fX2FKaVA1TVVYTW5ORXdQQXFxV3VDcHF5WEcwaElwa09lYUVIN05jbWtaWmN6aUJXVWRySEFrb1FVZEk3WVRWR1ZTSnF5Z0lGZldZNUE"
-   ]
-  },
-  {
-   "headline": "Memory cost relief for consumer devices not before 2028",
-   "detail": "DigiTimes says memory prices may turn in 2027 but consumer electronics are unlikely to benefit until 2028. We should not build 2027 pricing plans on falling costs.",
-   "segment": "pc",
-   "storyIds": [
-    "DigiTimes::https://www.digitimes.com/news/a20261230PD213/2027-2028-electronics-market-price.html"
    ]
   }
  ]
