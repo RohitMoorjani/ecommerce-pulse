@@ -1,56 +1,4 @@
 {
- "Inc42::https://inc42.com/?p=582164": {
-  "keep": true,
-  "segment": "marketplaces",
-  "headline": "Walmart asks Flipkart group CEO Kalyan Krishnamurthy to exit after a decade",
-  "short_headline": "Flipkart CEO ousted at Walmart's request",
-  "takeaway": "Leadership change at a key India marketplace could shift Flipkart's priorities; we should watch seller and brand program changes.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-26T02:30:25.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261126PD212/dell-hp-pc-market-memory-2027.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "HP and Dell expect memory prices to keep rising in 2027 and a weak PC market",
-  "short_headline": "HP, Dell: memory costs rise, PC market stays weak",
-  "takeaway": "Rising memory costs and a mature corporate refresh cycle mean we should plan for price pressure and soft unit demand in 2027.",
-  "importance": 4,
-  "content_type": "news",
-  "competitors": [
-   "HP",
-   "Dell"
-  ],
-  "publishedAt": "2026-11-26T02:13:51.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261125PD221/acer-inventory-pc-2026.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "Acer CEO uneasy over NT$100B inventory as higher prices lift revenue over units",
-  "short_headline": "Acer wary of inventory as PC prices climb",
-  "takeaway": "Component costs are lifting average selling prices while 2027 unit shipments are projected down, so we should expect revenue to outpace volume.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-26T01:56:13.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261126VL210/samsung-sk-hynix-ymtc-nand-patent.html": {
-  "keep": false,
-  "publishedAt": "2026-11-26T02:26:05.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261125PD209/isscc-ieee-taiwan-2027-chairman.html": {
-  "keep": false,
-  "publishedAt": "2026-11-26T01:57:22.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261125VL227/samsung-exynos-ap-business-mobile-substrate.html": {
-  "keep": false,
-  "publishedAt": "2026-11-26T00:07:19.000Z"
- },
- "Retail Dive::https://www.retaildive.com/news/macys-100th-thanksgiving-day-parade-postponed/875808/": {
-  "keep": false,
-  "publishedAt": "2026-11-25T23:40:00.000Z"
- },
  "McKinsey::CBMilgFBVV95cUxPZFFtU0dhZkw0YUxhMW81dDJ4T2g3VFA1bDNiT3JhMHc4QTJqcjlMSkdya1lPQk5lRHpKdEJHREI5X01fN2FTSERULXNxb0Q5TmxJSkN3eUkzNDdoS3dvaTVsMkt5am9QWkFRNWUzcno1cGxPaUtTQ1F0M1Zpbnd0QThDOUJpbmFJRkZVekRtUF9iR2RpYXc": {
   "keep": false,
   "publishedAt": "2026-11-26T13:40:26.000Z"
@@ -111,41 +59,6 @@
  "ETRetail::https://retail.economictimes.indiatimes.com/news/apparel-fashion/jewellery/giva-raises-rs-90-crore-from-blacksoil-to-fund-retail-expansion/136182001": {
   "keep": false,
   "publishedAt": "2026-11-26T06:58:28.000Z"
- },
- "Inc42::https://inc42.com/?p=582200": {
-  "keep": false,
-  "publishedAt": "2026-11-26T05:45:02.000Z"
- },
- "Reuters::CBMixwFBVV95cUxPNU9tZmh6STA3Ui1FY1FQaE9LMDgzQjJjV2xoZ3Q1Znlvbk5wdll2OXoyOUdxUHp2WEYteFpvTFBhVDZYbFozTXp5T0RpaE4zUUhBaDhiVDAxUkY2RURGQWFFaE1BRTVmdmdXTDh3UEdReDM5N0pjSjBzUXB3UEpPa05ma2ZoWDZhTzhJbTNFeDBfQllEWS02eHhST1FPRWI0VlRMOEhHanpvUjZpWkNPWEJLS1BlSllaZ25XeTRGUXF3bUZEcE5n": {
-  "keep": false,
-  "publishedAt": "2026-11-26T05:13:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261126VL205/tata-group-india-fab-chips-packaging-plant-cleanroom.html": {
-  "keep": false,
-  "publishedAt": "2026-11-26T04:51:49.000Z"
- },
- "Inc42::https://inc42.com/?p=582189": {
-  "keep": false,
-  "publishedAt": "2026-11-26T04:32:00.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261126VL217/samsung-sk-hynix-demand-investment-expansion.html": {
-  "keep": true,
-  "segment": "pc",
-  "headline": "US warns Korean memory expansion by Samsung and SK Hynix could cause a glut",
-  "short_headline": "US warns of memory glut as Korean makers expand",
-  "takeaway": "A future memory glut could ease component costs and pricing pressure on PCs; we should watch the timing for pricing plans.",
-  "importance": 2,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-26T04:29:11.000Z"
- },
- "ETRetail::https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/lg-electronics-inc-will-divest-2-pc-stake-in-lg-electronics-india/136177986": {
-  "keep": false,
-  "publishedAt": "2026-11-26T03:59:46.000Z"
- },
- "Reuters::CBMioAFBVV95cUxNdnBHeTlqOTJwS0h1MHlITFZmdkc2aFo0YnVDVXB6OWV0VU91X09qSXdlZ0NOX3p3azBUWmpfZUh1MlFzS2ZPNF93cVFDellxSERHckxnT0stRGppSl92cDFDV1k0OWx3TFA5NjZuZWd2a2tkdjl6c2Vlc2tfMkNvc0FPNWZuTlprUWc5QUFGXzI3TTlaUmZONG1iTVNGOU1m": {
-  "keep": false,
-  "publishedAt": "2026-11-26T00:02:00.000Z"
  },
  "Global Marketplaces::CBMivAFBVV95cUxNXzUyQUp1enhRcjVIdWlBejd2XzFsdXVwaFF1SUswaVBuTzBKMkE2cU5GdnVSX2tiMjVIYnQzLXFKN3E2UWZ0bVZkX3dvdjEzaHRQRUdsM1pBOF9vaG0wYWVKZ2JNam5zWXZmT25QcVhPcWIwcDQ5cEx2U3QyQW1LcE43UEpGQVhpMF94bjVid21hYm9YbEZ0UnhBTnhPdlBJRFpzbFhsbWxBNndmeGNjcHptNXhJMnlQNk94TQ": {
   "keep": true,
