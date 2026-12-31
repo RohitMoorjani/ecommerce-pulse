@@ -6667,5 +6667,71 @@
   "content_type": "news",
   "competitors": [],
   "publishedAt": "2026-12-29T15:59:45.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=176870": {
+  "keep": true,
+  "segment": "agentic",
+  "headline": "Agentic commerce 2027 outlook: heavy AI agent spending, mass adoption still far off",
+  "short_headline": "Agentic commerce still far from mass adoption",
+  "takeaway": "We should build agent-ready product data and checkout now, but plan for gradual shopper uptake rather than a sudden shift.",
+  "importance": 3,
+  "content_type": "analysis",
+  "competitors": [],
+  "publishedAt": "2026-12-31T05:00:00.000Z"
+ },
+ "Modern Retail::https://www.modernretail.co/?p=177671": {
+  "keep": false,
+  "publishedAt": "2026-12-31T05:00:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261231VL219/dram-samsung-sk-hynix-3d-hbm.html": {
+  "keep": false,
+  "publishedAt": "2026-12-31T04:12:30.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/toys-kids-and-baby/babycare/india-is-one-of-our-largest-markets-mothercare-doubles-down-on-expansion-beyond-metros/137186830": {
+  "keep": false,
+  "publishedAt": "2026-12-31T03:11:51.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261231PD213/apple-chips-samsung-2026-equipment.html": {
+  "keep": false,
+  "publishedAt": "2026-12-31T02:51:48.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/industry/retail-leadership-reshuffle-in-2026-from-myntra-to-flipkart-a-year-of-ceo-changes-internal-elevations-and-strategic-appointments/137179310": {
+  "keep": false,
+  "publishedAt": "2026-12-31T02:35:00.000Z"
+ },
+ "ETRetail::https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/2027-outlook-will-affordability-premiumisation-and-energy-efficiency-drive-the-next-wave-of-growth/137168728": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Higher prices and cost pressure may make 2027 big-ticket electronics buyers more cautious",
+  "short_headline": "2027 electronics buyers seen more cautious on price",
+  "takeaway": "We should expect price-sensitive big-ticket demand and keep accessible entry price points and financing options ready.",
+  "importance": 3,
+  "content_type": "analysis",
+  "competitors": [],
+  "publishedAt": "2026-12-31T02:30:00.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261231VL202/taiwan-nvidia-moea-investment-commercial.html": {
+  "keep": false,
+  "publishedAt": "2026-12-31T02:20:23.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261231PD217/inpaq-growth-hbm-component-2027.html": {
+  "keep": false,
+  "publishedAt": "2026-12-31T02:15:23.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261231PD215/price-electronics-cobalt-2026-demand.html": {
+  "keep": false,
+  "publishedAt": "2026-12-31T01:27:09.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261230PD228/iei-integration-ipc-development-cybersecurity.html": {
+  "keep": false,
+  "publishedAt": "2026-12-30T23:51:06.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261231PD205/samsung-security-genai-data-information-security.html": {
+  "keep": false,
+  "publishedAt": "2026-12-30T23:49:30.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261230VL217/samsung-2027-labor-chairman-operating-profit.html": {
+  "keep": false,
+  "publishedAt": "2026-12-30T23:45:43.000Z"
  }
 }
