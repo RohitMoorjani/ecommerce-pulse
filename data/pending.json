@@ -1,18 +1,26 @@
 [
  {
-  "id": "PYMNTS Data::CBMimgFBVV95cUxPR1RIWnQ2cHFIaUI3WUJGSFFEWDd2RlplNzZMaG9pTk9TNlJCT2RCNDBGeVZoWVlRWklqT0hkYVZPb0dtblJjM0haelNCYWhxU3FzRG1KRHJsbjEwQTdKZ3Vmb1doXzgyM3hNamVBUUlBMy03YjFLalJsVUo5WTRWLVJsZlJ3M0ZlQUE3TnhKZC1HMnA0c0JNUHB3",
-  "source": "PYMNTS Data",
-  "sourceType": "Consumer Research",
-  "publishedAt": "2026-12-30T14:29:39.000Z",
-  "title": "Tech Giants’ 2027 Capital Spending Could Hit $1.2 Trillion",
+  "id": "Dell Blog::https://www.dell.com/en-us/blog/three-reasons-to-upgrade-your-technology-before-it-becomes-urgent",
+  "source": "Dell Blog",
+  "sourceType": "Competitor Newsroom",
+  "publishedAt": "2027-01-04T15:00:00.000Z",
+  "title": "Three reasons to upgrade your technology before it becomes urgent",
+  "snippet": "Learn how performance, reliability and mobility can signal it’s time for a PC refresh—before slowdowns and downtime start costing your business."
+ },
+ {
+  "id": "Retail TouchPoints::CBMixwFBVV95cUxOX2RTMnZ0V0hLb1JPSDZMTXlrempoRVBqRTFGaXpXaUNaMTFIUEs4MnFJejQ0aExiVXNlUGgtWHN2V2tyVnFCRXRBODUxeDEtRTI0SjZCSzV2MUVsb2ZZZXVIYjNpRHM1c0V5aEFUOFFkRklpTmhOc2FONF96YmVvbHBFM244anlNNVNDTE5Sa0NveklrMF9ueFB3MnhYa1UyUWNfR3BsaFo0N1ZoWk1jLVhkXzQ3WjRNODJZNTBQYW9LSm91M0FJ",
+  "source": "Retail TouchPoints",
+  "sourceType": "Trade Press",
+  "publishedAt": "2027-01-01T15:03:51.000Z",
+  "title": "Retail TouchPoints Predictions 2027: Digitas’ Hayley Clark-Braverman",
   "snippet": ""
  },
  {
-  "id": "Global Marketplaces::CBMicEFVX3lxTFBBTm8xRkNpLU5sdV9QZ2JyNkNEWVFaUnhTZ0s4NDNlRFZ4VGowTUlsandMMXRZTWdMby1kSkxZLUNXSkNBSWlEX3laZGN0bnJ3Rld5MkplS2VNT2xRRFAxTllpeFYxU0YtNWgtdEI5YlQ",
-  "source": "Global Marketplaces",
-  "sourceType": "Trade Press",
-  "publishedAt": "2026-12-29T04:58:22.000Z",
-  "title": "Ceconomy AG (MTAGF.PK) | Stock Price & Latest News",
-  "snippet": ""
+  "id": "DigiTimes::https://www.digitimes.com/news/a20261231VL221/apple-samsung-price-dram-mobile-dram.html",
+  "source": "DigiTimes",
+  "sourceType": "Tech Press",
+  "publishedAt": "2027-01-01T08:41:05.000Z",
+  "title": "Apple reportedly accepts Samsung memory price increase of about 30%, Sigmaintell says",
+  "snippet": "Apple has accepted Samsung Electronics' request to raise memory prices by about 30%, according to market research firm Sigmaintell, which expects mobile DRAM contract prices to return to double-digit growth in the first…"
  }
 ]
