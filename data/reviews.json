@@ -1,19 +1,4 @@
 {
- "PYMNTS Data::CBMiuwFBVV95cUxNTWo2aFBxcVpGYWJzTEJSR0F0bG5keTlOVXJTRFU1TnQxV2RRb1dNd1MycFRjRXNnZTlhdFZOMTIweDlMcV9MTW5Pc09LRjN1MUJMMzQzWFZ3d1ZOT1gyM3hncGMwdVNEY0FBTHJVQVVCb3I1V1hNYUxwNUk4SEhsWWRQOUlPdi1yU1JMZHIzNG1rZTBDYlpmWjdhb1NmV3VEcjY5eDZmRTlfdGowazRnQV9BYjcxVnV6OUQw": {
-  "keep": false,
-  "publishedAt": "2026-11-27T22:07:11.000Z"
- },
- "PYMNTS::https://www.pymnts.com/?p=4430408": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Shopify gives merchants more chargeback evidence for agentic orders",
-  "short_headline": "Shopify adds chargeback evidence for agentic orders",
-  "takeaway": "Dispute handling for AI-agent purchases is becoming platform-level; we should check how our store handles chargebacks on agent-placed orders.",
-  "importance": 3,
-  "content_type": "announcement",
-  "competitors": [],
-  "publishedAt": "2026-11-27T19:30:32.000Z"
- },
  "Inc42::https://inc42.com/?p=582371": {
   "keep": false,
   "publishedAt": "2026-11-28T06:30:29.000Z"
@@ -87,17 +72,6 @@
   "competitors": [],
   "publishedAt": "2026-11-28T18:26:00.000Z"
  },
- "PYMNTS Data::CBMiwgFBVV95cUxNalJCOGx0bGdpc0tjN3JLQVN0dVhZVlBJcE1SbDVLQjNXU0xlOXdkZ29qb2tjLU1aMU54UkFHU0ViQ0hYSEFTSUprRjFxLWRfTTFVY2RuR1N1RVZKYTFGS0xPZ2NQclh2NW1lVDYzNjZnLWJjZkdkMVJqQXY1emFsWDNmQ3FldFRaZ2h3QXk0ajlYTnJGaXdIMk4yWVZ3ZGpFaTV1aHM4cDU3WF9abXZGMUZ6VjdESW1SM25aUFZrNDdudw": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "TrueLayer and Papa Johns test pay by bank against cards in agentic commerce",
-  "short_headline": "Pay by bank vs cards tested in agentic commerce",
-  "takeaway": "Payment rails for AI agents are being tested; we should watch whether pay by bank can cut card fees at agent-led checkout.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-27T23:11:31.000Z"
- },
  "Inc42::https://inc42.com/?p=582583": {
   "keep": true,
   "segment": "marketplaces",
@@ -112,17 +86,6 @@
  "Reuters::CBMitAFBVV95cUxPLUJwYm81by1zNHIzak9HcVdjQ2cxLUloZXRPd1NmZFZvTXcySHhhbmpzaUYtdFlmelo2Q2JMWDNUajNudTNmcC0tZnM3d1FzemJacU9EdjRhTzRVVnEzVUlXeXZTZDhfdTZkUkx0Yk14a1ROcXpneFpfY3VOZW13em9YU3JKejYxallOTDVqeFhfVFIxWWNDM08tYUVnbzdyMUZHaTJ0UVhlNGFGLXowcnZZTVY": {
   "keep": false,
   "publishedAt": "2026-11-29T03:31:00.000Z"
- },
- "PYMNTS Data::CBMisgFBVV95cUxPMDdwQ1NGZjhQZDdJeUlXXzRSdTJJQWI0UklPOHZzR1FiUFVKek5hZnAwUnV4WG4tdC1pODFlTGMxQ1EtNHZ5WHlFMEFqZmlhRzVhM3IzMVpHa05oVGY2c0dlbnptR1NQR1V4Z3RnOHNwU1NvWVJGM3VNaDQ2d09qdmtzTE1HanAyRDR3VkdzYUdEUXFBai1ZZURXVnhRcXE0VHVDRV9nRkpBTHVwTXBEYmhn": {
-  "keep": true,
-  "segment": "agentic",
-  "headline": "Shopify gives merchants evidence to contest chargebacks on agentic orders",
-  "short_headline": "Shopify backs merchants on agentic chargebacks",
-  "takeaway": "Agent-placed orders bring new dispute risk; we should check how our store documents and defends agent-initiated purchases.",
-  "importance": 3,
-  "content_type": "news",
-  "competitors": [],
-  "publishedAt": "2026-11-27T19:32:11.000Z"
  },
  "Reuters::CBMiwgFBVV95cUxNNEU2RDNjV3B0QmlySF9BaGFYTWZhSV9KWW1LVlVZZUdVdjNVd05rQTNJaXdJT3F3LXFZR0JEQks4RGFkNVNKLUZVS2JqMHJSX3UwSWw5U3QzMFo0d0RmaVJVazVCdDdxZHM2Q1hvVzhXcGU4MlQ3VDVqanZNSU1INkdmalhtdDhMUHMtRmRPSDFCVzBFU1phalk0UFpDcXk0c1o2cENrYmJFNWgtdE5Ec3ZpRjhMOW5Ldk1Jelc5V1U5UQ": {
   "keep": false,
