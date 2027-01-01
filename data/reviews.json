@@ -6597,5 +6597,24 @@
  "Global Marketplaces::CBMicEFVX3lxTFBBTm8xRkNpLU5sdV9QZ2JyNkNEWVFaUnhTZ0s4NDNlRFZ4VGowTUlsandMMXRZTWdMby1kSkxZLUNXSkNBSWlEX3laZGN0bnJ3Rld5MkplS2VNT2xRRFAxTllpeFYxU0YtNWgtdEI5YlQ": {
   "keep": false,
   "publishedAt": "2026-12-29T04:58:22.000Z"
+ },
+ "Dell Blog::https://www.dell.com/en-us/blog/three-reasons-to-upgrade-your-technology-before-it-becomes-urgent": {
+  "keep": false,
+  "publishedAt": "2027-01-04T15:00:00.000Z"
+ },
+ "Retail TouchPoints::CBMixwFBVV95cUxOX2RTMnZ0V0hLb1JPSDZMTXlrempoRVBqRTFGaXpXaUNaMTFIUEs4MnFJejQ0aExiVXNlUGgtWHN2V2tyVnFCRXRBODUxeDEtRTI0SjZCSzV2MUVsb2ZZZXVIYjNpRHM1c0V5aEFUOFFkRklpTmhOc2FONF96YmVvbHBFM244anlNNVNDTE5Sa0NveklrMF9ueFB3MnhYa1UyUWNfR3BsaFo0N1ZoWk1jLVhkXzQ3WjRNODJZNTBQYW9LSm91M0FJ": {
+  "keep": false,
+  "publishedAt": "2027-01-01T15:03:51.000Z"
+ },
+ "DigiTimes::https://www.digitimes.com/news/a20261231VL221/apple-samsung-price-dram-mobile-dram.html": {
+  "keep": true,
+  "segment": "pc",
+  "headline": "Apple reportedly accepts ~30% Samsung memory price hike; DRAM contract prices seen rising",
+  "short_headline": "Memory costs climb as Apple accepts ~30% hike",
+  "takeaway": "Rising DRAM contract prices could push up device costs; we should watch memory-driven pricing pressure on our PC and tablet lineup.",
+  "importance": 3,
+  "content_type": "news",
+  "competitors": [],
+  "publishedAt": "2027-01-01T08:41:05.000Z"
  }
 }

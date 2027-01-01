@@ -1,11 +1,11 @@
 {
- "updatedAt": "2027-01-01T00:50:32.539Z",
- "title": "Agents now sell for us; win them with data while PC demand stays soft",
- "summary": "Phones are 28% of Flipkart AI Mode order value; Shopify merchants win agent sales; Amazon weighs opening to Meta and OpenAI agents. Cyber Monday hit $15.6B (Adobe), UK tech volumes fell to a low (NIQ); ASUS, Acer, MSI inventories up ~140%.",
+ "updatedAt": "2027-01-01T18:50:43.086Z",
+ "title": "Agents now sell for us; win them with data while memory costs squeeze PCs",
+ "summary": "Phones are 28% of Flipkart AI Mode order value; Shopify merchants win agent sales; Amazon weighs opening to Meta, OpenAI agents. Apple accepts ~30% Samsung memory hike (Sigmaintell); ASUS, Acer, MSI inventories up ~140%.",
  "points": [
   {
    "headline": "AI shopping agents are converting real electronics sales",
-   "detail": "Phones are 28% of Flipkart AI Mode order value; Shopify merchants win agent sales; Amazon weighs opening to Meta and OpenAI agents. We should make listings and specs agent-readable.",
+   "detail": "Flipkart AI Mode drives phone orders, Shopify merchants win agent sales and Amazon weighs opening to Meta and OpenAI agents. We should make listings and specs readable to agents.",
    "segment": "agentic",
    "storyIds": [
     "ETRetail::https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/mobiles/phones-take-28-per-cent-of-flipkarts-ai-order-value/137053273",
@@ -14,29 +14,22 @@
    ]
   },
   {
-   "headline": "PC supply is heavy and demand is weak, so pricing pressure looms",
-   "detail": "ASUS, Acer and MSI inventories are up about 140% YoY; memory prices may turn in 2027 but consumer electronics gain only by 2028. We should expect promo pressure and plan margins.",
+   "headline": "Memory costs keep rising while PC demand stays weak",
+   "detail": "Apple reportedly accepted a ~30% Samsung memory hike, yet memory relief may not reach consumer electronics until 2028 and Taiwan PC makers hold heavy inventory. Expect pricing pressure.",
    "segment": "pc",
    "storyIds": [
-    "TrendForce::CBMizwFBVV95cUxOUE1ydldZSHU0emM4cmdubVVEOWNZSVlTWk9OZ2w0ZlFtWjVxcml0dnNGdVhyMzJYWF9TRk1pWkNoTUVETk9PbVZSTjk4YnpLYWFhVHhXUHkxNVJFUlNDbGt0UEhwTEJnbXdoOGZyT01BcFdtbzEwYWdpZDJVdEpMTS1fX2FKaVA1TVVYTW5ORXdQQXFxV3VDcHF5WEcwaElwa09lYUVIN05jbWtaWmN6aUJXVWRySEFrb1FVZEk3WVRWR1ZTSnF5Z0lGZldZNUE",
-    "DigiTimes::https://www.digitimes.com/news/a20261230PD213/2027-2028-electronics-market-price.html"
+    "DigiTimes::https://www.digitimes.com/news/a20261231VL221/apple-samsung-price-dram-mobile-dram.html",
+    "DigiTimes::https://www.digitimes.com/news/a20261230PD213/2027-2028-electronics-market-price.html",
+    "TrendForce::CBMizwFBVV95cUxOUE1ydldZSHU0emM4cmdubVVEOWNZSVlTWk9OZ2w0ZlFtWjVxcml0dnNGdVhyMzJYWF9TRk1pWkNoTUVETk9PbVZSTjk4YnpLYWFhVHhXUHkxNVJFUlNDbGt0UEhwTEJnbXdoOGZyT01BcFdtbzEwYWdpZDJVdEpMTS1fX2FKaVA1TVVYTW5ORXdQQXFxV3VDcHF5WEcwaElwa09lYUVIN05jbWtaWmN6aUJXVWRySEFrb1FVZEk3WVRWR1ZTSnF5Z0lGZldZNUE"
    ]
   },
   {
    "headline": "Holiday spend is record online, yet tech volumes are weak",
-   "detail": "Cyber Monday hit $15.6B (Adobe) while UK Tech & Durables volumes fell to their lowest on Black Friday (NIQ). Lean on value and financing offers over volume discounting.",
+   "detail": "Cyber Monday hit $15.6B (Adobe) while UK tech and durables volumes fell to a low (NIQ). We should favour value and financing offers over volume-led discounting.",
    "segment": "trends",
    "storyIds": [
     "Retail TouchPoints::CBMirwFBVV95cUxNaFIxV0c2eTdLcklRSTZYTE16T3lMM2pDYld5Q2daTWN1a1hDLTB0NVR0NnhyVEVLRWt4RjVfaDhlc25hSU04U2FmaF9aV1Fxblk2a3g0RnlPMDdwc2QyUmZBSHVDbFg4a29lbWNXSlZlck4yWDN4aFh2eEFXS3lNSW90NzlTUkFVMmh6eGl6dFRPNHRxVzhKanBSeklZdC16SWJPb016QlJpblJ3T3hB",
     "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s"
-   ]
-  },
-  {
-   "headline": "Consumer debt from last holiday may curb tech budgets",
-   "detail": "1 in 3 holiday borrowers still owe money from last year (PYMNTS Data). We should test instalment and financing offers for stretched shoppers.",
-   "segment": "trends",
-   "storyIds": [
-    "PYMNTS Data::CBMiowFBVV95cUxNTXRNU1NDLVFZaUlxbFlKQ242RHBEU0QwcUFqMWQxZ1o3QjhvVmIzdnBKZVZrTkdvSWhBTTRmZXkwS3lEa3ZuYVR0eV9wSjJzUWluVU90QTAzNGlFaFlVNnRnQXZodUw5UFd4QmhXYjlhcFMzcHBkd2RqWG5JMVFseWpPc09CMFMwelVXNE82a3lXLTl4cTdxX05yX1ZIbUtsZWdR"
    ]
   }
  ]
