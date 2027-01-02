@@ -1,7 +1,7 @@
 {
- "updatedAt": "2027-01-01T18:50:43.086Z",
- "title": "Agents now sell for us; win them with data while memory costs squeeze PCs",
- "summary": "Phones are 28% of Flipkart AI Mode order value; Shopify merchants win agent sales; Amazon weighs opening to Meta, OpenAI agents. Apple accepts ~30% Samsung memory hike (Sigmaintell); ASUS, Acer, MSI inventories up ~140%.",
+ "updatedAt": "2027-01-02T00:50:45.925Z",
+ "title": "Shopping starts with AI, but price and memory costs squeeze demand: adapt",
+ "summary": "Phones are 28% of Flipkart AI Mode order value; Shopify merchants win agent sales; Amazon weighs opening to Meta, OpenAI agents. UK tech volumes hit a low (NIQ); ASUS, Acer, MSI inventories up ~140%; Apple accepts ~30% memory hike.",
  "points": [
   {
    "headline": "AI shopping agents are converting real electronics sales",
@@ -15,7 +15,7 @@
   },
   {
    "headline": "Memory costs keep rising while PC demand stays weak",
-   "detail": "Apple reportedly accepted a ~30% Samsung memory hike, yet memory relief may not reach consumer electronics until 2028 and Taiwan PC makers hold heavy inventory. Expect pricing pressure.",
+   "detail": "Apple reportedly accepted a ~30% Samsung memory hike, relief may not reach consumer electronics until 2028 and Taiwan PC makers hold heavy inventory. Expect pricing pressure.",
    "segment": "pc",
    "storyIds": [
     "DigiTimes::https://www.digitimes.com/news/a20261231VL221/apple-samsung-price-dram-mobile-dram.html",
@@ -30,6 +30,15 @@
    "storyIds": [
     "Retail TouchPoints::CBMirwFBVV95cUxNaFIxV0c2eTdLcklRSTZYTE16T3lMM2pDYld5Q2daTWN1a1hDLTB0NVR0NnhyVEVLRWt4RjVfaDhlc25hSU04U2FmaF9aV1Fxblk2a3g0RnlPMDdwc2QyUmZBSHVDbFg4a29lbWNXSlZlck4yWDN4aFh2eEFXS3lNSW90NzlTUkFVMmh6eGl6dFRPNHRxVzhKanBSeklZdC16SWJPb016QlJpblJ3T3hB",
     "NIQ::CBMizwFBVV95cUxPbzJuR0hzd2cwM3JaM1ZCZ1FEQXgyMGNvUWx2NkFQVzdfSVZmUENoSE93NTJiSlFnT0ZYWHpHRHRiSElKVEFfLXJTOTgwZUUwRGUzektTRnlCQXE4bFpoOExXRTYzS19PdXIyS041eG90UFd3LWFuTFVSR21kR3AzUjBqamx5S0NpUEVUeVdUR3M2TjhFR3B2ZUpBNFdYRlVxZFpPLW5vQnY3YkNpeFpwQ1hmNXZLUVVZZjRsa2U1YUtvby02Qm5Jd3FaTWEzb2s"
+   ]
+  },
+  {
+   "headline": "Shoppers research first, then hunt deals, and watch big-ticket prices",
+   "detail": "Gen X researches on Google, then seeks deals (PYMNTS Data); 2027 big-ticket electronics buyers may turn cautious. Our store should stay visible in search and keep financing ready.",
+   "segment": "trends",
+   "storyIds": [
+    "PYMNTS Data::CBMirAFBVV95cUxOVHV4aEdNN3MzdGQyNGRwRnhmWkdfZVhlLXNlSmJBUFplSVdDcU5xNDJ3QlVueGFuLTBxaUI1Sk5EdUh5ek55TUp0QXNsNDJRZC11MEEwSU5DVGJpN0lFTFBGbUY2RzVWbWI3aEUtdWRCQzMzZjVEVVg4cFBmT1FhMi1TVWZVaFFpZ0MyWXcxMVRFa3FnWG1sUXJ1bnBFYmlYa1FWeTZHMnAtbXl0",
+    "ETRetail::https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/consumer-electronics/2027-outlook-will-affordability-premiumisation-and-energy-efficiency-drive-the-next-wave-of-growth/137168728"
    ]
   }
  ]

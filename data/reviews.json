@@ -6579,5 +6579,20 @@
   "content_type": "news",
   "competitors": [],
   "publishedAt": "2027-01-01T08:41:05.000Z"
+ },
+ "PYMNTS Data::CBMirAFBVV95cUxOVHV4aEdNN3MzdGQyNGRwRnhmWkdfZVhlLXNlSmJBUFplSVdDcU5xNDJ3QlVueGFuLTBxaUI1Sk5EdUh5ek55TUp0QXNsNDJRZC11MEEwSU5DVGJpN0lFTFBGbUY2RzVWbWI3aEUtdWRCQzMzZjVEVVg4cFBmT1FhMi1TVWZVaFFpZ0MyWXcxMVRFa3FnWG1sUXJ1bnBFYmlYa1FWeTZHMnAtbXl0": {
+  "keep": true,
+  "segment": "trends",
+  "headline": "Gen X shoppers research on Google before visiting stores, then hunt for deals",
+  "short_headline": "Gen X searches Google, then hunts deals in store",
+  "takeaway": "Gen X mixes search-led discovery with deal-seeking; we should make sure our store and promotions surface in Google searches before they head to retailers.",
+  "importance": 3,
+  "content_type": "data",
+  "competitors": [],
+  "publishedAt": "2027-01-01T19:09:54.000Z"
+ },
+ "Retail TouchPoints::CBMivwFBVV95cUxQRWNBZDlMTVB6aDJ6RXlmM3RBWGJoX3RvendtUm1VWkFTaE1yVVY4ek9ZX1JvNG5DaGF4MldPOFNrU0ZNeHNybzN0MXg1dkt5MXE5ZzEzZkFPdE9ZblZfbGVLTGxrVG01Si1PRmlWMzRFcks0Sk1EOHBGQnZCYVM5TXBHMGtMYlNUdlZYaWFLVWN2V1V1M1lRWHpveEFkLTNZMXdXNHZnRzFyME5VcVR0dURXczJiVlNxejhPVmM3VQ": {
+  "keep": false,
+  "publishedAt": "2027-01-01T18:03:29.000Z"
  }
 }
