@@ -1,51 +1,4 @@
 {
- "Inc42::https://inc42.com/?p=582371": {
-  "keep": false,
-  "publishedAt": "2026-11-28T06:30:29.000Z"
- },
- "Reuters::CBMi0wFBVV95cUxNNTJIWUpidWRfdHdlYTBGRHFseHBGSm9rQnVTNzBfSGhZQnBnUFJFRVE2TDlCM3JSNEpieHJISnBhNDVsODZxYTktRjRrLVc1OFB1VnhWd0h4UktMa0JwSzBQdGlsUFU1RnRJWFdXMVJUWnBxcVdkdjltS1kyajFpSHE3RkhCZFM4aVlIQkJBVGFWWU9jblFFUXB1bGg3UlZ6SU85VTh2R09KWGNKWnBfZ3BjdnZXZ0FXdWx5UUZsSVBwUzNvSVFGaTZvZURqTnVIWGow": {
-  "keep": true,
-  "segment": "trends",
-  "headline": "US Black Friday online spend up 11% to a record $13.1 billion",
-  "short_headline": "US Black Friday online spend hits record $13.1B",
-  "takeaway": "Online demand is still growing at the peak; we should check our store held up and which promotions drove the lift.",
-  "importance": 3,
-  "content_type": "data",
-  "competitors": [],
-  "publishedAt": "2026-11-28T15:52:00.000Z"
- },
- "Inc42::https://inc42.com/?p=582573": {
-  "keep": false,
-  "publishedAt": "2026-11-28T14:40:58.000Z"
- },
- "Inc42::https://inc42.com/?p=582558": {
-  "keep": false,
-  "publishedAt": "2026-11-28T12:52:24.000Z"
- },
- "PYMNTS Data::CBMilgFBVV95cUxOUE1fZENfRGVVRU85a1hlUmlnaXF4cFYxS3JfcHdaZ1dqWDFqdVV3ZDFyTHBRaHlJdE8wRDRjMFc0aGNKaFo0YVhlQlhERE9GSnhoYmtYdW5YN2QxTFFtLUR4UEw5emVhaWJPd3BDaVFtOHhqeUVGU2VaS09ObmVDd0ZtTWp5UWlwa1Uyd0syQjhvNXl3LVE": {
-  "keep": false,
-  "publishedAt": "2026-11-28T09:01:21.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261127PD226/pcb-demand-supply-chain-capacity-medical.html": {
-  "keep": false,
-  "publishedAt": "2026-11-28T07:20:38.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261127VL215/samsung-dram-sk-hynix-data-production.html": {
-  "keep": false,
-  "publishedAt": "2026-11-28T07:19:27.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261127VL217/samsung-robot-chips-nvidia-demand.html": {
-  "keep": false,
-  "publishedAt": "2026-11-28T07:19:12.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261127PD206/shipments-2027-2026-genai-sales.html": {
-  "keep": false,
-  "publishedAt": "2026-11-28T07:18:43.000Z"
- },
- "DigiTimes::https://www.digitimes.com/news/a20261127PD202/liquid-cooling-revenue-communications-shipments-2026.html": {
-  "keep": false,
-  "publishedAt": "2026-11-28T07:17:28.000Z"
- },
  "Retail Dive::https://www.retaildive.com/news/winners-and-losers-black-friday-2026/875821/": {
   "keep": true,
   "segment": "trends",
@@ -71,10 +24,6 @@
  "Reuters::CBMitAFBVV95cUxPLUJwYm81by1zNHIzak9HcVdjQ2cxLUloZXRPd1NmZFZvTXcySHhhbmpzaUYtdFlmelo2Q2JMWDNUajNudTNmcC0tZnM3d1FzemJacU9EdjRhTzRVVnEzVUlXeXZTZDhfdTZkUkx0Yk14a1ROcXpneFpfY3VOZW13em9YU3JKejYxallOTDVqeFhfVFIxWWNDM08tYUVnbzdyMUZHaTJ0UVhlNGFGLXowcnZZTVY": {
   "keep": false,
   "publishedAt": "2026-11-29T03:31:00.000Z"
- },
- "Reuters::CBMiwgFBVV95cUxNNEU2RDNjV3B0QmlySF9BaGFYTWZhSV9KWW1LVlVZZUdVdjNVd05rQTNJaXdJT3F3LXFZR0JEQks4RGFkNVNKLUZVS2JqMHJSX3UwSWw5U3QzMFo0d0RmaVJVazVCdDdxZHM2Q1hvVzhXcGU4MlQ3VDVqanZNSU1INkdmalhtdDhMUHMtRmRPSDFCVzBFU1phalk0UFpDcXk0c1o2cENrYmJFNWgtdE5Ec3ZpRjhMOW5Ldk1Jelc5V1U5UQ": {
-  "keep": false,
-  "publishedAt": "2026-11-28T15:12:34.000Z"
  },
  "PYMNTS Data::CBMilgFBVV95cUxNT0VRcTl0UkxqUWtsRE1KTUJyRG45dlZlc1RyQjI0V05pNVZuZDRlcVc2MURxbWtwUEhBdExMaHlYUW5Ga25FYTgwUHY5Q3cycVBZUUVwZnJtOHQ4c2hOMkMwVWdfZzN0eTR5X2hWUVFFY1VhNG1HemhTUkpFamtpcDhhTGJTR0EtLVZ6U2VqWDJxYWR1Rnc": {
   "keep": true,
